@@ -54,7 +54,7 @@ Poverty Alleviation
 
 12. The Plan of Action on Poverty Alleviation, prepared by the meeting of Finance and Planning Ministers in Islamabad in 2002, is hereby approved.
 
-13. The reconstituted Independent South Asian Commission for Poverty Alleviation (ISACPA) has done commendable work. An effective strategy should be devised to implement suggestions made in its Report "Our Future Our Responsibility". In this context, ISACPA should continue its advocacy role. It should prepare and submit to the next SAARC summit a comprehensive and realistic blue-print setting out SAARC Development Goals for the next five years in the areas of poverty alleviation, education, health and environment giving due regard, among others, to the suggestions made in the ISACPA report.
+13. The reconstituted Independent South Asian Commission for Poverty Alleviation (ISACPA) has done commendable work. An effective strategy should be devised to implement suggestions made in its Report "Our Future Our Responsibility". In this context, ISACPA should continue its advocacy role. It should prepare and submit to the next SAARC summit a comprehensive and realistic blueprint setting out SAARC Development Goals for the next five years in the areas of poverty alleviation, education, health and environment giving due regard, among others, to the suggestions made in the ISACPA report.
 
 14. The SAARC Secretariat should periodically update and submit Regional Poverty Profiles.
 
