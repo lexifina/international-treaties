@@ -327,7 +327,7 @@ reciprocidad.    natural, naturalizado o extranjero, residente legal de cualquie
  (CCP 7212)      2) Los vehículos deben ser habilitados conforme a las disposiciones del  1) El transporte local esta reservado a empresas nacionales
                  ATTIT                                   2) Los vehículos deben ser habilitados conforme a las disposiciones del
                  3) Más de la mitad del capital social y el efectivo control de la empresa,  ATTIT
-   AND ME        estarán en manos paraguayos. Las empresas operadoras nacionales  3) Más de la mitad del capital social y el efectivo control de la empresa,
+                 estarán en manos paraguayos. Las empresas operadoras nacionales  3) Más de la mitad del capital social y el efectivo control de la empresa,
                  deberán estar radicadas en el territorio nacional y constituidas bajo las  estarán en manos paraguayos. Las empresas operadoras nacionales
                  leyes de la nación. El documento de constitución de las empresas  deberán estar radicadas en el territorio nacional y constituidas bajo las
                  debe incluir como objeto la explotación del servicio de transporte de  leyes de la nación. Más de la mitad del capital social y el efectivo control
