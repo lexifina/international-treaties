@@ -7104,7 +7104,7 @@ A Parte que solicitar a convocação da Comissão ‘ara constar em seu pedido o
 
 Artigo 5
 
-A Comissão deverá reunirse dentro de qui i quinze (15) dias seguintes 4 data d recebimento do pedido de convocação a que se refere o artigo anterior. °
+A Comissão deverá reunir-se dentro de qui i quinze (15) dias seguintes 4 data d recebimento do pedido de convocação a que se refere o artigo anterior. °
 
 Artigo 6
 
@@ -7170,7 +7170,7 @@ Artigo 17
 
 Se, quinze (15) dias após o vencimento do Prazo de execução das conclusões e recomendações adotadas pela Comissão, estas não tiverem sido cumpridas pela Parte respectiva ou tiverem sido cumpridas de forma parcial ou incompleta, a Parte afetada poderá solicitar à Comissão que convoque novamente o Grupo de Peritos para que proponha as medidas cabíveis.
 
-O Grupo de Peritos se reunirá dentro de trinta (30) dias seguintes a sua convocação, definirá essas medidas dentro de cinco (5) dias seguintes à data de sua constituição, e informará, simultaneamente, para os devidos fins, as Partes e a Comissão. As medidas poderão referirse à suspensão ou retirada, total ou parcial, de concessões equivalentes aos prejulzos causados. A Parte afetada poderá adotar tais medidas a qualquer momento, a partir da data em que lhe sejam comunicadas.
+O Grupo de Peritos se reunirá dentro de trinta (30) dias seguintes a sua convocação, definirá essas medidas dentro de cinco (5) dias seguintes à data de sua constituição, e informará, simultaneamente, para os devidos fins, as Partes e a Comissão. As medidas poderão referir-se à suspensão ou retirada, total ou parcial, de concessões equivalentes aos prejulzos causados. A Parte afetada poderá adotar tais medidas a qualquer momento, a partir da data em que lhe sejam comunicadas.
 
 Artigo 18
 
