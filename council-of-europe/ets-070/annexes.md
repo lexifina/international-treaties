@@ -72,11 +72,11 @@ APPENDIX III
 
 List of "Ordonnances Penales"
 
-A U S T R I A - ^ ••'-' - •' . :'•• •..: : 7 ; * " -• ' ' • • ' "-• •'' - :'
+AUSTRIA - ^ ••'-' - •' . :'•• •..: : 7 ; * " -• ' ' • • ' "-• •'' - :'
 
 Strafverftigung (Articles 460—62 of the Code of Criminal Procedure).
 
-D E N M A R K . r v r , , ?.-, • ... : •, • -: • -. ,.• • .
+DENMARK. r v r,, ?.-, • ...: •, • -: • -. ,.• •.
 
 Bodeforelaeg or Udenretlig bedevedtagelse (Article 931 of the Administration of Justice Act 8.)
 
@@ -128,7 +128,7 @@ DANEMARK =
 
 Bodeforelaeg ou Udenretlig bodevedtagelse (Article 931 de la loi sur l'administration de la justice).
 
-F R A N C E ' ; ; : I -•-.., . , ( ; . ;;. ' ^ , ;. •-..•• ' ; :' ," ••. .j
+FRANCE ' ; ; : I -•-.., . , ( ; . ;;. ' ^ , ;. •-..•• ' ; :' ," ••. .j
 
 1. Amende de composition (Articles 524—528 du Code de Procédure Pénale et les Articles R 42 — R 50).
 
