@@ -64,7 +64,7 @@ ARTIGO 6
 
 Dos Casos Não Considerados
 
-Com o objetivo de facilitar o desenvolvimento dos procedimentos administrativos, de criar mecanismos que favoreçam a adaptação dos estudantes no pais receptor, de assegurar o cumprimento deste Protocolo e de resolver as situações não contempladas pelo presente instrumento jurídico, será criada uma Comissão Técnica Regional que poderá reunirse toda vez que pelo menos dois dos Estados Partes o solicitem.
+Com o objetivo de facilitar o desenvolvimento dos procedimentos administrativos, de criar mecanismos que favoreçam a adaptação dos estudantes no pais receptor, de assegurar o cumprimento deste Protocolo e de resolver as situações não contempladas pelo presente instrumento jurídico, será criada uma Comissão Técnica Regional que poderá reunir-se toda vez que pelo menos dois dos Estados Partes o solicitem.
 
 A Comissão técnica Regional será integrada por representantes oficiais da área técnica de cada um dos Estados Partes. Da mesma forma poderá atuar como elo ante os setores competentes de suas respectivas chancelarias.
 
