@@ -1,0 +1,38 @@
+# Schedule CLV — Schedule of Concessions and Commitments on Goods of Republic of Armenia: Part I, other products: chapter 34
+
+| HS code | Description | Bound rate at date of accession | Initial negotiating rights | Other duties and charges |
+| --- | --- | --- | --- | --- |
+| 3401 | Soap; organic surface-active products and preparations for use as soap, in the form of bars, cakes, moulded pieces or shapes, whether or not containing soap; paper, wadding, felt and nonwovens, impregnated, coated or covered with soap or detergent. |  |  |  |
+| 34011 | -Soap and organic surface-active products and preparations, in the form of bars, cakes, moulded pieces or shapes, and paper, wadding, felt and nonwovens, impregnated, coated or covered with soap or detergent: |  |  |  |
+| 340111 | --For toilet use (including medicated products) | 0 | CE15,PL,US | 0 |
+| 340119 | --Other | 0 | PL,US | 0 |
+| 340120 | -Soap in other forms | 0 | PL,US | 0 |
+| 3402 | Organic surface-active agents (other than soap); surface-active preparations, washing preparations (including auxiliary washing preparations) and cleaning preparations, whether or not containing soap, other than those of heading No. 34.01. |  |  |  |
+| 34021 | -Organic surface-active agents, whether or not put up for retail sale: |  |  |  |
+| 340211 | --Anionic | 0 | PL,US | 0 |
+| 340212 | --Cationic | 0 | PL,US | 0 |
+| 340213 | --Non-ionic | 0 | PL,US | 0 |
+| 340219 | --Other | 0 | PL,US | 0 |
+| 340220 | -Preparations put up for retail sale | 0 | PL,US | 0 |
+| 340290 | -Other | 0 | PL,US | 0 |
+| 3403 | Lubricating preparations (including cutting-oil preparations, bolt or nut release preparations, anti-rust or anti-corrosion preparations and mould release preparations, based on lubricants) and preparations of a kind used for the oil or grease treatment o |  |  |  |
+| 34031 | -Containing petroleum oils or oils obtained from bituminous minerals: |  |  |  |
+| 340311 | --Preparations for the treatment of textile materials, leather, furskins or other materials | 0 | US | 0 |
+| 340319 | --Other | 0 | US | 0 |
+| 34039 | -Other: |  |  |  |
+| 340391 | --Preparations for the treatment of textile materials, leather, furskins or other materials | 0 | US | 0 |
+| 340399 | --Other | 0 | US | 0 |
+| 3404 | Artificial waxes and prepared waxes. |  |  |  |
+| 340410 | -Of chemically modified lignite | 0 | US | 0 |
+| 340420 | -Of polyethylene glycol | 0 | US | 0 |
+| 340490 | -Other | 0 | US | 0 |
+| 3405 | Polishes and creams, for footwear, furniture, floors, coachwork, glass or metal, scouring pastes and powders and similar preparations (whether or not in the form of paper, wadding, felt, nonwovens, cellular plastics or cellular rubber, impregnated, coated |  |  |  |
+| 340510 | -Polishes, creams and similar preparations for footwear or leather | 0 | US | 0 |
+| 340520 | -Polishes, creams and similar preparations for the maintenance of wooden furniture, floors or other woodwork | 0 | US | 0 |
+| 340530 | -Polishes and similar preparations for coachwork, other than metal polishes | 0 | US | 0 |
+| 340540 | -Scouring pastes and powders and other scouring preparations | 0 | US | 0 |
+| 340590 | -Other | 0 | US | 0 |
+| 3406 | Candles, tapers and the like. |  |  |  |
+| 340600 | -Candles, tapers and the like | 0 | US | 0 |
+| 3407 | Modelling pastes, including those put up for children's amusement; preparations known as "dental wax" or as "dental impression compounds", put up in sets, in packings for retail sale or in plates, horseshoe shapes, sticks or similar forms; other preparati |  |  |  |
+| 340700 | -Modelling pastes, including those put up for children's amusement; preparations known as "dental wax" or as "dental impression compounds", put up in sets, in packings for retail sale or in plates, horseshoe shapes, sticks or similar forms; other preparat | 0 | US | 0 |

@@ -1,0 +1,59 @@
+# Schedule CLV — Schedule of Concessions and Commitments on Goods of Republic of Armenia: Products of Attachment B to the information technology declaration
+
+| Description | HS code |
+| --- | --- |
+| Quartz reactor tubes and holders designed for insertion into diffusion and oxidation furnaces for production of semiconductor wafers | 70200005 |
+| Chemical vapor deposition apparatus for semiconductor production | 84198920 |
+| Parts of chemical vapor deposition apparatus for semiconductor production | 84199030 |
+| Apparatus for stripping or cleaning semiconductor wafers | 84569930 |
+| Lasercutters for cutting contacting tracks in semiconductor production by laser beam | 84561010 |
+| Machines for sawing monocrystal semiconductor boules into slices, or wafers into chips | 84641010 |
+| Parts for machines for sawing monocrystal semiconductor boules into slices, or wafers into chips | 84669115 |
+| Parts of dicing machines for scribing or scoring semiconductor wafers | 84669115 |
+| Parts of lasercutters for cutting contacting tracks in semiconductor production by laser beam | 84669315 |
+| Parts of apparatus for stripping or cleaning semiconductor wafers | 84669315 |
+| Encapsulation equipment for assembly of semiconductors | 84771010,84775905 |
+| Parts of encapsulation equipment | 84779005 |
+| Automated machines for transport, handling and storage of semiconductor wafers, wafer cassettes, wafer boxes and other material for semiconductor devices | 84283993 |
+| Apparatus for physical deposition by sputtering on semiconductor wafers | 84198925,85438970 |
+| Apparatus for wet etching, developing, striping or cleaning semiconductor wafers and flat panel displays | 84798975,84798976,85433010,85433030 |
+| Die attach apparatus, tape automated bonders, and wire bonders for assembly of semiconductors | 84798977,85158005 |
+| Encapsulation equipment for assembly of semiconductors | 84798979,85438973 |
+| Machines for bending, folding and straightening semiconductor leads | 84622105,84622905 |
+| Physical deposition apparatus for semiconductor production | 85438972 |
+| Spinners for coating photographic emulsions on semiconductor wafers | 84211993 |
+| Parts of apparatus for physical deposition by sputtering on semiconductor wafers | 85439030 |
+| Parts for die attach apparatus, tape automated bounders, and wire bounders for assembly of semiconductors | 84799050,85159010 |
+| Parts for spinners for coating photographic emulsions on semiconductor wafers | 84219110 |
+| Parts or apparatus for wet etching, developing, stripping or cleaning semiconductor wafers and flat panel displays | 84799050,85439030 |
+| Parts of automated machines for transport, handling and storage of semiconductor wafers, wafer boxes and other material for semiconductor devices | 84313990 |
+| Parts of encapsulation equipment for assembly of semiconductors | 84799050,85439030 |
+| Parts of machines for bending, folding and straightening semiconductor leads | 84669410 |
+| Parts of physical deposition apparatus for semiconductor production | 84199030,85439030 |
+| Apparatus for rapid heating of semiconductor wafers | 84198915,85143091 |
+| Parts of apparatus for rapid heating of wafers | 84199030,85149020 |
+| Wafer probers | 85369020 |
+| Apparatus for wet etching, developing, stripping or cleaning semiconductor wafers and flat panel displays | 84798975,84798976,85433010,85433030 |
+| Parts of apparatus for wet etching, developing, stripping or cleaning semiconductor wafers and flat panel displays | 84799050,85439030 |
+| Optical stereoscopic microscopes fitted with equipment specifically designed for the handling and transport of semiconductor wafers or reticles | 90111010 |
+| Photomicrographic microscopes fitted with equipment specifically designed for the handling and transport of semiconductor wafers or reticles | 90112010 |
+| Parts and accessories of optical stereoscopic microscopes fitted with equipment specifically designed for the handling and transport of semiconductor wafers or reticles | 90119010 |
+| Parts and accessories of photomicrographic microscopes fitted with equipment specifically designed for the handling and transport of semiconductor wafers of reticles | 90119010 |
+| Electron beam microscopes fitted with equipment specifically designed for the handling and transport of semiconductor wafers or reticles | 90121010 |
+| Parts and accessories of electron beam microscopes fitted with equipment specifically designed for the handling and transport of semiconductor wafers or reticles | 90129010 |
+| Pattern generating apparatus of a kind used for producing masks or reticles from photoresist coated substrates | 90061010,90172031 |
+| Parts and accessories from pattern generating apparatus of a kind used for producing masks or reticles from photoresist coated substrates | 900699,90179010 |
+| Parts of such pattern generating apparatus | 90179010 |
+| Computers : automatic data processing machines capable of 1) storing the processing program or programs and at least the data immediately necessary for the execution of the program; 2) being freely programmed in accordance with the requirements of the user; 3) performing arithmetical computation specified by the user; and 4) executing, without human intervention, a processing program which requires them to modify their execution, by logical decision during the processing run. The agreement covers such automatic data processing machines whether or not they are able to receive and process with the assistance of central processing unit telephony signals, television signals, or other analogue or digitally processed audio or video signals. Machines performing a specific function other than data processing, or incorporating or working in conjunction with an automatic data processing machine, and not otherwise specified under Attachment A or B, are not covered by this agreement. | 84711090,84713010,84713091,84713099,84714191,84714199,84714991,84714999,84715091,84715099,85281300,85438917 |
+| Electric amplifiers when used as repeaters in line telephony products falling within this agreement, and parts thereof | 85175010,85178090 |
+| Flat panel display devices (including LCD, Electro Luminescence, Plasma, Vacuum-Fluorescence and other technologies) for products falling within this agreement, and parts thereof. | 84716090,84733010,84733090,85312030,85312050,85312080,85318030,85319010,85319030,90138020,90138030,90139010 |
+| Network equipment : Local Area Network (LAN) and Wide Area Network (WAN) apparatus, including those products dedicated for use solely or principally to permit the interconnection of automatic data processing machines and units thereof for a network that is used primarily for the sharing of resources such as central processor units, data storage devices and input or output units - including adapters, hubs, in-line repeaters, converters, concentrators, bridges and routers, and printed circuit assemblies for physical incorporation into automatic data processing machines and units thereof. | 84715091,84715099,84716090,85175090 |
+| Monitors : display units of automatic data processing machines with a cathode ray tube with a dot screen pitch smaller than 0.4 mm not capable of receiving and processing television signals or other analogue or digitally processed audio or video signals without assistance of a central processing unit of a computer as defined in this agreement. The agreement does not, therefore, cover televisions, including high definition televisions. | 84716090 |
+| Optical disc storage units, for automatic data processing machines (including CD drives and DVD-drives), whether or not having the capability of writing/recording as well as reading, whether or not in their own housings. | 84717051 |
+| Paging alert devices, and parts thereof. | 85279092,85299040 |
+| Plotters whether input or output units of HS heading No 8471 or drawing or drafting machines of HS heading No 9017. | 84716090,84718090,90171010,90172005 |
+| Printed Circuit Assemblies for products falling within this agreement, including such assemblies for external connections such as cards that conform to the PCMCIA standard. Such printed circuit assemblies consist of one or more printed circuits of heading 8534 with one or more active elements assembled thereon, with or without passive elements "Active elements" means diodes, transistors, and similar semiconductor devices, whether or not photosensitive, of heading 8541, and integrated circuit and micro assemblies of heading 8542. | 84731011,84732110,84732910,84733010,84734011,84735010,85049005,85049091,85178090,85179011,85179082,85229051,85281290,85299040,85319010,85319030,85439020,85439030,85489010,90269090,90279050,90309020 |
+| Projection type flat panel display units used with automatic data processing machines which can display digital information generated by the central processing unit. | 84716090,85283005,85318030 |
+| Proprietary format storage device including media therefor for automatic data processing machines, with or without removable media and whether magnetic, optical or other technology, including Bernoulli Box, Syquest, or Zipdrive cartridge storage units. | 84717051,84717053,84717059,84717060,84717090,85232011,85232019,85232090,85239000,85243100,85243910,85244010,85244091,85244099,85249110,85249190,85249910 |
+| Multimedia upgrade kits for automatic data processing machines, and units thereof, put up for retail sale, consisting of, at least, speakers and/or microphones as well as a printed circuit assembly that enables the ADP machines and units thereof to process audio signals (sound cards). | 85438979 |
+| Set top boxes which have a communication function : a microprocessor-based device incorporating a modem for gaining access to the Internet, and having a function of interactive information exchange. | 85175090,85178090,85252099 |
