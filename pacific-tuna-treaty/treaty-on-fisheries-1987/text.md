@@ -944,7 +944,7 @@ P A R T 1
 
 (a) Annual industry payments shall be made as follows:
 
-(i) for the first annual Licensing Period, a lump sum of US$1.75 million for 35 vessels, with the next five licences to be made available for the same pro-rata payment as the first 35 licences, and an additional 10 licences to be made available at US$60,000 per vessel;
+(i) for the first annual Licensing Period, a lump sum of US$1.75 million for 35 vessels, with the next five licences to be made available for the same prorata payment as the first 35 licences, and an additional 10 licences to be made available at US$60,000 per vessel;
 
 (ii) for subsequent annual Licensing Periods, 40 vessel licences calculated on the same basis as the first 40 vessel licences in subparagraph (i) and indexed to the price of fish as set forth below, with 10 additional licences to be made available at US$60,000 per vessel and indexed to the price of fish as set forth below.
 
@@ -984,7 +984,7 @@ If the established price categories are revised, or if there is a change in the 
 
 P A R T 2
 
-3. Technical assistance, including provision of assistance by technicians, by the United States tuna industry valued at US$250,000 annually in response to requests co-ordinated through the Administrator.
+3. Technical assistance, including provision of assistance by technicians, by the United States tuna industry valued at US$250,000 annually in response to requests coordinated through the Administrator.
 
 S C H E D U L E 3
 
