@@ -1,0 +1,9 @@
+# Agreement on Subsidies and Countervailing Measures: opening text
+
+AGREEMENT ON SUBSIDIES AND COUNTERVAILING MEASURES
+
+AGREEMENT ON SUBSIDIES AND COUNTERVAILING MEASURES
+
+Members hereby agree as follows:
+
+PART I: GENERAL PROVISIONS
