@@ -972,7 +972,7 @@ PARTIES II OU III
 
 In overeenstemming met artikel 77, eerste lid, van de Code en Titel.III, paragraaf 1, van het Protocol, zijn Code en Protocol nog ondertekend vóór:
 
-B e l g i ë . . . . . . . . . .. . . . . .,'..-• 13 mei 1964
+België......... ...... .,'..-• 13 mei 1964
 
 Turkije 13 mei 1964 het Koninkrijk der Nederlanden 15 juli 1964 (i) soit quinze fois le gain journalier antérieur du soutien de famille qui sert de base au calcul de la prestation de maladie; toutefois, il n'est pas nécessaire que la prestation totale soit supérieure à quinze fois le salaire journalier de l'ouvrier masculin qualifié, tel qu'il est déterminé conformément aux dispositions de l'article 65 du Code;
 
