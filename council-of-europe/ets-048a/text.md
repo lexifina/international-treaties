@@ -96,7 +96,7 @@ Article 10, paragraphs 1 and 2, shall read:
 
 (b) in the case of pregnancy, confinement and their consequences:
 
-(i) pre-natal, confinement and post-natal care either by medical practitioners or by qualified midwives;
+(i) prenatal, confinement and post-natal care either by medical practitioners or by qualified midwives;
 
 (ii) hospitalisation where necessary; and
 
@@ -338,7 +338,7 @@ Article 49, paragraph 2, shall read:
 
 2. The medical care shall include at least:
 
-(a) pre-natal, confinement and post-natal care, either by medical practitioners or by qualified midwives;
+(a) prenatal, confinement and post-natal care, either by medical practitioners or by qualified midwives;
 
 (b) hospitalisation where necessary; and
 
