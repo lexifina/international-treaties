@@ -90,7 +90,7 @@ Wwe : \
 
 OD | intercâmbio de bens, serviços, tecnologia e a associação de capitais.
 
-i Os** Acordos Empresariais devem referirse preferentemente Aaquelads atividades de produção de bens e serviços que reúnam todas ou algumas das seguintes características:
+i Os** Acordos Empresariais devem referir-se preferentemente Aaquelads atividades de produção de bens e serviços que reúnam todas ou algumas das seguintes características:
 
 a) atividades vinculadas com o comércio exterior das Partes Signatárias que requeiram modalidades específicas de cooperação entre agentes econômicos das mesmas para assegurar sua viabilidade;
 
@@ -226,7 +226,7 @@ CAPITULO XVIII
 
 Da solução de controvérsivas
 
-Artigo 34.- As diferengas e controvérsias que possam surgir na aplicação do presente Acordo serão objeto do procedimento previsto no Anexo IV. Este procedimento será considerado quando da negociação do Acordo para o estabelecimento de uma Zona de Livre Comércio, a realizarse em 1996.
+Artigo 34.- As diferengas e controvérsias que possam surgir na aplicação do presente Acordo serão objeto do procedimento previsto no Anexo IV. Este procedimento será considerado quando da negociação do Acordo para o estabelecimento de uma Zona de Livre Comércio, a realizar-se em 1996.
 
 CAPITULO XIX
 
