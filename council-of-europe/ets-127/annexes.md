@@ -38,11 +38,11 @@ Preambule
 
 De lidstaten van de Raad van Europa en de lidstaten van de Organisatie voor Economische Samenwerking en Ontwikkeling (OESO) die dit Verdrag hebben ondertekend,
 
-Overwegend dat de ontwikkeling van het internationale verkeer van personen, kapitaal, goederen en diensten - hoewel deze op zich zeer gunstig is - de mogelijkheden van ontgaan van belasting en belas-tingontduiking heeft vergroot, en derhalve toenemende samenwerking tussen de belastingautoriteiten vereist;
+Overwegend dat de ontwikkeling van het internationale verkeer van personen, kapitaal, goederen en diensten - hoewel deze op zich zeer gunstig is - de mogelijkheden van ontgaan van belasting en belastingontduiking heeft vergroot, en derhalve toenemende samenwerking tussen de belastingautoriteiten vereist;
 
 Verheugd over de verschillende inspanningen die de laatste jaren zijn verricht, bilateraal dan wel multilateraal, om ontgaan van belasting en belastingontduiking op internationaal niveau tegen te gaan;
 
-Overwegend dat een gezamenlijke inspanning van de Staten nodig is ter bevordering van alle vormen van administratieve bijstand in aangelegenheden betreffende belastingen van iedere soort, terwijl tegelijkertijd passende bescherming van de rechten van belasting-plichtigen wordt verzekerd;
+Overwegend dat een gezamenlijke inspanning van de Staten nodig is ter bevordering van alle vormen van administratieve bijstand in aangelegenheden betreffende belastingen van iedere soort, terwijl tegelijkertijd passende bescherming van de rechten van belastingplichtigen wordt verzekerd;
 
 Erkennend dat internationale samenwerking een belangrijke rol kan spelen bij het vergemakkelijken van de juiste vaststelling van de belastingverplichtingen en bij het helpen van de belastingplichtige opdat diens rechten worden geëerbiedigd;
 
@@ -580,7 +580,7 @@ F. tax on the registration of caravans/taxe sur l'immatriculation des caravanes 
 
 G. tax on documents transferring title to real property/taxe sur les documents transferant des titres sur des biens reels (avgifl pa dokument som overforer hjemmel til fast eiendom) tax on the transfer of ownership rights and rights of use to real property etc. abroad/taxe sur le transfert de droits de propriete ou d'utilisation de propriete immobiliere etc. a l'etranger (avgift pa overforing av eiendomsrett og bruksrett til fast eiendom m.v. i utlandet)
 
-4. municipal tax on real property/taxe communale sur la propriete immobi-liere (eiendomsskatt til kommunen)"
+4. municipal tax on real property/taxe communale sur la propriete immobiliere (eiendomsskatt til kommunen)"
 
 "ANNEX B
 
@@ -614,7 +614,7 @@ i) The communal income tax/1'impot municipal sur le revenu (den kommunala inkoms
 
 ii) Charges according to :/Prelevements au sens de:
 
-- the Act (1981:691) on Social Security Contributions/la loi (1981:691) sur les cotisations de Securite Sociale [lagen (1981:691) om socialavgifter] - the Act (1982:423) on General Payroll Fee/la loi (1982:423) sur la cotisation generate sur les salaires [lagen (1982:423) om allman 16 neavgift] - the Act (1984:668) on the Collection of Social Security Contributions from Employers/la loi (1984:668) sur la perception des cotisations de Securite Sociale a la travers les employeurs [lagen (1984:668) om uppbord av social-avgifter fran arbetsgivare], and/et
+- the Act (1981:691) on Social Security Contributions/la loi (1981:691) sur les cotisations de Securite Sociale [lagen (1981:691) om socialavgifter] - the Act (1982:423) on General Payroll Fee/la loi (1982:423) sur la cotisation generate sur les salaires [lagen (1982:423) om allman 16 neavgift] - the Act (1984:668) on the Collection of Social Security Contributions from Employers/la loi (1984:668) sur la perception des cotisations de Securite Sociale a la travers les employeurs [lagen (1984:668) om uppbord av socialavgifter fran arbetsgivare], and/et
 
 - the Act (1989:484) on Work Environment Fee/la loi (1989:484) sur la taxe sur l'environnement de travail [lagen (1989:484) om arbetsmiljoavgift].
 
