@@ -54,7 +54,7 @@ Artigo 5o
 
 A assistência técnica as diversas actividades das instituições interessadas do MERCOSUR consistirá, nomeadamente, em estudos, análises e transferência, sob todas as formas adequadas, de conhecimentos e experências relativos às políticas e acções necessárias para atingir os objectivos da integração entre os Estados-membros do MERCOSUR. Artigo 60
 
-O apoio institucional tem em vista o reforço da capacidade e da eficácia das instituições do MERCOSUR através de todos os meios adequados, nomeadamente através da afectação de pessoal especializado europeu e de uma melhoria das infraestruturas materiais.
+O apoio institucional tem em vista o reforço da capacidade e da eficácia das instituições do MERCOSUR através de todos os meios adequados, nomeadamente através da afectação de pessoal especializado europeu e de uma melhoria das infra-estruturas materiais.
 
 Artigo 7o
 
