@@ -48,7 +48,7 @@ Bearing in mind the need of Islamic Countries to expand their markets, in conjun
 
 Giving due regard to trade regimes and bilateral and multilateral obligations of individual Member States;
 
-Have approved this Agreement as a minimum basis for according preferential treatment to trade among themselves, expressing their will and readiness to achieve its objectives and give effect to its provisions through procedures, arrangements and time-tables for negotiations.
+Have approved this Agreement as a minimum basis for according preferential treatment to trade among themselves, expressing their will and readiness to achieve its objectives and give effect to its provisions through procedures, arrangements and timetables for negotiations.
 
 2
 
@@ -86,7 +86,7 @@ ORGANISATION ORGANISATION
 
 DE LA CONFERENCE ISLAMIQUE OF T H E ISLAMIC CONFERENCE
 
-10. Sectoral agreements : Agreements regarding the removal or reduction of tariff, non-tariff, and para-tariff barriers as well as other trade promotion or co-operative measures for specified products or groups of products closely-related in end use or in production;
+10. Sectoral agreements : Agreements regarding the removal or reduction of tariff, non-tariff, and para-tariff barriers as well as other trade promotion or cooperative measures for specified products or groups of products closely-related in end use or in production;
 
 11. Direct trade measures : Measures conductive to promoting mutual trade such as long and medium-term contracts;
 
@@ -136,7 +136,7 @@ D E L A C O N F E R E N C E I S L A M I Q U E O F T H E I S L A M I C C O N F E 
 
 10. Making use of the trade financing and export credit insurance facilities provided by OIC institutions, in conformity with their rules and regulations, for products exchanged under this Agreement;
 
-11. This Agreement shall not prejudice any legal obligations of Participating States vis-a-vis third parties;
+11. This Agreement shall not prejudice any legal obligations of Participating States vis-avis third parties;
 
 12. This Agreement shall not be conceived as a substitute to any of the existing and future trade preferential arrangements involving the Participating States, but as a supplement to them;
 
