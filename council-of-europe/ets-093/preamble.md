@@ -24,7 +24,7 @@ The member States of the Council of Europe, signatory hereto,
 
 Considering that the aim of the Council of Europe is to achieve a greater unity between its Members for the purpose of safeguarding and realising the ideals and principles which are their common heritage and facilitating then- economic and social progress while respecting human rights and fundamental freedoms;
 
-Considering that the legal status of migrant workers who are nationals of Council of Europe member States should be regulated so as to ensure that as far as possible they are treated no less favour-ably than workers who are nationals of the receiving State in all aspects of living and working conditions;
+Considering that the legal status of migrant workers who are nationals of Council of Europe member States should be regulated so as to ensure that as far as possible they are treated no less favourably than workers who are nationals of the receiving State in all aspects of living and working conditions;
 
 Being resolved to facilitate the social advancement of migrant workers and members of their families;
 
