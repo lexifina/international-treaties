@@ -548,7 +548,7 @@ Section 5(a) (ii), in order to assist them to comply with the requirement in (a)
 
 (iv) A participant that needs to acquire special drawing rights to fulfill this obligation shall be obligated and entitled to obtain them, at its option for gold or currency acceptable to the Fund* in a transaction with the Fund conducted through the General Account. If sufficient special drawing rights to fulfill this obligation cannot be obtained in this way, the participant shall be obligated and entitled to obtain them with currency convertible in fact from a participant which the Fund shall specify.
 
-(b) Participants shall also pay due regard to the desirability of pur-suing over time a balanced relationship between their holdings of special drawing rights and their holdings of gold and foreign exchange and their reserve positions in the Fund.
+(b) Participants shall also pay due regard to the desirability of pursuing over time a balanced relationship between their holdings of special drawing rights and their holdings of gold and foreign exchange and their reserve positions in the Fund.
 
 2. If a participant fails to comply with the rules for reconstitution, the Fund shall determine whether or not the circumstances justify suspension under Article XXIX, Section 2{b).
 
