@@ -1,0 +1,11 @@
+# Understanding on Rules and Procedures Governing the Settlement of Disputes: opening text
+
+ANNEX 2
+
+UNDERSTANDING ON RULES AND PROCEDURES GOVERNING THE SETTLEMENT OF DISPUTES ANNEX 2
+
+UNDERSTANDING ON RULES AND PROCEDURES
+
+GOVERNING THE SETTLEMENT OF DISPUTES
+
+Members hereby agree as follows:
