@@ -16,7 +16,7 @@ Noting that Ministers on 12-14 September 1973 agreed the Tokyo Round of Multilat
 
 Desiring to achieve maximum freedom of world trade in civil aircraft, parts and related equipment, including elimination of duties, and to the fullest extent possible, the reduction or elimination of trade restricting or distorting effects;
 
-Desiring to encourage the continued technological development of the aeronautical industry on a worldwide basis;
+Desiring to encourage the continued technological development of the aeronautical industry on a world-wide basis;
 
 Desiring to provide fair and equal competitive opportunities for their civil aircraft activities and for their producers to participate in the expansion of the world civil aircraft market;
 
