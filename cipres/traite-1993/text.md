@@ -230,7 +230,7 @@ La Commission de survelllance de Iap révoyance sociale
 
 Àrticle [13]
 
-La Connrlssion de surveilLance de la prévoyance sociale, cl-après dénommée Ia Cornmissl.on. est chargée, SOus 1'autorité du conseil, de veiller à 1a bonne gestion des organlsmes de 'prévoyance sociale dans 1es Etats membres et de participer à Ia régulat-ion du secteur de 1a prévoyance sociale alnsi qu'à Ia- réalisation des objectifs du présent traité.
+La Connrlssion de surveilLance de la prévoyance sociale, cl-après dénommée Ia Cornmissl.on. est chargée, SOus 1'autorité du conseil, de veiller à 1a bonne gestion des organlsmes de 'prévoyance sociale dans 1es Etats membres et de participer à Ia régulation du secteur de 1a prévoyance sociale alnsi qu'à Ia- réalisation des objectifs du présent traité.
 
 14
 
@@ -294,7 +294,7 @@ La Commisslon peut en outre proposer au Minlstre de tutelle Eettre en place une 
 
 Iê Mlnlstre de tutelle lnforma Ia CoBmlssion des suites réservées aux reconmandatiots du rapport datls un déIai dê trois nois à coiilpter de leur récePtlon'
 
-2) Ouand 1'Insp€ction réglonale constate, de Ia part drun organl-sme contrô1é, Ia non-observation des recoimandations dans Ie dêIal de mise en oeuvre fixê par Ia Commission, e1le en avise cêIIe-cL.
+2) Ouand 1'Insp€ction réglonale constate, de Ia part drun organlsme contrô1é, Ia non-observation des recoimandations dans Ie dêIal de mise en oeuvre fixê par Ia Commission, e1le en avise cêIIe-cL.
 
 Lê Conseil par une dernande Lô Comrrlssion salsit alors d'inscription de ce cas à 1'ordre du jour de sa prochaine sesslon.
 
@@ -414,7 +414,7 @@ du- personnel . æntlonné à modalités déflnies ";;;=-- r;- -=ttt"t
 
 Article [26]
 
-La Drocédure de contrôIe revêt un caractère contradlstolre selon iË="'ï"=uîît=ti=- lËiËr-*1.Jo" pè-r Ie rèsle-ment lntérieur de iîi".pà-"-t-ràï régionaie de Ia piéuoyance sociale'
+La Drocédure de contrôIe revêt un caractère contradlstolre selon iË="'ï"=uîît=ti=- lËiËr-*1.Jo" pè-r Ie rèslement lntérieur de iîi".pà-"-t-ràï régionaie de Ia piéuoyance sociale'
 
 Àrticle [27]
 
@@ -676,7 +676,7 @@ Artlcle [48]
 
 La Conférence Peut falre appel à lralde technique de tout autre
 
-Etat, des orgarri=.ilo.t. iîie'"ut j'onales et de tout organl-sme susceptible de lui apporter un concours '
+Etat, des orgarri=.ilo.t. iîie'"ut j'onales et de tout organlsme susceptible de lui apporter un concours '
 
 Des âôcords a" "oopÉ"à1iàn "t d'asslstance peu-\'ent être sl-gnés
 
