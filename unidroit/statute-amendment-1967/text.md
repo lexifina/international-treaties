@@ -60,7 +60,7 @@ Les dépenses annuelles relatives au fonctionnement et à l'entretien de l'Insti
 
 Aux fins de la répartition de la quote-part des dépenses annuelles non couvertes par la contribution ordinaire du Gouvernement italien ou par les recettes provenant d'autres sources, entre les autres Gouvernements participants, ces derniers seront divisés en catégories. A chaque catégorie correspondra un certain nombre d'unités.
 
-Le nombre des catégories, le nombre d'unités correspondant à chaque catégorie, le montant de chaque unité, ainsi que le classement de chaque Gouvernement dans une catégorie seront fixés par une résolution de l'Assemblée Générale prise à la majorité ides deux tiers des membres présents et votants, sur proposition d'une Commission nom-mée par l'Assemblée. Dans ce classement, l'Assemblée tiendra compte, parmi d'autres considérations, du revenu national du pays représenté.
+Le nombre des catégories, le nombre d'unités correspondant à chaque catégorie, le montant de chaque unité, ainsi que le classement de chaque Gouvernement dans une catégorie seront fixés par une résolution de l'Assemblée Générale prise à la majorité ides deux tiers des membres présents et votants, sur proposition d'une Commission nommée par l'Assemblée. Dans ce classement, l'Assemblée tiendra compte, parmi d'autres considérations, du revenu national du pays représenté.
 
 Les décisions prises par l'Assemblée Générale en vertu du paragraphe 3 du présent article pourront être révisées tous les trois ans par une résolution nouvelle de l'Assemblée Générale, prise à la même majorité des deux tiers des membres présents et votants, à l'occasion de sa décision visée à l'alinéa 3 de l'article 5.
 
