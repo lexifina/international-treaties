@@ -1568,7 +1568,7 @@ Autriche
 
 1. Maladie
 
-Gebietskrankenkasse fur Arbeiter und Angestellte (Caisse régionale de l'assurance maladie pour travailleurs et employés) qui est terri-torialement compétente pour le lieu de résidence ou le lieu de séjour du bénéficiaire.
+Gebietskrankenkasse fur Arbeiter und Angestellte (Caisse régionale de l'assurance maladie pour travailleurs et employés) qui est territorialement compétente pour le lieu de résidence ou le lieu de séjour du bénéficiaire.
 
 2. Accidents du travail et maladies professionnelles
 
@@ -2322,7 +2322,7 @@ Landesversicherungsanstalt Westfalen (Institution régionale d'assurance de West
 
 (ii) relations avec la Belgique:
 
-Landesversicherungsanstalt Rheinprovinz (Institution régionale d'assurance de la province de Rhénanie), Dùs-seldorf;
+Landesversicherungsanstalt Rheinprovinz (Institution régionale d'assurance de la province de Rhénanie), Dùsseldorf;
 
 (iii) relations avec l'Italie:
 
@@ -3564,7 +3564,7 @@ Banque internationale, Luxembourg.
 
 Malte
 
-The Central Bank of Malta (Banque centrale de Malte), La Val-lette.
+The Central Bank of Malta (Banque centrale de Malte), La Vallette.
 
 Norvège
 
@@ -3688,7 +3688,7 @@ Gebietskrankenkasse fiir Arbeiter und Angestellte (Regional Sickness Insurance F
 
 4. Pour l'application de l'article 22, paragraphe 1er de l'Accord:
 
-Gebietskrankenkasse fur Arbeiter und Angestellte (Caisse régionale d'assurance maladie pour travailleurs et employés) territoriale-ment compétente pour le lieu de résidence ou le lieu de séjour.
+Gebietskrankenkasse fur Arbeiter und Angestellte (Caisse régionale d'assurance maladie pour travailleurs et employés) territorialement compétente pour le lieu de résidence ou le lieu de séjour.
 
 5. Pour l'application de l'article 34 de l'Accord:
 
