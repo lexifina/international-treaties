@@ -2,7 +2,7 @@
 
 2. We underline the crucial importance of the multilateral rule-based trading system. We reaffirm the commitments and assessments we made at Singapore, and we note that the work under existing agreements and decisions has resulted in significant new steps forward since we last met. In particular, we welcome the successful conclusion of the negotiations on basic telecommunications and financial services and we take note of the implementation of the Information Technology Agreement. We renew our commitment to achieve progressive liberalization of trade in goods and services.
 
-3. The fiftieth anniversary comes at a time when the economies of a number of WTO Members are experiencing difficulties as a result of disturbances in financial markets. We take this opportunity to underline that keeping all markets open must be a key element in a durable solution to these difficulties. With this in mind, we reject the use of any protectionist measures and agree to work together in the WTO as in the IMF and the World Bank to improve the coherence of international economic policymaking with a view to maximizing the contribution that an open, rule-based trading system can make to fostering stable growth for economies at all levels of development.
+3. The fiftieth anniversary comes at a time when the economies of a number of WTO Members are experiencing difficulties as a result of disturbances in financial markets. We take this opportunity to underline that keeping all markets open must be a key element in a durable solution to these difficulties. With this in mind, we reject the use of any protectionist measures and agree to work together in the WTO as in the IMF and the World Bank to improve the coherence of international economic policy-making with a view to maximizing the contribution that an open, rule-based trading system can make to fostering stable growth for economies at all levels of development.
 
 4. We recognize the importance of enhancing public understanding of the benefits of the multilateral trading system in order to build support for it and agree to work towards this end. In this context we will consider how to improve the transparency of WTO operations. We shall also continue to improve our efforts towards the objectives of sustained economic growth and sustainable development.
 
@@ -30,6 +30,6 @@
 
 (d) recommendations arising from consideration of other matters proposed and agreed to by Members concerning their multilateral trade relatons.
 
-10. The General Council will also submit to the Third Session of the Ministerial Conference, on the basis of consensus, recommendations for decision concerning the further organization and management of the work programme arising from the above, including the scope, structure and timeframes, that will ensure that the work programme is begun and concluded expeditiously.
+10. The General Council will also submit to the Third Session of the Ministerial Conference, on the basis of consensus, recommendations for decision concerning the further organization and management of the work programme arising from the above, including the scope, structure and time-frames, that will ensure that the work programme is begun and concluded expeditiously.
 
 11. The above work programme shall be aimed at achieving overall balance of interests of all Members.
