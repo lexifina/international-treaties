@@ -30,7 +30,7 @@ Delitos que Dão Causa à Extradição
 
 Se a extradição üor requerida para a execução de uma sentençaexige se. ademais que a parte da pena ainda por cumprir não seja inferior a seis meses.
 
-3. Se a extradição requerida por um dos Estados Partes referirse a delitos diversose conexos, respeitadoo princípio da dupla incíímhação paa cada um deles, bastará que apenas um satisfaça às exigências previstas no presente demais delitos.
+3. Se a extradição requerida por um dos Estados Partes referir-se a delitos diversose conexos, respeitadoo princípio da dupla incíímhação paa cada um deles, bastará que apenas um satisfaça às exigências previstas no presente demais delitos.
 
 4. Procederá igualmente à extradição com base nos delitos previstos em acordos multilaterais vigentes entre o Estado Parte requerentee o Estado Parte requerido.
 
