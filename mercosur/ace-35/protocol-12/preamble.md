@@ -70,7 +70,7 @@ ANEXO
 
 Instruções
 
-O certificado de origem dos produtos do reino mineral extraídos de jazidas localizadas no território das Partes Signatárias, exportados através de dutos, poderá amparar exportações dos produtos nele indicados, que possam realizarse a partir de 1º de janeiro até 31 de dezembro de cada ano para um mesmo item tarifário e pelo mesmo exportador.
+O certificado de origem dos produtos do reino mineral extraídos de jazidas localizadas no território das Partes Signatárias, exportados através de dutos, poderá amparar exportações dos produtos nele indicados, que possam realizar-se a partir de 1º de janeiro até 31 de dezembro de cada ano para um mesmo item tarifário e pelo mesmo exportador.
 
 Está isento dos requisitos que deve conter o Certificado de Origem que ampare este tipo de operações, da indicação de quantidade e medida e valor FOB, indicados na letra d) do Artigo 13 do Anexo 13 do ACE 35.
 
