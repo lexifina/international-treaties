@@ -80,7 +80,7 @@ The elaboration of the European Pharmacopoeia shall be undertaken by:
 
 Convaincus qu'il est souhaitable et nécessaire d'harmoniser les spécifications des substances médicamenteuses qui, en tant que telles ou sous forme de préparations pharmaceutiques, présentent un intérêt général et sont importantes pour les populations des pays européens;
 
-Convaincus par ailleurs qu'il est nécessaire d'arriver à une mise au point plus rapide des spécifications relatives aux substances médi-camenteuses nouvelles qui apparaissent sur le marché en nombre toujours croissant;
+Convaincus par ailleurs qu'il est nécessaire d'arriver à une mise au point plus rapide des spécifications relatives aux substances médicamenteuses nouvelles qui apparaissent sur le marché en nombre toujours croissant;
 
 Estimant que le meilleur moyen d'atteindre cet objectif est l'établissement progressif d'une pharmacopée commune aux pays européens intéressés,
 
