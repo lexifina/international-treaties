@@ -98,7 +98,7 @@ back to top
 
 6.1 Takes note of the actions taken by the Council for Trade in Goods in regard to requests from some developing-country members for the extension of the five-year transitional period provided for in Article 5.2 of Agreement on Trade-Related Investment Measures.
 
-6.2 Urges the Council for Trade in Goods to consider positively requests that may be made by least-developed countries under Article 5.3 of the TRIMs Agreement or Article IX.3 of the WTO Agreement, as well as to take into consideration the particular circumstances of least-developed countries when setting the terms and conditions including timeframes.
+6.2 Urges the Council for Trade in Goods to consider positively requests that may be made by least-developed countries under Article 5.3 of the TRIMs Agreement or Article IX.3 of the WTO Agreement, as well as to take into consideration the particular circumstances of least-developed countries when setting the terms and conditions including time-frames.
 
 back to top
 
@@ -118,7 +118,7 @@ back to top
 
 8.1 Takes note of the actions taken by the Committee on Customs Valuation in regard to the requests from a number of developing-country Members for the extension of the five-year transitional period provided for in Article 20.1 of Agreement on the Implementation of Article VII of the General Agreement on Tariffs and Trade 1994.
 
-8.2 Urges the Council for Trade in Goods to give positive consideration to requests that may be made by least-developed country members under paragraphs 1 and 2 of Annex III of the Customs Valuation Agreement or under Article IX.3 of the WTO Agreement, as well as to take into consideration the particular circumstances of least-developed countries when setting the terms and conditions including timeframes.
+8.2 Urges the Council for Trade in Goods to give positive consideration to requests that may be made by least-developed country members under paragraphs 1 and 2 of Annex III of the Customs Valuation Agreement or under Article IX.3 of the WTO Agreement, as well as to take into consideration the particular circumstances of least-developed countries when setting the terms and conditions including time-frames.
 
 8.3 Underlines the importance of strengthening cooperation between the customs administrations of members in the prevention of customs fraud. In this regard, it is agreed that, further to the 1994 Ministerial Decision Regarding Cases Where Customs Administrations Have Reasons to Doubt the Truth or Accuracy of the Declared Value, when the customs administration of an importing member has reasonable grounds to doubt the truth or accuracy of the declared value, it may seek assistance from the customs administration of an exporting member on the value of the good concerned. In such cases, the exporting member shall offer cooperation and assistance, consistent with its domestic laws and procedures, including furnishing information on the export value of the good concerned. Any information provided in this context shall be treated in accordance with Article 10 of the Customs Valuation Agreement. Furthermore, recognizing the legitimate concerns expressed by the customs administrations of several importing members on the accuracy of the declared value, the Committee on Customs Valuation is directed to identify and assess practical means to address such concerns, including the exchange of information on export values and to report to the General Council by the end of 2002 at the latest.
 
