@@ -264,7 +264,7 @@ In the application of Article III of the Agreement, each Member shall ensure tha
 
 (ii) a requirement to use specified technical interfaces, including interface protocols, for interconnection with such networks and services;
 
-(iii) requirements, where necessary, for the inter-operability of such services and to encourage the achievement of the goals set out in paragraph 7(a);
+(iii) requirements, where necessary, for the interoperability of such services and to encourage the achievement of the goals set out in paragraph 7(a);
 
 (iv) type approval of terminal or other equipment which interfaces with the network and technical requirements relating to the attachment of such equipment to such networks;
 
@@ -286,7 +286,7 @@ In the application of Article III of the Agreement, each Member shall ensure tha
 
 7. Relation to International Organizations and Agreements
 
-(a) Members recognize the importance of international standards for global compatibility and inter-operability of telecommunication networks and services and undertake to promote such standards through the work of relevant international bodies, including the International Telecommunication Union and the International Organization for Standardization.
+(a) Members recognize the importance of international standards for global compatibility and interoperability of telecommunication networks and services and undertake to promote such standards through the work of relevant international bodies, including the International Telecommunication Union and the International Organization for Standardization.
 
 (b) Members recognize the role played by intergovernmental and non-governmental organizations and agreements in ensuring the efficient operation of domestic and global telecommunications services, in particular the International Telecommunication Union. Members shall make appropriate arrangements, where relevant, for consultation with such organizations on matters arising from the implementation of this Annex.
 
