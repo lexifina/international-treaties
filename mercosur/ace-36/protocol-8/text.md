@@ -72,13 +72,7 @@ ES COPIA FIEL DEL ORIGINAL
 
 ANTONIO J. C. ANTUNES
 
-Secretario General ____ and the second second second ٠
-
-JUNEAU DU OIL 1911 P
-
-AMPOUNTS I. C. MINICIPAL
-
-James P. Protection S.
+Secretario General
 
 - Dinodin SECRETARI
 
@@ -458,7 +452,7 @@ Ficam dispensados da montagem os seguintes módulos ou subconjuntos:
 
 - Visor ("display") (posição 8473.30.91 e 8473.30.92).
 
-SECRETARIA lntag, no of the noise Não descaracteriza o atendimento ao Regime de Origem defini-do a inclusão em um mesmo corpo ou gabinete de unidades de discos magnéticos, ópticos e fonte de alimentação.
+SECRETARIA lntag, Não descaracteriza o atendimento ao Regime de Origem defini-do a inclusão em um mesmo corpo ou gabinete de unidades de discos magnéticos, ópticos e fonte de alimentação.
 
 03 - Unidades digitais de processamento de computadores de pequena capacidade (8471.91.10)
 
