@@ -26,29 +26,27 @@ Article 1
 
 DEFINITIONS
 
-Aux fins du present Protocole:
+Aux fins du présent Protocole:
 
-(a) on entend par •convention• la Convention sur la protection des ressources naturelles et de l'environnement de la region du
+(a)
 
-'
+(b)
 
-Pacifique Sud adoptee a Noumea (Nouvelle-Caledonie), ·1e vingt-quatre novembre mil neuf cent quatre-vingt-six;
+(e) on entend par "Convention" la Convention sur la protection des ressources naturelles et de l'environnement de la région du Pacifique Sud adoptée à Nouméa (Nouvelle-Calédonie), le vingt-quatre novembre mil neuf cent quatre-vingt-six;
 
-(b) on entend par •region du Pacifique Sud" la zone d'application de la
+on entend par "région du Pacifique Sud" la zone d'application de la Convention telle qu'elle est définie à l'article 2 de la Convention et les zones côtières adjacentes;
 
-Convention telle qu'elle est definie a l'article 2 de la Convention et les zones c6tieres adjacentes;
+on entend notamment par "intérêts connexes" d'une Partie:
 
-(c) on entend notamment par "interets connexes• d'une Partie:
+(i) les activités maritimes, côtières, portuaires ou d'estuaires;
 
-(i) les activites maritimes, c6tieres, portuaires ou d'estuaires;
+(ii) les activités de pêche ainsi que la gestion et la conservation des ressources marines biologiques et non biologiques et des écosystèmes côtiers;
 
-(ii) les activites de peche ainsi que la gestion et la conservation des ressources marines biologiques et non biologiques et des ecosystemes c6tiers;
+(iii) la valeur culturelle de la région visée et l'exercice des droits coutumiers traditionnels au sein de cette zone;
 
-(iii) la valeur culturelle de la region visee et l'exercice des droits coutumiers traditionnels au sein de cette zone;
+(iv) la santé des populations côtières;
 
-(iv) la sante des populations c6tieres;
-
-(v) les activites touristiques et recreatives;
+(v) les activités touristiques et récréatives;
 
 (d) on entend par •incident generateur de pollution" un rejet ou une menace importante de rejet d'hydrocarbure ou d'autres substances dangereuses, quelle qu•en soit la cause, qui provoque une pollution ou une menace imminente de pollution du milieu marin et c6tier ou qui nuit aux interets connexes d'une ou plusieurs Parties et qui requiert, compte tenu de son ampleur, une action urgente ou immediate dans le but d'en minimiser les effets ou d'en eliminer la menace.
 
@@ -190,15 +188,15 @@ et les regles financieres adoptes 2. Le reglement interieur conformement a l'art
 
 Protocole, sauf decision contraire des Parties audit Protocole.
 
-ER El]; M .Q.!!Ql les soussignes, dument habilites a oet effet par leurs gouvernements respeotifs, ont signe le pressent Protooole.
+EN FOL DE QUOI les soussignés, dûment habilités à cet effet par leurs gouvernements respectifs, ont signé le préssent Protocole.
 
-IA.II en deux exemplaires a Noumea (Nouvelle-Caledonie), le vingt-oinq novembre mil neuf cent quatre-vingt-six, en anglais et 1;Jl fran9ais, les deux textes faisant egalement foi.
-
-(~ ~t+..J-
+FAIT en deux exemplaires à Nouméa (Nouvelle-Calédonie), le vingt-cinq novembre mil neuf cent quatre-vingt-six, en anglais et en français, les deux textes faisant également foi.
 
 Pour l'Australie
 
-Pour les Iles Cook Pour les Etats-Unis d'Amerique
+Pour les Iles Cook
+
+Pour les Etats-Unis d'Amerique
 
 Pour Fidji
 
