@@ -32,7 +32,7 @@ Recognizing the goals of raising standards of living and expanding the productio
 
 Desiring to achieve maximum freedom of world trade in information technology products;
 
-Desiring to encourage the continued technological development of the information technology industry on a worldwide basis;
+Desiring to encourage the continued technological development of the information technology industry on a world-wide basis;
 
 Mindful of the positive contribution information technology makes to global economic growth and welfare;
 
