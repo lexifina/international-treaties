@@ -26,7 +26,7 @@ Para esses efeitos, as Partes Signatárias comunicarão à Secretaria-Geral da A
 
 A Secretaria-Geral da Associação será depositária do presente Protocolo, do qual enviará cópias devidamente autenticadas aos Governos signatários. vy?
 
-EM FÉ DO QUE, os respectivos Plenipotenciários subscrevem o presente Protocolo na cidade de Montevidéu, aos v i n t e dias do més de setembrode mil novecentos e noventa e nove, em um original nos idiomas portugués e espanhol, sendo ambos os textos igualmente validos. Pelo Governo da Republica Argentina:
+EM FÉ DO QUE, os respectivos Plenipotenciários subscrevem o presente Protocolo na cidade de Montevidéu, aos vinte dias do més de setembrode mil novecentos e noventa e nove, em um original nos idiomas portugués e espanhol, sendo ambos os textos igualmente validos. Pelo Governo da Republica Argentina:
 
 AW) Onis Vigil Pelo Governo da Republica Federativa do Brasil: (25 h-osé Artur Denot Medeiros xT aoc a Dario Denturión ig
 
