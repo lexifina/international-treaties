@@ -22,7 +22,7 @@ A expansão do comércio e dos investimentos recíprocos no MERCOSUL, bem como a
 
 Estamos empenhados em conformar uma agenda para a consolidação e o aprofundamento do MERCOSUL que reflita essa nova realidade. Pretendemos com isso reforçar sua identidade e preservá-lo como fulcro central de nossa inserção externa. O MERCOSUL que emergirá desse exercício deve ser um MERCOSUL capaz de refletir os anseios de nossas sociedades por vínculos que sedimentem o caminho para o mercado comum, objetivo consagrado no Tratado de Assunção.
 
-Para tanto, aceleraremos também a compatibilização e o desenvolvimento integrado das infraestruturas físicas de nossa região, com vistas a aumentar a eficiência e a competitividade do MERCOSUL em áreas como a de energia, transportes e hidrovias, modernização portuária e telecomunicações.
+Para tanto, aceleraremos também a compatibilização e o desenvolvimento integrado das infra-estruturas físicas de nossa região, com vistas a aumentar a eficiência e a competitividade do MERCOSUL em áreas como a de energia, transportes e hidrovias, modernização portuária e telecomunicações.
 
 Esse esforço exigirá a participação de todos os setores de nossas sociedades, para viabilizar, o quanto antes, a realização de nossa visão de um futuro de justiça e prosperidade compartilhadas, como resultado inevitável da crescente complementaridade de nossas economias e no sentido de solidariedade que anima nossos povos e Governos.
 
