@@ -638,7 +638,7 @@ B Oi selon la forme particuliere suivante (article 6, paragraphe 1, alinea b) (t
 
 • ment est a joindre): ,
 
-C O l le cas echeant, par simple remise (article 6, paragraphe 2).
+COlle cas echeant, par simple remise (article 6, paragraphe 2).
 
 L'autorite centrale destinataire est priee de bien vouloir renvoyer ou faire renvoyer a !'autorite· requerante un exemp!aire du document - et de ses annexes - 'avec l'ATTESTATIONfigurant au verso.
 
