@@ -58,7 +58,7 @@ Artikel 11, tweede en vierde lid
 
 Artikel 16, zevende lid
 
-De deelnemende Regeringen die met het betalen van hun bijdrage meer dan twee jaar achter zijn, hebben in de Algemene Vergadering geen stemrecht zolang deze achterstand niet is aangezuiverd. Boven-dien wordt bij de samenstelling van de op grond van artikel 19 van dit Statuut vereiste meerderheid geen rekening met deze Regeringen ge-houden.
+De deelnemende Regeringen die met het betalen van hun bijdrage meer dan twee jaar achter zijn, hebben in de Algemene Vergadering geen stemrecht zolang deze achterstand niet is aangezuiverd. Bovendien wordt bij de samenstelling van de op grond van artikel 19 van dit Statuut vereiste meerderheid geen rekening met deze Regeringen ge-houden.
 
 F. TOETREDING
 
