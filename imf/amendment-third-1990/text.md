@@ -88,7 +88,7 @@ en de vertaling in het Nederlands luidt als volgt:
 
 Resolutie
 
-Overwegende dat het Interim-Comité van de Raad van Bestuur het College van Bewindvoerders heeft verzocht een wijziging voor te stellen van de Artikelen der Overeenkomst betreffende het Internationale Monetaire Fonds die voorziet in opschorting van het stemrecht en daarmee verband houdende rechten van leden die hun verplichtin-gen uit hoofde van de Artikelen niet nakomen; en
+Overwegende dat het Interim-Comité van de Raad van Bestuur het College van Bewindvoerders heeft verzocht een wijziging voor te stellen van de Artikelen der Overeenkomst betreffende het Internationale Monetaire Fonds die voorziet in opschorting van het stemrecht en daarmee verband houdende rechten van leden die hun verplichtingen uit hoofde van de Artikelen niet nakomen; en
 
 Overwegende dat het College van Bewindvoerders zo'n wijziging heeft voorgesteld en een rapport ter zake heeft opgesteld; en
 
