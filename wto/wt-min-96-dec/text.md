@@ -26,7 +26,7 @@ Core Labour Standardsback to top
 
 Marginalizationback to top
 
-5. We commit ourselves to address the problem of marginalization for least-developed countries, and the risk of it for certain developing countries. We will also continue to work for greater coherence in international economic policymaking and for improved coordination between the WTO and other agencies in providing technical assistance.
+5. We commit ourselves to address the problem of marginalization for least-developed countries, and the risk of it for certain developing countries. We will also continue to work for greater coherence in international economic policy-making and for improved coordination between the WTO and other agencies in providing technical assistance.
 
 Role of WTOback to top
 
