@@ -1,6 +1,6 @@
 # Framework Agreement on the Trade Preferential System among the Member States of the OIC
 
-O R G A N I S A T I O N O R G A N I S A T I O N D E L A C O N F E R E N C E I S L A M I Q U E O F T H E I S L A M I C C O N F E R E N C E
+ORGANISATION ORGANISATION DELA CONFERENCE ISLAMIQUE OF THE ISLAMIC CONFERENCE
 
 OIC/TPS-91
 
@@ -14,7 +14,7 @@ AMONG THE MEMBER STATES OF THE ORGANIZATION OF
 
 THE ISLAMIC CONFERENCE
 
-O R G A N I S A T I O N O R G A N I S A T I O N D E L A C O N F E R E N C E I S L A M I Q U E O F T H E I S L A M I C C O N F E R E N C E
+ORGANISATION ORGANISATION DELA CONFERENCE ISLAMIQUE OF THE ISLAMIC CONFERENCE
 
 PREAMBLE
 
@@ -38,9 +38,9 @@ Noting that due to the geographical dispersion of Member States, and the differe
 
 Convinced of the essential role which may be played by intra-community trade expansion in the strengthening of cooperation and economic complementarity between Member States and in the improvement of self-sufficiency and the achievement of a higher level of solidarity among them;
 
-O R G A N I S A T I O N O R G A N I S A T I O N
+ORGANISATION ORGANISATION
 
-O E L A C O N F E R E N C E I S L A M I Q U E O F T H E I S L A M I C C O N F E R E N C E
+O E LA CONFERENCE ISLAMIQUE OF THE ISLAMIC CONFERENCE
 
 Determined to unify in an effective and sustained manner the efforts exerted within the framework of OIC in different areas of economic cooperation, directly or indirectly related to trade;
 
@@ -52,7 +52,7 @@ Have approved this Agreement as a minimum basis for according preferential treat
 
 2
 
-O R G A N I S A T I O N O R G A N I S A T I O N O E L A C O N F E R E N C E I S L A M I Q U E O F T H E I S L A M I C C O N F E R E N C E
+ORGANISATION ORGANISATION O E LA CONFERENCE ISLAMIQUE OF THE ISLAMIC CONFERENCE
 
 CHAPTER 1
 
@@ -84,7 +84,7 @@ For the purpose of this Agreement and unless otherwise suggested by the context,
 
 ORGANISATION ORGANISATION
 
-DE LA CONFERENCE ISLAMIQUE OF T H E ISLAMIC CONFERENCE
+DE LA CONFERENCE ISLAMIQUE OF THE ISLAMIC CONFERENCE
 
 10. Sectoral agreements : Agreements regarding the removal or reduction of tariff, non-tariff, and para-tariff barriers as well as other trade promotion or cooperative measures for specified products or groups of products closely-related in end use or in production;
 
@@ -96,15 +96,15 @@ DE LA CONFERENCE ISLAMIQUE OF T H E ISLAMIC CONFERENCE
 
 4
 
-O R G A N I S A T I O N O R G A N I S A T I O N
+ORGANISATION ORGANISATION
 
-D E L A C O N F E R E N C E I S L A M I Q U E O F T H E I S L A M I C C O N F E R E N C E
+DELA CONFERENCE ISLAMIQUE OF THE ISLAMIC CONFERENCE
 
 CHAPTER II
 
 AGREEMENT ON TRADE PREFERENTIAL SYSTEM
 
-Ar t i c 1 e 2
+Artic 1 e 2
 
 Aims and Principles
 
@@ -128,15 +128,15 @@ This Agreement aims at the promotion of trade among OIC Member States through th
 
 5
 
-O R G A N I S A T I O N O R G A N I S A T I O N
+ORGANISATION ORGANISATION
 
-D E L A C O N F E R E N C E I S L A M I Q U E O F T H E I S L A M I C C O N F E R E N C E
+DELA CONFERENCE ISLAMIQUE OF THE ISLAMIC CONFERENCE
 
 9. Submitting to periodical reviews and sustained evaluation the Trade Preferential System, established by virtue of this Agreement, with a view to extending its implementation and improving its provisions in the light of the experience acquired and the results obtained.
 
 10. Making use of the trade financing and export credit insurance facilities provided by OIC institutions, in conformity with their rules and regulations, for products exchanged under this Agreement;
 
-11. This Agreement shall not prejudice any legal obligations of Participating States vis-avis third parties;
+11. This Agreement shall not prejudice any legal obligations of Participating States vis-a-vis third parties;
 
 12. This Agreement shall not be conceived as a substitute to any of the existing and future trade preferential arrangements involving the Participating States, but as a supplement to them;
 
@@ -144,7 +144,7 @@ D E L A C O N F E R E N C E I S L A M I Q U E O F T H E I S L A M I C C O N F E 
 
 6
 
-O R G A N I S A T I O N O R G A N I S A T I O N D E L A C O N F E R E N C E I S L A M I Q U E O F T H E I S L A M I C C O N F E R E N C E
+ORGANISATION ORGANISATION DELA CONFERENCE ISLAMIQUE OF THE ISLAMIC CONFERENCE
 
 CHAPTER III NEGOTIATIONS
 
@@ -176,7 +176,7 @@ Negotiations
 
 3. Contracting States participating in negotiations on the Exchange of trade preferences exclusively shall be entitled to formulate proposals for negotiations. Preferences stemming
 
-ORGANISATION ORGANISATION DE LA CONFERENCE ISLAMIQUE O F T H E ISLAMIC CONFERENCE from these negotiations shall exclusively accrue to Participating States having ratified documents relating to the results of these negotiations.
+ORGANISATION ORGANISATION DE LA CONFERENCE ISLAMIQUE OF THE ISLAMIC CONFERENCE from these negotiations shall exclusively accrue to Participating States having ratified documents relating to the results of these negotiations.
 
 Article 5
 
@@ -188,15 +188,15 @@ Schedule of Concessions
 
 8
 
-O R G A N I S A T I O N O R G A N I S A T I O N
+ORGANISATION ORGANISATION
 
-D E L A C O N F E R E N C E I S L A M I Q U E O F T H E I S L A M I C C O N F E R E N C E GENERAL SECRETARIAT SECRETARIAT GENERAL
+DELA CONFERENCE ISLAMIQUE OF THE ISLAMIC CONFERENCE GENERAL SECRETARIAT SECRETARIAT GENERAL
 
 CHAPTER IV
 
 GROUND RULES
 
-Ar t i c 1 e 6
+Artic 1 e 6
 
 Most Favoured Nation Treatment
 
@@ -216,7 +216,7 @@ Participating States shall prevent impairing or nullifying concessions granted u
 
 ORGANISATION ORGANISATION
 
-OE LA CONFERENCE ISLAMIQUE OF T H E ISLAMIC CONFERENCE
+OE LA CONFERENCE ISLAMIQUE OF THE ISLAMIC CONFERENCE
 
 Article 8
 
@@ -246,9 +246,9 @@ c) Dumping applied by the exporting country;
 
 d) Export subsidies applied by the exporting country.
 
-O R G A N I S A T I O N O R G A N I S A T I O N
+ORGANISATION ORGANISATION
 
-D E L A C O N F E R E N C E I S L A M I Q U E O F T H E I S L A M I C C O N F E R E N C E
+DELA CONFERENCE ISLAMIQUE OF THE ISLAMIC CONFERENCE
 
 3. The provisions of this Agreement do not prevent each Participating State from implementing measures that it deems necessary as a safeguard for its basic interests relating to security and health.
 
@@ -270,7 +270,7 @@ Cooperation With Other QIC Institutions
 
 11
 
-O R G A N I S A T I O N O R G A N I S A T I O N D E L A C O N F E R E N C E I S L A M I Q U E O F T H E I S L A M I C C O N F E R E N C E
+ORGANISATION ORGANISATION DELA CONFERENCE ISLAMIQUE OF THE ISLAMIC CONFERENCE
 
 CHAPTER V
 
@@ -300,7 +300,7 @@ The COMCEC shall supervise the implementation of this Agreement. The COMCEC, in 
 
 8. Delegate part or all of its functions under this Agreement to the Trade Negotiating Committee.
 
-O R G A N I S A T I O N O R G A N I S A T I O N D E L A C O N F E R E N C E I S L A M I Q U E O F T H E I S L A M I C C O N F E R E N C E
+ORGANISATION ORGANISATION DELA CONFERENCE ISLAMIQUE OF THE ISLAMIC CONFERENCE
 
 CHAPTER VI
 
@@ -322,15 +322,15 @@ Settlement of Disputes
 
 Any dispute that may arise among the Participating States regarding the interpretation and application of the provisions of this Agreement or any instrument adopted within its framework shall be amicably settled by agreement between the parties concerned. In the event of failure to settle a
 
-O R G A N I S A T I O N O R G A N I S A T I O N
+ORGANISATION ORGANISATION
 
-D E L A C O N F E R E N C E I S L A M I Q U E O F T H E I S L A M I C C O N F E R E N C E dispute. it may be referred to the Trade Negotiating Committee by a party to the dispute. The Committee shall review the matter and make a recommendation in accordance with the appropriate rules which it will set for this purpose.
+DELA CONFERENCE ISLAMIQUE OF THE ISLAMIC CONFERENCE dispute. it may be referred to the Trade Negotiating Committee by a party to the dispute. The Committee shall review the matter and make a recommendation in accordance with the appropriate rules which it will set for this purpose.
 
 14
 
 ORGANISATION ORGANISATION
 
-DE LA CONFERENCE ISLAMIQUE OF T H E ISLAMIC CONFERENCE GENERAL SECRETARIAT SECRETARIAT GENERAL
+DE LA CONFERENCE ISLAMIQUE OF THE ISLAMIC CONFERENCE GENERAL SECRETARIAT SECRETARIAT GENERAL
 
 CHAPTER VII FINAL PROVISIONS
 
@@ -358,7 +358,7 @@ Entry into Force
 
 15
 
-O R G A N I S A T I O N O R G A N I S A T I O N O F T H E I S L A M I C C O N F E R E N C E D E L A C O N F E R E N C E I S L A M I Q U E
+ORGANISATION ORGANISATION OF THE ISLAMIC CONFERENCE DELA CONFERENCE ISLAMIQUE
 
 GENERAL SECRETARIAT
 
@@ -380,9 +380,9 @@ Any Participating State may withdraw from this Agreement. Such withdrawal shall 
 
 16
 
-O R G A N I S A T I O N O R G A N I S A T I O N
+ORGANISATION ORGANISATION
 
-D E L A C O N F E R E N C E I S L A M I Q U E O F T H E I S L A M I C C O N F E R E N C E
+DELA CONFERENCE ISLAMIQUE OF THE ISLAMIC CONFERENCE
 
 Article 20
 
@@ -412,7 +412,7 @@ In witness whereof the undersigned, being duly authorized thereto, have signed t
 
 17
 
-O R G A N I S A T I O N O R G A N I S A T I O N O F T H E I S L A M I C C O N F E R E N C E D E L A C O N F E R E N C E I S L A M I Q U E
+ORGANISATION ORGANISATION OF THE ISLAMIC CONFERENCE DELA CONFERENCE ISLAMIQUE
 
 ANNEX I :
 
@@ -420,9 +420,9 @@ CONTRACTING STATES
 
 18
 
-O R G A N I S A T I O N O R G A N I S A T I O N
+ORGANISATION ORGANISATION
 
-D E L A C O N F E R E N C E I S L A M I Q U E O F T H E I S L A M I C C O N F E R E N C E GENERAL SECRETARIAT SECRETARIAT GENERAL
+DELA CONFERENCE ISLAMIQUE OF THE ISLAMIC CONFERENCE GENERAL SECRETARIAT SECRETARIAT GENERAL
 
 ANNEX II :
 
@@ -430,7 +430,7 @@ PARTICIPATING STATES
 
 19
 
-O R G A N I S A T I O N O R G A N I S A T I O N D E L A C O N F E R E N C E I S L A M I Q U E O F T H E I S L A M I C C O N F E R E N C E
+ORGANISATION ORGANISATION DELA CONFERENCE ISLAMIQUE OF THE ISLAMIC CONFERENCE
 
 ANNEX III :
 
@@ -460,7 +460,7 @@ RULE 2 / Wholly produced or obtained : within the meaning of Rule 1 (a), the fol
 
 20
 
-O R G A N I S A T I O N O R G A N I S A T I O N D E L A C O N F E R E N C E I S L A M I Q U E O F T H E I S L A M I C C O N F E R E N C E
+ORGANISATION ORGANISATION DELA CONFERENCE ISLAMIQUE OF THE ISLAMIC CONFERENCE
 
 (e) products obtained by hunting or fishing conducted there;
 
@@ -482,7 +482,7 @@ O R G A N I S A T I O N O R G A N I S A T I O N D E L A C O N F E R E N C E I S 
 
 21
 
-ORGANISATION ORGANISATION DE LA CONFERENCE ISLAMIQUE O F T H E ISLAMIC CONFERENCE
+ORGANISATION ORGANISATION DE LA CONFERENCE ISLAMIQUE OF THE ISLAMIC CONFERENCE
 
 RULE 3 / Not wholly produced or obtained:
 
@@ -500,7 +500,7 @@ RULE 3 / Not wholly produced or obtained:
 
 22
 
-O R G A N I S A T I O N O R G A N I S A T I O N O F T H E I S L A M I C C O N F E R E N C E D E L A C O N F E R E N C E I S L A M I Q U E
+ORGANISATION ORGANISATION OF THE ISLAMIC CONFERENCE DELA CONFERENCE ISLAMIQUE
 
 RULE 4 / Cumulating rules of origin : Products which comply with origin requirements provided in Rule 1 and which are used by a participating State as input for a finished product eligible for preferential treatment by another participating State shall be considered as a product originating in the territory of the participating State where working or processing of the finished product has taken place provided that the aggregate content originating in the territory of the participating State is not less than 60 per cent of its FOB value (7) .
 
@@ -512,7 +512,7 @@ RULE 5 / Direct consignment : the following shall be considered as directly cons
 
 23
 
-. O R G A N I S A T I O N O R G A N I S A T I O N O F T H E I S L A M I C C O N F E R E N C E D E L A C O N F E R E N C E I S L A M I Q U E
+. ORGANISATION ORGANISATION OF THE ISLAMIC CONFERENCE DELA CONFERENCE ISLAMIQUE
 
 (b) the products whose transport involves transit through one or more intermediate non-participating State with or without transhipment or temporary storage in such countries, provided that :
 
@@ -528,7 +528,7 @@ RULE 6 / Treatment of packing : When determining the origin of products, packing
 
 24
 
-O R G A N I S A T I O N O R G A N I S A T I O N O F T H E I S L A M I C C O N F E R E N C E D E L A C O N F E R E N C E I S L A M I Q U E
+ORGANISATION ORGANISATION OF THE ISLAMIC CONFERENCE DELA CONFERENCE ISLAMIQUE
 
 RULE 7 / Certificate of origin : Products eligible for preferential concessions shall be supported by a certificate of origin (8) issued by an authority designated by the Government of the exporting participating State and notified to the other participating States in accordance with the certification procedures to be developed and approved by the participating States .
 
@@ -544,9 +544,9 @@ RULE 10 / Special criteria percentage : Products originating in participating le
 
 25
 
-O R G A N I S A T I O N O R G A N I S A T I O N
+ORGANISATION ORGANISATION
 
-D E L A C O N F E R E N C E I S L A M I Q U E O F T H E I S L A M I C C O N F E R E N C E
+DELA CONFERENCE ISLAMIQUE OF THE ISLAMIC CONFERENCE
 
 I - General conditions :
 
@@ -570,9 +570,9 @@ Preference products must be wholly produced or obtained in the exporting partici
 
 2. Enter letter "C" in box 8 for products which meet the origin criteria according to Rule 4.
 
-O R G A N I S A T I O N O R G A N I S A T I O N
+ORGANISATION ORGANISATION
 
-O F T H E I S L A M I C C O N F E R E N C E D E L A C O N F E R E N C E I S L A M I Q U E
+OF THE ISLAMIC CONFERENCE DELA CONFERENCE ISLAMIQUE
 
 GENERAL SECRETARIAT SECRETARIAT GENERAL
 
@@ -584,7 +584,7 @@ Rule 10.
 
 28
 
-O R G A N I S A T I O N O R G A N I S A T I O N O F T H E I S L A M I C C O N F E R E N C E D E L A C O N F E R E N C E I S L A M I Q U E
+ORGANISATION ORGANISATION OF THE ISLAMIC CONFERENCE DELA CONFERENCE ISLAMIQUE
 
 ANNEX IV :
 
@@ -598,10 +598,10 @@ EAD1-EC1
 
 E
 
-O R G A N I S A T I O N O R G A N I S A T I O N
+ORGANISATION ORGANISATION
 
-D E L A C O N F E R E N C E I S L A M I Q U E O F T H E I S L A M I C C O N F E R E N C E GENERAL SECRETARIAT SECRETARIAT GENERAL
+DELA CONFERENCE ISLAMIQUE OF THE ISLAMIC CONFERENCE GENERAL SECRETARIAT SECRETARIAT GENERAL
 
-O R G A N I S A T I O N O R G A N I S A T I O N D E L A C O N F E R E N C E I S L A M I Q U E O F T H E I S L A M I C C O N F E R E N C E ORGANISATION ORGANISATION DE LA CONFERENCE ISLAMIQUE O F T H E ISLAMIC CONFERENCE ORGANISATION ORGANISATION
+ORGANISATION ORGANISATION DELA CONFERENCE ISLAMIQUE OF THE ISLAMIC CONFERENCE ORGANISATION ORGANISATION DE LA CONFERENCE ISLAMIQUE OF THE ISLAMIC CONFERENCE ORGANISATION ORGANISATION
 
 OF THE ISLAMIC CONFERENCE DE LA CONFERENCE ISLAMIQUE
