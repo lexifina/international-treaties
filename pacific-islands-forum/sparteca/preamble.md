@@ -16,9 +16,9 @@ ACKNOWLEDGING the Forum's corrnnitment to the promotion of sustained economic de
 
 AWARE of the crucial and vital role that trade plays in the economic developnent of the Forum Island countries;
 
-HAVING REGARD to the greater dependence of Forum Island countries vis-a-vis other countries on the Australian and New Zealand markets;
+HAVING REGARD to the greater dependence of Forum Island countries vis-avis other countries on the Australian and New Zealand markets;
 
-RECOGNISING the desirability of broadening the already extensive duty free treatment accorded by Australia and New Zealand to products of the Forum Island countries ; TAKING into account the limited industrial potential of Forum Island countries vis-a-vis other developing countries;
+RECOGNISING the desirability of broadening the already extensive duty free treatment accorded by Australia and New Zealand to products of the Forum Island countries ; TAKING into account the limited industrial potential of Forum Island countries vis-avis other developing countries;
 
 RECOGNISING the need to foster trade in products currently produced in the region as well as trade in new products, primary, processed and manufactured; and
 

@@ -694,7 +694,7 @@ Ex 73.21.900 Door and window frames 10% of iron or steel*
 
 73.23.000 casks, drums, cans etc 30% of sheet or plate of iron or steel*
 
-73.25.100 stranded wire cables Duty free etc used as shafting £or flexible trans-missions*
+73.25.100 stranded wire cables Duty free etc used as shafting £or flexible transmissions*
 
 73.25.900 Other stranded wire Duty free cables etc of iron and steel*
 
