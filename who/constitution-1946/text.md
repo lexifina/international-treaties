@@ -216,7 +216,7 @@ The functions of the Health Assembly shall b e :
 
 (g) to instruct the Board and the Director-General to bring to the attention of Members and of international organizations, governmental or non-governmental, any matter with regard to health which the Health Assembly may consider appropriate;
 
-(h) to invite any organization, international or national, governmental or nongovernmental, which has responsibilities related to those of the Organization, to appoint representatives to participate, without right of vote, in its meetings or in those of the committees and conferences convened under its authority, on conditions prescribed by the Health Assembly; but in the case of national organizations, invitations shall be issued only with the consent of the government concerned;
+(h) to invite any organization, international or national, governmental or non-governmental, which has responsibilities related to those of the Organization, to appoint representatives to participate, without right of vote, in its meetings or in those of the committees and conferences convened under its authority, on conditions prescribed by the Health Assembly; but in the case of national organizations, invitations shall be issued only with the consent of the government concerned;
 
 (i) to consider recommendations bearing on health made by the General Assembly, the Economic and Social Council, the Security Council or Trusteeship Council of the United Nations, and to report to them on the steps taken by the Organization to give effect to such recommendations;
 
@@ -326,7 +326,7 @@ The Director-General shall be ex officio Secretary of the Health Assembly, of th
 
 Article 33
 
-The Director-General or his representative may establish a procedure by agreement with Members, permitting him, for the purpose of discharging his duties, to have direct access to their various departments, especially to their health administrations and to national health organizations, governmental or nongovernmental. H e may also establish direct relations with international organizations whose activities come within the competence of the Organization. He shall keep Regional Offices informed on all matters involving their respective areas.
+The Director-General or his representative may establish a procedure by agreement with Members, permitting him, for the purpose of discharging his duties, to have direct access to their various departments, especially to their health administrations and to national health organizations, governmental or non-governmental. H e may also establish direct relations with international organizations whose activities come within the competence of the Organization. He shall keep Regional Offices informed on all matters involving their respective areas.
 
 Article 34
 
@@ -366,7 +366,7 @@ CONFERENCES
 
 Article 41
 
-The Health Assembly or the Board may convene local, general, technical or other special conferences to consider any matter within the competence, of the Organization and m a y provide for the representation at such conferences of international organizations and, with the consent of the government concerned, of national organizations, governmental 0f nongovernmental. The manner of such representation shall be determined by the Health Assembly or the Board.
+The Health Assembly or the Board may convene local, general, technical or other special conferences to consider any matter within the competence, of the Organization and m a y provide for the representation at such conferences of international organizations and, with the consent of the government concerned, of national organizations, governmental 0f non-governmental. The manner of such representation shall be determined by the Health Assembly or the Board.
 
 Article 42
 
@@ -536,7 +536,7 @@ The Organization shall establish effective relations and cooperate closely with 
 
 Article 71
 
-The Organization may, on matters within its competence, make suitable arrangements for consultation and cooperation with nongovernmental international organizations and, with the consent of the government concerned, with nationals organizations, governmental or nongovernmental.
+The Organization may, on matters within its competence, make suitable arrangements for consultation and cooperation with non-governmental international organizations and, with the consent of the government concerned, with nationals organizations, governmental or non-governmental.
 
 Article 72
 
@@ -616,7 +616,7 @@ ARGENTINA
 
 A. H . Tange Subject to approval and
 
-AUSTRALIA acceptance by Government of Common-wealth of Australia Subject to ratification BELGIUM Dr. M. de Laet ad referendum BOLIVIA Luis V. Sotelo Geraldo H . de Paula ad referendum
+AUSTRALIA acceptance by Government of Commonwealth of Australia Subject to ratification BELGIUM Dr. M. de Laet ad referendum BOLIVIA Luis V. Sotelo Geraldo H . de Paula ad referendum
 
 BRAZIL
 
