@@ -32,9 +32,9 @@ Regulations. 6. The Governor-General may make such regulations as are necessary 
 
 THE SCHEDULES.
 
-Section 3. F I R S T SCHEDULE.
+Section 3. FIRST SCHEDULE.
 
-CONSTITUTION OF T H E W O R L D H E A L T H ORGANIZATION.
+CONSTITUTION OF THE WORLD HEALTH ORGANIZATION.
 
 T H E STATES parties to this Constitution declare, in conformity with the Charter of the United Nations, that the following principles are basic to the happiness, harmonious relations and security of all peoples:
 
@@ -58,17 +58,17 @@ Governments have a responsibility for the health of their peoples which can be f
 
 ACCEPTING THESE PRINCIPLES, and for the purpose of cooperation among themselves and with others to promote and protect the health of all peoples, t h e contracting parties agree to the present Constitution and hereby establish the World Health Organion as a izatspecialized agency within the terms of Article 57 of The Charter of the United Nations.
 
-F I R S T SCHEDULE—continued.
+FIRST SCHEDULE—continued.
 
-C H A P T E R I
+CHAPTER I
 
-O B J E C T I V E
+OBJECTIVE
 
 Article 1
 
 The objective of the World Health Organization (hereinafter called the Organization) shall be the attainment by all peoples of the highest possible level of health.
 
-C H A P T E R II FUNCTIONS
+CHAPTER II FUNCTIONS
 
 Article 2
 
@@ -128,7 +128,7 @@ Membership in the Organization shall be open to all States.
 
 F.5109.—17
 
-F I R S T SCHEDULE—continued.
+FIRST SCHEDULE—continued.
 
 Article 4
 
@@ -150,7 +150,7 @@ Article 8
 
 Territories or groups of territories which are not responsible for the conduct of their international relations may be admitted as Associate Members by the Health Assembly upon application made on behalf of such territory or group of territories by the Member or other authority having responsibility for their international relations. Representatives of Associate Members to the Health Assembly should be qualified by their technical competence in the field of health and should be chosen from the native population. The nature and extent of the rights and obligations of Associate Members shall be determined by the Health Assembly.
 
-C H A P T E R IV
+CHAPTER IV
 
 ORGANS
 
@@ -164,7 +164,7 @@ The work of the Organization shall be carried out b y :
 
 (c) The Secretariat.
 
-C H A P T E R V T H E W O R L D H E A L T H ASSEMBLY
+CHAPTER V THE WORLD HEALTH ASSEMBLY
 
 Article 10
 
@@ -184,7 +184,7 @@ The Health Assembly shall meet in regular annual session and in such special ses
 
 Article 14
 
-The Health Assembly, at each annual session, shall select the country or region in which the next annual session shall be held, the Board subsequently fixing the place. The Board shall determine the place where a special session shall be held. F I R S T SCHEDULE—continued.
+The Health Assembly, at each annual session, shall select the country or region in which the next annual session shall be held, the Board subsequently fixing the place. The Board shall determine the place where a special session shall be held. FIRST SCHEDULE—continued.
 
 Article 15
 
@@ -204,7 +204,7 @@ The functions of the Health Assembly shall b e :
 
 (a) to determine the policies of the Organization;
 
-(b) to name the Members entitled to designate a person to serve on the B o a r d ;
+(b) to name the Members entitled to designate a person to serve on the Board ;
 
 (c) to appoint the Director-General;
 
@@ -238,7 +238,7 @@ Each Member undertakes that it will, within eighteen months after the adoption b
 
 No. 93. World Health Organization. 1947
 
-F I R S T SCHEDULE—continued.
+FIRST SCHEDULE—continued.
 
 Article 21
 
@@ -262,9 +262,9 @@ Article 23
 
 The Health Assembly shall have authority to make recommendations to Members with respect to any matter within the competence of the Organization.
 
-C H A P T E R VI
+CHAPTER VI
 
-T H E E X E C U T I V E BOARD
+THE EXECUTIVE BOARD
 
 Article 24
 
@@ -308,7 +308,7 @@ Article 29
 
 The Board shall exercise on behalf of the whole Health Assembly the powers delegated to it by t h a t body.
 
-C H A P T E R VII
+CHAPTER VII
 
 T H E SECRETARIAT
 
@@ -344,13 +344,13 @@ Article 37
 
 In the performance of their duties the Director-General and the staff shall not seek or receive instructions from any government or from any authority external to the Organization. They shall refrain from any action which might reflect on their position as international officers. Each Member of the Organization on its part undertakes to respect the exclusively international character of the Director-General and the staff and not to seek to influence them.
 
-C H A P T E R VIII COMMITTEES
+CHAPTER VIII COMMITTEES
 
 Article 38
 
 The Board shall establish such committees as the Health Assembly may direct and, on its own initiative or on the proposal of the Director-General, may establish any other committees considered desirable to serve any purpose within the competence of the Organization.
 
-F I R S T SCHEDULE—continued.
+FIRST SCHEDULE—continued.
 
 Article 39
 
@@ -360,7 +360,7 @@ Article 40
 
 The Board may provide for the creation of or the participation by the Organization in joint or mixed committees with other organizations and for the representation of the Organization in committees established by such other organizations.
 
-C H A P T E R I X
+CHAPTER IX
 
 CONFERENCES
 
@@ -372,15 +372,15 @@ Article 42
 
 The Board may provide for representation of the Organization at conferences in which the Board considers that the Organization has an interest.
 
-C H A P T E R X
+CHAPTER X
 
-H E A D - Q U A R T E R S
+HEAD - QUARTERS
 
 Article 43
 
 The location of the head quarters of the Organization shall be determined by the Health Assembly after consultation with the United Nations.
 
-C H A P T E R X I
+CHAPTER XI
 
 REGIONAL ARRANGEMENTS
 
@@ -434,7 +434,7 @@ Subject to the general authority of the Director-General of the Organization, th
 
 Article 52
 
-The head of the Regional Office shall be the Regional Director appointed by t h e Board in agreement with the Regional Committee.
+The head of the Regional Office shall be the Regional Director appointed by the Board in agreement with the Regional Committee.
 
 Article 53
 
@@ -444,9 +444,9 @@ Article 54
 
 The Pan American sanitary organization represented by the Pan American Sanitary Bureau and the Pan American Sanitary Conferences, and all other intergovernmental regional health organizations in existence prior to the date of signature of this Constitution, shall in due course be integrated with the Organization. This integration shall be effected as soon as practicable through common action based on mutual consent of the competent authorities expressed through the organizations concerned.
 
-C H A P T E R X I I
+CHAPTER XII
 
-B U D G E T AND E X P E N S E S
+BUDGET AND EXPENSES
 
 Article 55
 
@@ -464,7 +464,7 @@ Article 58
 
 A special fund to be used at the discretion of the Board shall be established to. meet emergencies and unforeseen contingencies.
 
-F I R S T SCHEDULE—continued.
+FIRST SCHEDULE—continued.
 
 C H A P T E R X I I I
 
@@ -482,7 +482,7 @@ Article 60
 
 (c) Voting on analogous matters in the Board and in committees of the Organization shall be made in accordance with paragraphs (a) and (b) of this Article.
 
-C H A P T E R XIV REPORTS SUBMITTED BY STATES
+CHAPTER XIV REPORTS SUBMITTED BY STATES
 
 Article 61
 
@@ -504,9 +504,9 @@ Article 65
 
 Each Member shall transmit upon the request of the Board such additional information pertaining to health as may be practicable.
 
-C H A P T E R XV
+CHAPTER XV
 
-LEGAL CAPACITY, P R I V I L E G E S AND IMMUNITIES
+LEGAL CAPACITY, PRIVILEGES AND IMMUNITIES
 
 Article 66
 
@@ -520,9 +520,9 @@ Article 67
 
 Article 68
 
-Such legal capacity, privileges and immunities shall be defined in a separate agreement to be prepared by the Organization in consultation with the Secretary-General of the United Nations and concluded between the Members. F I R S T SCHEDULE—continued.
+Such legal capacity, privileges and immunities shall be defined in a separate agreement to be prepared by the Organization in consultation with the Secretary-General of the United Nations and concluded between the Members. FIRST SCHEDULE—continued.
 
-C H A P T E R XVI
+CHAPTER XVI
 
 RELATIONS WITH OTHER ORGANIZATIONS
 
@@ -542,7 +542,7 @@ Article 72
 
 Subject to the approval by a two-thirds vote of the Health Assembly, the Organization may take over from any other international organization or agency whose purpose and activities lie within the field of competence of the Organization such functions, resources and obligations as may be conferred upon the Organization by international agreement or by mutually acceptable arrangements entered into between the competent authorities of the respective organizations.
 
-C H A P T E R X V I I
+CHAPTER XVII
 
 AMENDMENTS
 
@@ -572,11 +572,11 @@ The Director-General may appear before the Court on behalf of the Organization i
 
 No. 9 3 . World Health Organization. 1 9 4 7 .
 
-F I R S T SCHEDULE—continued.
+FIRST SCHEDULE—continued.
 
-C H A P T E R X I X
+CHAPTER XIX
 
-E N T R Y INTO F O R C E
+ENTRY INTO FORCE
 
 Article 78
 
@@ -606,9 +606,9 @@ Article 82
 
 The Secretary-General of the United Nations will inform States parties to this Constitution of the date when it has come into force. H e will also inform them of the dates when other States have become parties to this Constitution.
 
-I N F A I T H W H E R E O F the undersigned representatives having been duly authorized for t h a t purpose, sign this Constitution.
+IN FAITH WHEREOF the undersigned representatives having been duly authorized for that purpose, sign this Constitution.
 
-D O N E in the City of New York this twenty-second day of July 1946, in a single copy in the Chinese, English, French, Russian and Spanish languages, each text being equally authentic. The original texts shall be deposited in the archives of the United Nations. The Secretary-General of the United Nations will send certified copies to each of the Governments represented at the Conference.
+DONE in the City of New York this twenty-second day of July 1946, in a single copy in the Chinese, English, French, Russian and Spanish languages, each text being equally authentic. The original texts shall be deposited in the archives of the United Nations. The Secretary-General of the United Nations will send certified copies to each of the Governments represented at the Conference.
 
 Alberto Zwanck ad referendum
 
@@ -622,17 +622,17 @@ BRAZIL
 
 Souza
 
-BYELORUSSIAN SOVIET N . Evstafiev Subject to ratification by SOCIALIST R E P U B L I C the Government Brooke Claxton Subject to approval
+BYELORUSSIAN SOVIET N . Evstafiev Subject to ratification by SOCIALIST REPUBLIC the Government Brooke Claxton Subject to approval
 
 CANADA
 
 Brock Chisholm C H I L E Subject to Constitutional Julio Bustos approval CHINA Shen J. K.
 
-L . Chin Yuan Szeming Sze COLOMBIA Carlos Uribe Aguirre ad referendum COSTA R I C A Jaime Benavides ad referendum Dr. Pedro Nogueira ad referendum
+L . Chin Yuan Szeming Sze COLOMBIA Carlos Uribe Aguirre ad referendum COSTA RICA Jaime Benavides ad referendum Dr. Pedro Nogueira ad referendum
 
-C U B A
+CUBA
 
-Victor Santamarina CZECHOSLOVAKIA Dr. Josef Cancik ad referendum D E N M A R K J . Oerskov ad referendum DOMINICAN R E P U B L I C Dr. L . F . Thomen ad referendum E C U A D O R R . Nevarez Vasquez ad referendum E G Y P T Dr. A. T. Choucha Subject to ratification Taha Elsayed Nasr bey M. S . Abaza E L SALVADOR Aristides Moll ad referendum E T H I O P I A G. Tesemma Subject to ratification F I R S T SCHEDULE—continued.
+Victor Santamarina CZECHOSLOVAKIA Dr. Josef Cancik ad referendum D E N M A R K J . Oerskov ad referendum DOMINICAN R E P U B L I C Dr. L . F . Thomen ad referendum E C U A D O R R . Nevarez Vasquez ad referendum E G Y P T Dr. A. T. Choucha Subject to ratification Taha Elsayed Nasr bey M. S . Abaza E L SALVADOR Aristides Moll ad referendum ETHIOPIA G. Tesemma Subject to ratification FIRST SCHEDULE—continued.
 
 FRANCE J. Parisot ad referendum G R E E C E Dr. Phokion Kopanaris ad referendum GUATEMALA G. Morán ad referendum J. A. Muñoz HAITI Rulx León ad referendum HONDURAS Juan Manuel Fiallos ad referendum INDIA C. K . Lakshmanan Subject to ratification. C. Mani These signatures are appended in agreement with His Majesty's Representative for the exorcise of the functions of the Crown in its relations with the Indian States IRAN Ghasseme Ghani Subject to ratification by H . Uafezi Iranian Parliament (Madjliss)
 
@@ -646,23 +646,23 @@ NORWAY
 
 PANAMA J. J. Vallarino ad referendum PARAGUAY Angel R. Ginés ad referendum Carlos Enrique Paz Soldán ad referendum
 
-P E R U
+PERU
 
-A. Toranzo POLAND Edward Grzegorzewski ad referendum R E P U B L I C OF THE P H I L I P - H. Lara ad referendum PINES Walfrido de Leon SAUDI ARABIA Dr. Yahia Nasri Subject to ratification Dr. Medhat Cheikh-Al-
+A. Toranzo POLAND Edward Grzegorzewski ad referendum REPUBLIC OF THE P H I L I P - H. Lara ad referendum PINES Walfrido de Leon SAUDI ARABIA Dr. Yahia Nasri Subject to ratification Dr. Medhat Cheikh-Al-
 
 Ardh
 
-SYRIA Dr. C. Trefi Subject to ratification T U R K E Y Z . N. Barker Subject to ratification. I sign subject t o approval and confirmation by my Government UKRAINIAN SOVIET L . I . Medved Subject to ratification b y SOCIALIST R E P U B L I C I. I . Kaltchenko the Supreme Council of the Ukrainian Soviet. Socialist Republic U N I O N OF SOVIET SOCIAL- F. G. Krotkov Subject to ratification b y IST R E P U B L I C S the Presidium of the Supreme Council of the USSR
+SYRIA Dr. C. Trefi Subject to ratification T U R K E Y Z . N. Barker Subject to ratification. I sign subject t o approval and confirmation by my Government UKRAINIAN SOVIET L . I . Medved Subject to ratification b y SOCIALIST REPUBLIC I. I . Kaltchenko the Supreme Council of the Ukrainian Soviet. Socialist Republic UNION OF SOVIET SOCIAL- F. G. Krotkov Subject to ratification b y IST REPUBLICS the Presidium of the Supreme Council of the USSR
 
-U N I O N OF SOUTH AFRICA H. S. Gear ad referendum U N I T E D K I N G D O M O F Melville D. Mackenzie GREAT BRITAIN AND G. E. Yates
+UNION OF SOUTH AFRICA H. S. Gear ad referendum U N I T E D K I N G D O M O F Melville D. Mackenzie GREAT BRITAIN AND G. E. Yates
 
-N O R T H E R N IRELAND
+NORTHERN IRELAND
 
-U N I T E D STATES OF Thomas Parran Subject to approval AMERICA Martha M. Eliot Frank G. Boudreau URUGUAY J o s é A. Mora ad referendum R. Rivero Carlos M. Barberousse
+UNITED STATES OF Thomas Parran Subject to approval AMERICA Martha M. Eliot Frank G. Boudreau URUGUAY José A. Mora ad referendum R. Rivero Carlos M. Barberousse
 
 No. 93. World Health Organization. .1947.
 
-F I R S T SCHEDULE—continued.
+FIRST SCHEDULE—continued.
 
 VENEZUELA A. Arreaza Guzmán ad referendum YUGOSLAVIA Dr. A. Stampar With reservation as to ratification *
 
@@ -672,7 +672,7 @@ AFGHANISTAN
 
 ALBANIA T. Jakova With reservation AUSTRIA Dr. Marius Kaiser With reservation BULGARIA Dr. D. P . Orahovatz Subject to ratification E I R E John D. MacCormack Subject to acceptance F I N L A N D Osmo Turpeinen ad referendum
 
-H U N G A R Y
+HUNGARY
 
 ICELAND
 
@@ -680,23 +680,23 @@ ITALY Giovanni Alberto Cana- Subject to ratification peria
 
 PORTUGAL Francisco C. Cambournac Subject to ratification ROUMANIA
 
-SIAM Bunliang Tamthai Subject to approval S W E D E N
+SIAM Bunliang Tamthai Subject to approval SWEDEN
 
 SWITZERLAND Dr. J . Eugster Subject to ratification A. Sauter
 
-TRANSJORDAN Dr. D. P . Tutunji Subject to ratification Y E M E N
+TRANSJORDAN Dr. D. P . Tutunji Subject to ratification YEMEN
 
 Section 3. SECOND SCHEDULE.
 
-A R R A N G E M E N T CONCLUDED B Y T H E GOVERNMENTS R E P R E S E N T E D AT T H E I N T E R N A T I O N A L H E A L T H C O N F E R E N C E
+ARRANGEMENT CONCLUDED BY THE GOVERNMENTS REPRESENTED AT THE INTERNATIONAL HEALTH CONFERENCE
 
-Held in the City of New York, from 19 J u n e to 22 July 1946
+Held in the City of New York, from 19 June to 22 July 1946
 
-T H E GOVERNMENTS represented at the International Health Conference convened on 19 J u n e 1946 in the City of New York by the Economic and Social Council of the United Nations,
+T H E GOVERNMENTS represented at the International Health Conference convened on 19 June 1946 in the City of New York by the Economic and Social Council of the United Nations,
 
 Having agreed that an international organization to be known as the World Health Organization shall be established, Having this day agreed upon a Constitution for the World Health Organization, and
 
-Having resolved that, pending the coming into force of the Constitution and the establishment of the World Health Organization, as provided in the Constitution, an Interim Commission should be established, A G R E E as follows:
+Having resolved that, pending the coming into force of the Constitution and the establishment of the World Health Organization, as provided in the Constitution, an Interim Commission should be established, AGREE as follows:
 
 1. There is hereby established an Interim Commission of the World Health Organization consisting of the following eighteen States entitled to designate persons to serve on i t : Australia, Brazil, Canada, China, Egypt, France, India, Liberia, Mexico, Netherlands, Norway, Peru, Ukrainian Soviet Socialist Republic, United Kingdom, United States of America, Union of Soviet Socialist Republics, Venezuela and Yugoslavia. Each of these States should designate to the Interim Commission a person technically qualified in the field of health, who may be accompanied by alternates and advisers.
 
