@@ -72,11 +72,11 @@ ARTIGO 5
 
 Toda pessoa de existência ideal ou juridica e física ou visivel que deseje reclamar a restituição de um veículo da sua propriedade, que lhe houverem roubado ou furtado, formulara seu pedido à autoridade judicial do território em que este presumivelmente se encontre, podendo fazê-lo diretamente, por seu representante legal, subrogatário ou através das autoridades consulares ou judiciais do Estado Parte do qual seja nacional ou no qual tenha seu domicílio real e/ou legal.
 
-a) A demanda deverá formularse num prazo que não excederá de CINCO (5) anos, contados a partir do dia seguinte de efetuada a denúncia junto à autoridade competente do lugar onde se produziu o roubo ou furto ou da data efetiva do certificado de pagamento ou cessão de direitos do propietário no caso de companhias de seguros e/ou terceiros.
+a) A demanda deverá formular-se num prazo que não excederá de CINCO (5) anos, contados a partir do dia seguinte de efetuada a denúncia junto à autoridade competente do lugar onde se produziu o roubo ou furto ou da data efetiva do certificado de pagamento ou cessão de direitos do propietário no caso de companhias de seguros e/ou terceiros.
 
 b) Aos efeitos de facilitar a individualização do veículo, o pedido de restituição poderá ser acompanhado dos antecedentes da pessoa que presuntamente o tiver no seu poder, fornecendo todo dado que puder resultar de interesse para a recuperação dele.
 
-c) Decorrido o prazo referido sem ter-se efetuado a demanda de restituição, caducará o direito de fazê-lo no sucessivo nos termos do processo previsto no presente, devendo procederse segundo as normas gerais de direito
+c) Decorrido o prazo referido sem ter-se efetuado a demanda de restituição, caducará o direito de fazê-lo no sucessivo nos termos do processo previsto no presente, devendo proceder-se segundo as normas gerais de direito
 
 , aplicáveis ao caso. Z E e ” Em
 
