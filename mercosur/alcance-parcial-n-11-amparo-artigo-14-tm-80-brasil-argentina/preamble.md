@@ -48,7 +48,7 @@ Que a formação de áreas de livre comércio na América Latina constitui um el
 
 Que os Países Andinos formaram a Comunidade Andina como instância para a consecução dos objetivos da integração regional;
 
-Que os Estados Partes do MERCOSUL, mediante a subscrição do Tratado de Assunção de 1991, deram um passo significativo para a consecução dos objetivos da integração latinoamericana;
+Que os Estados Partes do MERCOSUL, mediante a subscrição do Tratado de Assunção de 1991, deram um passo significativo para a consecução dos objetivos da integração latino-americana;
 
 Que o Acordo de Marrakesh, pelo qual se cria a Organização Mundial do Comércio, constitui o marco de direitos e obrigações no qual serão desenvolvidos os compromissos do presente Acordo;
 
