@@ -598,7 +598,7 @@ Canada offers to cover the following services with respect to the CPC services c
 
 8676 Technical testing and analysis services including quality control and inspection (except with reference to FSC 58 and transportation equipment)
 
-8814 Services incidental to forestry and logging, including forest management 883 Services incidental to mining, including drilling and field services 633 Repair services of personal and household goods 8861 to 8864, and 8866 Repair services incidental to metal products, machinery and equipment 874 Building-cleaning services 876 Packaging services 7512 Commercial courier services (including multi-modal)
+8814 Services incidental to forestry and logging, including forest management 883 Services incidental to mining, including drilling and field services 633 Repair services of personal and household goods 8861 to 8864, and 8866 Repair services incidental to metal products, machinery and equipment 874 Building-cleaning services 876 Packaging services 7512 Commercial courier services (including multimodal)
 
 7523 Electronic mail 7523 Voice mail 7523 On-line information and data base retrieval 7523 Electronic data interchange (EDI)
 
@@ -3940,7 +3940,7 @@ GNS/W/120 CPC Description 1.F.c. 865 Management consulting services 1.F.d. 86601
 
 1.F.p. 875 Photographic services 1.F.q. 876 Packaging services 1.F.r. 88442* Printing (screen printing, gravure printing, and services relating to printing)
 
-1.F.s. 87909* - Stenography services - Convention agency services 1.F.t. 87905 Translation and interpretation services 2.C.h. 7523* Electronic mail 2.C.i. 7523* Voice mail 2.C.j. 7523* On-line information and data-base retrieval 2.C.k. 7523* Electronic data interchange 2.C.l. 7523* Enhanced/value-added facsimile services including store and forward, store and retrieve Korea (Cont'd)
+1.F.s. 87909* - Stenography services - Convention agency services 1.F.t. 87905 Translation and interpretation services 2.C.h. 7523* Electronic mail 2.C.i. 7523* Voice mail 2.C.j. 7523* On-line information and database retrieval 2.C.k. 7523* Electronic data interchange 2.C.l. 7523* Enhanced/value-added facsimile services including store and forward, store and retrieve Korea (Cont'd)
 
 GNS/W/120 CPC Description
 
@@ -5136,9 +5136,9 @@ This Agreement will not apply to the following purchases of the Department of De
 
 (a) Federal Supply Classification (FSC) 83 - all elements of this classification other than pins, needles, sewing kits, flagstaffs, flagpoles, and flagstaff trucks;
 
-(b) FSC 84 - all elements other than subclass 8460 (luggage);
+(b) FSC 84 - all elements other than sub-class 8460 (luggage);
 
-(c) FSC 89 - all elements other than subclass 8975 (tobacco products);
+(c) FSC 89 - all elements other than sub-class 8975 (tobacco products);
 
 (d) FSC 2310 - (buses only);
 
