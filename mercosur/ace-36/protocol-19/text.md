@@ -184,7 +184,7 @@ ________________________________________________________________________________
 
 : : :--------- REGIME DO ACORDO -------- :
 
-: : D E S C R I C A O : Pref. :
+:: DESCRICAO: Pref.:
 
 : NALADI/ : Tarifa ----------- Regime Geral -----------: Perc. : : /SH : Nacional Ad-val. Especifico Moe. Unid. R.Legal: ----- O B S E R V A C A O ----- :
 
@@ -402,7 +402,7 @@ PREFERENCIAS OUTORGADAS PELO MERCOSUL - AJUSTAMENTOS AO ANEXO 2
 
 PREFERENCIAS OUTORGADAS PELO MERCOSUL - AJUSTAMENTOS AO ANEXO 2
 
-: : D E S C R I C A O : Pref. : : NALADI/ : Tarifa ----------- Regime Geral -----------: Perc. : : /SH : Nacional Ad-val. Especifico Moe. Unid. R.Legal: ----- O B S E R V A C A O ----- :
+: : DESCRICAO : Pref. : : NALADI/ : Tarifa ----------- Regime Geral -----------: Perc. : : /SH : Nacional Ad-val. Especifico Moe. Unid. R.Legal: ----- O B S E R V A C A O ----- :
 
 :__________:__________________________________________________:____________________________________________________________________: :6908.90.00:(Cont.) : : : : : Preferência outorgada pela Argentina, : : : : Paraguai e Uruguai : : : : : : : : PROGRAMA DE LIBERAÇÃO- Valor(P) em vigor : : : : durante o ano indicado : : : : 50,00-1997 50,00-1998 50,00-1999 : : : : 50,00-2000 50,00-2001 50,00-2002 : : : : 50,00-2003 50,00-2004 50,00-2005 : : : : 50,00-2006 50,00-2007 50,00-2008 : : : : 60,00-2009 80,00-2010 100,00-2011 : : : : : :----------:--------------------------------------------------:--------------------------------------------------------------------: :7104 :Pedras sintéticas ou reconstituídas, mesmo : : : :trabalhadas ou combinadas, mas não enfiadas, nem : : : :montadas, nem engastadas; pedras sintéticas ou : : : :reconstituídas, não combinadas, enfiadas : : : :temporariamente para facilidade de transporte. : : :7104.90.00:Outras : : :----------: : 80 : : : : Preferência outorgada pelo Paraguai e : : : : pelo Uruguai : : : : : : : : PROGRAMA DE LIBERAÇÃO- Valor(P) em vigor : : : : durante o ano indicado : : : : 30,00-1997 35,00-1998 40,00-1999 : : : : 45,00-2000 50,00-2001 60,00-2002 : : : : 70,00-2003 80,00-2004 90,00-2005 : : : : 100,00-2006 : : : : : :----------:--------------------------------------------------:--------------------------------------------------------------------: :9403 :Outros móveis e suas partes. : : :9403.60.00:Outros móveis de madeira : : :----------: : 91 : : : : Preferência outorgada pelo Paraguai e : : : : pelo Uruguai : : : : : : : : PROGRAMA DE LIBERAÇÃO- Valor(P) em vigor : : : : durante o ano indicado : : : : 70,00-1997 73,00-1998 76,00-1999 : : : : 79,00-2000 82,00-2001 85,00-2002 : : : : 88,00-2003 91,00-2004 94,00-2005 : : : : 100,00-2006 : : : : : :__________:__________________________________________________:____________________________________________________________________:
 
@@ -412,7 +412,7 @@ PREFERENCIAS OUTORGADAS PELO MERCOSUL - AJUSTAMENTOS AO ANEXO 4
 
 : : :--------- REGIME DO ACORDO -------- :
 
-: : D E S C R I C A O : Pref. :
+:: DESCRICAO: Pref.:
 
 : NALADI/ : Tarifa ----------- Regime Geral -----------: Perc. : : /SH : Nacional Ad-val. Especifico Moe. Unid. R.Legal: ----- O B S E R V A C A O ----- :
 
@@ -440,7 +440,7 @@ ________________________________________________________________________________
 
 : : :--------- REGIME DO ACORDO -------- :
 
-: : D E S C R I C A O : Pref. : : NALADI/ : Tarifa ----------- Regime Geral -----------: Perc. : : /SH : Nacional Ad-val. Especifico Moe. Unid. R.Legal: ----- O B S E R V A C A O ----- :
+: : DESCRICAO : Pref. : : NALADI/ : Tarifa ----------- Regime Geral -----------: Perc. : : /SH : Nacional Ad-val. Especifico Moe. Unid. R.Legal: ----- O B S E R V A C A O ----- :
 
 :__________:__________________________________________________:____________________________________________________________________: :6111.10.00:(Cont.) : : : : : 20,00-2006 30,00-2007 40,00-2008 : : : : 60,00-2009 80,00-2010 100,00-2011 : : : : : :__________:__________________________________________________:____________________________________________________________________:
 
@@ -460,7 +460,7 @@ PREFERENCIAS OUTORGADAS PELO MERCOSUL - AJUSTAMENTOS AO ANEXO 7
 
 PREFERENCIAS OUTORGADAS PELO MERCOSUL - AJUSTAMENTOS AO ANEXO 7
 
-: : D E S C R I C A O : Pref. : : NALADI/ : Tarifa ----------- Regime Geral -----------: Perc. : : /SH : Nacional Ad-val. Especifico Moe. Unid. R.Legal: ----- O B S E R V A C A O ----- :
+: : DESCRICAO : Pref. : : NALADI/ : Tarifa ----------- Regime Geral -----------: Perc. : : /SH : Nacional Ad-val. Especifico Moe. Unid. R.Legal: ----- O B S E R V A C A O ----- :
 
 :__________:__________________________________________________:____________________________________________________________________: :2802 :Enxofre sublimado ou precipitado; enxofre : : : :coloidal. : : :2802.00.00:Enxofre sublimado ou precipitado; enxofre : : :----------:coloidal. : : : : : 100 : : : : Preferência outorgada pelo Paraguai e : : : : pelo Uruguai : : : : : : : : Enxofre coloidal : : : : : :----------:--------------------------------------------------:--------------------------------------------------------------------: :5101 :Lã não cardada nem penteada. : : :5101.1 :Lã suja, incluída a lã lavada a dorso: : : :5101.19.00:Outras : : : : : 100 : : : : Preferência outorgada pelo Paraguai e : : : : pelo Uruguai : : : : : : : : Fibras de diâmetro não superior a 23 : : : : micras : : : : : : :--------------------------------------------------:--------------------------------------------------------------------: : : : 100 : : : : Preferência outorgada pelo Paraguai e : : : : pelo Uruguai : : : : : : : : Fibras de diâmetro igual ou superior a : : : : 34 micras : : : : : :----------:--------------------------------------------------:--------------------------------------------------------------------: :5105 :Lã, pêlos finos ou grosseiros, cardados ou : : : :penteados (incluída a "lã penteada a granel"). : : :5105.30 :Pêlos finos, cardados ou penteados : : :5105.30.10:"Tops" : : :----------: : 100 : : : : Preferência outorgada pelo Paraguai e : : : : pelo Uruguai : : : : : : : : De alpaca ou de lhama : : : : : :__________:__________________________________________________:____________________________________________________________________:
 
@@ -474,7 +474,7 @@ PREFERENCIAS OUTORGADAS PELO MERCOSUL - ELIMINACOES AO ANEXO 2
 
 : : :--------- REGIME DO ACORDO -------- :
 
-: : D E S C R I C A O : Pref. : : NALADI/ : Tarifa ----------- Regime Geral -----------: Perc. : : /SH : Nacional Ad-val. Especifico Moe. Unid. R.Legal: ----- O B S E R V A C A O ----- :
+: : DESCRICAO : Pref. : : NALADI/ : Tarifa ----------- Regime Geral -----------: Perc. : : /SH : Nacional Ad-val. Especifico Moe. Unid. R.Legal: ----- O B S E R V A C A O ----- :
 
 :__________:__________________________________________________:____________________________________________________________________: :1517 :Margarina; misturas ou preparações alimentícias de: : : :gorduras ou de óleos animais ou vegetais ou de : : : :frações das diferentes gorduras ou óleos do : : : :presente Capítulo, exceto as gorduras e óleos : : : :alimentícios, e respectivas frações, da posição : : : :15.16. : : :1517.90 :Outras : : :1517.90.90:Outras : : :----------: : 50 : : : : Exceto: : : : : - Mistura de óleo de soja com outros : : : : óleos : : : : - Mistura de óleo de sementes de algodão : : : : com outros óleos : : : : : : : : Preferência outorgada pela Argentina : : : : : : : : PROGRAMA DE LIBERAÇÃO- Valor(P) em vigor : : : : durante o ano indicado : : : : 50,00-1997 50,00-1998 50,00-1999 : : : : 50,00-2000 50,00-2001 50,00-2002 : : : : 50,00-2003 50,00-2004 50,00-2005 : : : : 50,00-2006 50,00-2007 50,00-2008 : : : : 60,00-2009 80,00-2010 100,00-2011 : : : : : :----------:--------------------------------------------------:--------------------------------------------------------------------: :2306 :Tortas (bagaços) e outros resíduos sólidos, mesmo : : : :triturados ou em "pellets", da extração de : : : :gorduras ou óleos vegetais, exceto os das posições: : : :23.04 e 23.05. : : :2306.30.00:De girassol : : :----------: : 84 : : : : Preferência outorgada pela Argentina e : : : : pelo Brasil : : : : : : : : PROGRAMA DE LIBERAÇÃO- Valor(P) em vigor : : : : durante o ano indicado : : : : 76,00-2001 80,00-2002 84,00-2003 : : : : 88,00-2004 92,00-2005 100,00-2006 :
 
@@ -484,7 +484,7 @@ PREFERENCIAS OUTORGADAS PELO MERCOSUL - ELIMINACOES AO ANEXO 2
 
 : : :--------- REGIME DO ACORDO -------- :
 
-: : D E S C R I C A O : Pref. : : NALADI/ : Tarifa ----------- Regime Geral -----------: Perc. : : /SH : Nacional Ad-val. Especifico Moe. Unid. R.Legal: ----- O B S E R V A C A O ----- :
+: : DESCRICAO : Pref. : : NALADI/ : Tarifa ----------- Regime Geral -----------: Perc. : : /SH : Nacional Ad-val. Especifico Moe. Unid. R.Legal: ----- O B S E R V A C A O ----- :
 
 :__________:__________________________________________________:____________________________________________________________________: :3004 :Medicamentos (exceto os produtos das posições : : : :30.02, 30.05 ou 30.06) constituídos por produtos : : : :misturados ou não misturados, preparados para fins: : : :terapêuticos ou profiláticos, apresentados em : : : :doses ou acondicionados para venda a retalho. : : :3004.90.00:Outros : : :----------: : 84 : : : : Preferência outorgada pela Argentina e : : : : pelo Brasil : : : : : : : : : : : : Substitutos sintéticos do plasma humano : : : : : : : : PROGRAMA DE LIBERAÇÃO- Valor(P) em vigor : : : : durante o ano indicado : : : : 76,00-2001 80,00-2002 84,00-2003 : : : : 88,00-2004 92,00-2005 100,00-2006 : : : : : :----------:--------------------------------------------------:--------------------------------------------------------------------: :4409 :Madeira (incluídos os tacos e frisos para soalhos,: : : :não montados) perfilada (com espigas, ranhuras, : : : :filetes, entalhes, chanfrada, com juntas em V, com: : : :cercadura, boleada ou semelhantes) ao longo de uma: : : :ou mais bordas ou faces, mesmo aplainada, polida : : : :ou unida por malhetes. : : :4409.20 :De não coníferas : : :4409.20.90:Outras : : :----------: : 50 : : : : Preferência outorgada pela Argentina : : : : : : : : Exceto: : : : : -Madeira emalhetada : : : : -Filetes e molduras para móveis, qua- : : : : dros, decorações interiores, condutos : : : : elétricos e semelhantes : : : : : : : : PROGRAMA DE LIBERAÇÃO- Valor(P) em vigor : : : : durante o ano indicado : : : : 50,00-1997 50,00-1998 50,00-1999 :
 
@@ -496,7 +496,7 @@ ________________________________________________________________________________
 
 : : :--------- REGIME DO ACORDO -------- :
 
-: : D E S C R I C A O : Pref. : : NALADI/ : Tarifa ----------- Regime Geral -----------: Perc. : : /SH : Nacional Ad-val. Especifico Moe. Unid. R.Legal: ----- O B S E R V A C A O ----- :
+: : DESCRICAO : Pref. : : NALADI/ : Tarifa ----------- Regime Geral -----------: Perc. : : /SH : Nacional Ad-val. Especifico Moe. Unid. R.Legal: ----- O B S E R V A C A O ----- :
 
 :__________:__________________________________________________:____________________________________________________________________: : : : 50,00-2000 50,00-2001 50,00-2002 : : : : 50,00-2003 50,00-2004 50,00-2005 : : : : 50,00-2006 50,00-2007 50,00-2008 : : : : 60,00-2009 80,00-2010 100,00-2011 : : : : : :----------:--------------------------------------------------:--------------------------------------------------------------------: :6110 :Suéteres (camisolas*), pulôveres, cardigãs, : : : :coletes e artigos semelhantes, de malha. : : :6110.10.00:De lã ou de pêlos finos : : :----------: : 80 : : : : Preferência outorgada pela Argentina : : : : : : : : Exceto suéteres (roupa de malha) e : : : : "chompas", de lã ou de pêlos finos, de : : : : alpaca ou de lhama, de malha não elás- : : : : tica, sem borracha : : : : : : : : PROGRAMA DE LIBERAÇÃO- Valor(P) em vigor : : : : durante o ano indicado : : : : 50,00-1997 55,00-1998 60,00-1999 : : : : 65,00-2000 70,00-2001 75,00-2002 : : : : : : : : : 80,00-2003 85,00-2004 90,00-2005 : : : : 100,00-2006 : : : : : :__________:__________________________________________________:____________________________________________________________________:
 
