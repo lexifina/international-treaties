@@ -6,7 +6,7 @@ TRACTATENBLAD
 
 VAN HET
 
-K O N I N K R I J K DER N E D E R L A N D E N
+KONINKRIJK DER NEDERLANDEN
 
 JAARGANG 1994 Nr. 106
 
@@ -164,7 +164,7 @@ België[1]) 4 november 1993 Denemarken[1]) 4 november 1993 Duitsland[1]) . . . .
 
 9 december 1993 tannië en Noord-Ierland[1]) . . . . . . .
 
-Cyprus[1]) 2 februari 1994 Slowakije[1]) 7 maart 1994 Zweden[2]) 7 maart 1994 Zwitserland[2]) 9 maart 1994 Slovenië[1]) 31 maart 1994 h e t K o n i n k r i j k d e r N e d e r l a n d e n 1 ) . . . . 5 mei 1994
+Cyprus[1]) 2 februari 1994 Slowakije[1]) 7 maart 1994 Zweden[2]) 7 maart 1994 Zwitserland[2]) 9 maart 1994 Slovenië[1]) 31 maart 1994 het Koninkrijk der Nederlanden 1 ) . . . . 5 mei 1994
 
 !) Onder voorbehoud van bekrachtiging, aanvaarding of goedkeuring.
 
