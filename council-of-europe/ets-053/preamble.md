@@ -12,7 +12,7 @@ JAARGANG 1965 Nr. 92
 
 A. TITEL
 
-Europese Overeenkomst ter voorkoming van radio-omroep- of televisieuitzendingen door stations buiten nationaal gebied;
+Europese Overeenkomst ter voorkoming van radio-omroep- of televisie-uitzendingen door stations buiten nationaal gebied;
 
 Straatsburg, 22 januari 1965
 
