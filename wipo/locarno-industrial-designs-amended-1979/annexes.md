@@ -36,7 +36,7 @@ CLASS 02 ± Articles of clothing and haberdashery
 
 07) HABERDASHERY AND CLOTHING ACCESSORIES 99) MISCELLANEOUS
 
-CLASS 03 ± Travel goods, cases, parasols and personal belong-ings, not elsewhere specified
+CLASS 03 ± Travel goods, cases, parasols and personal belongings, not elsewhere specified
 
 01) TRUNKS, SUITCASES, BRIEFCASES, HANDBAGS, KEYHOLDERS, CASES SPECIALLY DESIGNED FOR THEIR CONTENTS, WALLETS AND SIMILAR ARTICLES 02) [vacant]
 
@@ -218,7 +218,7 @@ CLASS 13 ± Equipment for production, distribution or transformation of electric
 
 99) MISCELLANEOUS
 
-CLASS 14 ± Recording, communication or information re-trieval equipment
+CLASS 14 ± Recording, communication or information retrieval equipment
 
 01) EQUIPMENT FOR THE RECORDING OR REPRODUC-TION OF SOUNDS OR PICTURES
 
