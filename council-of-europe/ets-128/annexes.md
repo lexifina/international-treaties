@@ -380,13 +380,13 @@ Artikel 2 en 3
 
 3. Voor de toepassing van deze artikelen wordt onder „onderneming" verstaan een geheel van materiële en immateriële bestanddelen, met of zonder rechtspersoonlijkheid, bestemd voor het produceren van goederen of het leveren van diensten, met winstoogmerk, en met de bevoegdheid het eigen marktbeleid te bepalen.
 
-4. Het is wel verstaan dat religieuze gemeenschappen en hun instellingen kunnen worden uitgesloten van de toepassing van deze artikelen ook wanneer deze instellingen ondernemingen zijn in de zin van het derde lid. Instellingen die werkzaamheden verrichten geïnspi-reerd door bepaalde idealen of geleid door bepaalde morele opvattingen, idealen en opvattingen die worden beschermd door de nationale wetgeving, kunnen worden uitgesloten van de toepassing van deze artikelen voor zover zulks noodzakelijk is om de gerichtheid van de onderneming te beschermen.
+4. Het is wel verstaan dat religieuze gemeenschappen en hun instellingen kunnen worden uitgesloten van de toepassing van deze artikelen ook wanneer deze instellingen ondernemingen zijn in de zin van het derde lid. Instellingen die werkzaamheden verrichten geïnspireerd door bepaalde idealen of geleid door bepaalde morele opvattingen, idealen en opvattingen die worden beschermd door de nationale wetgeving, kunnen worden uitgesloten van de toepassing van deze artikelen voor zover zulks noodzakelijk is om de gerichtheid van de onderneming te beschermen.
 
 5. Het is wel verstaan dat wanneer in een Staat de rechten bedoeld in de artikelen 2 en 3 worden uitgeoefend in de verschillende vestigingen van de onderneming, de betrokken Partij moet worden geacht te voldoen aan de uit deze bepalingen voortvloeiende verplichtingen.
 
 Artikel 3
 
-Deze bepaling tast noch de bevoegdheden en verplichtingen van de Staten met betrekking tot het aannemen van gezondheids- en veilig-heidsvoorschriften met betrekking tot de werkplaatsen, noch de bevoegdheid en de verantwoordelijkheid van de lichamen belast met het toezicht op de toepassing ervan aan.
+Deze bepaling tast noch de bevoegdheden en verplichtingen van de Staten met betrekking tot het aannemen van gezondheids- en veiligheidsvoorschriften met betrekking tot de werkplaatsen, noch de bevoegdheid en de verantwoordelijkheid van de lichamen belast met het toezicht op de toepassing ervan aan.
 
 Onder „sociale en sociaal-culturele diensten en voorzieningen" wordt verstaan diensten en voorzieningen van sociale en/of culturele aard die door sommige ondernemingen aan werknemers worden geboden, zoals sociale hulpverlening, sportterreinen, ruimte, voor zogende moeders, bibliotheken, vakantiekampen voor kinderen enz.
 
