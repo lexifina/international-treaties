@@ -198,7 +198,7 @@ Primaria Primaria
 
 PRATADOS
 
-Educ. Fund. Nota: No Brasil nas leis 11114/05 e 11274/06 o Ensino Fundamental constava de 8 anos letivos, com matrícula obrigatória a partir dos 7 anos de idade, sendo que a classificação na série AOMO OF
+Educ. Fund. Nota: No Brasil nas leis 11114/05 e 11274/06 o Ensino Fundamental constava de 8 anos letivos, com matrícula obrigatória a partir dos 7 anos de idade, sendo que a classificação na série AOMO
 
 Lei N° 127 R.O. 48403/05/83 3º Educação Média Diversificado)Educação Média Educação Média
 
@@ -212,7 +212,7 @@ Lei N° 127 R.O. 48403/05/83 3º Educação Média Diversificado)Educação Méd
 
 2º Primário Básico (Bacharelado (Bacharelado 10° EducaçãoBásica Diversificado Diversificado)
 
-SIMIL The same of DIRE Q
+SIMIL DIRE Q
 
 CIRE
 
@@ -560,8 +560,6 @@ REVISIÓN
 
 El presente Protocolo podrá ser revisado a propuesta de, al menos dos Partes.
 
-The same
-
 ARTÍCULO DÉCIMO CUARTO
 
 DISPOSICIÓN TRANSITORIA
@@ -806,4 +804,4 @@ F
 
 1
 
-1 156 and the state of the foreign to
+1 156
