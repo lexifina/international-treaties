@@ -218,7 +218,7 @@ a) O Certificado de Origem deverá ser apresentado perante a autoridade aduaneir
 
 b) O Certificado de Origem somente poderá ser emitido a partir da data de emissão da Fatura Comercial correspondenteou durante os 60 (sessenta) dias consecutivos.
 
-c) A identificação relativa à classificação da mercadoria no campo 9 deverá ajustarse estritamente aos códigos da NCM vigentes no momento da emissão do Certificado de Origem.
+c) A identificação relativa à classificação da mercadoria no campo 9 deverá ajustar-se estritamente aos códigos da NCM vigentes no momento da emissão do Certificado de Origem.
 
 d) No campo 10 da denominação da mercadoria, deverá a mesma estar descrita de acordo com a glosa da NCM, sem que isto signifique exigir o ajuste estrito a tais textos. A descrição da fatura comercial deverá corresponder, em termos gerais, a esta denominação. Adicionalmente,o certificado de origem poderá conter a descrição usual da mercadoria.
 
