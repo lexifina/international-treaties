@@ -156,7 +156,7 @@ Ressortissants: - les personnes de nationalité néerlandaise.
 
 Norvège
 
-Territoire: —le territoire du Royaume de Norvège, y compris les îles du Spitzberg, de Jan Mayen et les dépen-dances norvégiennes.
+Territoire: —le territoire du Royaume de Norvège, y compris les îles du Spitzberg, de Jan Mayen et les dépendances norvégiennes.
 
 Ressortissants: - les personnes de nationalité norvégienne.
 
@@ -380,7 +380,7 @@ Legislation concerning:
 
 (j) the special allowance;
 
-(k) supplementary allowances from the "Fonds national de soli-darite";
+(k) supplementary allowances from the "Fonds national de solidarite";
 
 (I) income guarantees for employed persons who lose their employment, (public assistance allowances);
 
@@ -694,7 +694,7 @@ Loi du 27 juin 1947 sur l'emploi, chapitre Y.
 
 Loi du 3 décembre 1948 sur l'assurance-pensions des marins.
 
-Loi du 3 décembre 1951 sur l'assurance-pensions des travailleurs forestiers.
+Loi du 3 décembre 1951 sur l'assurance-pensions des travailleurs fores-tiers.
 
 Loi du 26 juin 1953 sur l'assurance-pensions des pharmaciens.
 
@@ -1704,7 +1704,7 @@ Article 11, paragraphe 3, alinéa (d):
 
 - l'allocation de secours aux survivants prévue au paragraphe 2 de l'article 10 de la Loi du 17 juin 1966 sur l'assurance nationale.
 
-- l'allocation de secours et l'allocation transitoire aux mères céli-bataires prévues au paragraphe 3 de l'article 12 de la Loi du 17 juin 1966 sur l'assurance nationale.
+- l'allocation de secours et l'allocation transitoire aux mères célibataires prévues au paragraphe 3 de l'article 12 de la Loi du 17 juin 1966 sur l'assurance nationale.
 
 Suède
 
@@ -1810,7 +1810,7 @@ A. Application de la législation autrichienne en ce qui concerne Vassu-rance-ma
 
 des dispositions de la législation autrichienne, sont prises en considération comme si elles avaient été accomplies sous la législation autrichienne.
 
-(9) Lorsque, en application des dispositions de l'alinéa (a) du paragraphe 1 de l'article 30 de la présente Convention, la base de cotisation en vue de l'établissement de la base de calcul ne peut pas être déterminée en vertu des dispositions de la législation autrichienne, dans les cas où la date de référence est située avant le 1er janvier 1962, la base de cotisation sera déterminée en multipliant le salaire usuel au 31 décembre 1946, pour un travailleur de même catégorie, par le coeffi-cient fixé en vertu des dispositions de la législation autrichienne, jusqu'à concurrence du plafond de la base de cotisation en vigueur pour la période considérée.
+(9) Lorsque, en application des dispositions de l'alinéa (a) du paragraphe 1 de l'article 30 de la présente Convention, la base de cotisation en vue de l'établissement de la base de calcul ne peut pas être déterminée en vertu des dispositions de la législation autrichienne, dans les cas où la date de référence est située avant le 1er janvier 1962, la base de cotisation sera déterminée en multipliant le salaire usuel au 31 décembre 1946, pour un travailleur de même catégorie, par le coefficient fixé en vertu des dispositions de la législation autrichienne, jusqu'à concurrence du plafond de la base de cotisation en vigueur pour la période considérée.
 
 (10) Pour la détermination du montant théorique en vertu des dispositions du paragraphe 2 de l'article 29 de la présente Convention, les périodes d'assurance à prendre en considération, en vertu des dispositions des législations d'autres Parties Contractantes, doivent être prises en considération sans tenir compte des dispositions de la législation autrichienne concernant la prise en considération de périodes d'assurance.
 
@@ -1896,7 +1896,7 @@ IV. Application de la législation de la République Fédérale d'Allemagne
 
 (b) The preceding sub-paragraph is not applicable to the fixed period of interruption (pauschale Ausfallzeit).
 
-(c) The taking into account of a supplementary period (Zurechnungszeit) by virtue of German legislation concerning pensions insurance for miners is subject to the condition that the last contribution paid by virtue of German legislation has been paid to the pensions insurance for miners.
+(c) The taking into account of a supplementary period (Zurechnungs-zeit) by virtue of German legislation concerning pensions insurance for miners is subject to the condition that the last contribution paid by virtue of German legislation has been paid to the pensions insurance for miners.
 
 (d) For the taking into account of German compensation periods (Ersatzzeiten), only German legislation is applicable.
 
@@ -1906,7 +1906,7 @@ IV. Application de la législation de la République Fédérale d'Allemagne
 
 (b) L'alinéa précédent n'est pas applicable à la durée forfaitaire d'interruption (pauschale Ausfallzeit).
 
-(c) La prise en compte d'une période complémentaire (Zurechnungszeit) en vertu de la législation allemande sur l'assurance-pensions des travailleurs des mines est en outre subordonnée à la condition que la dernière cotisation versée en vertu de la législation allemande ait été versée à l'assurance-pensions des travailleurs des mines.
+(c) La prise en compte d'une période complémentaire (Zurechnungs-zeit) en vertu de la législation allemande sur l'assurance-pensions des travailleurs des mines est en outre subordonnée à la condition que la dernière cotisation versée en vertu de la législation allemande ait été versée à l'assurance-pensions des travailleurs des mines.
 
 (d) Pour la prise en compte des périodes allemandes de compensation (Ersatzzeiten), seule la législation allemande est applicable.
 
