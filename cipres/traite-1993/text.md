@@ -1,841 +1,413 @@
 # Traité instituant la Conférence interafricaine de la prévoyance sociale — texte original
 
-'a t
-
-Edition du 2'l SEPTDIBRÊ 1993
-
-( t
-
-+ü*
-
--.--2 xa--''
-
-,] q
-
-',Àt, s- fr k a\
-
-^ a
-
-TRAIÎE INSTITIIBNT
-
-UNE CO}IFER§NCE IITENÀFRICAINE
-
-DE TA PREI|OYÀICE §OCIATE
+TRAITE INSTITUANT UNE CONFERENCE INTERAFRICAINE DE LA PREVOYANCE SOCIALE
 
 Préambule
 
-Les gouvernements de Ia Républlque- du -Bénl"n' du Burklna Faso' de la Républlque clu carneiÀ'il'aË1Ë nep-ubl.ioue centrafricaine' de la RéDubll-que Fédérare ï=i"'irq'" des co-mo-rês ' de Ia -Répub-1tque du
+Les gouvernements de la République du Bénin, du Burkina Faso, de la République du Cameroun, de la République Centrafricaine, de la République Fédérale Islamique des Comores, de la République du Congo, de la République de Côte d'Ivoire, de la République Gabonaise, de la République de la Guinée Equatoriale, de la République du Mali, de la République du Niger, de la République du Sénégal, de la République du Tchad, de la République Togolaise, ci-après dénommés les Hautes Parties Contractantes :
 
-^ô;#;:-=d" rï -nep,rur-r-ô-"'-àà cot. d'rvolre, de Ia _Répub-lique
+- désireux d'établir et de consolider les liens d'intégration, économique et sociale qui les unissent ;
 
-ElijËiâr"Ël e; là' ne-J"-ù1q;i qe Ia Guinée Equatoriale' de r'a
+- préoccupés par les déficiences dans la gestion administrative, technique et financière de leurs organismes de prévoyance sociale ;
 
--a-" -f" Républigue d-u Nioer' de Ia République
+- considérant la nécessité de poursuivre en commun la rationalisation du fonctionnement de leurs systèmes de prévoyance sociale et soucieux de renforcer les actions d'ores et déjà engagées en matière de formation ;
 
-Réoubl1que du MaIl, du sénégal, de ru--nàp"ril?"" à" Tchad-' de Ia Républlque ;;s.i;ië;-Éi--Àptcs aeno-mïés râs Hautes Parties contractantes :
+- convaincus que l'intensification de leur coopération permettra une meilleure utilisation des ressources et des moyens affectés à la prévoyance sociale et aura ainsi une incidence positive sur le processus de développement économique et social en assurant la participation des partenaires sociaux et la protection des
 
-- désireux d'établir et de consollder 1es liens d'intégratlon'
+travailleurs migrants;
 
-, économique et soclale qui les unissent i o"" lL" d-êficiences dans 1a gestion adml-nLstratlve' - préoccuPés
+- désireux de créer à ces fins une organisation commune dotée de compétences et d'organes propres agissant dans la limite des pouvoirs qui leur sont conférés par le présent traité ;
 
-- r"".= orgànismes de prévovance technlque et "-itili"iJr.--àe-sociale i en commun l-a Ia nécesslté ile l)oursuivre cons ldérant rôti ônalisati-on du fonotlonnement de leufs sYstèmes de PrévoYance sociale et soucieux de renforcer les actions d'ores et' déià engagées en matière de fÔrmation convaincus que [1] ' Lntensifloatlon de leur coopération Pennettra une mellleure utili satlon des ressources et des moyens affectés à Ia prévoyance sociale et aura ainsi une incidence Positive sur Ie processus de déveloPPement économique et social en assurant fa particiPation des Partenaires soclaux et Ia Protectlon des travallle urs migrants déslreux de crêer à ces fins une organisation commune ilotée de des propres agissant dans la limite cornpétènces et d'organes pouvoirs qul leur sont conférés par le présênt traité
+SONT CONVENUS DE CE QUI SUIT :
 
-SONT CONVENTIS, DE CE QUl SUIT
+TITRE 1 : DES OBJECTIFS
 
-( ÿ§ i) s
+Article Premier
 
-$ n [2] t a t
+Les Hautes Parties Contractantes instituent entre elles une Conférence Interafricaine de la Prévoyance Sociale (CIPRES), ci-après dénommée la Conférence, afin de poursuivre en commun la réalisation des objectifs suivants :
 
-DES OBJECTIFS
+1) fixer les règles communes de gestion ;
 
-TIfRE 1:
+2) instituer un contrôle de la gestion des organismes de prévoyance sociale en vue de rationaliser leur fonctionnement pour mieux garantir les intérêts des assurés sociaux y compris ceux des travailleurs migrants ;
 
-Àrbicle Premiêr elltre eIles une Les Hautes Partles Contractantes instltuent ConféreÊÇe Interafrlcalne de 1a Prévoyance Sociale (CIPRES), Ia après dénommée Ia Conférence, afin Ce poursulvre en commun réalisation des obJectifs suivants :
+3) réaliser des études et élaborer des propositions tendant à l'harmonisation des dispositions législatives et réglementaires applicables aux organismes et aux régimes de prévoyance sociale ;
 
-L) flxer les règles communes de gestlon ;
+4) faciliter la mise en oeuvre, par des actions spécifiques au niveau régional, d'une politique de formation initiale et permanente des cadres et techniciens des organismes de prévoyance sociale dans les Etats membres.
 
-de Ia gestlon des organismes de 2l insEituer un contrôle leur fonctionnement prévoyaoce sociale en \,ue de rationallser garantir les lntérêts des assurés sociaux y comprJ.s pour ït"r* ceux des trava-i l.leurs migrants i 3 ) réallser des études et élaborer des proPosltions tendant à 1'harmonlsatlon des dispositions Iégislatlves et réglementairês applicabLes aur. organismes et aux régimes de prévoyance soclale ; la mlse en oeuvre, par des actions spéclflques au 4) factliter de formation initiale et niveau régiona1, d'une polltlque permanente des cadres et techniciens dês orgaoismes de prévoyar,ce sociale dans les Etats membres.
+Article 2
 
-Àrticle 2
+La Conférence est dotée de la personnalité juridique. Elle peut, à ce titre, recevoir ou aliéner des biens, contracter et ester en justice. Le siège de la Conférence est établi par décision du Conseil. Il peut être transféré en tout autre lieu par décision du Conseil. La Conférence bénéficie dans les Etats membres des droits, immunités et privilèges accordés aux organisations internationales.
 
-La Conféreoce est doEée de 1a personnalité jur'idique. ElIe peut. à ce titre, recevoir ou aliéner des biens, contracter et ester en justice.
+TITRE II : DU SYSTEME INSTITUTIONNEL
 
-Le siège de la Conférence est étabIi par décisiot du conseil. 1l peut être transféré en tout autre. lieu par décision du Consetl. La Conférence bénéficie dans 1es Etats menbres des droits, lmlüunltés et Privilèges acco::dés aux organi sati onà i nterflat onales .
+Chapitre Premier - Des organes de la Conférence
 
-.{d1
+Article 3
 
-W b ti.
+Les organes de la Conférence sont :
 
-\J
+- Le Conseil des Ministres de tutelle de la prévoyance sociale ;
 
-(!
+- La Commission régionale de surveillance de la prévoyance
 
-&.r' )n f,Ç
+sociale ;
 
-{r e\
+- L'Inspection régionale de la prévoyance sociale.
 
-,,
+Les organes visés aux alinéas précédents sont régis par des statuts et règlements intérieurs, pris en application du présent
 
-TITRE II : DU SYSTEME INSTITUTIONNEIJ
+traité.
 
-Des org anes de la Con férençe Cha s itre PremLer -
+Section première
 
-Artlcle [3]
+Le Conseil des Ministres de tutelle de
 
-Les organes Ce la Conférence sont i d-ê 1a prévoyance æocl'are :i
+la prévoyance sociale
 
-- Le conseir des uinÏlIià"-à"-i"te:1e
+Article 4
 
-- ta coûrmi ssion te^frï""re - ae s'rrveirrance de la grré'vo'yancer sociale;
+Le Conseil des Ministres de tutelle de la prévoyance sociale, ci-après dénommé le Conseil, comprend les Ministres de tutelle des organismes de prévoyance sociale dans les Etats membres. Chaque délégation nationale est composée d'un ou deux ministres ; en cas d'empêchement, les ministres se font représenter. Les représentants doivent être dûment mandatés à cet effet. Chaque délégation dispose d'une voix lors des délibérations. les Sont considérés comme organismes de prévoyance sociale de autonomes gérant un régime légal national structures protection sociale.
 
-]-i;î"=pâ"tlon rêgionale de la prévoyance sociale' aux alinéas orécédents sont régis Par des Les organes vlsés
+Article 5
 
-- pris en application dtr 'Pré ser : statuts et règlerner,ts intérLeur:s , traité.
+Le Conseil est l'organe de décision de la Conférence. Il est le . garant de la réalisation des objectifs du présent traité. Dans le cadre de cette mission :
 
-!,
+1) il fixe son règlement intérieur et adopte les statuts des autres organes de la Conférence ainsi que celui du personnel de l'Inspection régionale ;
 
-Sectlon Prenière :
+2) il nomme les membres de la Commission ayant voix délibérative, le chef de l'Inspection régionale, les inspecteurs de la prévoyance sociale ainsi que le commissaire aux comptes suivant les critères et les modalités qui seront déterminés dans son règlement intérieur ;
 
-de
+3) il veille à l'exécution par les Etats membres des obligations découlant du présent traité ;
 
-Le, CosSeil des Mini s:res de tutelle
+4) il définit la politique de la Conférence en matière de formation ;
 
-Ia prévoya:rce soc{a}e
+5) il adopte des règlements et des décisions à caractère obligatoire et directement applicables conformément à l'article 31 du présent traité ;
 
-Àrticle [4]
+6) il statue sur les questions qui lui sont soumises dans le cadre de la procédure mentionnée à l'article 17 du présent traité ;
 
-Ces Ministres de tutelle de 1a PrévoYance soc-tale. ci-
+7) il peut émettre des recommandations visant à l'harmonisation des législations sociales nationales ;
 
-Le Conseil des
+8) il fixe par voie de règlement la nature des informations dont la transmission incombe aux organes et aux Etats membres.
 
-Corsêil, cofliPrend les Ministres de tutelle après déno de prêvoyaoce sociale dans les Etats membres .
+Article 6
 
-organismes égation nationale est couPosée d'un ou deu:t ainistres i Chaque dél te r+ représenter - e.apêchement, 1es ministres se font erl cas d' Chaquer , représentants doivent être dûment nandatés à cet effet.
+Le Conseil se réunit et délibère valablement lorsque les trois quarts au moins des délégations nationales sont présentes.
 
-déIégat ion drspbse d'une voix lors c.es déltbérations ' sociale les
+Article 7
 
-Sont considérés conme organisraes de PrévoYance national de un régime 1éga1 autonolles géra structures ût protec ion sociale -
+La présidence du Conseil est exercée à tour de rôle par chaque Etat membre selon l'ordre alphabétique de leur appellation pour une durée d'une année. En cas d'absence ou d'empêchement de tous les membres de la délégation de l'Etat membre qui exerce la présidence lors d'une réunion du Conseil, l'Etat membre dont le nom suit immédiatement dans l'ordre alphabétique assume cette fonction.
 
-W
+Article 8
 
-N\
+Le Conseil se réunit sur convocation de son président :
 
-*(A- q--.'
+- une fois par an en session ordinaire,
 
-,re # i ,-\
+- en session extraordinaire à la demande d'au moins deux tiers de
 
-/§
+ses membres. Dans l'intervalle des réunions du Conseil, une procédure écrite 1 de décision peut être mise en ceuvre par son président en cas de nécessité et dans l'impossibilité de convoquer une session aux extraordinaire. La décision est acquise conformément
 
-\ b
+dispositions des articles 6 et 10 du présent traité.
 
-,\,ÿ?
+Article 9
 
-Àrticl,r [5]
+L'ordre du jour des réunions du Conseil est fixé par son président : il comprend les propositions transmises par les Etats
 
-Le Consell est lrorgaûe de déclsLon de Ia Conférence. II est Ie
+membres. Il inclut également l'examen des propositions et avis transmis par le président de la Commission de surveillance de la prévoyance sociale et par le chef de l'Inspection régionale de la prévoyance sociale ainsi que le rapport d'activité mentionné à l'article 27 du présent traité.
 
-Dans l-e garant de Ia réaIlsa1lon des obJectifs du présent traité'
+Article 10
 
-I cadre de cette mLssion :
+Les décisions du Conseil sont acquises à la majorité des deux tiers des délégations présentes. Elles peuvent également être
 
-1) 1I flae son règlement lntérleur et adopte Ies statuts des autres organes de fa Conférence ainsl que celui du personnel de I'Inspection régionale ;
+prises par consensus.
 
-2) if- nomrne 1es membres de Ia Cornmisslon âyant voix déIibérative, Ie chef de lrlnspectlon régionale, Les lnspecteurs de la prêvoyance soclale alnsi que le cornmissaire aux comptes suivant 1es Crltères et fes modafités qui seront détermlnés dans son règlement lntérleur i
+Article 11
 
-3) j.I veille à I'exécution par les Etats membres des obllgations découlant du présent tralté i
+Lorsque le Conseil délibère sur une recommandation tendant à l'harmonisation des législations applicables aux organismes et régimes de prévoyance, ses décisions sont acquises à l'unanimité des délégations présentes.
 
-4) 11 définit ta politique de Ia Conférence en natière de formation i
+Amticle 12
 
-5) 11 adopte des règlements et des décisions à caractère obligatoire et dlrectement applicables conformément à I'articLe 31 du présent traité ;
+Les réunions du Conseil sont préparées par un Comité d'experts nationaux, à raison de deux par Etat membre dont le directeur général d'un organisme de protection sociale ou son représentant. Ce Comité se réunit avant chaque réunion du Conseil sum convocation du président de la Commission de surveillance de la prévoyance sociale, et sous la présidence de celui-ci, afin de donner un avis technique sur les propositions qui seront soumises au Conseil.
 
-6) i.l statue sur les questions qul. Iui sont sou[ises dans le cadre de Ia procédure mentlonnée à 1'art1cle 17 du présent tralté ;
+Section deuxième :
 
-7) 11 peut émettre des recomrnandat ion s visant à I'harmonlsation des léglslations sociales nationafes i
+La Commission de surveillance de la prévoyance sociale
 
-B ) iI iixe par vole de règlement la nature des informations dont Ia transmission incombe aux organes et aua Etats membres.
+Article 13
 
-6
+La Commission de surveillance de la prévoyance sociale, ci-après dénommée la Commission, est chargée, sous l'autorité du Conseil, de veiller à la bonne gestion des organismes de prévoyance sociale dans les Etats membres et de participer à la régulation du secteur de la prévoyance sociale ainsi qu'à la réalisation des objectifs du présent traité.
 
-Àrticle
+Article 14
 
-Le consei.l" se réunit et déLibère valablement lorsque 1es trols quarts au molns des déIégations nationales sont présentes.
+La Commission adopte son règlement intérieur.
 
-Àrticle [7]
+Article 15
 
-La présidence du Conseil est exercée à tour de rôle par chague Etat membre selon lrordre alphabétique de leur appellation pour une durée d'une année.
+Sont membres de la Commission :
 
-En cas d'absence ou d'empêchement de çous }es membres de 1a délégatj.on de ltEtat membre qui exerce Ia présldence lors drune réunion du Conseil, I'Etat men$re dônt Ie nom suit immédiatement dans 1'ordre alphabéttque as cette f oncti.on,
+- deux personnalités ayant exercé des responsabilités dans le secteur de la prévoyance sociale et nommées par le Conseil ;
 
-§ r( tu-w-
+- une personnalité ayant acquis une expérience des problèmes du contrôle de la gestion des organismes de prévoyance sociale en Afrique, nommée par le Conseil dans le cadre de la coopération technique régionale ou internationale ;
 
-N
+- deux personnalités représentant l'ensemble des administrations nationales de tutelle de la prévoyance sociale, nommées par le
 
---J--\
+Conseil ;
 
-,/- qD
+Le Conseil nomme le président de la Commission parmi les personnalités désignées aux alinéas précédents. Il nomme par ailleurs, pour chacun des membres ci-dessus et selon des critères
 
-) n*§ h b
+identiques, un membre suppléant. Ces nominations sont faites conformément à l'article 5 ci-dessus.
 
-- '
+2) Siègent à la Commission sans voix délibérative :
 
-Àrticle I
+- le chef de l'Inspection régionale de la prévoyance sociale ;
 
-Le Consell se réunlt sur convocation de son président :
-
-- une :ols par an en sesslon ordinalre'
-
-- en session e*traordltàii" -a-râ demanâe d'au moins deux tiers de ses membres :11, une procédure écrite o"rr" f;1"t"rva11e des réunions du Cons€ de décislon peut être mise en oeu\rre par son Présldent en cas de nécessité et a.rr" "r i'l-Àploüju-i11te a" convoquer une sesslon ta décislon est acqulse conformérnent aux extraordlnaire.
-
-il;il;iai."s des articià" o "t 1o du présent tralté'
-
-Àrticle 9
-
-L'oralre du Jour des réunions du consell est flxé par son président : il comprâia -rLË plop"sitions transmises par les Etats membres' sitions et avLs transmis it inclut également l'examen des propo par le président d; --i; - commisiton de surveillance de la d" I'rnspection -réglona.le de Ia mentionné à orévovance sociare "üiuJ-r" ;;;t -=;-.1.1; ainsi que re rapport à'activlté ::;;;+.;;;
-
-iiarticre 27 du Présent tralté'
-
-Àrticle [10] deux à 1a majorité des Les décisions du conselt sont acquises être peuvent également
-
-;;;". -à;. dé1égations présentes' Elles prises Par cônsensus.
-
-Àrticle [11] re sur une recommandation tendant à Lorsque Ie Conseil déIibè àiiott" applicables aux organisme-s .e! I'haimonisation des légts1 aécisions- sont âcquises à I'unanLmité rêgimes de PrévoYance. ses des déIégations Présentes ' n{4
-
-/
-
-#
-
-\\, r<
-
-,.^
-
-b
-
-,*7 h
-
-,^0I
-
-Y
-
-V rfln;
-
-4mÈie1ê [12] .
-
-EËs réunions alu consell sont préparées par un q6'lhlté d'exparÈs
-
-I àâtto.r"rr*, à ralson de deux par Etat membre dont 1ê dlrectel1". généiaf diun organisme de protection soclale ou son représentaait', é" Co.ûité se réunlt êvant chaque réunlon du Conse1l si.$f cànvôcat5-on du président de 1a Colruûlssion de survelllance de 1a afin dê lrévoyance sociàle, et sous 1a présidence de celui-ci, àon.rai un avls technique sur les propositions qui sêront soumises au Conseil ,
-
-.. Sectlon deuxième :
-
-La Commission de survelllance de Iap révoyance sociale
-
-Àrticle [13]
-
-La Connrlssion de surveilLance de la prévoyance sociale, cl-après dénommée Ia Cornmissl.on. est chargée, SOus 1'autorité du conseil, de veiller à 1a bonne gestion des organlsmes de 'prévoyance sociale dans 1es Etats membres et de participer à Ia régulation du secteur de 1a prévoyance sociale alnsi qu'à Ia- réalisation des objectifs du présent traité.
-
-14
-
-Àrticle
-
-La Commission adopte son rè91einent intérieur.
-
-frW i ffi
-
-)
-
-{k
-
-/
-
-W ù,'b
-
-Article [15]
-
-1) Sont Eenbres de Ia Commission :
-
-.v""i-e-etce dea responsabilltés.-dans Ie ]' a"ri"""LlËlË"iiteJ
-
-=."-t-"ît â;-i; prévoyance' socLare et nommées par le conself i :=;;;";"".Jrrte -avant acguis une expérlence des problènes du contrôIe de Ia gêstl;;- des trganlsnes -de prévoyance soclale en dans rê cadle de Ia coopération Àfrlque, nonméê p"iîÀ A;t;if réglonaie ou lnternatlonarê i ï;#i;ü"
-
-:';;;; ;"=-s;;n a r i tés- -rs.z-"-""t "" t 1' ens erabl e de s a dmLnL stra t ions natl-onales ite tuterie -i" f" ,révoyance soclale, nommées par le Consell;
-
-Le conseil nonme Ie présldant -de la Co$mlssion parml les oersonnalités déstgnéLs' aux alLnéas précédents ' I1 nomme par :Tii:Ï;=;^;;;";;";î;àL=
-
-"=*u'"= ci-deêsus et selon des crrtères identiques. un membre suPPléant '
-
-Ces nomlnations sont f"iià" ""ttf"rmément à 1'article 5 ci-dessus'
-
-2) Stègent à Ia Commlssion sans voix délibératlve :
-
-- Le chef ae U rnspeà1rà"-iégi"""1e -de ra prêvoyance soclare i - une personnalité ;;;üriàË-;;t'=-,re-4"*à1ne rlnancler dés1snée d'uncommunaccordparlesgouverneursdesBanquescentralesdes Etats menbres.
-
-3) ouand I'ordre du jour -d'une réunion de la Coffirisslon appelle Iexamen de Ia situ;liËt a'un organisme de prévoyance sociale' re dJ cet o=ga'il's*e- - a- 1-a facurté de mlnlstre exerçant ü-i"târr"
-
-déléguer à ta ,à,tti"t-,-- - gour - .le éeut examen du polnt s6n adrntnistratlon slégeant sans voix correspondant, un ^;;;;;A détibérative. r," arîËâI""i gé"a."r de Itorganlsme cônce1.né est aooelé à présenter -sàà oU=eivations par éciit et oralement' rl
-
-;;-";-;" t"it" asslster Par un conseil
-
-Àrticle [16]
-
-Dans Ie cadre de sa mission de contrôle, Ia CommissiÔn
-
-r) apirouve 1e Prograrrure de eontrôfe des organismes de prévoyanc e sociale des Etats inembrês sur Propositlon du chef de I'Inspection régionale dê Ia prêvoyance sociale.
-
-sur Ies mesures de redressement Prcposées par les se proncnce rapports d'insPection.
-
-communique Ie raPPort et ses recommandations à I'organisme et à son conseil d'adminl-stration qui en dé1ibère de P1'ein droit dans un dé}ai maximum de deux mols à compter de leur réception-transmet. également Ie rapport d' insPection et adresse, sous forme de recommandations, Ies mesures de redressemejtt Dréconisées nisme. contrôié.
-
-au Ministre de tutelle de [1] 'orqa w
-
-$'' E w4x
-
-,fl de
-
-La Commisslon peut en outre proposer au Minlstre de tutelle Eettre en place une assistance technlque Pour alder à la alse en oeuvre des nesures de redressement.
-
-Iê Mlnlstre de tutelle lnforma Ia CoBmlssion des suites réservées aux reconmandatiots du rapport datls un déIai dê trois nois à coiilpter de leur récePtlon'
-
-2) Ouand 1'Insp€ction réglonale constate, de Ia part drun organlsme contrô1é, Ia non-observation des recoimandations dans Ie dêIal de mise en oeuvre fixê par Ia Commission, e1le en avise cêIIe-cL.
-
-Lê Conseil par une dernande Lô Comrrlssion salsit alors d'inscription de ce cas à 1'ordre du jour de sa prochaine sesslon.
-
-À cette session, le ou les Ministre(s) de tutêfle de l'organlsme concerné(s) fait (ou font) rapport sur les mesures qul cnt été Frises afln de domer suite aux observatlôns dê Ia coffniss:3n-L€s recommandations qui ont été faites par la Commissicn sont 27 du présent publlées dans le rapport annuel vlsé à I'article des organisates de traité alnsi que dans Ies organes officlels prévoyance sociale des Etats nlsrùbres
-
-À:rt.lcle 17
-
-L.orsgue la --Comnisslon co- g.§,§.a-t e, - dp-..1a part dtun Etat..4embre, une interventloi.I' dans 1a gestlon il?un or§anlsme de nature à metire en gÉriT* son "équl1iËiè fiiiâiîëidî -"ét*Ld' serwlce des prëbtations oü un défaut dans Ia procédure prévue à 1'article 16 ci-dessus, elIe en lnforme par un avls te Conseil gui fait usage des pcuvolrs céfinis à 1'article 5 alinéa 6 du présent traité'
-
-La Commission assure Ia public,ité de cet avis dans les mêmes conditions que celles prévues à l-'article 16 ci-dessûs.
-
-À:tlcle 18
-
-:es procédures nentionnées aux a 16 et f7 c.i - f essus revâtent un caractère contradictoire ,:ticles
-
-IS û-
-
-,*- w
-
-/ p:\
-
-) --ÿ
-
-\
-
-)
-
-'a.-W
-
-Àrticle [19]
-
-Dans ]-e cadre de sa Elssion de survelllance' 1a Commission sur
-
-1) transmet au conseil ses observations et ses proposltl-ons que i; ;;;;ai;".ement au secteur de ta prévoyancê soclalê alnsl
-
--i"" rnoalttcatio"" àà r'annexe du présent tralté '
-
-"ir coqioétentes des Etats meflbres ses 2\ transmet aux autorltés sutfes données à ses r ecor'mandations obÊervations concernant ].es dlspositlfs nationaux d'e prévoyance sur 1e fonctionnement des
-
-, soclale i éventuel les chargéê du suivl des Propositions
-
-3) est 1égislations nationales.
-
-d'harmonisa:lon des
-
-Àrticle [20] personnal L tés
-
-Le mandat des membre§ de Ia Conl,-nissiÔn et des .pou:: ceux qul
-
-Iieg;à"t iaos voix aéutérative eqtl flxê -à :1's ?l=f_g_is, r"-Ëiég"t t pas ès guar jÉé ' 'Jr- esL-renougglabl-e-*Ilne
-
-Àrtlcle [21]
-
-Dans Irexercice de leurs fonctions, Ies nembres de Ia Commlssion nécessaire à leur mission'
-
-;;;i=;";;"-iiittaep"tdance d'ho-nnêteté attachêes à cet rls observent ,"= *ànîiÇil-"-;
-
-exercice et ne peuve"t, -p"-rlaî"t Ia durée de leur mandat' recevoir ' organtsme de prévoyance sociale, sous à"--""Jiiit"t.ià"'
-
-a' ""à"î quelque forme que ce scit'
-
-Les membres de ra' é"ÀÀissi"" ainsi que Les personnalités y sont tenus au sec:ret déIibérative siégeant sans vci* profêssionnef penaaii :-a àurée de leur mandat et une pérlode subséquente de cinq ans '
-
-$,k
-
-\ h
-
-)
-
-12'
-
-^"
-
-à].tic7e. 22
-
-En dehors des renouve}Iements réguflers et des décès, 1es ionctlons de membre de la Commisslon prennent fin d'offlce ou par déml ss ion .
-
-Le Conseil met fin aux fonctions de tout membre de la coE'nisslon dûment constatée pa! , qn- médecln q"r--àrï- du". I'incapacité, à..e.rà"te, drexercer ses fonctions ou qui à fait 1'obJet drune ou infamante. 11 en est de nême pour tout membr2 peine affllctive àe Ia Commlssion qut aura Eanqué à 1'une quelco-ngue d;-s àUflgut:."". q"f 1ui lncombent notâEment à celles prévues par 1'artlcle 21 du présent tralté.
-
-Chacun des cas mentiônnés à 1'alinéa précédent est ccnstatée par Le Consel1 À Ia maJorlté des deu:< tiers des membres présents et votants.
-
-Àrticle [23]
-
-Les déIibêrations de 1a commisslon sont acqulses à Ia majorité du des membres présênts. En cas de gartage des voix, celle président est préPortdérante.
-
-ia Commission ne peut s1éger valablement que sl guatre de ses membres titulaires ou suppléants sont présents.
-
-Sectlon troislème [3]
-
-1' lnspection réqLonale de la p!iY-ollançC--§qc-+e-!e
-
-Àrticle 2l
-
-Lrlnspectj-on régionale de Ia prêvoyance sociale assure ]-e secrétariat permanent de la Conférence.
-
-L'lnspec::-on régionale de la prévcyance sociale êffectue Ie contrôIe sur p1àce et sur pièces d=s organismes J: prévoyance sociale.
-
-El1e élabore et trans,],.rt au ConseL l les études et propositions tendant à I'harmonisation des dispositlons Iégislattves et réglementalres applicables aux orgartismes et au)t réglmes de prévoyance sociale.
-
-Ëtte èIalo.e des propositions visant à appllquer des règles de gestion communeè àanè tes différents or§anlsmes de prévoyance éoclale et elle les transmet au conseil qui peut .Ies adopter soit a :10 sous Ia forme de recommand DS. soLt selon la procédure instituée à I'article 5 alinéa u présent tralté.
-
-&
-
-Lt
-
-)
-
--'1h
-
-Àrticle [25]
-
-Les inspecteurs de Ia prévoyaæ -soclale sont n 'é5 Par Ie d9 Ia Commlssloo' selon les consêil sur proposlti-"i â" ptétrdï!
-
-du- personnel . æntlonné à modalités déflnies ";;;=-- r;- -=ttt"t
-
-5 alinéa i* àtt pta='-t tralté ' ce statut 5iréclse }a I ' artlcle d'lndépe.ndance et de secret nature et 1a portée à"I*"f,iig-"ti"ns professlonner a.,*q,"II"t "Ë= lnspecteuré sont --enus dâns itexercice de leurs fonotions '
-
-Article [26]
-
-La Drocédure de contrôIe revêt un caractère contradlstolre selon iË="'ï"=uîît=ti=- lËiËr-*1.Jo" pè-r Ie rèslement lntérieur de iîi".pà-"-t-ràï régionaie de Ia piéuoyance sociale'
-
-Àrticle [27]
-
-Lê chef dâ I'rnspectlon régionaaè.de.Ia prévoyance scaiale :
-
-- assure le secrétariât- a"-it Cccroission et du conseil i
-
-- est chargé ile I'exécution du Ei=cgrarrurê de contrôle approuvé par l"a Coûutr1sslon ; .x des ef fectuer à Ia denande des dl-recteurs g=llerau - faLt organlsmes, de reurJprèsidents Ce consell d' adminisÈratlon ou du àè rt prévovance sociale'' toute Mlnlstre en charge'i['""";;;;;;
-
-J;;t mission d'expertise ";";ii- En -i.= obJèctlf s du présent tralté' "otpuiibre avec re carendrier ii en informL Ie préeldent de d,organisetion des ".""*"ü "Ë cas de rejet d'une îJi"--aà*"::c:' en sollicitant }a lslssion' 1a conunission et fJ- à"po"=':it i la Corünission peut également indiquant les motirs i.-JÀi-r"r-u= d.emand.er des missio'n=*a;J"p"t-i:é et des études à [1] ' rnspection réoionale i a'.rtorlsés par ns }a liaite des effectifs
-
-- Ëourvoit aux emplois da e;
-
-Ie budget le la Conférenc .i 'ru"='..= annuet sur [1] ' act -''-ité de ]a
-
--a.ï
-
-- transmet au Conseil u
-
-Conférencê, sur la situat
-
-'i"ri " t g àt i t*"" de- préwov'-n:"- ^"":l i I:
-
-de 1a prézoyance sociale dans ]es EtaES et sur l'évoiution nsuile rendu Pub1ic-membres. Ce rapPort est e
-
-'.É!..
-
-(
-
-U' w6
-
-#
-
-!
-
-%r b
-
-N
-
-L2
-
-Àrt:ic1e 28
-
-Le ..chef de Ir Inspection réglonale de Ia prévoyancê - soclale est nommé pâr le Consé11 parml les membres de l'lnsPectlon pour une durée -àe cing ans renouvelable sur proposLtlon du présldent de la
-
-Cornmission.
-
-Àrtlcle [29]
-
-Dans l rexécutlon de leur mlssion, 1es inspecteurs sê réfèrent à des lndicateurs degestion détermlnés par 1e Consell '
-
-Àrticle [30]
-
-Le chêf de I'Inspectlon réglonale de 1a prévoyance soclale étabLit Ie règlemênt intérieur de I'Inspection.
-
-I
-
-Chapitre deuxième - L'ordonnancement -luridioue
-
-Àrticle.31 les condltions
-
-Pour lt accompllssement de leurs missions et dans
-
-Ia Conférence prévues par 1e présent traitê, Ies oxganes de adoptent :
-
-1) dês règlements et des décl-slons,
-
-2) des recommandatl,ons et des avis.
-
-Àrti.cle [32]
-
-Leg règlenents et les décislons sont obllgatoires.
-
-f,e règ-Iement a une. portée générale et est dlrectement applicable Etats membres. La décisLon désigne ses dans tous les destinatalres. Elle est dl.rectement applicable, Lês recommandatlons et ]es avis n'ont pas de portée obligatoire'
-
---
-
-,%
-
-W A
-
-WKL
-
-, -i.
-
-\ *-\
-
-) r?
-
-Article [33]
-
-Lê plan comptable figurant en annexe du présent traité défintt la norme comgtable untquê gul sera progress]vement apptiquée par les
-
-"rôà"i"r"Ài de prévoÿanoÀ sociate deE Etat'g membreE '
-
-Àrtlcle [34] des
-
-Ltentrée en vigueur de I'annexe du présent . traité :! règlementB arrêtés -..iLt -ràs tiocêauràs instltuées par 1ul-entraLne transfert aJ-"o*eet-"toe des Etats à la Conférence dans
-
-Ie6 domairree concernés -
-
-Article [35]
-
-34, à ItartLcle
-
-Sans préj uétlce des dLs posltlon"- . f tq"t*t
-
-1es oxganes de Ia i;È"e"ütrà" matérieLle des actes étab11s par Conférence est assurée Bar les Etats membres '
-
-I
-
-Article [36]
-
-Lês Etats nembres assure:it leur concours à Ia réallsation des 1'action de rêurs '-Co",tÈ t"t'"" grâce à o[: ""-t1-c" de la représentants au consËi-àt "t' aàoptant toutes mesureB Ltrternes propres à assurer -ï'exgcutl.oo dès oblioatlons découlant du susceptlble de Drésent traité. IIs s'abs:lennent de toute ï"st]r"
-
-ÏâiiE'^Lt"".ï"iî à - r , ;dii=;iio,. au présenr traité et des actes étabtis par les organes de la Conférence ' r,es Erata membres .,ËË"gLi-a-iâèrrrte. lês mlssions de contrôIe exercées par 1' r""p"àtioi-iégiot'ure de Ia prévoyancê soclare' r1s ;ï;s;s;"i- à s'abèténir ce-toute mesure de nature à entraver I'exéréice de cette missicâ de contrôfe'
-
-Les Etats membres veilient à ce que - Ies - admlnistratlons nationales compétentes da:-'s Ie domaine -de ta prévoyance soclale servent de relais à l'act:-::i des organes de Ia Conférence'
-
-A 1a alemAnde de Ia comuission, 1e Conseil peut constater qu'un ËtJ ..tiui" à mànqre à r'."" des obligations gul- lui incombent en vertu du présent traité. li p""t lnvl'ter cet Etat à orendre les mesures nécessalrês à" tétJfi.sement du bon ordre iuridique' l
-
-E.rÀ',H x
-
-S( ja
-
-\ \ kt lr nô4 ü L4 t ti;t
-
-Àrtlcle [37] du
-
-Les Jurldl.ctlons national€§ appliquent les dispositions
-
-1a préseit tralté et les actea établls par ].es -organes dê à êonférence nonobstant tôuts disposltlon nationale contralrê ces tentes.
-
-Àrtlclê [38]
-
-La valtdLté des actes établts l,ar les organes de ].a Conférence ne peut être mlse en cause par un Etat ûembre que devant le conseil lar voie draction dans un délaJ. de deux mois à compter de leur publicatlon ou de leur notlf{câtlon.
-
-Àrtic]-ê [39]
-
-Les litiges nés de I ' lnterprétation du présent tralté et de celle dês actàs établls par la Conférence sont ré91és par voie drarbitrage, à 1a demandê du Conseil ou à celle drun Etat mehbre, par une commlssLon d'arbl,trage .cotnposée de trols Etats membres, non parties au lltlge, déslgnrés à cet effet par le Conseil .
-
-TITRE III : DISP1OSITIONS FINANCIERES
-
-Article 4O
-
-!
-
-Le Conseil arrête Ie budget de Ia conférence avant lrouverture de 1'exercice budgétaire, sur proposition du chef de I'Inspection régionale et après avis du Comité d'experts menti.onné à 1'article l
-
-12 du présent traité.
-
-Le budget de Ia Conférênce comprend. toutes les dépenses des I orga.r.J mentionnés à I'article 3 du présent traité. I1 doit être équill-bré en recettes et en dépenses.
-
-I
-
-{
-
---- g b
-
-W*
-
-\ .--'\r ,) I qf
-
-I wr
-
-ArtLcle [41]
-
-Les recettes budgétalrea comprennent :
-
-par les prêsent
-
-1) leE contrlbutions annuel les des -Etats menbree versées organlsmes a" pttt'ov"iJ"-lË1"r" "r"és à I'article 4 du traité , membrê
-
-2) Lea dons, Iegs et subvêntLons. versés par tout Etat o''', toute orsanisationi ;â";ËJ;iâ."
-
-en vue de I t exécutlon des déPenses 3) Les emPruilts contractês d r lnvestlssenent i
-
-4) LêE recettes divef,ses '
-
-Àrticle [42]
-
-Le flnancement annue]. du budget de l9--Conférence est assuré par des contributions t'Éi=à* -pài t:: otg"t'l-t'"s au tltre des Etats '"" trtre.de. itrioue çtat rneobre est membres. La contrlü];r;
-
-constltuée po,,t *olJià-;; ;;" "o"ttru'tràn Ëorfaltaire ldentrque ;; p"; .^"riie- !"t t"'" contflbutiorr oour chaque "."" ,o"ïiil irooortLonnelte aux dépenses àanrnrstràll"Jt a"t organlsmes de l":tt-t"f""itt;'JJt'""rixatronderl:s-*e-tl;:'1-*:.*ï"t"outlonsont âEi"t 1-"?Ë- pat re co"sàir par vole de rèslement'
-
-Articfe [43]
-
-41 alinêa 1, sont versées ions Prévues à I'article
-
-Les contribut tes ouverts par la conférence auPrès des banques sur des comP
+- une personnalité qualifiée dans le domaine financier désignée d'un commun accord par les gouverneurs des Banques Centrales des
 
 Etats membres.
 
-centrales des s'étant Pas acquittés des contrtbutions visées à Les Etats ne de chaque arrnéa sont duprésent tratté au 1er avril 1'article [42] mis en demeutede s'exécuter dans un déIai de trois mois.
+Quand l'ordre du jour d'une réunion de la Commission appelle l'examen de la situation d'un organisme de prévoyance sociale, le ministre exerçant la tutelle de cet organisme a la faculté de déléguer à la réunion, pour le seul examen du point correspondant, un membre de son administration siégeant sans voix délibérative. Le directeur général de l'organisme concerné est appelé à présenter ses observations par écrit et oralement. Il peut se faire assister par un conseil.
 
-se sera Pas acquitté de ses obligations financières L'Etat qui ne au 31 décenbre de I'année courante verra son droit de vote suspendu J usqu 'à [1] ' aPurement. de son passLf.
+Article 16
 
-M
+Dans le cadre de sa mission de contrôle, la Commission : de
 
-Ns
+1) - approuve le programme de contrôle des organismes prévoyance sociale des Etats membres sur proposition du chef de l'Inspection régionale de la prévoyance sociale.
 
-(
+- se prononce sur les mesures de redressement proposées par les
 
-W
+rapports d'inspection.
 
-,\
+- communique le rapport et ses recommandations à l'organisme et à son conseil d'administration qui en délibère de plein droit dans un délai maximum de deux mois à compter de leur réception.
 
-\ ,rt0 u.
+- transmet également le rapport d'inspection et adresse, sous forme de recommandations, les mesures de redressement préconisées au Ministre de tutelle de l'organisme contrôlé.
 
-V
+La Commission peut en outre proposer au Ministre de tutelle de mettre en place une assistance technique pour aider à la mise en oeuvre des mesures de redressement. Le Ministre de tutelle informe la Commission des suites réservées aux recommandations du rapport dans un délai de trois mois à compter de leur réception.
 
-,/Ât v
+2) Quand l'Inspection régionale constate, de la part d'un organisme contrôlé, la non-observation des recommandations dans le délai de mise en oeuvre fixé par la Commission, elle en avise celle-ci. La Commission saisit alors le Conseil par une demande d'inscription de ce cas à l'ordre du jour de sa prochaine session. A cette session, le ou les Ministre(s) de tutelle de l'organisme concerné(s) fait (ou font) rapport sur les mesures qui ont été prises afin de donner suite aux observations de la Commission. Les recommandations qui ont été faites par la Commission sont publiées dans le rapport annuel visé à l'article 27 du présent traité ainsi que dans les organes officiels des organismes de prévoyance sociale des Etats membres
 
-.1" u
+Article 17
 
-Àrticle [44]
+Lorsque la Commission constate, de la part d'un Etat membre, une intervention dans la gestion d'un organisme de nature à mettre en péril son équilibre financier et le service des préstations ou un défaut dans la procédure prévue à l'article 16 ci-dessus, elle en informe par un avis le Conseil qui fait usage des pouvoirs définis à l'article 5 alinéa 6 du présent traité. La Commission assure la publicité de cet avis dans les mêmes conditions que celles prévues à l'article 16 ci-dessus.
 
-1) Le conseil arrête sur proposltion du'r'Ëhef. de lrlnspectlon régionale Ie règlement financler spéciflant les modalltés rêlatlves à l'établlssement et à I'exécutLon du budget de 1â Conférence, à la certification êt à la vérl_fLcatlon des comptes.
+Article 18
 
-2) Un comruj.ssaire aux comptes, nomé pai Ie Conseil pour une durée de trols ans renouvelable une fois, certl-fLe 1'exactltude et la sincérité des comptes.
+Les procédures mentionnées aux articles 16 et 17 ci-dessus revêtent un caractère contradictoire.
 
-Lê coomi ssai re au:f, comptes agit conformément êu:r directlves générales ou partlci.rllères du Coûsell et, sous cette réserve :
+Article 19
 
-- 11 détermine les Eodalités de son interventlon,
+Dans le cadre de sa mission de surveillance, la Commission
 
-- 11 soumet son rapport au Conseil Ces Minlstres qui statue sur les comptes de I'exerclce c1os.
+1) transmet au Conseil ses observations et ses propositions sur le fonctionnement du secteur de la prévoyance sociale ainsi que sur les modifications de l'annexe du présent traité ;
 
-Àrtlcle [45]
+2) transmet aux autorités compétentes des Etats membres ses observations concernant les suites données à ses recommandations sur le fonctionnement des dispositifs nationaux de prévoyance
 
-Le chef de lrlnspection réglonale exécute le budget de la Confêrence conformément aux disposLtlons du règlement financier prls en application de lrartl,cle 44 du présent traité.
+sociale ;
 
-TITR-E IV : DISPOSITICNS DMRSES
+3) est chargée du suivi des propositions éventuelles d'harmonisation des législations nationales.
 
-Àrticle [46]
+Article 20
 
-1) Tout Etat afrlcain peut demander à devenir membre de la Conférence. A ce effet, 11 adresse sa demande au Conseil, Iequel se prononce à [1] | unanimité.
+Le mandat des membres de la Commission et des personnalités siégeant sans voix délibérative est fixé à cinq ans pour ceux qui ne siègent pas ès qualité. Il est renouvelable une fois.
 
-Tout Etat adhérent est réputé signataire à compter de Ia ilatê à laquelle prend effet son admission.
+Article 21
 
-2) Le présent traité pêut être dénoncé par tout Etat signataire. 11 ôesse d'a'.':ir efjet à 1'égard de :=lui-ci 1e dêrn j.er j our du sixième mois suivant Ia date de réce::ion de la dénonci.ati.on par I I Etat dépositaire.
+Dans l'exercice de leurs fonctions, les membres de la Commission jouissent de l'indépendance nécessaire à leur mission. cet Ils observent les obligations d'honnêteté attachées à exercice et ne peuvent, pendant la durée de leur mandat, recevoir de rétribution d'aucun organisme de prévoyance sociale, sous
 
-3) Tout Etat membre ou Ie président de Ia Coru[ission peut soumettre au Consell des proJets de révisLon du présent tralté. La 'révislon est adoptée à 1'unanimlté Ces mem.brês àu ConseLl,
+quelque forme que ce soit. Les membres de la Commission ainsi que les personnalités y tenus au secret siégeant sans voix délibérative sont professionnel pendant la durée de leur mandat et une période
 
-Les. modiflcations apportées au traité entrent en vigueur après avoir été_ratiflées par tous rês Etats membres en confirmité àvec 1èurs regres constitution+el-Ies respectives.
+subséquente de cinq ans.
 
-_1-b t
+Article 22
 
-I v'
+En dehors des renouvellements réguliers et des décès, fonctions de membre de la Commission prennent fin d'office ou par démission. Le Conseil met fin aux fonctions de tout membre de la Commission qui est dans l'incapacité, dûment constatée par un médecin assermenté, d'exercer ses fonctions ou qui à fait l'objet d'une peine afflictive ou infamante. Il en est de même pour tout membre des de la Commission qui aura manqué à l'une quelconque obligations qui lui incombent notamment à celles prévues par l'article 21 du présent traité.
 
-"î6
+Chacun des cas mentionnés à l'alinéa précédent est constatée par le Conseil à la majorité des deux tiers des membres présents et votants.
 
-L7
+Article 23
 
-Àrtlcle [47]
+Les délibérations de la Commission sont acquises à la majorité des membres présents. En cas de partage des voix, celle du président est prépondérante. La Commission ne peut siéger valablement que si quatre de ses membres titulaires ou suppléants sont présents.
 
-Lâ langue de travall de la Conférence est Ie françaLs'
+Section troisième :
 
-Artlcle [48]
+l'Inspection régionale de la prévoyance sociale
 
-La Conférence Peut falre appel à lralde technique de tout autre
+Article 24
 
-Etat, des orgarri=.ilo.t. iîie'"ut j'onales et de tout organlsme susceptible de lui apporter un concours '
+L'Inspection régionale de la prévoyance sociale assure le secrétariat permanent de la Conférence. L'Inspection régionale de la prévoyance sociale effectue le contrôle sur place et sur pièces des organismes de prévoyance sociale. Elle élabore et transmet au Conseil les études et propositions tendant à l'harmonisation des dispositions législatives et réglementaires applicables aux organismes et aux régimes de prévoyance sociale. Elle élabore des propositions visant à appliquer des règles de gestion communes dans les différents organismes de prévoyance sociale et elle les transmet au Conseil qui peut les adopter soit sous la forme de recommandations, soit selon la procédure instituée à l'article 5 alinéa 5 du présent traité.
 
-Des âôcords a" "oopÉ"à1iàn "t d'asslstance peu-\'ent être sl-gnés
+Article 25
 
-"t à" rÀ Etats ou làs organlsations internâtiotales '
+Les inspecteurs de la prévoyance sociale sont nommés par le Conseil sur proposition du président de la Commission, selon les modalités définies dans le statut du personnel mentionné à l'article 5 alinéa 1 du présent traité. Ce statut précise la nature et la portée des obligations d'indépendance et de secret professionnel auxquelles ces inspecteurs sont tenus l'exercice de leurs fonctions.
 
-Pendant les trols p-"rnfOËàt années, Ies Etats membres recherchent de
+Article 26
 
-1es financemen'-'. e*=iè-.-r-e"t potli rt ccriverturê des frals iànotLonne*ent des organes de Ia Conférence'
+La procédure de contrôle revêt un caractère contradictoire selon modalités déterminées par le règlement intérieur les l'Inspection régionale de la prévoyance sociale.
 
-TITRE V : DISPOSITIONS TRÀNSITOI.AES ET FINÀLES :!
+Article 27
 
-Àrticle [49] et après avls du comité d'exPerts
+Le chef de l'Inspection régionale de la prévoyance sociale :
 
-Dès son entrée en fonction
+- assure le secrétariat de la Commission et du Conseil ;
 
-Iê ch.ef qe 12 au -iresent tralté, mentionné à I'artic1e fonctlonnement de régionale organfàe le
+- est chargé de l'exécution du programme de contrôle approuvé par
 
-I'Inspection
+la Commission ;
 
-I I Inspêctlon.
+fait effectuer à la demande des directeurs généraux des organismes, de leurs présidents de conseil d'administration ou du Ministre en charge du secteur de la prévoyance sociale, toute mission d'expertise qu'il juge compatible avec le calendrier d'organisation des travaux et les objectifs du présent traité. En cas de rejet d'une telle demande, il en informe le président de la Commission et le responsable sollicitant la mission, en indiquant les motifs de son refus ; la Commission peut également demander des missions d'expertise et des études à l'Inspection
 
-Article [50] dê 1r Inspection
+régionale ;
 
-Pour une période transitoire de [3] a-n-s ' la chef ionnelle déflnie.
+- pourvoit aux emplois dans la limite des effectifs autorisés par le budget de la Conférence ;
 
--eÀt nor,,rné selon une procédure except ;ôi";àù eil lors de sa
+- transmet au Conseil un rapport annuel sur l'activité de la Conférence, sur la situation des organismes de prévoyance sociale et sur l'évolution de la prévoyance sociale dans les Etats membres. Ce rapport est ensuite rendu public.
 
-;;i res statuts de 1r rnspection, P9I l-e cons exercé urr elllploi
+Article 28
 
-Ii"*rËiË t-e-".r-i"tt, pàrmi res- personnal-ltés avant e Eociale. Cêtte ààîiiËét]à;--;;'="i; d'un or-santsme de prévovanc même poste selon À"tu la possibitité de postuler au Ë=;;;;ittà
+Le chef de l'Inspection régionale de la prévoyance sociale est nommé par le Conseil parmi les membres de l'inspection pour une durée de cinq ans renouvelable sur proposition du président de la Commission.
 
-Ies condltlons de droit commun' x4,[dq/ w-
+Article 29
 
-V f b
+Dans l'exécution de leur mission, les inspecteurs se réfèrent à des indicateurs de gestion déterminés par le Conseil.
 
-/'7 ntr t' ù8
+Article 30
 
-Àrticle 51 -'
+Le chef de l'Inspection régionale de la prévoyance sociale établit le règlement intérieur de l'Inspection.
 
-L€ premier ererôice flrrancier s'étendra de Ia date d'.entrée en vigueur du présent traité Jusqurau [31] décenrbr-e sulvaût. Toutefola; Cet exgrcice s ' éte.-dra J usqu ' au 31 déce,ribre de I ' ârrnÉe sulvant ceIIe dei..l I sntrée en vlgueur du tralté, sl eelle-cI Êê sltuê au cours du deuxLème seflestre.
+Chapitre deuxième - L'ordonnancement juridique
 
-Àrticle [52]
+Article 31
 
-Dès lrentrée en vlgueur du prêsent traité Ie chef de lrlnspection régionale }e notlfiera, lndépendamrnent du dépôt des instrunents de ratlfication auprès de : rEtat dépositalre, au seorétaire généra} de l,'Organisatlon de 1'Unité Àfrlcaine alnsi qurà tout Etôt et toute organlsation lntergouÿernemerr: a1e ou professLonnellg en mesure d'être intéressés par ledit treité.
+Pour l'accomplissement de leurs missions et dans les conditions prévues par le présent traité, les organes de la Conférence adoptent :
 
-Àrticle [53]
+1) des règlements et des décisions,
 
-Dans lrattente Eê Ia créaticn d'une structure réglona]-e de formation, les pàrties convie.ient d'utiliser prlorJ-tairement le Centre Ivoirien de Fornat.lorr- des Cadres de Ia Sécurlté Soclale (CIFOCSS) à À.bid{a*n pour la fl:Eation du personnel d'encadrement des Organisaes de-fr86ÿâËEê--s-cc iàle. A cei effer, une cô.hvèneFgn ruultLlatérale flgera ]es mcCelités de participation de ces organismes au fonctionnement e: au flnancement du CIFOCSS.
+2) des recommandations et des avis.
 
-Àrticl-e [54]
+Article 32
 
-Le présent traité sera ratiflê Bar 1es Hautes Parties Côntractantes en conformLté a-iec leur règles constltut1onnelles respectives. Les! instruments de ratifLcatlon seront déposés auprès du g:-:','ernement du lieu l: siège de 1a Conférence.
+Les règlements et les décisions sont obligatoires. Le règlement a une portée générale et est directement applicable dans tous les Etats membres. La décision désigne ses destinataires. Elle est directement applicable. Les recommandations et les avis n'ont pas de portée obligatoire.
 
-Le présent rraitê êntrera en vigueur le premier Jour du mois suivant Ie dépôt de lrinstr"jjtrent de ratiflcatlon de IrEtat signataire qui procédera le de=îier à cêtte formalité. Toutefol§, si le dépôt a t1êu ftolns dë q'ül-nàe Jours avant le début du mol.s suivant, ].rentrée en- vJ.gueur d:r tralté sêra reportée au preml,er jour du deu-xlèrne mois suivant 1a date de ce àépôt. Le présent tralté prendra effet entre Lês Etats ayant accompl1 cette formallté, dès lors qurils serc:rt au moins sept.
+Article 33
 
-_z___.__._._
+Le plan comptable figurant en annexe du présent traité définit la norme comptable unique qui sera progressivement appliquée par les organismes de prévoyance sociale des Etats membres.
 
-(?
+Article 34
 
-4d
+L'entrée en vigueur de l'annexe du présent traité et des lui règlements arrêtés selon les procédures instituées par entraîne transfert de compétence des Etats à la Conférence dans les domaines concernés.
 
-S' \ i
+Article 35
 
-I L9
+Sans préjudice des dispositions figurant à l'article 34, l'exécution matérielle des actes établis par les organes de la Conférence est assurée par les Etats membres.
 
-Etl For DE QUOr, NOUS LES SOUSSTGNES' DUHgt{T AU'lORrsEs
+Article 36
 
-EN QU ALITE DE PT,EUTPOTNN'TIÀIRES PAR NOS GOUVER]'IEMENTS RESPECTITS '
+Les Etats membres assurent leur concours à la réalisation des à l'action de leurs objectifs de la Conférence grâce représentants au Conseil et en adoptant toutes mesures internes propres à assurer l'exécution des obligations découlant du présent traité. Ils s'abstiennent de toute mesure susceptible de faire obstacle à l'application du présent traité et des actes établis par les organes de la Conférence. Les Etats membres s'engagent à faciliter les missions de contrôle exercées par l'Inspection régionale de la prévoyance sociale. Ils s'engagent à s'abstenir de toute mesure de nature à entraver l'exercice de cette mission de contrôle. Les Etats membres veillent à ce que les administrations nationales compétentes dans le domaine de la prévoyance sociale servent de relais à l'action des organes de la Conférence. A la demande de la Commission, le Conseil peut constater qu'un Etat membre a manqué à l'une des obligations qui lui incombent en vertu du présent traité. Il peut inviter cet Etat à prendre les mesures nécessaires au rétablissement du bon ordre juridique.
 
-ES EMT TRAITE . ÀVONS SIGNE LE
+Article 37
 
-FAJ.t à ABDJÀN ]E [21] SEP][HR?'I 199J
+Les juridictions nationales appliquent les dispositions du présent traité et les actes établis par les organes de la Conférence nonobstant toute disposition nationale contraire à ces textes.
 
-Pour 1e Burkina Faso du Bénin
+Article 38
 
-Pour Ia Républi suÉt.
+La validité des actes établis par les organes de la Conférence ne peut être mise en cause par un Etat membre que devant le Conseil par voie d'action dans un délai de deux mois à compter de leur publication ou de leur notification.
 
-j.
+Article 39
 
-I
+Les litiges nés de l'interprétation du présent traité et de celle des actes établis par la Conférence sont réglés par voie d'arbitrage, à la demande du Conseil ou à celle d'un Etat membre, par une commission d'arbitrage composée de trois Etats membres, non parties au litige, désignés à cet effet par le Conseil.
 
-, n:)
+TITRE III : DISPOSITIONS FINANCIERES
 
-'rl\.2 l"'"
+Article 40
 
-M. Jean Léonard COMPÀORE e Koubourath Oé".u, . K-,-.U..io-
+Le Conseil arrête le budget de la Conférence avant l'ouverture de l'exercice budgétaire, sur proposition du chef de l'Inspection régionale et après avis du Comité d'experts mentionné à l'article 12 du présent traité. Le budget de la Conférence comprend toutes les dépenses des organes mentionnés à l'article 3 du présent traité. Il doit être équilibré en recettes et en dépenses.
 
-Pour la nêPulligue Pour la RéPubltque du Cameroun
+Article 41
 
-Centrafrica ine
+Les recettes budgétaires comprennent :
 
--.]
+1) les contributions annuelles des Etats membres versées par les organismes de prévoyance sociale visés à l'article 4 du présent
 
-1
+traité ;
 
-BOSSO
+2) Les dons, legs et subventions versés par tout Etat membre, tout Etat tiers ou toute organisation;
 
-M. Jacqües Sirnon !18ILÀ
+3) Les emprunts contractés en vue de l'exécution des dépenses d'investissement ;
 
-M ti
+4) Les recettes diverses.
 
-Pour Ia RéPublique du Congo Pour Ia RéPubI iqt-re Fédêrale
+Article 42 des contributions versées par les organismes au titre des Etats Le financement annuel du budget de la Conférence est assuré par
 
-I s 1a-.ri q..ie des Ccnores i t
+membres. La contribution au titre de chaque Etat membre est constituée pour moitié par une contribution forfaitaire identique
 
-M Ànaclet TSOVÀÿIBET M. CAABI EL ïÀCHROUTU
+pour chaque Etat membre, et pour moitié par une contribution proportionnelle aux dépenses administratives des organismes de
 
-H . Nguila MOUNGOIFIGA NKOMB0
+l'Etat concerné. Les modalités de fixation de l'assiette de contribution sont déterminées par le Conseil par voie de règlement.
 
-Pour la Répubtique Pour Ia République du Gabon de côte d ' Ivoire
+Article 43
 
-Mme ÀngèIe OriDO
+Les contributions prévues à l'article 41 alinéa 1, sont versées sur des comptes ouverts par la Conférence auprès des banques
 
-M.ÀIaLn EKRÀ
+centrales des Etats membres. Les Etats ne s'étant pas acquittés des contributions visées à l'article 42 du présent traité au ler avril de chaque année sont mis en demeure de s'exécuter dans un délai de trois mois. L'Etat qui ne se sera pas acquitté de ses obligations financières
 
-H. Daniel Kablan DUNCAN
+au 31 décembre de l'année courante verra son droit de vote suspendu jusqu'à l'apurement de son passif.
 
-Pour Ia République d -ùtal i Pour Ia Ré ublique de
+Article 44
 
-Guinée atori ale ù- lt o nlt€* ar.Ia ETÀNO TOHERIDÀ M Modibo S IDIBE
+1) Le Conseil arrête sur proposition du chef de l'Inspection régionale le règlement financier spécifiant les modalités relatives à l'établissement et à l'exécution du budget de la Conférence, à la certification et à la vérification des comptes.
 
-M. Ernesto
+2) Un commissaire aux comptes, nommé par le Conseil pour une durée de trois ans renouvelable une fois, certifie l'exactitude et la sincérité des comptes. Le commissaire aux comptes agit conformément aux directives générales ou particulières du Conseil et, sous cette réserve :
 
-H . l{âhamar Ur-rmar MAIGA
+- il détermine les modalités de son intervention,
 
-Pour .I-a République du Niger Pour 1a Réprlbligue du Sénéga}
+- il soumet son rapport au Conseil des Ministres qui statue sur les comptes de l'exercice clos.
 
-I
+Article 45
 
-I
+Le chef de l'Inspection régionale exécute le budget de la Conférence conformément aux dispositions du règlement financier pris en application de l'article 44 du présent traité.
 
-1'
+TITRE IV : DISPOSITIONS DIVERSES
 
-/ I
+Article 46
 
-,l -:
+1) Tout Etat africain peut demander à devenir membre de la Conférence. A ce effet, il adresse sa demande au Conseil, lequel se prononce à l'unanimité. Tout Etat adhérent est réputé signataire à compter de la date à laquelle prend effet son admission.
 
-erigne DIOP
+2) Le présent traité peut être dénoncé par tout Etat signataire. Il cesse d'avoir effet à l'égard de celui-ci le dernier jour du sixième mois suivant la date de réception de la dénonciation par l'Etat dépositaire.
 
-M. Salissou MÀDoUGOU ?ohr
+3) Tout Etat membre ou le président de la Commission peut soumettre au Conseil des projets de révision du présent traité. La révision est adoptée à l'unanimité des membres du Conseil.
 
-Papa 0US|.,ANE SAKH0
+Les modifications apportées au traité entrent en vigueur après avoir été ratifiées par tous les Etats membres en conformité avec leurs règles constitutionnelles respectives.
 
-(:
+Article 47
 
-!-,' i1t , --{ .L.'n, l- :;Jt-.>:l r,)
+La langue de travail de la Conférence est le français.
 
-P la République du Tchad Pour la République
+Article 48
 
-,---) Tggo 1âise t
+La Conférence peut faire appel à l'aide technique de tout autre Etat, des organisations internationales et de tout organisme susceptible de lui apporter un concours. Des accords de coopération et d'assistance peuvent être signés avec les Etats ou les organisations internationales. Pendant les trois premières années, les Etats membres recherchent les financements extérieurs pour la couverture des frais de fonctionnement des organes de la Conférence.
 
-45
+TITRE V : DISPOSITIONS TRANSITOIRES ET FINALES
 
-I I,\IÈ- *.î-o*,
+Article 49
 
-ÈgèERRft\+1ftd 12:LÔ
+Dès son entrée en fonction et après avis du comité d'experts de mentionné à l'article 12 du présent traité, le chef de régionale organise le fonctionnement l'Inspection 1'Inspection.
 
-I{ÀDÀL oacLrim GÀBÀ DOVI
+Article 50
 
-M . Àbdelkader KÀl"fOUG *.1 ,
+Pour une période transitoire de 3 ans, le chef de l'Inspection régionale est nommé selon une procédure exceptionnelle définie par les statuts de l'Inspection, par le Conseil lors de sa première réunion, parmi les personnalités ayant exercé un emploi de direction au sein d'un organisme de prévoyance sociale. Cette personnalité aura la possibilité de postuler au même poste selon les conditions de droit commun.
 
-Fc'++t, il--Franck DO FAAK0 FIANY0
+Article 51
+
+Le premier exercice financier s'étendra de la date d'entrée en vigueur du présent traité jusqu'au 31 décembre suivant. Toutefois, cet exercice s'étendra jusqu'au 31 décembre de l'année suivant celle de l'entrée en vigueur du traité, si celle-ci se situe au cours du deuxième semestre.
+
+Article 52
+
+Dès l'entrée en vigueur du présent traité le chef de l'Inspection régionale le notifiera, indépendamment du dépôt des instruments de ratification auprès de l'Etat dépositaire, au secrétaire général de l'Organisation de l'Unité Africaine ainsi qu'à tout Etat et toute organisation intergouvernementale ou professionnelle en mesure d'être intéressés par ledit traité.
+
+Article 53
+
+Dans l'attente de la création d'une structure régionale de formation, les parties conviennent d'utiliser prioritairement le Centre Ivoirien de Formation des Cadres de la Sécurité Sociale (CIFOCSS) à Abidjan pour la formation du personnel d'encadrement des Organismes de prévoyance sociale. A cet effet, une convention multilatérale fixera les modalités de participation de ces organismes au fonctionnement et au financement du CIFOCSS.
+
+Article 54
+
+Le présent traité sera ratifié par les Hautes Parties Contractantes en conformité avec leur règles constitutionnelles respectives. Les instruments de ratification seront déposés auprès du gouvernement du lieu du siège de la Conférence. Le présent traité entrera en vigueur le premier jour du mois suivant le dépôt de l'instrument de ratification de l'Etat signataire qui procédera le dernier à cette formalité. Toutefois, si le dépôt a lieu moins de quinze jours avant le début du mois suivant, l'entrée en vigueur du traité sera reportée au premier jour du deuxième mois suivant la date de ce dépôt. Le présent traité prendra effet entre les Etats ayant accompli cette formalité, dès lors qu'ils seront au moins sept.
+
+EN FOI DE QUOI, NOUS LES SOUSSIGNES, DUMENT AUTORISES EN QUALITE DE PLENIPOTENTIAIRES PAR NOS GOUVERNEMENTS RESPECTIFS, AVONS SIGNE LE PRESENT TRAITE. Fait à ABDJAN le 21 SEPTEMBRE 1993
