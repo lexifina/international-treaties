@@ -12,7 +12,7 @@ JAARGANG 1965 Nr. 55
 
 A. TITEL
 
-Europees Verdrag inzake het toezicht op voorwaardelijk veroor-deelden en voorwaardelijk invrijheidgestelden, met Bijlage;
+Europees Verdrag inzake het toezicht op voorwaardelijk veroordeelden en voorwaardelijk invrijheidgestelden, met Bijlage;
 
 Straatsburg, 30 november 1964
 
