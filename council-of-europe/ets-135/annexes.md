@@ -96,7 +96,7 @@ E. Diurétiques tels que: acétazolamide amiloride bendrofluméthiazide benzthia
 
 furosemide hydrochlorothiazide mersalyl spironolactone triamterene and related compounds
 
-F. Peptide hormones and analogues Chorionic Gonadotrophin (HCG - human chorionic gonado-trophin)
+F. Peptide hormones and analogues Chorionic Gonadotrophin (HCG - human chorionic gonadotrophin)
 
 Corticotrophin (ACTH)
 
@@ -122,7 +122,7 @@ The above list is the list of Doping Classes and Methods as adopted by the Inter
 
 furosémide hydrochlorothiazide mersalyl spironolactone triamtérène et substances apparentées
 
-F. Hormones peptidiques et analogues Gonadotrophine chorionique (HCG - gonadotrophine cho-rionique humaine)
+F. Hormones peptidiques et analogues Gonadotrophine chorionique (HCG - gonadotrophine chorionique humaine)
 
 Corticotrophine (ACTH)
 
@@ -252,7 +252,7 @@ A r t i k e l 6 . .
 
 •:•. ' ••• . . O n d e r w i j s . . . ,..',.',. . [ ' . ,
 
-1. De Partijen verbinden zich ertoe voorlichtingsprogramma's en informatiecampagnes, te ontwerpen, en uit te voeren, .'wanneer er aanleiding toe is in samenwerking met de betrokken sportorganisaties en de massamedia, waarin de nadruk wordt gelegaVop de gevaren voor de.gezondheidi:inherent aan, doping en op de schade die doping toebrengt aan de ethische w,aarden in de sport. Die programma's en campagnes worden gericht,op.,zowel jongeren op scholen en bij sportverenigingen als hun ouders, alsmede op volwassen sportmensen, sportfunctionarissen, coaches en trainers. Voor degenen die werkzaam zijn op medisch gebiedi-zalin deze onderwijsprogramma's d e n a d r u k w o r d e n ' g e l e g d ' ó p d e m e d i s c h e e t h i e k . ••.••'• - ••••• '•• 2-.- De Partijen verbinden zich tot het stimuleren en bevorderen van onderzoek, in samenwerking met debetrokken regionale, nationale en internationale sportorganisaties, naar manieren en middelen om wetenschappelijk gebaseerde fysiologische en psychologische trai-ningsprogramma's te ontwerpen waarin de integriteit van de individu wordt geëerbiedigd. . •• .
+1. De Partijen verbinden zich ertoe voorlichtingsprogramma's en informatiecampagnes, te ontwerpen, en uit te voeren, .'wanneer er aanleiding toe is in samenwerking met de betrokken sportorganisaties en de massamedia, waarin de nadruk wordt gelegaVop de gevaren voor de.gezondheidi:inherent aan, doping en op de schade die doping toebrengt aan de ethische w,aarden in de sport. Die programma's en campagnes worden gericht,op.,zowel jongeren op scholen en bij sportverenigingen als hun ouders, alsmede op volwassen sportmensen, sportfunctionarissen, coaches en trainers. Voor degenen die werkzaam zijn op medisch gebiedi-zalin deze onderwijsprogramma's d e n a d r u k w o r d e n ' g e l e g d ' ó p d e m e d i s c h e e t h i e k . ••.••'• - ••••• '•• 2-.- De Partijen verbinden zich tot het stimuleren en bevorderen van onderzoek, in samenwerking met debetrokken regionale, nationale en internationale sportorganisaties, naar manieren en middelen om wetenschappelijk gebaseerde fysiologische en psychologische trainingsprogramma's te ontwerpen waarin de integriteit van de individu wordt geëerbiedigd. . •• .
 
 Artikel 7
 

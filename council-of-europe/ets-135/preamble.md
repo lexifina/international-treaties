@@ -66,6 +66,6 @@ i Reconnaissant que ces pouvoirs et organisations doivent collaborer à tous les
 
 Recalling Recommendation No. 5 on doping adopted by the 2nd International Conference of Ministers and Senior Officials responsible for Sport and Physical Education organised by Unesco at Moscow (1988);
 
-Determined however to take further and stronger cooperative action aimed at the reduction and eventual elimination of doping in sport using as a basis the ethical values and practical measures contained in those instruments,
+Determined however to take further and stronger co-operative action aimed at the reduction and eventual elimination of doping in sport using as a basis the ethical values and practical measures contained in those instruments,
 
 Have agreed as follows:
