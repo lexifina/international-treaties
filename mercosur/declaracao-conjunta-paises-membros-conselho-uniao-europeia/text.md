@@ -14,10 +14,6 @@ ON THE OTHER
 
 Decl/CE/Mercosur/X 1
 
-٠.1
-
-1 ٠
-
 1.5
 
 Solemn Joint Declaration between the Council of the European Union and the European Commission, on the one hand, and the Mercosur Member States on the other
