@@ -16,7 +16,7 @@ Aanvullend Protocol bij de Europese Overeenkomst inzake de uitwisseling van reag
 
 Straatsburg, 24 juni 1976
 
-B. T E K S T ; • • - ~ . -
+B. TEKST; • • - ~. -
 
 Additional Protocol to the European Agreement on the Exchange of Tissue^typing Reagents
 
