@@ -74,7 +74,7 @@ Uma Administração Aduaneira poderá, durante o curso de uma investigação, de
 
 Artigo 4º
 
-A assistência recíproca prevista no Artigo 2º não poderá referirse às solicitações de apreensões, cobrança de direitos, impostos, encargos, multas ou qualquer outra soma por conta da Administração Aduaneira de outra Parte Signatária.
+A assistência recíproca prevista no Artigo 2º não poderá referir-se às solicitações de apreensões, cobrança de direitos, impostos, encargos, multas ou qualquer outra soma por conta da Administração Aduaneira de outra Parte Signatária.
 
 Artigo 5º
 
