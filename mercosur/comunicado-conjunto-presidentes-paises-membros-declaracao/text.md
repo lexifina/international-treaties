@@ -82,13 +82,13 @@ Uruguai, que viabilzará o funcionamento da Secretaria Administrativa do Mercosu
 
 21. Tomaram conhecimento dos resultados positivos alcançados nas reuniões negociadoras, realizadas ao longo de 1996, entre o Mercosul e o México, com o objetivo de proceder à renegociação, no formato “4 mais 1”, dos acordos bilaterais em vigor, em uma dimensão condizente com o nível de intercâmbio e com as relações econômicas prevalecentes entre as Partes.
 
-22. Externaram o interesse em levar a cabo negociações com os demais países latinoamericanos, amparadas pelo artigo 25 do Tratado de Montevidéu - 80, em consonância com os objetivos de integração da ALADI.
+22. Externaram o interesse em levar a cabo negociações com os demais países latino-americanos, amparadas pelo artigo 25 do Tratado de Montevidéu - 80, em consonância com os objetivos de integração da ALADI.
 
 23. Registraram a importância da assinatura, em paralelo à Xl Reunião do Conselho do Mercado Comum, do Acordo sobre Serviços Aéreos Subregionais entre Argentina, Bolívia, Brasil, Chile, Paraguai e Uruguai, que estimulará o desenvolvimento do transporte aéreo subregional no território das partes signatárias.
 
 24. Manifestaram sua satisfação pela iminente conclusão dos estudos relativos ao programa da hidrovia Paraguai-Paraná, projeto fundamental para o processo de integração física da região e para o desenvolvimento econômico e social dos países da Bacia do Prata.
 
-25. Reafirmaram a importância da participação construtiva do Mercosul no processo de integração hemisférico e expressaram sua convicção de que a Ill Reunião de Ministros Responsáveis pelo Comércio das Américas, a realizarse em maio de 1997, em Belo Horizonte, concretizará novos avanços na definição da metodologia a ser seguida. Assinalaram, a respeito, a importante contribuição dada pelo Mercosul por ocasião da reunião de Vice-Ministros de Comércio de Florianópolis, consubstanciada em uma proposta de conformação da ALCA em três etapas.
+25. Reafirmaram a importância da participação construtiva do Mercosul no processo de integração hemisférico e expressaram sua convicção de que a Ill Reunião de Ministros Responsáveis pelo Comércio das Américas, a realizar-se em maio de 1997, em Belo Horizonte, concretizará novos avanços na definição da metodologia a ser seguida. Assinalaram, a respeito, a importante contribuição dada pelo Mercosul por ocasião da reunião de Vice-Ministros de Comércio de Florianópolis, consubstanciada em uma proposta de conformação da ALCA em três etapas.
 
 26. Reconheceram os avanços ocorridos durante a primeira reunião da Subcomissão Comercial Mercosul-União Européia, realizada em novembro do corrente ano, em Belo Horizonte, com a qual se deu mais um passo na implementação do Acordo-Quadro firmado entre os dois agrupamentos regionais, com vistas à preparação da futura Associação Inter-Regional.
 
