@@ -200,7 +200,7 @@ Article 5B(1) it shall publish in the Gazette and in such newspapers as it think
 
 (a) no creditor, shareholder, depositor or any other person shall have any remedy against the financial institution in respect of any claim and, without prejudice to the generality of the foregoing, no creditor, shareholder, depositor or any other person shall commence or continue any action, execution or other proceedings or seek to enforce in any way any judgement or order obtained against the financial institution or its successor or the transferee of the whole or any part of any property, assets or undertaking of the financial institution for the recovery of any claim or in respect of any other liability, until the publication of a notification under Article 5E(1) in relation to the financial institution or without the prior leave of the court unless the court directs otherwise;
 
-(b) where the Bank has not yet published notification under Article 5E(1) in relation to a financial institution, the Bank may, where it is of the opinion that it is no longer necessary to impose a stay, publish in the Gazette and in such newspapers as it thinks appropriate in the territory where it has assumed control of the financial institution, a notification to lift the stay under subparagraphs (a),(d) or (e), except that no person shall take any steps to institute winding up, receivership, administration or any other related proceedings in relation to that financial institution without the prior leave of the court unless the court directs otherwise;
+(b) where the Bank has not yet published notification under Article 5E(1) in relation to a financial institution, the Bank may, where it is of the opinion that it is no longer necessary to impose a stay, publish in the Gazette and in such newspapers as it thinks appropriate in the territory where it has assumed control of the financial institution, a notification to lift the stay under sub-paragraphs (a),(d) or (e), except that no person shall take any steps to institute winding up, receivership, administration or any other related proceedings in relation to that financial institution without the prior leave of the court unless the court directs otherwise;
 
 (c) no creditor, shareholder, depositor or any other person shall commence or continue any claim, action, execution or other proceedings or seek to enforce in any way any judgement or order obtained against the Bank, its directors, officers, employees or any person acting on behalf of the Bank or appointed by the Bank under Article 5B in respect of any act, commission, claim, fact or matter connected with or arising out of the acts or omissions of the Bank in respect of the financial institution, until the publication of a notification under Article 5E(1) in relation to the financial institution or without the prior leave of the court unless the court directs otherwise;
 
@@ -208,9 +208,9 @@ Article 5B(1) it shall publish in the Gazette and in such newspapers as it think
 
 (i) the winding up of the financial institution or any related entity or any insolvency restructuring or reorganization proceedings being commenced, continued or ordered in respect of the financial institution or any related entity; or
 
-(ii) the default by the financial institution of an obligation under the security agreement, lease or licence, the financial institution ceases to have such rights to use or deal with assets secured or dealt with under the agreement, lease or licence as the financial institution would otherwise have, or is given lesser rights or priorities in respect of any assets or property as the financial institution would otherwise have, has any force or effect, until the publication of a notification under subparagraph (b) or Article 5E(1) in relation to the financial institution without the prior leave of the court unless the court directs otherwise; and
+(ii) the default by the financial institution of an obligation under the security agreement, lease or licence, the financial institution ceases to have such rights to use or deal with assets secured or dealt with under the agreement, lease or licence as the financial institution would otherwise have, or is given lesser rights or priorities in respect of any assets or property as the financial institution would otherwise have, has any force or effect, until the publication of a notification under sub-paragraph (b) or Article 5E(1) in relation to the financial institution without the prior leave of the court unless the court directs otherwise; and
 
-(e) no provision in any contract or agreement or any other document which gives any party a right to acquire any property or assets of the financial institution on the grounds of any change of control or on any analogous ground or on the grounds of insolvency shall have any effect, until the publication of a notification under subparagraph (b) or Article 5E(1) in relation to the financial institution or without the prior leave of the court unless the court directs otherwise.
+(e) no provision in any contract or agreement or any other document which gives any party a right to acquire any property or assets of the financial institution on the grounds of any change of control or on any analogous ground or on the grounds of insolvency shall have any effect, until the publication of a notification under sub-paragraph (b) or Article 5E(1) in relation to the financial institution or without the prior leave of the court unless the court directs otherwise.
 
 (6) For the purposes of paragraph (5)—
 
@@ -230,11 +230,11 @@ Article 5B(1) it shall publish in the Gazette and in such newspapers as it think
 
 (3) Where the Bank is exercising powers under Article 5B in relation to any financial institution, that financial institution, its affiliated institutions and their directors, officers and agents other than its auditors shall give every assistance to the Bank for the purpose of facilitating the performance of functions under Article 5B including the supply of information or explanation in such form as may be required, the production of books, documents, minutes, cash, securities and vouchers, and generally the provision of all necessary facilities required for the performance of any function under Article 5B save that in the case of its auditors they shall only be required to supply any information which is in their possession or knowledge other than their internally generated working papers.
 
-(4) Any person appointed under Article 5B shall have all the powers of a commissioner under the Commissions of Inquiry Act to summon and examine persons required under subparagraph (2) (sic) to assist the Bank in the performance of its functions, and the provisions of section 12 of the Commissions of Inquiry Act, including the provisions imposing penalties, shall apply in all respects to persons summoned under this subparagraph (sic).
+(4) Any person appointed under Article 5B shall have all the powers of a commissioner under the Commissions of Inquiry Act to summon and examine persons required under sub-paragraph (2) (sic) to assist the Bank in the performance of its functions, and the provisions of section 12 of the Commissions of Inquiry Act, including the provisions imposing penalties, shall apply in all respects to persons summoned under this sub-paragraph (sic).
 
 (5) In the performance of its functions and in the exercise of its powers under Article 5B the Bank shall comply with any general or special directions of the Council and shall act only after due consultation with the Council.
 
-5E. (1) Where the Bank has under Article 5B assumed control of a financial institution, the Bank shall, subject to subparagraph (2) (sic), remain in control of, and may continue to carry on the business of that financial institution until such time as the Bank publishes in the Gazette and in such newspapers as it thinks appropriate in the territory where it has assumed such control a notification that it has ceased to be in control of the financial institution.
+5E. (1) Where the Bank has under Article 5B assumed control of a financial institution, the Bank shall, subject to sub-paragraph (2) (sic), remain in control of, and may continue to carry on the business of that financial institution until such time as the Bank publishes in the Gazette and in such newspapers as it thinks appropriate in the territory where it has assumed such control a notification that it has ceased to be in control of the financial institution.
 
 (2) The Bank shall relinquish control and shall not continue to carry on the business of a financial institution where—
 
@@ -448,7 +448,7 @@ Currency issued or deemed by the Bank to have been issued by it shall include—
 
 (b) A coin shall be deemed to have been tampered with if it has been impaired, diminished or lightened otherwise than by fair wear and tear or has been defaced.
 
-19. (1) The Bank shall arrange for the printing of currency notes and the minting of coins and for all matters relating thereto, and for the security and safe-keeping of unissued currency and for the custody and destruction, as necessary, of plates, dies and retired currency.
+19. (1) The Bank shall arrange for the printing of currency notes and the minting of coins and for all matters relating thereto, and for the security and safekeeping of unissued currency and for the custody and destruction, as necessary, of plates, dies and retired currency.
 
 (2) Currency issued by the Bank shall be in such denominations and of such composition, form and design as shall be approved by the Council on the recommendation of the Board.
 
@@ -568,7 +568,7 @@ Provided that in the case of advances granted under paragraph (2) for the specif
 
 (b) by publishing in newspapers of general circulation in the territories of the Participating Governments or in the Official Gazette of each territory, the maintenance of required reserves, including marginal required reserves, against deposits and other similar liabilities specified for this purpose. Such reserves shall be maintained either by way of cash holdings with each financial institution or by way of deposits with the Bank.
 
-(2) With the approval of the Council the Bank may require financial institutions of a given class or classes to hold such securities (including securities that may be issued by a Participating Government as provided in Article 40, paragraph (2) subparagraph (b) of this Agreement in substitution for its liabilities to financial institutions in respect of special deposits), issued or guaranteed by one or more of the Participating Governments, as the Board may designate for purposes of this Article in amounts not to exceed ten per cent of such institutions' deposits and similar liabilities. (3) The Bank may prescribe different reserve ratios for different classes of deposit and other similar liabilities and may prescribe the method of their computation:
+(2) With the approval of the Council the Bank may require financial institutions of a given class or classes to hold such securities (including securities that may be issued by a Participating Government as provided in Article 40, paragraph (2) sub-paragraph (b) of this Agreement in substitution for its liabilities to financial institutions in respect of special deposits), issued or guaranteed by one or more of the Participating Governments, as the Board may designate for purposes of this Article in amounts not to exceed ten per cent of such institutions' deposits and similar liabilities. (3) The Bank may prescribe different reserve ratios for different classes of deposit and other similar liabilities and may prescribe the method of their computation:
 
 Provided that—
 
@@ -644,7 +644,7 @@ Provided that the Bank may in writing extend the period for the furnishing of su
 
 (Substituted by S.R.O. 5/2016)
 
-(5) All statements and returns submitted by a financial institution under paragraph (2) hereof and any data or information submitted by a financial institution under paragraph (1) or (2) hereof, shall be regarded by the Bank as secret; but the Bank may prepare and publish consolidated statements relating to the territories of the Participating Governments individually or collectively, aggregating the figures in the monthly or quarterly returns furnished under subparagraphs (sic) (a) and (b) of paragraph (2) of this Article.
+(5) All statements and returns submitted by a financial institution under paragraph (2) hereof and any data or information submitted by a financial institution under paragraph (1) or (2) hereof, shall be regarded by the Bank as secret; but the Bank may prepare and publish consolidated statements relating to the territories of the Participating Governments individually or collectively, aggregating the figures in the monthly or quarterly returns furnished under sub-paragraphs (sic) (a) and (b) of paragraph (2) of this Article.
 
 (6) At the request of a Participating Government, the Bank shall arrange for that Government to be supplied with a copy of any statement or return furnished by a financial institution under paragraph (2) in relation to its operation in the territory of that Government and all statements and returns so supplied shall be regarded by the Government as secret.
 
@@ -668,7 +668,7 @@ Provided that in such cases, for such periods of time, and on such other terms a
 
 38. The Bank shall, upon designation by any Participating Government, serve as the depository and fiscal agency of, and the institution through which dealings by the Participating Government shall be conducted with, international financial institutions of which that Participating Government is a member, and other agencies and countries.
 
-39. Except in accordance with Article 31 paragraph (2) subparagraph (d) and Article 40, the Bank shall not, directly or indirectly—
+39. Except in accordance with Article 31 paragraph (2) sub-paragraph (d) and Article 40, the Bank shall not, directly or indirectly—
 
 (1) make advances to any Participating Government, its boards and agencies, social security funds and other statutory bodies and local government bodies; or
 
@@ -684,9 +684,9 @@ Provided that this Article shall not operate to prevent the acquisition by the B
 
 (Substituted by S.R.O. 5/2016)
 
-(c) purchase and sell publicly issued securities (other than treasury bills) of or guaranteed by any of the Participating Governments payable in Eastern Caribbean Dollars and maturing in not more than fifteen years from the date of their acquisition by the Bank, but the holding of such securities at any one time other than securities held under subparagraphs (sic) (d) and (e), shall not exceed fifteen per cent of currency issued or deemed by the Bank to have been issued by it and in circulation and other demand liabilities:
+(c) purchase and sell publicly issued securities (other than treasury bills) of or guaranteed by any of the Participating Governments payable in Eastern Caribbean Dollars and maturing in not more than fifteen years from the date of their acquisition by the Bank, but the holding of such securities at any one time other than securities held under sub-paragraphs (sic) (d) and (e), shall not exceed fifteen per cent of currency issued or deemed by the Bank to have been issued by it and in circulation and other demand liabilities:
 
-Provided that the percentages mentioned in subparagraphs (a), (b) and (c) shall be reviewed by the Council annually and approved or varied either generally or specifically in respect of any Participating Government—
+Provided that the percentages mentioned in sub-paragraphs (a), (b) and (c) shall be reviewed by the Council annually and approved or varied either generally or specifically in respect of any Participating Government—
 
 (d) invest in securities of the Participating Governments to any amount and to mature at any time on behalf of staff and superannuation funds and other similar funds of the Bank;
 
@@ -700,7 +700,7 @@ Provided that—
 
 (iii) the Bank may, upon default of the issuer, whether in whole or in part, invoke the guaranty under (ii) solely by notification to the guarantor or guarantors, and satisfy itself to the full extent of the obligation outstanding, the amount thereof being deemed to have been accelerated for the purpose of the guarantee, by charging the profits of the Bank distributable to the guarantor or the guarantors pursuant to Article 6 paragraph (4) during the year of default and succeeding financial years of the Bank;
 
-(iv) the amount of bonds held in respect of any territory by the Bank under Article 40 paragraph (1) subparagraph (e) of this Agreement shall not at any time exceed two and one half percent of the average annual recurrent revenue of that Government, as determined by the Bank, over the prior three financial years. (2) Without limiting the generality of the provisions of paragraph (1) the Bank is expressly authorised to—
+(iv) the amount of bonds held in respect of any territory by the Bank under Article 40 paragraph (1) sub-paragraph (e) of this Agreement shall not at any time exceed two and one half percent of the average annual recurrent revenue of that Government, as determined by the Bank, over the prior three financial years. (2) Without limiting the generality of the provisions of paragraph (1) the Bank is expressly authorised to—
 
 (a) make advances to any Participating Government on such terms and conditions as may be agreed, in respect of subscriptions and other payments resulting from or incident to, membership in any international financial institution established under governmental auspices, its participation in any account thereof and any transactions and operations undertaken in connection therewith; and
 
@@ -740,7 +740,7 @@ MISCELLANEOUS
 
 Provided that such advances do not exceed its annual contribution to the fund for that year.
 
-(6) If the Bank ceases to administer any of the schemes or corporations specified in subparagraph (2) (sic), the special fund relating to the particular scheme or corporations which the Bank has ceased to administer, may be liquidated in such manner as the Bank, with the approval of the Council, determines.
+(6) If the Bank ceases to administer any of the schemes or corporations specified in sub-paragraph (2) (sic), the special fund relating to the particular scheme or corporations which the Bank has ceased to administer, may be liquidated in such manner as the Bank, with the approval of the Council, determines.
 
 43. The Bank shall not—
 
@@ -758,7 +758,7 @@ Provided that—
 
 (b) subject to terms and conditions to be prescribed by the Board, the Bank may grant advances to any of its officers or employees— (i) for the purchase, construction or repair of one residential house for his personal use against the security of the said house, and (ii) for other purposes in an amount not to exceed during the time that they are outstanding the annual remuneration received by the borrower from the Bank;
 
-(5) accept shares as collateral security, except as provided in paragraph (4) subparagraph (a) hereof.
+(5) accept shares as collateral security, except as provided in paragraph (4) sub-paragraph (a) hereof.
 
 44. (1) In carrying out its functions the Bank shall be guided solely by technical criteria and considerations and shall not discriminate in any aspect of its operations on political or other non-economic grounds.
 
@@ -996,7 +996,7 @@ INTERIM FORMULA FOR PROFIT SHARING
 
 (a) The share of distributable profits attributable to returns on investment of its external assets shall be distributed on the basis of the estimated currency in circulation in each Member State, computed on the aggregate of gross issues and redemptions excluding redemptions of currency from non-member States;
 
-(b) The share of distributable profits attributable to other revenue activities of the Bank shall be distributed on the basis of the “Imputed Equity Interest” of each Member State, which shall be the proportion of profits provided for under the formula in operation in 1969 adjusted to take account of the ratios determined under subparagraph (a) above of this Schedule, but so as to ensure that aggregate of all proportions is one.
+(b) The share of distributable profits attributable to other revenue activities of the Bank shall be distributed on the basis of the “Imputed Equity Interest” of each Member State, which shall be the proportion of profits provided for under the formula in operation in 1969 adjusted to take account of the ratios determined under sub-paragraph (a) above of this Schedule, but so as to ensure that aggregate of all proportions is one.
 
 PART II
 
