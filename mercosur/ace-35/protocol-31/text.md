@@ -38,13 +38,7 @@ Bernardo Pericás Neto
 
 Pelo Governo da República do Paraguai:
 
-ALL THAT IS
-
 José Maria Casal
-
-A CAN THE REAL PROPERTY.
-
-water hope that is a said of
 
 Pelo Governo da República Oriental do Uruguai:
 
@@ -316,28 +310,6 @@ SENERA
 
 DYHUS.
 
-Nesse âmbito, as Partes se comprometem a dar especial ênfase aos procedimentos previstos no Artigo 27 do Acordo.
-
-Com relação a qualquer modificação nos regulamentos técnicos que afetam especificamente o setor automotivo, as Partes se sujeitarão ao estabelecido no Artigo 2.12 do Acordo sobre Barreiras Técnicas ao Comércio que tutela a Organização Mundial do Comércio.
-
-The second second second at 17 and the proof with the second
-
-- 141 and the second second
-
-A DESCRIPTION OF THE PARTY
-
-Managed with a second party of the second party of The second second second
-
-- ATT
-
-STREET, NO.
-
-SA PATON TATO Production of the Company of the Land of the Land
-
-GENERA
-
-(60.13
-
 APÉNDICE I (a) VEÍCULOS
 
 OD BE LIFTS
@@ -462,25 +434,17 @@ Chassis com motor para os veículos automóveis das posições No. 8706.00.00
 
 2.7
 
-The same of the same of The tile become a personal property
-
-الله مستعلقه و الرابي و
-
 1300 6753
 
 MALE
-
-DATE OF B
 
 2.000
 
 23 15 25 16
 
-THE RESERVE AND ADDRESS OF THE PARTY AND ADDRESS.
-
 TO 2017
 
-62400 yr 4 2, arms or not the first than DON LATE 1.35
+62400 yr 4 2, DON LATE 1.35
 
 ASOCAL.
 
@@ -916,7 +880,7 @@ Outras 7315,12.90
 
 Partes 7315.19.00
 
-Correntes antiderrapantes 7315.20.00 war was the state of the
+Correntes antiderrapantes 7315.20.00
 
 Tachas, pregos, percevejos, escápulas, grampos ondulados ou biselados 7317.00.00 e artefatos semelhantes, de ferro fundido, ferro ou aço, mesmo com cabeça de outra matéria, exceto cobre.
 
@@ -928,7 +892,7 @@ Artefatos roscados: 7318.1
 
 Ganchos e armelas (pitões) 7318.13.00
 
-A All Street and Apply the Control of Porcas 7318.16.00
+Porcas 7318.16.00
 
 Artefatos não roscados: 7318.2
 
@@ -2088,8 +2052,6 @@ GEMERAL
 
 31
 
-THE PARTY
-
 10.00
 
 Maquinismos de aparelhos de relojoaria, completos e montados, exceto os de pequeno volume.
@@ -2126,8 +2088,6 @@ Outros isqueiros e acendedores 9613.80.00
 
 Partes 9613.90.00
 
-THE RESERVE AND ADDRESS OF THE PERSON NAMED IN
-
 (1) Unicamente cortados e conformados nas dimensões finais para uso de veículos ou autopeças.
 
 (2) Sem trem rolante (3) Exclusivamente para peças de injeção eletrônica
@@ -2162,11 +2122,7 @@ Requisitos específicos de origem aplicáveis às importações realizadas pela 
 
 1010
 
-9, 27
-
-Straff or the party of the property of
-
-MAKE THE BEST OF A published Attends for Soft
+9, 27 published Attends for Soft
 
 ALCOSAGlassian SECRETARIA GENERA
 
@@ -2199,7 +2155,7 @@ PREFERENCIAS OUTORGADAS PELA ARGENTINA - MODIFICACOES AO ANEXO 1
                                                               100
 14823    :Outros papéis, cartões, pasta ("ouate") de
          :celulose e mantes de fibras de celulose, cortados :
-         iem forma própria; outras obras de pasta de papel, :                AND RESTRICTIONS
+         iem forma própria; outras obras de pasta de papel, :
          :papel, cartão, pasta ("ouate") de celulose ou de :
          mantas de fibras de celulose.
 14823.90  :Outros
@@ -2229,7 +2185,7 @@ Page 36
                                                    36
 PREFERENCIAS OUTORGADAS PELA ARGENTINA - MODIFICACOES AO AMEXO 1
                                                    1----- REGIME DO ACORDO -----
-  STREET, STORY OF STREET    RIC                          Pref.
+                             RIC                          Pref.
  MALADI/ : Tarifa             Regime Geral ----::         Perc.
      /SH : Nacional  Ad-val. Especifico Moe. Unid. R.Legal:                                          0 ----
 :7306   :(Cont.)
@@ -2248,16 +2204,15 @@ PREFERENCIAS OUTORGADAS PELA ARGENTINA - MODIFICACOES AO AMEXO 1
                                                           100
                                                                           Exceto: de ferro fundido maleável, que
                                                                           não seja de fundição nodular (Dáctil
-                the state of the state of                                 iron) de diâmtro interior superior a
+                                                                          iron) de diâmtro interior superior a
                                                                           50,8 mm
  :7307.9  :Outres:
 :7307.92.00:Cotovelos, curvas e luvas (mangas), roscados
                                                           100
 :7307.99.00:Outros
-grant of the second second of the                         100
- produced an arrangement of the second                                                                       SECRETARIA
-:7312    :Cordas, cabos, tranças (entrançados*), lingas e                                                   25
-                                                                                                              GENERAL
+                                                          100
+                                                                                                            25  SECRETARIA
+:7312    :Cordas, cabos, tranças (entrançados*), lingas e                                                     GENERAL
          :artefatos semelhantes, de ferro ou aço, não
          :isolados para usos elétricos.
 :7312.10.00:Cordas e cabos
@@ -2280,7 +2235,6 @@ Page 37
 
 ```text
                                        2 N
-         : -obsjnemilsodruf ; ("stoof" ogit) soleist
          : -ea zoludòi eb uo ozutersa eb .ošizia eb
          Compressores de ar exceto: estacionários :
                                                          COT
@@ -2299,18 +2253,17 @@ Page 37
                                                                   :Bombas de ar ou de vàcuo, compressores de ar ou de:  D198:
                                                          OOL
                                                                                     (eastella (faisca)
-                                                                     efrantectoning on sylaulaxs omo stevionnesses:00.19.90a8:
                                                                                                      : contros:  6.6028:
                                                                                                .80,28 uo T0,28:
                                                                   readplace seb services see sebentiseb einemisquirus:
-                                                                            no sylauloxe omos sievicennosen sejney:  6058;
+                                                                                                              6058;
                         Exceto: monocilindrices
                                                         001
                                                                                                   Zmp 000,1 6:----
                                                                   :8407,35.00:De cilindrada superior a 250 cm5, mas não superior:
                                                                          : Para propulsão de veiculos do Capítulo 87:
-                                                                  reobestittu zodij sob cvitsmietis očisio eb selofom:  E. 7008:
- THE BRAL                             LATER STATE OF THE PARTY OF                                  .todzolaxe:
+                                                                                                               E. 7008:
+                                                                                                   .todzolaxe:
                                                                          :ignicão por centelha (faisca) (motores de
                                                                      :Motores de pistão, elternativo ou rotativo, de
    THEMES!
@@ -2371,13 +2324,13 @@ PREFERENCIAS OUTORGADAS PELA ARGENTINA - HODIFICACOES AO ANEXO 1
 :8425.42.00:Outros macacos, hidráulicos
                                                                100
 :8433     :Máquinas e aparelhos para colheita ou debulha de
-         :produtos agricolas,incluidas as enfardadeiras de                           promise the activity only the scale
+         :produtos agricolas,incluidas as enfardadeiras de
          ipalha ou forragem; cortadores de grama (relva) e
          :ceifeiras; máquinas para limpar ou selecionar
           :ovos, frutas ou outros produtos agricolas, exceto :
           ias da posição 84.37.
 :8433.90.00:Partes
- Company of the second second                                  100
+                                                               100
                                                                                 Exceto: de cortadores de relva
                                                   8 A/ Olnc-
 ```
@@ -2395,14 +2348,14 @@ PREFERENCIAS OUTORGADAS PELA ARGENTINA - MODIFICACOES AO ANEXO 1
       :semelhentes, para canalizações, caldeiras.
         :reservatórios, cubas o outros recipientes.
 :8481.10.00:Válvulas redutoras de pressão
-the second second second                                 100                                                   SECRETARE
+                                                         100                                                   SECRETARE
 :8481.30.00:Válvulas de retenção                                                                               GEWERAL
                                                          100
 :8481.40.00:Válvulas de segurança ou de alivio
                                                          100
 :8481.80 :Outros dispositivos
 :8481.80.90:Outros
-the second constraint of the                             100
+                                                         100
                                                                         Válvulas de expansão termostáticas ou
                                                                         pressostáticas; válvulas solenóides;
                                                                         válvulas tipo esfera; válvulas tipo bor-
@@ -2422,8 +2375,8 @@ the second constraint of the                             100
         ibronzes; engrenagens e rodas de fricção; eixos de i
         :esferas ou de roletes; redutores, multiplicadores,:
         :caixas de transmissão e variadores de velocidade, :
-        :incluídos os conversores de torque (binários);             and the second second second
-        :volantes e polias, incluidas as polias para                THE ROOM CHANGE IN THE LABOR.
+        :incluídos os conversores de torque (binários);
+        :volantes e polias, incluidas as polias para
         (cadernais; embreagens e dispositivos de
         :acoplamento, incluidas as juntas de articulação.
 :8483.10.00:Ārvores (veios) de transmissão ¢incluidas as
@@ -2486,7 +2439,6 @@ pananener:                                                     100
                                                                                 Próprios para montagem em superficie
                                                                                (SMD -"Surface Mounted Device")
 :8532.22.00:Eletrolíticos de aluminio
-                                                                    of ne
 ```
 
 Page 41
@@ -2510,7 +2462,7 @@ PREFERENCIAS OUTORGADAS PELA ARGENTINA - HODIFICACOES AO ANEXO 1                
                                                                           ficie (SMD- "Surface Mounted Device")
 :8532.30.00:Condensadores variáveis ou ajustáveis
                                                            100
-                                                          THE RESERVE     Exceto: próprios para montagem em super-
+                                                                          Exceto: próprios para montagem em super-
                                                                           ficie (SMD - "Surface Hounted Device")
 :8533    :Resistências elétricas (incluidos os reostatos e
          :os potenciômetros), exceto de aquecimento.
@@ -2553,7 +2505,7 @@ PREFERENCIAS OUTORGADAS PELA ARGENTINA - MODIFICACOES AO ANEXO 1
 :8536.4 :Reles:
 :8536.41.00:Para tensão não superior a 60 V
                                                               100
-:8536.50.00:Outros interruptores, seccionadores e comutadores :  The state of the
+:8536.50.00:Outros interruptores, seccionadores e comutadores :
                                                               100
                                                                                Exceto: unidade chaveadora de conversor
                                                                                de subida ou descida para sistema de te- :
@@ -2564,7 +2516,7 @@ PREFERENCIAS OUTORGADAS PELA ARGENTINA - MODIFICACOES AO ANEXO 1
                                                                                cadores digitais, próprios para montagem :
                                                                                em circuitos impressos
 :8536.90.00:Outros aparelhos
-parameter and a                                               100
+                                                              100
                                                                                Exceto: tomadas de contato deslizante
                                                                                em condutores aéreos; conectores para
                                                                                circuitos impressos
@@ -2577,7 +2529,6 @@ parameter and a                                               100
                                                                                nentes elátricos ou eletrônicos monta-
                                                                                dos: de disjuntores para tensão superior
                                                                                ou igual a 72,5 kV
-Language of the second
 18539    :Lâmpadas e tubos elétricos de incandescência ou de:
          :descarga, incluídos os artigos denominados "farôis:
          :e projetores, em unidades seladas" e as lâmpadas e:
@@ -2660,8 +2611,7 @@ PREFERENCIAS DUTORGADAS PELO CHILE - HODIFICACOES AO ANEXO 1                    
 т.       rformas planas, auto-adesivas, de plásticos, mesmo
          :em rolos.
 :3919.90.00:Outras
-teresees and the first
-The second second                                           100
+                                                            100
 :7304    :Tubos e perfis ocos, sem costura, de ferro ou aço.:
 :7304.3  :Outros, de seção circular, de ferro ou de aços não:
 1        :ligados:
@@ -2735,16 +2685,16 @@ PREFERENCIAS OUTORGADAS PELO CHILE - MODIFICACOES AO ANEXO 1
                                                                           frigorias/h
  8414.80.00:Outros
     A 14 15 15 15 15                                       100                                                  DENERA
-            Annales and the second second                                 Compressores de ar exceto: estaciona-
+                                                                          Compressores de ar exceto: estaciona-
                                                                           rios, de pistão, de parafuso ou de lóbu-
                                                                           los paralelos (tipo "Roots"); turboali-
-            paper a moved from his manufacture of the                     mentadores de ar para motores das posi-
+                                                                          mentadores de ar para motores das posi-
                                                                           cões 8407 ou 8408 acionados pelos gases
                                                                            de escapamento dos mesmos; compressores
                                                                           centrifugos de gases (exceto ar), exceto
                                                                           de pistão ou de parafuso; outros com-
                                                                           pressores de gases (exceto ar) e turbo-
-    43.16         THE RESERVE OF THE PARTY OF THE PARTY OF                compressores de ar
+    43.16                                                                 compressores de ar
 :8415    ¡Méquinas e aparelhos de ar-condicionado contendo
          um ventilador motorizado e dispositivos próprios :
          :para modificar a temperatura e a umidade,
@@ -2755,55 +2705,49 @@ PREFERENCIAS OUTORGADAS PELO CHILE - MODIFICACOES AO ANEXO 1
 Page 47
 
 ```text
-                                        20
-        boleta; outras, exceto dos tipos utiliza- :
-          -- nod ogij zaluvišk i seleta ogij zaluvišk
-             prossostáticas; válvulas solenóides;
-            Valvulas de expansão termostáticas ou
-                                                         OOL
+                                       20
+       boleta; outras, exceto dos tipos utiliza- :
+            prossostáticas; válvulas solenóides;
+           Valvulas de expansão termostáticas ou
+                                                        OOL
                                                                                                       solfu0:00.08.18+8:
-                                                                                            : Outros dispositivos  08.18481
+                                                                                           : Outros dispositivos  08.18481
                                                         001
-                                  ACTUAL DESIGNATION OF                        nivile so uo eguenese ob seiuvièv:00.02.1848:
-                                                                         reservatórios, cubas e outros recipientes.
-                                                                         .senibantes, pere cenelizações, caldeiras.
-                                                                         :pressão e as termostáticas) e dispositivos
-                                                                      :Torneiras, vėlvulas (incluidas as redutoras de  IRPRI
-                  Exceto: de cortadores de relya
-                                                        100
+                                                                               nivile so uo eguenese ob seiuvièv:00.02.1848:
+                                                                        reservatórios, cubas e outros recipientes.
+                                                                        :pressão e as termostáticas) e dispositivos
+                                                                     :Torneiras, vėlvulas (incluidas as redutoras de  IRPRI
+                Exceto: de cortadores de relya
+                                                       100
                                                                                                       seita4:00.09.2528:
-                                                                                           .75.48 ofgleog sb sa:
-                                                                   coves, frutas ou outres produtes agritcolas, exceto
-                                                                      :celfelras; maguinas para limpar ou selectonar
-                                                                    s (relva) to the second contract of gramma (relva) e
+                                                                                          .75.48 ofgleog sb sa:
+                                                                     :celfelras; maguinas para limpar ou selectonar
                                                                    ep sericoles es entinciuldes es enferdedeires de
-                                                                    :Mâquines e aparelhos para colheita ou debulha de  55451
-                                 Evaporadores
-                                                        001
+                                                                   :Mâquines e aparelhos para colheita ou debulha de  55451
+                                Evaporadores
+                                                       001
                                                                                                       :8419.89.90:0utros
                                                                                                       sontuo:  68.6128:
                                                                                 :Outros aparelhos e dispositivos:  8.9128:
-                                                                                   .ossalumusa eb no oentinstant:
-                                                                 : oguecedores de água mão elétricos, de aquecimento:
-                                                                        :arrefecimento, exceto os de uso doméstico;
-                                                                           ievaporação, vaporização, condensação ou
-                                                                   .esterilização, pasteurização, estufagem, secagem,
+                                                                                  .ossalumusa eb no oentinstant:
+                                                                : oguecedores de água mão elétricos, de aquecimento:
+                                                                       :arrefecimento, exceto os de uso doméstico;
+                                                                          ievaporação, vaporização, condensação ou
+                                                                  .esterilização, pasteurização, estufagem, secagem,
                                                                              :torrefação, destilação, retificação,
-                                                                   temperature, tals como o aqueclmento, cozimento,
-                                                                        eb epnebum moupliqui eup zeopenego eb olem:
-                                                                     reletricemente, para tratamento de matérias por
-                                                                         sobineups e dispositivos, mesmo aquecidos  91451
-                                                        OOL
-                                                                          selb. 82.00:0utros, com dispositivos de refrigeração
-                                                                                                     : Outros:  8. SIAB:
-                                                        00 T
- WIEDRA                                                                       sievėmojus solicias nos veitulos sutomóveis
-                                                                        sob ofnotnos o eneq sobstititu sob oqif od:00.05.21#8:
-                                                      Porc       Ad-wal. Especifico Moe. Unid. R.Legal:  Lenothek  HS/
-                                                      14944                     Chaine              STITET  : NIGAJAN :
-SPACE AND STREET                           RECIME DO VCORDO  with the second property of the  Э.  a
-                                                                   PREFERENCIAS OUTORGADAS PELO CHILE - HODIFICACOES AG ANEXO I
-                                                               15
+                                                                  temperature, tals como o aqueclmento, cozimento,
+                                                                    reletricemente, para tratamento de matérias por
+                                                                        sobineups e dispositivos, mesmo aquecidos  91451
+                                                       OOL
+                                                                         selb. 82.00:0utros, com dispositivos de refrigeração
+                                                                                                    : Outros:  8. SIAB:
+                                                       00 T
+WIEDRA
+                                                     Porc       Ad-wal. Especifico Moe. Unid. R.Legal:  Lenothek  HS/
+                                                     14944                      Chaine             STITET  : NIGAJAN :
+                                          RECIME DO VCORDO                             Э.     a
+                                                                  PREFERENCIAS OUTORGADAS PELO CHILE - HODIFICACOES AG ANEXO I
+                                                              15
 ```
 
 Page 48
@@ -2840,7 +2784,6 @@ PREFERENCIAS OUTORGADAS PELO CHILE - MODIFICACOES AO AMEXO 1
  :8507    :Acumuladores elétricos e seus separadores, mesmo
      de forma quadrada ou retangular.
  :8507.90.00:Partes                                            100
- production and the second of the
  :8529   :Partes reconheciveis como exclusiva ou
           :principalmente destinadas aos aparelhos das
           :posições 85.25 a 85.28.
@@ -2849,7 +2792,6 @@ PREFERENCIAS OUTORGADAS PELO CHILE - MODIFICACOES AO AMEXO 1
  : :ajustáveis.:8532.2 :Outros condensadores fixos:
  :8532.23.00:Com dielétrico de cerâmica, de uma só camada      100
                                                                                 Exceto: próprios para montagem em super-
-   manufacture comment of the second
                                                                   2/ Hnc
 ```
 
@@ -2881,7 +2823,7 @@ Page 49
                                                             100
                                                                             Exceto: unidade comutadora de conversor
                                                                             de subida ou descida para sistema de
-                  THE OWNER OF TAXABLE PARTY.                               telecomunicações via satélite; unidade
+                                                                            telecomunicações via satélite; unidade
                                                                             chaveadora de amplificador de alta po-
                                                                             tência (HPA) para sistema de telecomuni-
                                                                             cações via satélite; comutadores codi-
@@ -2898,7 +2840,6 @@ Page 49
                                                            100
                                                                            Exceto: comando numérico computadorizado
                                                                            (CNC); controladores programáveis; con-
-                                                                           troladores de demenda de energia elétri-
                                                                             Cal
 : 8558   :Partes reconheciveis como exclusiva ou
 12       :principalmente destinadas aos aparelhos das
@@ -2942,9 +2883,9 @@ PREFERENCIAS OUTORGADAS PELO CHILE - HODIFICACOES AG ANEXO 1
          :posições do presente Capitulo.
 :8545.8  :Outras máquinas e aparelhos:
 :8543.81.00:Cartões e etiquetas de acionamento por aproximação:
-place and according to the second of                         100
+                                                             100
 :8708    ¡Partes e acessórios dos veículos automóveis das
-The state of the  :posições 87.01 a 87.05.
+      :posições 87.01 a 87.05.
 :8708.50.00:Eixos de transmissão com diferencial, mesmo
 :----:providos de outros órgãos de transmissão
                                                              100
@@ -2952,7 +2893,7 @@ The state of the  :posições 87.01 a 87.05.
 1-----                                                       100
 :8708.9 :Outras partes e acessórios:
 :8708.99.00:Outros
- process was a second of                                     100
+                                                             100
                                                                              Exceto: dispositivos para comando de
                                                                              acelerador, frejo, embreagem, direção
 ```
@@ -2962,7 +2903,7 @@ Page 51
 ```text
                                                               51
 PREFERENCIAS OUTORGADAS PELO CHILE - MODIFICAÇÕES AO ANEXO 1
-              and the second  DESCRICAO                      :---- REGIME DO ACORDO      the second section and the second
+                        DESCRICAO                            :---- REGIME DO ACORDO
  NALADI/ : Tarifa       ----- Regime Geral ------                     Pref.
       /SH : Nacional Ad-val. Especifico Moe. Unid. R.Legal:           Perc.
 :8708.99.00:(Cont.)
@@ -2971,8 +2912,8 @@ PREFERENCIAS OUTORGADAS PELO CHILE - MODIFICAÇÕES AO ANEXO 1
           :instrumentos flutuantes semolhantes, termómetros, :
           :pirômetros, barômetros, higrômetros e
           :psicrômetros, registradores ou não, mesmo
-          :combinados entre si.
-:9025.1  :Termômetros e pirômetros, não combinados com
+:9025.1   :combinados entre si.
+         :Termômetros e pirômetros, não combinados com
           coutros instrumentos:
 :9025.11.00:De liquido, de leitura direta
 I TENERS HERE !
@@ -2997,8 +2938,6 @@ Page 53
 
 ```text
                                       1,0
-                                                                    "break") leitimet og ti ob zeitulos os volinilari):------
-                                                                  : sorlegezzeq eb zlavómojus me zobexiliju zogij zod:00.01.1102;
                                                                                    Proumâticos novos de borracha.  IIOb:
                                                          SOL
                                                                                                             Terretain Contract
@@ -3006,13 +2945,13 @@ Page 53
                                                          ODI
                                                                                                        20duT:05.09.800p:
                                                         100
-                                                                                        :quadrada ou retangular
-                                                                   :-----:de superficie, ou certadas de forma diferente da
-                                                                 :4066.90.10:Chapas, folhas ou tiras, com trabalho diferente do:
+                                                                                         :quadrada ou retangular
+                                                                    :-----:de superficie, ou certadas de forma diferente da
+                                                                  :4066.90.10:Chapas, folhas ou tiras, com trabalho diferente do:
                                                                                                       soutuo:  06 9005
                                                                          :(entithase)), de borracha não vulcanizada.
-                                                                 : perfits) e artigos opor exemplo: discos, arrueles
-                                                                        .acduj .esterav :olamexe toot esemble:  90051
+                                                                  : perfits) e artigos opor exemplo: discos, arrueles
+                                                                                                                90051
                                                         001
                                                                  13926.30.00:Guarnições para móveis, carrocarias ou semelhantes:
                                                                               .pl.ez a 10.88 sebbleog seb sellåjem:
@@ -3020,7 +2959,7 @@ Page 53
                                                         001
                                                                                                     zanjuD:00.00.00.0102:
                                                                                                    : om rolos.
-                                                                 : formas planas, auto-adesivas, de plásticos, mesmo:
+                                                                  : formas planas, auto-adesivas, de plásticos, mesmo:
                                                                    :Chapss, folhas, tiras, fitas, peliculas e outras  6162
                                                         001
                                                                                                    :5917.40.00:Acessorios
@@ -3037,7 +2976,6 @@ Page 53
                                                                    :5815.12.00:Tendo como substância ativa um metal precioso ou
                                                                                       :Cataldsadores em suporte:  1'5192:
                                                                                compreendidos em outras posições.
-                                                                     men zobsolitoogs oën ,zeolitisteo zeōpenegong:
                                                                     e ogçeor eb zenobeneleze, aceleradores de reação e  5182:
                                                       . 2159     Ad-wal. Especifice Mos. Unid. R.Legal:  Lenotoek : H2\
                                                                  Regime Geral ------:               Cation   /IGYTYN 1
@@ -3054,9 +2992,9 @@ Page 54
 ```text
                                                                         :4016.91.00:Revestimentes para parimentos e capachos
                                                                                                     (ag16,9 :010p)
-           mestices dos Capitules 84, 85 ou 90                    AND THE PERSON NAMED IN COLUMN
-        res e de máquinas ou aparelhos não do-                      THE RESERVE AND ADDRESS OF THE PARTY AND ADDRESS OF THE PARTY.
-       Partes de veiculos automóveis ou trato-                                                 The second second second
+           mestices dos Capitules 84, 85 ou 90
+        res e de máquinas ou aparelhos não do-
+       Partes de veiculos automóveis ou trato-
                                                       DOL
 TEBRUM                                                                      :4016.10.00:De borracha alveolar
                                                                                                 .ebibenubne:
@@ -3066,19 +3004,18 @@ TEBRUM                                                                      :401
                                                       00 T
                                                                                  : caminhoes
                                                                       "station wagon")e os de corrida), ônibus ou
-                                                                : soliegeszeg ob ztevómojus me sobsziliju zogij zod:00.01,5102;
                                                                                     .Cåmaras-de-ar de borracha.  2102:
                                                       00 T
                                                                                                      solfu0:09.09.5102;
                                                       DOL                                                  1------
                                                                                                      "sqs17":01.90.S10p;
                                                                                                       soltu0:  06.SI0A:
-                                                                  :pneumáticos e "flaps", de borracha.         -control of the
+                                                                  :pneumáticos e "flaps", de borracha.
                                                                       sprotetores, bandas de rodagem amoviveis para  A THEORY
                                                                 : Pneumětices recenchutades ou usades, de borracha;  ZIO5:
                       ("TE) mm 800. I s Isuel
      (37"), para aros de diâmetro superior ou :
-         am 029 & Isugt uo notneque snugnel eb                                       THE RESERVE OF THE PARTY OF THE PARTY.
+         am 029 & Isugt uo notneque snugnel eb
         utilizados fora de rodovias, com seção
         disis, "dumpers" concebidos para serem
          -81 ;01.97#8 ofatrogdus sb ue 05#8 ue
@@ -3103,10 +3040,9 @@ Page 55
 ```text
                                                          55
   PREFERENCIAS OUTORGADAS PELA ARGENTINA - INCLUSOES AO ANEXO 1
-                                                        Commence in the last  -- REGIME DO ACORDO -----
+                                                               -- REGIME DO ACORDO -----
     NALADI/   Tarifa        ---- Regime  Geral                  Pref.
-        /SH :  Nacional                       EXPENSE NAME OF STREET  Pere.
-                       Ad-val. Especifico Moe. Unid. R.Legal:
+        /SH :  Nacional  Ad-val. Especifico Moe. Unid. R.Legal:  Pere.
   :4016.91.00:(Cont.)                                                                                          SECRE
                                                                100                                             SENERAL
   :4016.93.00: Juntas, gaxetas e semelhantes
@@ -3116,7 +3052,6 @@ Page 55
   14204.00.30: Juntas
                                                                100
   :4204.00.90:Outros
-  terment and a second
                                                                100
                                                                                Unicamente de couro natural, cortados
                                                                                 e conformados nas dimensões finais para
@@ -3145,7 +3080,7 @@ Page 55
  :4805.40.00:Papel-filtro e cartão-filtro
                                                               100
  :4823    ("ouate") de
- Annual Control of  :celulose e mentas de fibras de celulose, cortados :
+          :celulose e mentas de fibras de celulose, cortados :
 : :em forma própria; outras obras de pasta de papel, :
 ```
 
@@ -3167,7 +3102,7 @@ PREFERENCIAS OUTORGADAS PELA ARGENTINA - INCLUSOES AO ANEXO 1
 :4823.70.10:Juntas
                                                             100
 :4823.70.90:Outros
-process of the second second second                         100
+                                                            100
 :4823.90 :Outros
 :4823.90.10:Juntas
 resembles to 1                                              100
@@ -3262,9 +3197,8 @@ Page 58
                                                          OOL
                                                                                         .efrabalhados opticamente.
                                                                   : ogn .(61.07 ospisog de vadro (exceto os de postoj:-----:
-                                                                  :ob solnemeis e oggestients areq obity ob solefeltA:00.00.01.200;
                                                                                         .trabalhados opticamente.
-                                                                  : oen .(21.07 osgizon sa zo ofexce) onbis e astigó:  1 5
+                                                                                                                   1 5
                                                                   :Artefatos de vidro para sinalização e elementos de:  PIOTI
                                   on sufopecas
              atmensses finats para uso de vetculos
@@ -3287,7 +3221,7 @@ MRATIBADS.                                                             :ou outro
                                                                                                       :7007.11.10:Curvos
                                                                                              sou outros veiculos
                                                                     splicação em automôveis, veiculos aéreos, barcos
-                                                                         suz a maiimneq sup zoismnot a zečznemib ed:  II. TOOT:
+                                                                                                               II. TOOT:
                                                                                              : Yidros temperados:  1.7007;
                                                                     temperados ou formados por folhas contracoladas.
                                                                          :Vidros de segurança, consistindo em vidros  7007
@@ -3300,7 +3234,7 @@ MRATIBADS.                                                             :ou outro
               Exceto:gula-flos pera máquina téxtil;
                                                          0 0 T
                                                                                                       (.dno)):09.91.9098
-                               3       On the second second        id-val. Especifico Moe. Unid. R.Legal:  Macional  HS/
+                               3                                   id-val. Especifico Moe. Unid. R.Legal:  Macional  HS/
                                                         - 24 Pd                                      STREET   NICALAN
                                                         . 4009                    o.     า  S  3  a
                                       ----- BECIME DO VCOBDO -----:
@@ -3316,8 +3250,7 @@ PREFERENCIAS OUTORGADAS PELA ARGENTINA - INCLUSOES AO AMEXO 1
                                                                                                               SECHEDAR
                          - 50                               - REGIME DO ACORDO -----                           THENERA
 : MALADI/  1 Tarifa  ----- Regime Geral                     Pref.
-                                           CONTRACTOR OF STREET  Perc.
-r /SH : Nacional Ad-val. Especifico Noe. Unid. R.Legal:
+r /SH : Nacional Ad-val. Especifico Noe. Unid. R.Legal:     Perc.
 17304    :Tubos e perfis ocos, sem costura, de ferro ou aço.:
 :7304.3 :Outros, de seção circular, de ferro ou de aços não:
        :ligados:
@@ -3352,11 +3285,10 @@ r /SH : Nacional Ad-val. Especifico Noe. Unid. R.Legal:
          :ferro ou aço.
 17307.1  :Moldados:
 :7307.11.00:De ferro fundido não maleável
-process of the second second
                                                            100
 :7307.2 :Outros, de aços inoxidáveis:
 :7307.21.00:Flanges
-to make the                                                100
+                                                           100
 :7307.22.00:Cotovelos, curvas e luvas (mangas), roscados
                                                            100
 ```
@@ -3372,20 +3304,20 @@ PREFERENCIAS OUTORGADAS PELA ARGENTINA - INCLUSOES AO ANEXO 1
      /SH 1  Macional  Ad-val. Especifico Moe. Unid. R.Legal:
 :7307.9  :Outros:
 :7307.91.00:Flanges
-The second section with the                              100
+                                                         100
 :7307.93.00:Acessórios para soldar topo a topo
-ference and the ference of the second                     100
+                                                          100
 :7315  :Correntes, cadelas, e suas partes, de ferro
 # 000 miles  :fundido, ferro ou aço.
 17315.1  :Correntes de elos articulados e suas partes:
 :7315.11.00:Correntes de rolos
-A CONTRACTOR OF STREET                                    100
+                                                          100
 1-----
 :7315.12 :Outras correntes
-:7315.12.10:De transmissão                                STATE OF STREET
+:7315.12.10:De transmissão
                                                           100
 :7315.12.90:Outras
-parameter and the parameter by                            100
+                                                          100
 :7315.19.00:Partes
 TARREST CONTRACTOR S                                      100
 :7315.20.00:Correntes antiderrapantes
@@ -3410,7 +3342,7 @@ LABORED BURNEYS 1                                         100
 :7318.13.00:Ganches e armelas (pitões)
                                                           100
 :7318.16.00:Porcas
-y and the letter of the letter of the                     1007
+                                                          1007
 ```
 
 Page 61
@@ -3457,7 +3389,6 @@ terminare error
                                                                                dimensões finais para uso de veiculos
                                                                                ou autopeças
 :7411.29.00:Outros
-terment and a series
                                                               100
                                                                                Unicamente cortados e conformados nas
                                                                                dimensões finais para uso de veiculos
@@ -3499,7 +3430,7 @@ PREFERENCIAS OUTORGADAS PELA ARGENTINA - INCLUSOES AO ANEXO 1
 :7415.32.00:Outros parafusos; pinos ou pernos e porcas
                                                                 100
 :7415.39.00:Outros
-Commence of the late of the late of                             100
+                                                                100
 :7416 :Molas de cobre.
 :7416.00.00:Molas de cobre.
                                                                 100
@@ -3534,12 +3465,9 @@ Page 63
                                                                                                            December 1981
                                                                        erubados mos com fechos e sembados com fecho du 1850. 1858:
                                                        DOL
-                   Man when the same of the same of the                                           stavômojus:----:
-                                                                      soluties me sobestittu south sob sambedbers on veltulos:
+                                                                                                  stavômojus:----:
                                                                                                      . commos:
                                                                       :comnus; chaves para estes artigos, de metais
-                                                                      stadem eb .siubachet mos .odoet mos seõgamis:
-                                                                 e zorios isnumos statem eb (contrible uo oberges:
                                                                     :Cedeados, fechaduras e ferrolhos (de cheve, de  :0201
                                                       DOL
                                                                                                  zetnadlenet:
@@ -3549,17 +3477,12 @@ Page 63
                                                                    17616.10.00:Taches, pregos, escapulas, paratusos, pinos ou
                                                                                      .oitras ob zerdo sentuo:   9194:
                                                       100
-           MALES PROPERTY OF A  29 / 3 4 / Lune P. S. C. Harrison, Ph. 10.                      .oinimuis eb:----:
-                                                               :. selferiplentes para sexec comprimites ou liqueteltes.:
+                           29 / 3 4 / Lune P. S. C. Harrison, Ph. 10.                           .oinimuis eb:----:
                                                                                                 .oinimufa ob:
-                                                               i.softetentt ue sobinitamos sesse sheq sefnetaties::  2194:
+                                                                                                                2194:
                                                       001
-                                                                         .oinimuls ob .!(sagnes) luves (mengas)!, de sluminio.
-                                                                      . reginu iofiquexe req tobos coor exemple: unices.
-                                                                         .otnimuis ob ,!(asquem) sevui ,zolevolos:
                                                                       .Acessórios para tubos opor exemplo: uniões.  669L:
                               sepadotus uo
-        solutiev ab osu eneq stenit seconanto
         van sobemnotnos e conformados nas
                                                                                                     :7608.20.00:(Cont.)
                                                     Pero. Ad-val. Especifico Mos. Unid. R.Legal:  Isnolpsk  HS/
@@ -3587,14 +3510,14 @@ PREFERENCIAS OUTORGADAS PELA ARGENTINA - INCLUSOES AO ANEXO 1
 :8302.30.00:Outras guarnições, ferragens e artigos
 :-----:semelhantes, para veiculos automôveis              100
                                                                           Exceto: dos tipos utilizados na explota-
-                        AND DESCRIPTION OF PERSONS                        ção submarina de petróleo ou gás, consti- :
+                                                                          ção submarina de petróleo ou gás, consti- :
                                                                           tuidos por camadas flexíveis de aço e
                                                                           camadas de plástico de diâmetro interior :
                                                                           superior a 254 mm
 18307    :Tubos flexíveis de metais comuns, mesmo com
          racessórios.
  :8387.10.00:De ferro ou aco                              100
- CARAMAN AND SERVERY                                                      Unicamente cortados e conformados nas
+                                                                          Unicamente cortados e conformados nas
                                                                           dimensões finais para uso de veículos
                                                                           ou autopecas.
                                                                           Exceto: dos tipos utilizados na explota-
@@ -3705,7 +3628,7 @@ PREFERENCIAS OUTORGADAS PELA ARGENTINA - INCLUSOES AO ANEXO 1
           :ventilador incorporado, mesmo filtrantes.
  :8414.5  :Ventiladores:
 18414.59.00:Outros                                              100
- Company of the second second second                                             Exceto: microventiladores com área de
+                                                                                 Exceto: microventiladores com área de
                                                                                  carcaça inferior a 90 cm2
  :8415    :Máquinas e aparelhos de ar-condicionado contendo :
           :um ventilador motorizado e dispositivos próprios :
@@ -3730,7 +3653,6 @@ Page 67
  lessesses.                                                     ALC: NO
                                                                 100
  :8415.83.00:Sem dispositivo de refrigeração
- the second second second
  :8415.90.00:Partes                                             100
 1-----
  :8418                                                          100
@@ -3785,7 +3707,7 @@ PREFERENCIAS OUTORGADAS PELA ARGENTINA - INCLUSSES AO ANEXO 1
 :8421.31.00:Filtros de entrada de ar para motores de ignição
 :----:por centelha (faísca) ou por compressão                    100
 18929     :Aparelhos mecânicos (mesmo manuais) para projetar.:
-          dispersar ou pulverizar liquidos ou pós;                                              A real of the Ray and the Ray and
+          dispersar ou pulverizar liquidos ou pós;
           :extintores, mesmo carregados; pistolas                                     proprience to a continuous ex-
           :aerográficas e aparelhos semelhantes; máquinas e
           :aparelhos de jato de areia, de jato de vapor e
@@ -3880,19 +3802,17 @@ PREFERENCIAS OUTORGADAS PELA ARGENTINA - INCLUSOES AO ANEXO 1
 :8482    :Rolamentos de esferas, de roletes ou de agulhas.
 :8482.10.00:Rolamentos de esferas                          100
 :8482.20.00:Rolamentos de roletes cônicos, incluidos os
-;-----:conjuntos constituidos por cones e roletes cônicos:
-                                                           100
+;-----:conjuntos constituidos por cones e roletes cônicos:  100
 :8482.30.00:Rolamentos de roletes em forma de tonel        100
 :8482.40.00:Rolamentos de agulhas                          100
 :8482.50.00:Rolamentos de roletes cilándricos              100
 CAMPBELL CONTRACTOR
-:8482.80.00:Outros, incluidos os rolamentos combinados
-granden same en g                                           100
+:8482.80.00:Outros, incluidos os rolamentos combinados      100
+granden same en g
 :8482.9 :Partes:
 :8482.91.00:Esferas, roletes e agulhas                     100
                                                                             Exceto: para canetas esferográficas
 :8482.99.00:Outras                                          1.00
- Carrier of the section of the Sci.
  :8483   :Ārvores (veios) de transmissão (incluídas as
          :árvores de excéntricos (cames) e virabrequins
          :(cambotas)) e manivelas; mancais (chumaceiras) e
@@ -3904,9 +3824,8 @@ granden same en g                                           100
          :cadernais; embreagens e dispositivos de
          :acoplamento, incluidas as juntas de articulação. :
  :8483.20.00; Hancais (chumaceiras) com rolamentos incorporados :  100
- Commence of the Park St.
- :8483.30.00:Mancais (chumaceiras) sem rolamentos; bronzes
- A SECRETARION SET                                          100
+ :8483.30.00:Mancais (chumaceiras) sem rolamentos; bronzes  100
+ A SECRETARION SET
  :8483.50.00:Volantes e polias, incluidas as polias para
  ;----:cadernais                                            100
  :8485.60.00:Embreagens e dispositivos de acoplamento,
@@ -3936,7 +3855,6 @@ transmeasure;
 1-44-------
                                                            100
 :8484.90.00:Outros
-process and a
                                                            100
 18485    :Partes de máquinas ou de aparelhos, não
          :especificadas nem compreendidas em outras posições:
@@ -3987,7 +3905,7 @@ PREFERENCIAS OUTORGADAS PELA ARGENTINA - INCLUSOES AO ANEXO 1
 :8505.11.00:De metal
                                                                100
 :8505.19.00:Outros
-Commence of the second section 2                               100
+                                                               100
 :8505.20.00:Acoplamentos, embreagens, variadores de velocidade:
 -----e freios, eletromagnéticos
                                                                 100
@@ -4024,10 +3942,8 @@ PREFERENCIAS OUTORGADAS PELA ARGENTINA - INCLUSÕES AO ANEXO 1
  : NALADI/ : Tarifa   ------ Regime Geral ---------           Pref.
       /SH : Macional Ad-val. Especifico Moe. Unid. R.Legal:   Perc.
 :8507.80.00:Outros acunuladores
- The second second second second
                                                               100
 :8507.90.00:Partes
- Very market to be a series of the
                                                               100
  :8511    :Aparelhos e dispositivos elétricos de ignição ou
           :de arranque para motores de ignição por centelha :
@@ -4047,7 +3963,6 @@ PREFERENCIAS OUTORGADAS PELA ARGENTINA - INCLUSÕES AO ANEXO 1
 |----:geradores
                                                              100
 :8511.50.00:Outros geradores
-the second second second second
                                                              100
 :8511.80.00:Outros aparelhos e dispositivos
                                                              100
@@ -4109,7 +4024,7 @@ PREFERENCIAS OUTORGADAS PELA ARGENTINA - INCLUSOES AO ANEXO 1
                                                                                Próprios para montagom em superficie
                                                                                (SMD -"Surface Mounted Device")
  :8532.25.00:Com dielétrico de papel ou de plásticos
- CARLES AND ASSESSED.                                          100
+                                                               100
  : 8533   :Resistências elétricas (incluidos os reostatos e
           :os potenciômetros), exceto de aquecimento.
  :8533.2  ¡Outras resistências fixas:
@@ -4134,7 +4049,7 @@ PREFERENCIAS OUTORGADAS PELA ARGENTINA - INCLUSOES AO ANEXO 1
                                                                                 Exceto: potenciômetros
 : 8534   :Circuitos impresos.
 :8534.00.00:Circuitos impressos.
-The second section is                                          100
+                                                               100
 : 8535   :Aparelhos para interrupção, seccionamento,
          :proteção, derivação, ligação ou conexão de
          :circuitos elétricos (por exemplo: interruptores,
@@ -4173,15 +4088,12 @@ Page 76
 
 ```text
                                                                                     .plezoelétricos montados.
-                                                                    stafaino (auf ob sonosaimo sobolb (alémiaq:
-                                                                 re uo solubóm me sebsimom omesm .esolsitovotot:
                                                                           :semicondutores, incluides as células
                                                                    staviznoszofoł zovitizogsib ;zenojubnosimes:
                                                                 :Diodos, transistores e dispositivos semelhantes  19581
-                                                   00 L                                                   A production of the second column at the
+                                                   00 L
                                                                                                     soltu0:09.90.6588;
                                                    001
-                                                                      ("flash") ogsqmilen-kul eb ožpubona gnsq:[1.65.9558:
                                                                                                      sortuo:  . 65. 9528 ·
                                                                                                :efelolventlu:
                                                                   :Lâmpadas e tubos de descarga, exceto de raios  5.9528:
@@ -4191,19 +4103,15 @@ Page 76
                                                                       :de raios ultravioleta ou infravermelhos:
                                                              : Outras lâmpadas e tubos de incandescência, exceto:  S. 9528:
                                                    COL
-                                                                    "zebelez sebebinu me .zerojetorq e ziòrs":00.01.9528:
                                                                                            .lémpadas de arco.
                                                                  :tubos de raios ultravioleta ou infravermelhas;
-                                                             :e zebequel ze e "sebelez sebebinu me .zerojetore :
                                                              :descarge, incluides os artigos denominados "farbis:
                                                              :Lâmpadas e tubos elétricos de incandescência ou de:  65281
                                                    SOL
                                                                                               souteneds sues:
                                                                :8538.l0.00:Quadros, painēis, consoles, cabinas, armāries e
                                                                                . YE. 28 uo 85.28 , 25.28 ze02120q:
-                                                                    seb zonforege zos zebentizob einemisqioning:
-                                                                        ue sylaufoxe emos afeytoenhosen zetna9:  8558:
--intale atgrane eb abnameb eb zerobalont
+                                                                                                                8558:
 (CMC); controladores programávels; con-
 Exceto: comando numerico computadorizado
                                                    100
@@ -4231,9 +4139,9 @@ PREFERENCIAS OUTORGADAS PELA ARGENTINA - INCLUSOES AO ANEXO 1                   
  BC. /SH : Nacional  Ad-val. Especifico Moe. Unid. R.Legal:  Perc.
  :8541.40.00:Dispositivos fotossensiveis semicondutores.
           tem módulos ou em painéis; díodos emissores de luz :
-              THE PROPERTY AND INCIDENT THE                 100
+                                                            100
                                                                             Diodos, emissores de luz (LED), exceto
-             ARRESTS OF A SAME OF                                           próprios para montagem em superfície
+                                                                            próprios para montagem em superfície
                                                                             (SHD ' "Surface Hounted Device") e dio-
                                                                             dos "laser"
  18542   :Circuitos integrados e microconjuntos.
@@ -4327,12 +4235,10 @@ PREFERENCIAS OUTORGADAS PELA ARGENTINA - INCLUSOES AO ANEXO 1
   MALADI/ | Terifa              Regime Geral ----:           Prof.                                              Straight'
       /SH : Mactonal  Ad-val. Especifico Moe. Unid. R.Legal:  Perc.
 :8707.90.00:(Cont.)
- Commence of the latter of the latter of the
                                                             100
  18708    :Partes e acessórios dos veículos automóveis das
  80      :posições 87.01 a 87.05.
 :8708.10.00:Pára-choques e suas partes
- I we see a manage of
                                                             100
 :8708.2  :Outras partes e acessórios de carrocarias
         :(incluides as cabinas):
@@ -4344,7 +4250,6 @@ PREFERENCIAS OUTORGADAS PELA ARGENTINA - INCLUSOES AO ANEXO 1
 :8708.31.00:Guarnições de freios (travões) montadas
                                                             100
 :8708.39.00:Outros
-Commence of the second second
                                                             100
 :8708.50.00:Eixos de transmissão com diferencial, mesmo
 I----- providos de outros órgãos de transmissão
@@ -4366,7 +4271,7 @@ I----- providos de outros órgãos de transmissão
                                                            100
 :8708.94.00:Volentes, barras e caixas, de direção
                                                           100
-18708.99.00:Outros                                        the second section in
+18708.99.00:Outros
 ```
 
 Page 80
@@ -4394,7 +4299,7 @@ PREFERENCIAS OUTORGADAS PELA ARGENTINA - INCLUSOES AO ANEXO 1
 :9025.1  :Termômetros e pirômetros, não combinados com
           :outros instrumentos:
 :9025.11.00:De líquido, de leitura direta
-  A SECRETARY OF SEC.                                            100
+                                                                 100
                                                                                   Exceto: termômetros clinicos
 :9025.19.00:Outros                                               100
                                                                                   Exceto pirômetros ópticos
@@ -4409,7 +4314,6 @@ PREFERENCIAS OUTORGADAS PELA ARGENTINA - INCLUSOES AO ANEXO 1
 :9026.80.00:Outros instrumentos e aparelhos
  1----                                                           100
  :9026.90.00:Partes e acessórios                                 100
- grade a series and a series                                   A SECURITY OF SECURITY
  19027    :Instrumentos e aparelhos para análises físicas ou :
        :quimicas opor exemplo: polarimetros,
           refratômetros, espectrômetros, analisadores de ...:
@@ -4419,19 +4323,17 @@ Page 81
 
 ```text
                                           50 I
-                                                                 uo sbibem ab zanlupėm a zonienegs +zojnemunizni:  1506:
+                                                                                                              1506:
  58.0500 uo 58.0500 ,01.0500 zoōpleodduz
  Exceto: de instrumentos e aparelhos des
                                                    OOL
                                                                                          soinozeose a sathaqi00.09.0509;
                    Exceto: Voltimetros
                                                    001
-                                                                                                           I STATE OF THE STATE OF
                                                                                                      :9050.59.00:00tros
                                                                         :potencia, sem dispositivo registrador:
                                                              rcontrole da tensão, intensidade, resistência ou da:
-                                                                 to abibem end softwantismi e zodienege zonjuo:  2:0206:
-                                                             : games, X, césmices ou outres radiações tonixantes. :
+                                                                                                              2:0206:
                                                               spara medida ou detecção de radiações sita, beta,
                                                                de grandezas elétricas; instrumentos e aparelhos
                                                               storing of solding para medide ou controle
@@ -4446,20 +4348,16 @@ Page 81
       De peso inferior ou janel a 50 kg
                                                    COL
                                                                                       soblupil eb zenobetnop:00.02.8500:
-                                                                     .ofoinete suz mans parelloge so sobiutont:
                                                               .Contadores de gases, liquidos ou de eletricidade.  82081
                       de polarôgrafos
 tos de emissão óptica (emissão atômica),
 optice (emissão atômica), de espectógra-
    Exceto: de espectrômetros de emissão
                                                    COL
-                                                                              soiroses e series ; portes e acessóries
                                                                                      :exposição); micrôtomos.
                                                             :fotomètrices (incluidos os indicadores de tempo de:
                                                                      spera medidas calorimétricas, acústicas ou
-                                                                uo zajmeniamas uo istolineque ogames odastelib:
                                                              seperelhos para ensalos de viscosidade, porosidade:
-                                                                  e zojnemunizni ;[(*zomui) açemui eb uo seseg:
                                                                                                    ( times):    15061
                                                  . Due 9            Ad-val. Especifico Mos. Unid.  Mactonal  E.  HS/
                                                  . 4019                  6100  KEGTES                       MALADIA
@@ -4491,7 +4389,7 @@ PREFERENCIAS OUTORGADAS PELA ARGENTINA - INCLUSOES AO ANEXO 1
                                                                100
                                                                                 Exceto: de bancos do ensalo
 19032    :Instrumentos e aparelhos para regulação ou
-The same  controle, automáticos.
+         controle, automáticos.
 :9032.20.00:Manostates (pressestates)
                                                                100
 :9104    :Relógios para painéis de instrumentos e relógios
@@ -4511,11 +4409,11 @@ parameters.                                                    100
 :9114.10.00:Holas, incluidas as espirais
                                                                100
  :9114.90.00:Outras
- produce the second second second second                       100
+                                                               100
                                                                                 Exceto: coroas; hastes; básculas; rodas;
                                                                                 cotoces
  :9401    :Assentos (exceto os da posição 94.02), mesmo
- distribution of the second  :transformáveis em camas, o suas partes.
+        :transformáveis em camas, o suas partes.
  19401.20.00:Assentos dos tipos utilizados em veiculos
 ```
 
@@ -4547,7 +4445,6 @@ PREFERENCIAS OUTORGADAS PELA ARGENTINA - INCLUSOES AO ANEXO 1
 19613       :Isqueiros e outros acendedores, mesmo mecânicos ou:
             relátricos, e suas partes, exceto pedras e pavios. :
 :9613.90.00:Partes
-termina and an exercise
                                                                                    100
 ```
 
@@ -4567,7 +4464,7 @@ PREFERENCIAS OUTORGADAS PELO CHILE - INCLUSOES AO ANEXO 1
 :3815.1   :Catalisadores em suporte:
 :3815.12.00:Tendo como substância ativa um metal precioso ou
          --: un composto de metal precioso
- property and the second                                         100
+                                                                 100
 :3917     ¡Tubos e seus acessórios (por exemplo: juntas,
 L. :cotovelos, flanges, uniões), de plásticos.
 :3917.3   :Outros tubos:
@@ -4577,7 +4474,6 @@ L. :cotovelos, flanges, uniões), de plásticos.
                                                                                   dimensões finais para uso de veiculos
                                                                                   ou autopeças
 :3917.40.00:Acessórios
-A residence in the second of the second
 7-6-                                                             100
 :3926     :Outras obras de plásticos e obras de outras
 1         :matérias das posições 39.01 a 39.14.
@@ -4630,7 +4526,7 @@ PREFERENCIAS OUTORGADAS PELO CHILE - INCLUSOES AO ANEXO 1
                                                               100
                                                                                Exceto:para máquinas das posições 8429
                                                                                ou 8430 ou da subposição 8479.10 com se- :
-              handed from the production of the first of                       ção de largura superior ou igual a 1.143 :
+                                                                               ção de largura superior ou igual a 1.143 :
                                                                                mm (45"), para aros de diâmetro superior :
                                                                                ou igual a 1.143 mm (45"); radiais para :
                                                                                "dumpers" concebidos para serem utiliza-
@@ -4652,7 +4548,7 @@ PREFERENCIAS OUTORGADAS PELO CHILE - INCLUSOES AO ANEXO 1
           :pneumáticos e "flaps", de borracha.
 :4012.90 :Outros
 :4012.90.10:"Flaps"
-process and the second of                                     100
+                                                              100
 :4012.90.90:Outros
 [essenters]                                                    100
 ```
@@ -4673,7 +4569,6 @@ PREFERENCIAS OUTORGADAS PELO CHILE - INCLUSOES AO ANEXO 1
           caminhoes
                                                                 100
 :4013.90.00:Outras
-process and a second
                                                                 100
 :4016     :Outras obras de borracha vulcanizada não
  20       :endurecida,
@@ -4744,7 +4639,6 @@ PREFERENCIAS OUTORGADAS PELO CHILE - INCLUSOES AO ANEXO 1
                                                                100
 :4825.70.90:Outros
 1-----                                                         100
-process and the second
 :4823.90 :Outros
 :4823.90.10:Juntas
 TARREST STREET,                                                100
@@ -4756,7 +4650,7 @@ TARREST STREET,                                                100
                                                                                 60 g/m2
  15704    :Tapetes e outros revestimentos para pavimentos, de:
           :feltro, exceto os tufados e os flocados, mesmo
- ٠. :confeccionados.
+          :confeccionados.
 ```
 
 Page 89
@@ -4769,7 +4663,7 @@ PREFERENCIAS OUTORGADAS PELO CHILE - INCLUSOES AO ANEXO 1
  NALADI/ : Tarifa     ----- Regime Geral ------                  Perc.
   /SH : Macional Ad-val. Especifico Moe. Unid. R.Logol:
 :5704.90.00:Outros
-to the second section of                                        100
+                                                                100
                                                                                   Unicamente cortados e conformados nas
                                                                                   dimensões finais para uso de veículos
                                                                                   ou autopocas
@@ -4778,7 +4672,7 @@ to the second section of                                        100
           :Capitulo.
 :5911.90  Outros
 :5911.90.90:Outros
-the second property and the second                               100
+                                                                 100
 : 6812   :Amianto (asbesto) trabalhado, en fibras; misturas :
          : à base de amianto ou à base de amiante e carbonate:
          :de magnésio; obras destas misturas ou de amianto :
@@ -4873,8 +4767,8 @@ Page 91
 PREFERENCIAS OUTORGADAS PELO CHILE - INCLUSOES AO ANEXO 1
                                                             ----- REGIME DO ACORDO -----
 : NALADI/ :  Tarifa                                              Prof.
-                          ----- Regime Geral -----               Perc.
-      /SH : Nacional   Ad-val, Especifico Moe. Unid. R.Legal:
+      /SH : Nacional      ----- Regime Geral -----               Perc.
+                       Ad-val, Especifico Moe. Unid. R.Legal:
 :7007.11.10:(Cont.)
  2 Marin American Street
                                                                  100
@@ -4890,7 +4784,7 @@ PREFERENCIAS OUTORGADAS PELO CHILE - INCLUSOES AO ANEXO 1
 1-----
                                                                  100
 :7009    :Espelhos de vidro, mesmo emoldurados, incluídos os:
-No. of Concession,  :espelhos retrovisores.
+        :espelhos retrovisores.
 :7009.10.00:Espelhos retrovisores para veiculos
                                                                 100
                                                                                   Unicamente cortados e conformados nas
@@ -4900,12 +4794,12 @@ No. of Concession,  :espelhos retrovisores.
 30       :éptica de vidro (exceto os da posição 70.15), não :
           :trabalhados opticamente.
 :7014.00.00:Artefatos de vidro para sinelização e elementos de:
-Elementary and a second  --: óptica de vidro (exceto os da posição 70.15), não :
+        --: óptica de vidro (exceto os da posição 70.15), não :
           :trabalhados opticamente.
                                                                 100
 :7306     :Outros tubos e perfis ocos (por exemplo: soldados.:
 10       rebitados, agrafados, ou com os bordos
-Commence of the  :simplesmente aproximados), de ferro ou aço.
+        :simplesmente aproximados), de ferro ou aço.
 :7306.50.00:Outros, soldados, de seção circular, de outras
 |----:ligas de aços
                                                                 100
@@ -4930,7 +4824,7 @@ PREFERENCIAS OUTORGADAS PELO CHILE - INCLUSOES AO AMEXO I
  NALADI/   Tarifa       ---- Regime Geral ---             Perc.
   /SH : Nacional    Ad-val. Especifico Moe. Unid. R.Legal:
 7307.19.00:Outros
-  AND RESIDENCE OF SHARE OF                               100
+                                                          100
                                                                           Exceto: ferro fundido maleável, que
                                                                           não seja de fundição nodular (Dáctil
                                                                           iron) de diâmetro interior superior a
@@ -4939,7 +4833,7 @@ PREFERENCIAS OUTORGADAS PELO CHILE - INCLUSOES AO AMEXO I
 :7307.21.00:Flanges                                        4000
                                                           100
 17307.22.00;Cotovelos, curvas e luvas (mangas), roscados
-to a management of the                                     100
+                                                           100
 :7307.9  :Outros:
 :7307.91.00:Flanges
                                                            100
@@ -4960,12 +4854,12 @@ to a subsequence to a set to                               100
 11       :fundido, ferro ou aço.
 :7315.1  :Correntes de elos articulados e suas partes:
 :7315.11.00:Correntes de rolos
-production and the leading to the                          100
+                                                           100
 :7315.12 :Outras correntes
 17315.12.10:De transmissão
                                                            100
 :7315.12.90:Outras
- graduate and an administration of the                     100
+                                                           100
 ```
 
 Page 93
@@ -5011,7 +4905,7 @@ PREFERENCIAS OUTORGADAS PELO CHILE - INCLUSOES AD ANEXO 1
 :7318.23.00:Rebites
                                                                100
 :7318.24.00:Chavetes, cavilhas e contrapinos ou troços
-terraneau and                                                  100
+                                                               100
 :7325    :Outras obras, moldadas ou fundidas, de ferro
 1        :fundido, ferro ou aço.
 :7325.10.00:De ferro fundido, não maleável
@@ -5044,7 +4938,7 @@ PREFERENCIAS OUTORGADAS PELO CHILE - INCLUSOES AO ANEXO 1
                                                                              ou autopogas
 :7411.2  :De ligas de cobre:
 :7411.21.00:A base de cobre-zinco (latão)
-remainded to the first                                      100
+                                                            100
                                                                              Unicamente cortados e conformados nas
                                                                              dimensões finais para uso de veiculos
                                                                              ou autopeças
@@ -5216,7 +5110,6 @@ PREFERENCIAS OUTORGADAS PELO CHILE - INCLUSOES AO ANEXO 1
          :fendida. de metais comuns; contas e lantejoulas.
          : de metais comuns.
 :8308.10.00:Grampos, colchetes e ilhoses
-the second second second second
                                                               100
 :8310    :Placas indicadoras, placas sinalizadoras,
          iplacas-endereços e placas semelhantes, números, i
@@ -5250,7 +5143,6 @@ PREFERENCIAS OUTORGADAS PELO CHILE - INCLUSOES AO ANEXO 1
                                                            100
                                                                            Exceto: monocilindricos
 :8407.90.00:Outros motores                                 100
- the second of the second of the
 :8408    :Motores de pistão, de ignição por compressão
         :(motores diesel ou semidiesel).
 :8408.20.00:Motores dos tipos utilizados para propulsão de
@@ -5262,7 +5154,7 @@ PREFERENCIAS OUTORGADAS PELO CHILE - INCLUSOES AO ANEXO 1
          184.07 ou 84.08.
 :8409.9  :Outras:
 :8409.99.00:Outras                                         300000
-processors and the extension of                            100
+                                                           100
 18412    Outros motores e máquinas motrizes.
 :8412.2  :Motores hidráulicos:
 :8412.21.80:De movimento retilineo (cilindros)
@@ -5294,7 +5186,7 @@ PREFERENCIAS OUTORGADAS PELO CHILE - INCLUSOES AO ANEXO 1
                                                                             Exceto: microventiladores com àrea de
                                                                             carcaça inferior a 90 cm2
 :8414.90.00:Partes
-Commence of the last of the last of the                    100
+                                                           100
                                                                             Exceto: anéis de pistão para compresso-
                                                                             FRS
 :8415    :Máquinas e aparelhos de ar-condicionado contendo
@@ -5331,7 +5223,7 @@ Page 101
 ```text
                                                         101
 PREFERENCIAS OUTORGADAS PELO CHILE - INCLUSOES AO ANEXO 1
- Programme and the second  DE  - 8                       ----- REGIME DO ACORDO -----
+                       DE  - 8                           ----- REGIME DO ACORDO -----
 : NALADI/ : Terifa   Regime Goral -----                          Prof.
       /SH : Nacional Ad-val. Especifico Moe. Unid. R.Legal:      Perc.
 :8419     :(Cont.)
@@ -5413,12 +5305,12 @@ PREFERENCIAS OUTORGADAS PELO CHILE - INCLUSOES AO ANEXO 1
          principalmente destinadas às máquinas e aparelhos
          :das posições 84.25 a 84.30.
 :8431.20.00:Das máquinas e aparelhos da posição 84.27
- grade to the second second second                           100
+                                                             100
                                                                              Exceto:de outras empilhadeiras não auto-
                                                                              propulsadas
 :8431.3  :Das máquinas e aparelhos da posição 84.28:
 :8431.39.00:Outras
- A second residual to the second re-                         100
+                                                             100
  :8431.4  :Das máquinas e aparelhos das posições 84.26.
          :84.29 ou 84.30:
  :8431.41.00:Caçambas (baldes*), mesmo de mandibulas, pás,
@@ -5440,23 +5332,19 @@ Page 103
                                                     001
                                                                         Lanot so smrot me satelot so zotnemslog:00.02.5848:
                                                     001
-                                                              :=====:conjuntes constituides per cones e reletes cônices:
                                                                      se soliulori, soline de reletes cônicos, incluidos es
                                                     00 t
                                                                                        seretse ab zoinemeloN:00.01.58>8:
                                                                 .eadiuge eb uo seferas, de roletes ou de agulhas.
                      nheiros e cozinhas
-: -ed me sobestittu sogit sob sovitisogsib
   Exceto:de valvulas tipo aerossol ou dos
                                                     100
                                                                                                      zejle9:00.00.18>8:
                                                     001
-                                                                                                          I demonstrate a second
                                                                                         sesi.50.00:Válvulas de retenção:
                                                     OOL
                                                                  lackl.20.00:Yellvulas para transmissões óleo-hidréulicas ou
                                                    001
-                                                                                                          THE RESERVE OF THE PARTY OF
                                                                                 setulito.00.761vulas redutoras de pressão
                                                                      reservatórios, cubas e outros recipientes.
                                                                      :semplhantes, para canalizações, caldeiras;
@@ -5471,7 +5359,6 @@ dissipação de calor, inclusive em cartu- :
                                                    TOO
                                                                 :8475.50.00:Partes e acessórios des máquinas da posição 8471
                                                                                   .SY. P8 & 98. P8 zoögizog zeb:
-                                                               rentineate e sentunêm se robentizab e apenelonine:
                                                                                                    (.inob):     E726:
                                                   Porc. Ad-val. Especifico Hos. Unid. R.Legal:   Mactonal  I HS/
                                                   4019                   eare.  entpos -----      STACT     AIGAJAM :
@@ -5564,10 +5451,10 @@ PREFERENCIAS OUTORGADAS PELO CHILE - INCLUSOES AO AMEXO 1
          :eletrogêneos.
 :8501.10.00:Motores de potência não superior a 37,5 W
                                                            100
-                      NAME AND ADDRESS OF TAXABLE PARTY.                   Exceto: de corrente continua de passo
+                                                                           Exceto: de corrente continua de passo
                                                                            inferior ou igual a 1.8°; universais
 :8501.20.00:Motores universais de potência superior a 37,5 W :
-                                                           100         A CONTRACTOR OF STREET STREET, STREET, ST. ST.
+                                                           100
 :8501.40.00:Outros motores de corrente alternada, monofásicos :
                                                            100
 :8504    :Transformadores elétricos, conversores elétricos :
@@ -5636,7 +5523,6 @@ Page 107
                                                          DOL
                                                                                 solitados obgesilants de sonienas do .50.5128:
                                                                                            :ciclos e automoveis.
-                                                                    ne sobstiliju soqij zob .zobiljise selobsgadneseb:
                                                                            e senobelegeb ,zezind-ghāq eb zenobeqmil:
                                                                           .(62.28 ošįtzoq ab so ofexce) ošįezitanis:
                                                                            sh uo oggenienit eb socinièle sodienedà:  SIEB:
@@ -5649,22 +5535,16 @@ Page 107
                                                                                               resilt, 50, 00: Dutros geradores
                                                         001
                                                                                       Selobeleg:----:
-                                                                        ceco obnancionut casam , supranta eb zerofoff:00.00.1[26:
                                                         001
                                                                                                            PRESENTATION 1
-                                                                               ofice of sentence : sonobludiniste of .00.05. [[38:
                                                         00 T
-                                                                    solliènesm seinsloy (zofengem-zomentb (zofengem:00.05.1128;
                                                         001
                                                                                              odpingt ob zmisV:00.01.1128:
                                                                                                      .297030#:
-                                                                       seize mos zobezilitu seroinutaib-zeroinutnos:
-                                                                  ; a (ofqmexa roq .earobsnrefie a zomenib) zerobereg:
                                                                    : lgnição ou de aquecimento, motores de arranque);
-                                                                     eb zeiev .ofpingt sb zenidod .zofengem-zomenib:
                                                                  : (falsca) ou por compressão (por exemplo, magnetos::
                                                                    de arranque para motores de ignição por centelha
-                                                                   ue efitnet eb zoninjete zovijtzogzib e zonieneda:  IISBI
+                                                                                                                 IISBI
                                                         00 T
                                                                                            :8507.88.00:0utros acumuladores
                                                         00 T
@@ -5730,7 +5610,7 @@ PREFERENCIAS OUTORGADAS PELO CHILE - INCLUSOES AO ANEXO 1
                                                                                  Próprios para montagem em superficie
                                                                                  (SMD - "Surface Hounted Device")
 :8532,22.00:Eletroliticos de aluminio
- grade a second second                                          100
+                                                                100
 ```
 
 Page 109
@@ -5742,7 +5622,6 @@ PREFERENCIAS OUTORGADAS PELO CHILE - INCLUSOES AO ANEXO 1
  MALADI/ : Tarifa     ----- Regime Geral -----:                Prof.
       /SH : Nacional Ad-val. Especifico Moe. Unid. R.Legal:    Perc.
 :8532.29.00:Outros
-the second second section is a
                                                                100
                                                                                 Exceto: próprios para montagem em super-
                                                                                 ficie (SMD - "Surface Hounted Device")
@@ -5771,7 +5650,7 @@ the second second section is a
                                                               100
                                                                                Resistências não lineares, semiconduto-
                                                                                ras, exceto termistores e varistores;
-                THE PARK YOU SEE STREET, SAID AND ADDRESS OF                   potenciómetros de carvão, exceto do tipo :
+                                                                               potenciómetros de carvão, exceto do tipo :
                                                                                dos utilizados para determinar o ângulo :
                                                                                de abertura da borboleta, em sistemas de :
                                                                                injeção de combustivel controlados ele-
@@ -5839,7 +5718,7 @@ Page 111
 ```text
                                                        111
 PREFERENCIAS OUTORGADAS PELO CHILE - INCLUSOES AO ANEXO 1
-          A CONTRACTOR OF                               :---- REGIME DO ACORDO -----
+                                                        :---- REGIME DO ACORDO -----
  MALADI/ : Tarifa     ----- Regime Geral -----                  Prof.
       /SH : Nacional Ad-val. Especifico Moe. Unid. R.Legal:    Perc.
 :8539.21.00: Halógenos, de tungstênio (volfrâmio)
@@ -5848,10 +5727,9 @@ PREFERENCIAS OUTORGADAS PELO CHILE - INCLUSOES AO ANEXO 1
 :8539.29.00:Outros
                                                                100
 :8539.3   :Lâmpadas e tubos de descanga, exceto de raios
-I amount of the  :ultravioleta:
+          :ultravioleta:
 :8539.39 : Outros
 :8539.39.10:Para produção de luz-relâmpago ("flash")
-the service where the property
                                                                100
 :8539.39.90:Outros
                                                                100
@@ -5871,7 +5749,7 @@ the service where the property
                                                                                 Diodos emissores de luz (LED), exceto
                                                                                 próprios para montagem em superficie
                                                                                 (SMD - "Surface Mounted Device") e dio-
-                And I would not said a said of the property                     dos "laser"
+                                                                                dos "laser"
 18542    :Circuitos integrados e microconjuntos.
 4        :eletrônicos.
 :8542.1  :Circuitos integrados monolíticos, digitais:
@@ -5947,7 +5825,6 @@ PREFERENCIAS OUTORGADAS PELO CHILE - INCLUSÕES AO ANEXO 1
  1  NALADI/ : Tarifa ----- Regime Geral ------;
         /SH : Nacional                                                              Perc.
                              Ad-val. Especifico Moe. Unid. R.Legal:
-           OF REAL PROPERTY.
 :8547.10.00:(Cont.)
                                                                                     100
 :8547.20.00:Peças isolantes de plásticos
@@ -5999,9 +5876,9 @@ PREFERENCIAS OUTORGADAS PELO CHILE - INCLUSOES AO ANEXO 1
   NALADI/ : Tarifa         ----- Regime Geral -----                          Perc.
    /SH : Nacional Ad-val. Especifico Moe. Unid. R.Legal:
 :8708.92.00:Silenciosos e tubos de escape
-the second production of the second second                                    100
+                                                                              100
 :8708.93.00:Embreagens e suas partes
-PARTICIPATE FOR THE PARTY.                                                   100
+                                                                             100
 :8708.94.00:Volantes, barras e caixas, de direção
                                                                               100
 :8716 :Reboques e semi-reboques, para quaisquer veiculos;:
@@ -6015,7 +5892,7 @@ PARTICIPATE FOR THE PARTY.                                                   100
             :psicrômetros, registradores ou não, mesmo
             :combinados entre si.
 :9025.90.00:Partes e acessórios
- grant and a second section in the first                                      100
+                                                                              100
 :9026      :Instrumentos e aparelhos para medida ou controle :
    :da vazão (caudal), do nível, da pressão ou de
            :outras características variáveis dos líquidos ou :
@@ -6055,7 +5932,7 @@ PREFERENCIAS OUTORGADAS PELO CHILE - INCLUSOES AO ANEXO 1
                                                                                  Exceto: de espectrômetros de emissão
                                                                                  óptica (emissão atômica), de espectró-
                                                                                  grafos de emissão óptica (emissão atô-
-          CONTRACTOR OF THE STREET                                               mica), de polarógrafos
+                                                                                 mica), de polarógrafos
 :9028     :Contadores de gases, líquidos ou de eletricidade, ;
 i incluídos os aparelhos para sua aferição.
 :9028.20.00:Contadores de liquidos
@@ -6111,7 +5988,7 @@ PREFERENCIAS OUTORGADAS PELO CHILE - INCLUSOES AO ANEXO 1
                                                                            Exceto: de instrumentos e aparelhos das
                                                                            subposições 9030.10, 9030.82 ou 9030.83
 :9031    :Instrumentos, aparelhos e máquinas de medida ou
-         :controle, não especificados nem compreendidos em                    manufactured and the first field the
+         :controle, não especificados nem compreendidos em
          :outras posições do presente Capitulo; projetores
          :de perfis.
 :9031.80.00:Outros instrumentos, aparelhos e máquinas
@@ -6128,12 +6005,12 @@ PREFERENCIAS OUTORGADAS PELO CHILE - INCLUSOES AO ANEXO 1
          :controle, automáticos.
 :9032.10  :Termostatos
 :9032.10.90:Outros                                                                                              GILLER!
-parameter and the                                          100
+                                                           100
 :9032.20.00:Manostatos (pressostatos)
                                                            100
 :9032.8  :Outros instrumentos e aparelhos:
 19032.89.00:Outros
-الوالد والمستحدث فالمراج                                   100
+                                                           100
                                                                            Exceto: equipamento digital para contro-
                                                                            le de veículos ferroviários; instrumen-
                                                                            tos e aparelhos para regulação ou con-
@@ -6209,18 +6086,13 @@ PREFERENCIAS OUTORGADAS PELO CHILE - INCLUSOES AO ANEXO 1
 CHARACTER CO. C.                                      100
 :9613.90.00:Partes
                                                       100
-             personal facilities. A second of the second
              A SHARE STREET, BURNEY STREET, BUT SHE WAS AND RESIDENCE.
-    100     specificable to the second to the transfer
+    100
                                                                                                 SHURETREE
                                                                                                  GENERAL   100
-            a many could give be a set of the day of a respect to a
-            THE PARTY AND ADDRESS OF PARTY AND ADDRESS.
-           الكالم فيها فالمستقل للمستقل المتروجينية رواستستقيت
                                                            - 111
     MAN WAR ARTS ......
     Appropriate to Appropriate                                                                                     11.0
-                       and a property of the
     September 16, so breather Albert 1975 - 197, eight als section
 ```
 
@@ -6290,54 +6162,17 @@ PREFERENCIAS OUTORGADAS PELA ARGENTINA - INCLUSOES AO ANEXO 5
          :liquidos ou gases.
 :8421.9  :Partes:
 :8421.99.00:Outras
-gramma and a second of                                      100
-           THE PART OF THE
+                                                            100
                                                                                                                 GENERA
                                                               140
                                                                  11 12 12
-  THE SALE OF THE PARTY WAS A STREET, LANCE SHOWS AND ADDRESS OF THE SALE SHAPE AND
-           CONTRACTOR OF THE PROPERTY AND ADDRESS.
            tigo methy in many children in each
-                                                                               taken a top of the second state of the second
-```
-
-Page 121
-
-```text
-                                                                          121
-PREFERENCIAS OUTORGADAS PELO CHILE - INCLUSOES AO ANEXO 5
-                                              I C A                             ---- REGIME DO ACORDO -----
-  MALADI/ : Tarifa           ------ Regime Geral ------                             Prof.
-        /SH : Macional Ad-val. Especifico Moe. Unid. R.Legal:                       Perc.
- :4010       :Correias transportadoras ou de transmissão, de
-             :borracha vulcanizada.
-:4010.2     :Correias de transmissão:
-:4010.21.00:Correias de transmissão sem fim, de seção
-|----:trapezoidal, mesmo estriadas. com uma
-             circunferência superior a 60 cm, mas não superior
-             ra 180 cm
-                                                                                    100
-:4010.22.00:Correlas de transmissão sem fim, de seção
-:----:trapezoidal, mesmo estriadas, com uma
-             circunferência superior a 180 cm, mas não superior:
-             :a 240 cm
-                                                                                    100
-:4010.29.00:Outras
-provide the second second second
-                                                                                    100
-:8421        :Centrifugadores, incluidos os secedores
-            :centrifugos; aparelhos para filtrar ou depurar
-            :liquidos ou gases.
-18421.9     (Partes:
-:8421.99.00:Outres
-                                                                                   100
 ```
 
 Page 123
 
 ```text
   isababinu 00051 -2005 :zababinu 000ff
-  -pooz (sapepţun cooot -gooz (sapepţun
   com o seguinte cronograma: 2002- 9000
 8704.21.00, 8704.31.00, de conformidade
     .00.09.2078 .00.25.2078 .00.SE.2078
@@ -6349,8 +6184,6 @@ Page 123
                                                                .Outros veiculos com motor de pistão alternativo,  S. 5078:
                                                                   :("break" ou "station wagon") e es de corrida.
                                                                  :87.02), incluidos os veiculos do tipo femiliar
-                                                                    citransporte de pessoss (exceto os da prosteño:
-                                                                     shed zobideshos efineinationing slevenotue:
                                                                     :Automóveis de passageiros e outres veiculos
   Ver quote indicada no item 8702,10.00
                                                   00 T                                                     Incomment
@@ -6361,8 +6194,6 @@ conformidade com o seguinte cronograma:
 Quote conjunts com o item 8702.90.00, de
                                                    COL
                                                                                       (Laselbimes uo feseib):-----
-                                                                 ogazanemos nos ogatust eb .egazte eb notom mos:00.01.5078:
-                                                                     .(whotubnos) sizinotom o objuismi valem uo:
                                                              :Veiculos automóvels para transporte de dez pessoss:  S078:
                              BI oxenA
    quota ver preferências outorgadas no
@@ -6370,19 +6201,18 @@ Quote conjunts com o item 8702.90.00, de
      500 unidades; 2006- Livre Combreio
 -2005 (zebebinu 000 -2005 (zebebinu 025
   cronograma: 2002- 500 unidades; 2005-
-   siniuges o mos obrose eb .00.00.8078                                        man feld of a substitute to the feet
+   siniuges o mos obrose eb .00.00.8078
     ,00.09.2078 ,00.02.2078 ,00.05.2078
     .00.05.2078 .00.01.2078 .00.09.2078
     .00.52.0078 .00.25.0018 .00.55.0078
  Quota conjunta com os itens 8704.10.00
                                                   00 T
-                                                                       seupodon-imes eneq zoinčívobon senofant:00.05.1078:
                                                                                                     . (60, 78:     - 1
                                                                  :Tratores (exceto os carros-tratores da postção  IOTS:
                                                  Porc. * Legecifico Mos. Unid. R.Legal:          Mactonal  · HS/
                                                                         Regime Geral                        MALADIA
                                                  . 4009
-                             With the second section in the  :----- SECIME DO VCOSDO
+                                     :----- SECIME DO VCOSDO
                                                               PREFERENCIAS OUTORGADAS PELA ARGENTINA - INCLUSOES AO ANEXO 7
                                                            152
 ```
@@ -6407,12 +6237,12 @@ PREFERENCIAS OUTORGADAS PELA ARGENTINA - INCLUSOES AO ANEXO 7
                                                         100
                                                                         Ver quota indicada no item 8703.21.00
 :8703.24.00:De cilindrada superior a 3.000 cm3
-Contract to the second section of the                   100
+                                                        100
                                                                         Ver quota indicada no item 8703.21.00
 18703.3  :Outros veículos, com motor de pistão, de ignição
 : :por compressão (diesel ou semidiesel):
 :8703.31.00:De cilindrada não superior a 1.500 cm3
-the second and the second section by the                100
+                                                        100
                                                                         Ver quota indicada no item 8703.21.00
                                                                                                                SECRETAIN.
 :8703.32.00:De cilindrada superior a 1.500 cm3, mas não                                                         BENERA
@@ -6420,7 +6250,7 @@ the second and the second section by the                100
                                                         100
                                                                         Ver quota indicada no item 8703.21.00
 :8703.33.00:De c11indrada superior a 2.500 cm3
-CHARLES AND ADDRESS.                                    100
+                                                        100
                                                                         Ver quota indicada no item 8703.21.00
 :8703.90.00:Outros
                                                         100
@@ -6445,7 +6275,7 @@ PREFERENCIAS OUTORGADAS PELA ARGENTINA - INCLUSOES AO ANEXO 7
 :8704.2  :Outros, com motor de pistão, de ignição por
 1        :compressão (diesel ou semidiesel):
 :8704.21.00:De peso em carga máxima não superior a 5 t                                                           Saperia
-Commence of the second                                      100
+                                                            100
                                                                             Ver quota indicada no item 8703.21.00
 :8704.22.00:De peso em carga máxima superior 5 t, mas não
 :----: superior a 20 t
@@ -6456,7 +6286,7 @@ Commence of the second                                      100
                                                                             Ver quota indicada no item 8701.20.00
 :8704.3  :Outros, com motor de pistão, de ignição por
          tcentelha (faisca):
-:8704.31.00:De peso em carga máxima não superior a 5 t                     Black College of Law Street Law
+:8704.31.00:De peso em carga máxima não superior a 5 t
                                                            100
                                                                             Ver quota indicada no item 8703.21.00
 :8704.32.00:De peso em carga máxima superior a 5 t
@@ -6507,12 +6337,9 @@ PREFERENCIAS OUTORGADAS PELA ARGENTINA - INCLUSOES AO ANEXO 7
                                                          100
                                                                         Ver quota indicada no item 8701.20.00
                                                                         Chassis correspondentes a caminhões
-                   The second second second second                      Ver quota indicada no item 8702.10.00
+                                                                        Ver quota indicada no item 8702.10.00
                                                                         Chassis correspondente a ônibus
                                                                                                                Seme MAN
-                                                                             AND REPLECIAL PROPERTY AND ADMINISTRATION OF THE PARTY OF THE PARTY.
-             AND REPORT OF SHAPE OF SHAPE OF SHAPE
-            marginal transfer on example of an administration
                        Fire - - pelling target ----
 ```
 
@@ -6549,7 +6376,7 @@ PREFERENCIAS OUTORGADAS PELO CHILE - INCLUSOES AD ANEXO 7
                                                                                 2002 a 2005: 400 unidades anuais;
                                                                                 2006 - Livre Comércio
 :8702.90.00:Outros
-THE RESERVE OF STREET                                          100
+                                                               100
                                                                                 Ver quota indicada no item 8702.10.00
 COMMON INC.
 18703    :Automóveis de passageiros e outros veiculos
@@ -6674,7 +6501,7 @@ PREFERENCIAS OUTORGADAS PELO CHILE - INCLUSOES AO ANEXO 7
  NALADI/ : Tarifa         ----- Regime Geral -----:            Perc.
   /SH : Nacional Ad-val. Especifico Moe. Unid. R.Legal:
 :8705.10.00:(Cont.)
-  the factor of the factor of the                              100
+                                                               100
                                                                                 Ver quota indicada no item 8701.20.00
 :8705.20.00:Torres ("derricks") automóveis, para sondagem ou
 ;----:perfuração
@@ -6684,16 +6511,15 @@ PREFERENCIAS OUTORGADAS PELO CHILE - INCLUSOES AO ANEXO 7
                                                                100
                                                                                 Ver quota indicada no item 8701.20.00
 :8705.40.00:Caminhões-betoneiras
-parameter and the leaf                                         100
-                                                                                Ver quota indicada no item 8701.20.00
-18705.90.00:Outros
                                                                100
-              and the same and the same that the                                Exceto: caminhões para a determinação
+                                                                                Ver quota indicada no item 8701.20.00
+18705.90.00:Outros                                             100
+                                                                                Exceto: caminhões para a determinação
                                                                                 de parâmetros físicos característicos
                                                                                 (perfilagem) de poços petroliferosVer quota indicada no item 8701.20.00
 :8706    :Chassis com motor para os veículos automóveis das :
 : :posições 87.01 a 87.05.
-:8706.00.00:Chassis com motor para os veículos automóveis das :                  position of the state of the state of the
+:8706.00.00:Chassis com motor para os veículos automóveis das :
     -----:posições 87.01 a 87.05.
                                                                100
                                                                                 Ver quota indicada no item 8701.20.00
