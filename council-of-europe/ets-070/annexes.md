@@ -898,9 +898,9 @@ FRANKRIJK
 
 BONDSREPUBLIEK DUITSLAND
 
-L Strafbefehl (Artikelen 407-412 van het Wetboek van Strafprocesrecht).
+L Strafbefehl (Artikelen 407-412 van het Wetboek van Strafproces-recht).
 
-2. Strafverfügung (Artikel 413 van het Wetboek van Strafprocesrecht).
+2. Strafverfügung (Artikel 413 van het Wetboek van Strafproces-recht).
 
 3. Bussgeldbescheid (Artikelen 65-66 van de wet van 24 mei 1968
 
@@ -908,7 +908,7 @@ BGBL 1968 I, 481).
 
 ITALIË
 
-1. Decreto penale (Artikelen 506-5.10 van het Wetboek van Strafprocesrecht).
+1. Decreto penale (Artikelen 506-5.10 van het Wetboek van Straf-procesrecht).
 
 2. Decreto penale, voor fiscale zaken (wet van 7 januari 1929, No. 4).
 
@@ -966,7 +966,7 @@ Ordonnance pénale (Freiburg, Valais).
 
 TURKIJE
 
-Ceza Kararnamesi (Artikelen 386-91 van het Wetboek van Strafprocesrecht) en alle andere besluiten waarbij de administratieve autoriteiten straffen opleggen.
+Ceza Kararnamesi (Artikelen 386-91 van het Wetboek van Straf-procesrecht) en alle andere besluiten waarbij de administratieve autoriteiten straffen opleggen.
 
 D. GOEDKEURING
 
