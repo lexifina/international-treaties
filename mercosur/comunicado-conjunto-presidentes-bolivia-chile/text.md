@@ -10,13 +10,13 @@ DO MERCOSUL, BOLÍVIA E CHILE
 
 2. Destacaram a importância do MERCOSUL ampliado com Bolívia e Chile como mecanismo efetivo de interação construtiva em face dos requerimentos da nova ordem econômica mundial. Neste sentido, reiteraram que o mesmo constitui um projeto prioritário na agenda política externa dos Países do MERCOSUL, Bolívia e Chile.
 
-3. Comprometeram-se a continuar trabalhando de forma coordenada para encontrar uma resposta adequada que permita superar os efeitos do impacto da crise financeira internacional sobre as estruturas produtivas da subregião.
+3. Comprometeram-se a continuar trabalhando de forma coordenada para encontrar uma resposta adequada que permita superar os efeitos do impacto da crise financeira internacional sobre as estruturas produtivas da sub-região.
 
 4. Congratularam-se pela contribuição e cooperação dos países associados nos foros do MERCOSUL em que participam.
 
 5. Ressaltaram a transcendência política que atribuem ao Protocolo de Ushuaia sobre Compromisso Democrático no MERCOSUL, a República da Bolívia e a República do Chile, assinado na cidade de Ushuaia, República Argentina, em 24 de julho de 1998, que expressa a plena vigência das instituições democráticas como condição essencial para o desenvolvimento do processo de integração subregional.
 
-6. Congratularam-se pela entrada em vigor, em abril de 1999, do Acordo sobre Serviços Aéreos Sub-regionais, que permite a realização de novos serviços aéreos na subregião, contribuindo para a integração e o desenvolvimento aerocomercial dos países signatários.
+6. Congratularam-se pela entrada em vigor, em abril de 1999, do Acordo sobre Serviços Aéreos Sub-regionais, que permite a realização de novos serviços aéreos na sub-região, contribuindo para a integração e o desenvolvimento aerocomercial dos países signatários.
 
 7. Assinalaram sua complacência pelo desenvolvimento dinâmico registrado no exame de diferentes assuntos no âmbito do Foro de Consulta e Concertação Política, como resultado do qual promove-se um avanço importante na dimensão política do processo de integração, com base na reafirmação dos valores democráticos.
 
