@@ -330,7 +330,7 @@ Da Prisão Preventiva
 
 5: Se a pessoareclamadavier a ser posta em liberdadeem virtude do disposto no parágrafo anterior, o Estado Parte requerente somente poderá solicitar nova prisão da pessoareclamadamediante pedido âomial de extradição.
 
-C A P Í TU L O IX
+CAPÍTULO IX
 
 Da Segurança,Ordem Pública e Outros InteressesEssenciais
 
@@ -342,7 +342,7 @@ Excepcionalmente, e com a devida fundamentação, o Estado Parte requerido poder
 
 ''i7 3 ': " z# ;k=::;=#'
 
-C A P í T U L O 'X
+CAPíTULO 'X
 
 Das Disposições Finais
 
