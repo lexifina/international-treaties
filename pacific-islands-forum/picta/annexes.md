@@ -102,7 +102,7 @@ Flakes 1904.2000 35% Other prepared food obtained by the swelling or 1904.9000 3
 
 Potatoes chips or French fries, prepared or 2004.2000 35% preserved, frozen
 
-Potatoes, prepared or preserved, not frozen 2005.2000 35% Vegetables, fruits, nuts, fruit-peel and other parts of 2006.0000 35% plants, preserved by sugar (drained,glace, crystallised) lams 2007.1020 35% Marmalades 2007.1040 35% Ground-nuts (peanuts) 2008.1110 35% Peanut butter 2008.1120 35% Pineapples - Prepared or preserved 2008.2000 35% Citrus fruits - Prepared or preserved 2008.3000 35% Concentrated fruit juices in the form of crystals of 2009.9020 35%
+Potatoes, prepared or preserved, not frozen 2005.2000 35% Vegetables, fruits, nuts, fruit-peel and other parts of 2006.0000 35% plants, preserved by sugar (drained,glace, crystallised) lams 2007.1020 35% Marmalades 2007.1040 35% Groundnuts (peanuts) 2008.1110 35% Peanut butter 2008.1120 35% Pineapples - Prepared or preserved 2008.2000 35% Citrus fruits - Prepared or preserved 2008.3000 35% Concentrated fruit juices in the form of crystals of 2009.9020 35%
 
 .
 
@@ -120,7 +120,7 @@ Carbon or similar copying paper, size A3 or under 4816.1010 25% Self-copy paper,
 
 Boxes, pouches, wallets and writing compendiums, 4817.3000 25% of paper
 
-Tablecloths and serviettes 4818.3000 25% Articles of apparel and clothing accessories (Paper) 4818.5000 25% Others - as defined in heading 4818 4818.9000 25% Sacks and bags (having a base width less than 40cm) 4819.4000 25% Registers, account books, note books, order books, 4820.0000 25% receipt books, letter pads, memorandum pads, diaries, exercise books; binders, folders and file covers; manifold business forms and inter-leaved carbon sets; albums for samples or for coll.ections (except 4820.2000 Exercise Books & Computer Stationery)
+Tablecloths and serviettes 4818.3000 25% Articles of apparel and clothing accessories (Paper) 4818.5000 25% Others - as defined in heading 4818 4818.9000 25% Sacks and bags (having a base width less than 40cm) 4819.4000 25% Registers, account books, note books, order books, 4820.0000 25% receipt books, letter pads, memorandum pads, diaries, exercise books; binders, folders and file covers; manifold business forms and interleaved carbon sets; albums for samples or for coll.ections (except 4820.2000 Exercise Books & Computer Stationery)
 
 Labels, printed 4821.1000 25% Other paper and paperboard 4823.0000 25% Picture postcards 4909.0030 25% Other cards 4909.0090 25% Calendars of any kind, printed, including calendar 4910.0000 25% blocks
 
