@@ -634,13 +634,13 @@ Raina blvd. 6, Riga, LV-1050, Latvia
 
 Phone: + 371 6 7219263
 
-Fax. + 371 6 2271005 email: kanceleja@iem.gov.lv
+Fax. + 371 6 2271005 e-mail: kanceleja@iem.gov.lv
 
 2) the Prosecutor General’s Office
 
 O. Kalpaka blvd. 6, Riga, LV-1801, Latvia Phone: + 371 6 7044400
 
-Fax. + 371 6 7044449 email: gen@lrp.gov.lv
+Fax. + 371 6 7044449 e-mail: gen@lrp.gov.lv
 
 Litouwen, 26 november 2002
 
@@ -764,7 +764,7 @@ Tel. + 420 974836532
 
 Cell phone: + 420 603191373
 
-Fax: + 420 974836519 email: npdc@mvcr.cz
+Fax: + 420 974836519 e-mail: npdc@mvcr.cz
 
 The Czech Republic communicates, pursuant to Article 17, paragraph 3, of the Agreement, that the authority competent for the notiﬁcation of the exercise of preferential jurisdiction, under Article 14 of the Agreement, and for all other notiﬁcations or communications under the Agreement shall be:
 
@@ -778,7 +778,7 @@ Vysehradrská 16
 
 Tel. + 420 221997925
 
-Fax: + 420 221997919 email: om@msp.justice.cz
+Fax: + 420 221997919 e-mail: om@msp.justice.cz
 
 Turkije, 6 oktober 2004
 
