@@ -466,7 +466,7 @@ Article ()
 
 3) Au x fins de la di sp ositi on de l' alinéa pr écéd en t, « exploitati on industriell e » sig nifie « la fa brication d'un produit breveté, l'emp lo i d 'un pro céd é breveté ou l 'util isation, pour une fa b rication, d 'une machine brevetée, par un établissement effectif et sérieux et dans une me sure appropriée et raisonnab le eu égard a ux circonstances ».
 
-4) Sur requête présentée , au plus tôt six mois et a u plus tard un mois avant l' expiration du brevet visée à l'alinéa 2) précéd ent, par le titulaire d'un brevet ou par le bénéficiaire d'une licence inscrite au registre d e s brevets, et sous ré serve du pai ement d'une ta xe d ont le montant es t fixé par voie réglementaire, l'Orga- n isatio n peut prolonger la durée du brevet pour un e a u tre péri ode de cinq a ns si le requérant prouve, à la sa tisfactio n de l'Organisation, que l'invention protégée par ledit brevet est l'objet d 'une exp loitation industrielle sur le territoire de l'un des Et ats membres, à la date de la requête.
+4) Sur requête présentée , au plus tôt six mois et a u plus tard un mois avant l' expiration du brevet visée à l'alinéa 2) précéd ent, par le titulaire d'un brevet ou par le bénéficiaire d'une licence inscrite au registre d e s brevets, et sous ré serve du pai ement d'une ta xe d ont le montant es t fixé par voie réglementaire, l'Orga- n isatio n peut prolonger la durée du brevet pour une au tre péri ode de cinq a ns si le requérant prouve, à la sa tisfactio n de l'Organisation, que l'invention protégée par ledit brevet est l'objet d 'une exp loitation industrielle sur le territoire de l'un des Et ats membres, à la date de la requête.
 
 Article 7
 
