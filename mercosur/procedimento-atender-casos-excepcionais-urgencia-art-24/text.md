@@ -86,7 +86,7 @@ Quando o Tribunal denegar uma solicitação por entender que não há uma viola�
 
 Art. 12 - Os gastos de funcionamento do TPR serão cobertos conforme o estabelecido no artigo 36 do Protocolo de Olivos. O TPR poderá impor o pagamento desses gastos à parte que tenha atuado com dolo ou má fé.
 
-Art. 13 - O TPR incluirá em suas Regras de Procedimento, as regras correspondentes à tramitação do procedimento previsto nesta Decisão, por meio do qual priorizará a utilização de meios de comunicação à distância, tais como fax ou correio eletrônico. No caso em que o TPR considere necessário reunirse, informará previamente os Estados Partes envolvidos para que estes provejam os fundos necessários para tanto.
+Art. 13 - O TPR incluirá em suas Regras de Procedimento, as regras correspondentes à tramitação do procedimento previsto nesta Decisão, por meio do qual priorizará a utilização de meios de comunicação à distância, tais como fax ou correio eletrônico. No caso em que o TPR considere necessário reunir-se, informará previamente os Estados Partes envolvidos para que estes provejam os fundos necessários para tanto.
 
 SECRETARIA DO MERCOSUL
 
