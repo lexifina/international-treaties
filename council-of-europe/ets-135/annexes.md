@@ -180,7 +180,7 @@ In herinnering roepend dat het Comité van Ministers van de Raad van Europa Res�
 
 Herinnerend aan Aanbeveling nr. 5 inzake doping, aangenomen door de 2e Internationale Conferentie van Ministers en Hoge Ambtenaren verantwoordelijk voor Sport en Lichamelijke Opvoeding, georganiseerd door Unesco te. Moskou (1988).; ..
 
-Niettemin vastbesloten nadere maatregelen te nemen, in hechtere samenwerking, gericht op de vermindering en uiteindelijke uitbanning van: doping i n d e sport op basis van de in die akten vervatte ethische w a a r d e n e n praktische maatregelen, ••; <;• ..-.••••'•.•. zijn het volgende overeengekomen:
+Niettemin vastbesloten nadere maatregelen te nemen, in hechtere samenwerking, gericht op de vermindering en uiteindelijke uitbanning van: doping inde sport op basis van de in die akten vervatte ethische w a a r d e n e n praktische maatregelen, ••; <;• ..-.••••'•.•. zijn het volgende overeengekomen:
 
 " . ' . •''• •,' ... • A r t i k e l 1 . ' •" •'. '''•'.
 
@@ -188,7 +188,7 @@ Doel van de Overeenkomst
 
 De Partijen verbinden zich ertoe, in hét streven naar de vérminde-ring en'uiteindelijke uitbanning van doping in'de sport, binhen de grenzen van hun onderscheiden constitutionele bepalingen; de noodzakelijke stappen te nemen om de bepalingen van déze Overeenkomst toe te passen. " • •" • ' '
 
-• ..'••• ' .•'••': ... . - A r t i k e l 2 . ' , • : ' • . : . '•-.. ..-..
+• ..'••• ' .•'••': .... - Artikel 2. ', •: ' •.:. '•-.. ..-..
 
 Begripsomschrijvingen en werkingssfeer van de Overeenkomst
 
@@ -206,7 +206,7 @@ c. „sportmensen: personen die regelmatig deelnemen aan georganiseerde sportact
 
 Coördinatie-op binnenlands niveau '
 
-1. De Partijen coördineren de beleidslijnen en maatregelen van hun- overheidsdiensten,en andere openbare organen* die betrokken z i j n b i j d e . ' b e s t r i j d i n g v a n d o p i n g . m d e s p o r t . ••••<•••••: •••'•' •<•-.
+1. De Partijen coördineren de beleidslijnen en maatregelen van hun- overheidsdiensten,en andere openbare organen* die betrokken zijn bij de . ' b e s t r i j d i n g v a n d o p i n g . m d e s p o r t . ••••<•••••: •••'•' •<•-.
 
 2. Zij dragen er zorg voor dat deze Overeenkomst in de praktijk wordt toegepast, en met name dat aan de vereisten, krachtens artikel 7 wordt voldaan, door de uitvoering van een aantal bepalingen van deze Overeenkomst, wanneer er aanleiding toe is, op te dragen aan een aangewezen gouvernementele of niet-gouvernementele sportautori-teit of sportorganisatie.
 
@@ -230,7 +230,7 @@ d. het sluiten van overeenkomsten door sportorganisaties waarbij wordt toegestaa
 
 4. De Partijen behouden zich het recht voor regelingen ter bestrijding van doping aan te nemen en op eigen initiatief en voor eigen verantwoordelijkheid dopingcontroles tehouden, mits deze verenigbaar zijn met de desbetreffende beginselen van deze Overeenkomst.
 
-• • • ' . . • ' . A r t i k e l 5 ......' '" . .
+• • • '.. • '. Artikel 5 ......' '"..
 
 Laboratoria
 
@@ -248,9 +248,9 @@ b.. passende programma's uit te voeren voor onderzoek en ontwikkeling betreffend
 
 c. nieuwe gegevens uit hun onderzoeken snel te publiceren en te verspreiden. . ""• ' : ': ' '; •'•'•• . ' ;
 
-A r t i k e l 6 . .
+Artikel 6..
 
-•:•. ' ••• . . O n d e r w i j s . . . ,..',.',. . [ ' . ,
+•:•. ' •••.. Onderwijs... ,..',.',.. [ '.,
 
 1. De Partijen verbinden zich ertoe voorlichtingsprogramma's en informatiecampagnes, te ontwerpen, en uit te voeren, .'wanneer er aanleiding toe is in samenwerking met de betrokken sportorganisaties en de massamedia, waarin de nadruk wordt gelegaVop de gevaren voor de.gezondheidi:inherent aan, doping en op de schade die doping toebrengt aan de ethische w,aarden in de sport. Die programma's en campagnes worden gericht,op.,zowel jongeren op scholen en bij sportverenigingen als hun ouders, alsmede op volwassen sportmensen, sportfunctionarissen, coaches en trainers. Voor degenen die werkzaam zijn op medisch gebiedi-zalin deze onderwijsprogramma's d e n a d r u k w o r d e n ' g e l e g d ' ó p d e m e d i s c h e e t h i e k . ••.••'• - ••••• '•• 2-.- De Partijen verbinden zich tot het stimuleren en bevorderen van onderzoek, in samenwerking met debetrokken regionale, nationale en internationale sportorganisaties, naar manieren en middelen om wetenschappelijk gebaseerde fysiologische en psychologische trainingsprogramma's te ontwerpen waarin de integriteit van de individu wordt geëerbiedigd. . •• .
 
