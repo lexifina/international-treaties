@@ -278,7 +278,7 @@ Communication entre autorités désignées
 
 1. Les autorités désignées en vertu de l’article 17 communiquent directement entre elles.
 
-2. Lorsque, pour toute raison, une communication directe s’avère impraticable, les Parties peuvent convenir d’utiliser les réseaux de communication de l’OIPC-Interpol ou ceux du Conseil de coopération doua-nière.
+2. Lorsque, pour toute raison, une communication directe s’avère impraticable, les Parties peuvent convenir d’utiliser les réseaux de communication de l’OIPC-Interpol ou ceux du Conseil de coopération douanière.
 
 Article 19
 
