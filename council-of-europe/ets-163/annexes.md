@@ -188,7 +188,7 @@ Article 8, paragraph 2
 
 This provision shall not be interpreted as laying down an absolute prohibition. Exceptions could be made, for instance, in the following cases:
 
-a) if an employed woman has been guilty of misconduct which jus-tiﬁes breaking off the employment relationship;
+a) if an employed woman has been guilty of misconduct which justiﬁes breaking off the employment relationship;
 
 b) if the undertaking concerned ceases to operate;
 
@@ -268,7 +268,7 @@ Articles 21 and 22
 
 2. The terms ‘‘national legislation and practice’’ embrace as the case may be, in addition to laws and regulations, collective agreements, other agreements between employers and workers’ representatives, customs as well as relevant case law.
 
-3. For the purpose of the application of these articles, the term ‘‘undertaking’’ is understood as referring to a set of tangible and intan-gible components, with or without legal personality, formed to produce goods or provide services for ﬁnancial gain and with power to determine its own market policy.
+3. For the purpose of the application of these articles, the term ‘‘undertaking’’ is understood as referring to a set of tangible and intangible components, with or without legal personality, formed to produce goods or provide services for ﬁnancial gain and with power to determine its own market policy.
 
 4. It is understood that religious communities and their institutions may be excluded from the application of these articles, even if these institutions are ‘‘undertakings’’ within the meaning of paragraph 3. Establishments pursuing activities which are inspired by certain ideals or guided by certain moral concepts, ideals and concepts which are protected by national legislation, may be excluded from the application of these articles to such an extent as is necessary to protect the orientation of the undertaking.
 
@@ -292,7 +292,7 @@ Articles 21 et 22
 
 3. Aux ﬁns d’application de ces articles, le terme «entreprise» est interprété comme visant un ensemble d’éléments matériels et immaté-riels, ayant ou non la personnalité juridique, destiné à la production de biens ou à la prestation de services, dans un but économique, et disposant du pouvoir de décision quant à son comportement sur le marché.
 
-4. Il est entendu que les communautés religieuses et leurs institutions peuvent être exclues de l’application de ces articles même lorsque ces institutions sont des «entreprises» au sens du paragraphe 3. Les établissements poursuivant des activités inspirées par certains idéaux ou gui-dées par certains concepts moraux, idéaux et concepts protégés par la législation nationale, peuvent être exclus de l’application de ces articles dans la mesure nécessaire pour protéger l’orientation de l’entreprise.
+4. Il est entendu que les communautés religieuses et leurs institutions peuvent être exclues de l’application de ces articles même lorsque ces institutions sont des «entreprises» au sens du paragraphe 3. Les établissements poursuivant des activités inspirées par certains idéaux ou guidées par certains concepts moraux, idéaux et concepts protégés par la législation nationale, peuvent être exclus de l’application de ces articles dans la mesure nécessaire pour protéger l’orientation de l’entreprise.
 
 58
 
@@ -434,7 +434,7 @@ It is understood that paragraph 2 does not cover sexual harassment.
 
 Article 27
 
-It is understood that this article applies to men and women workers with family responsibilities in relation to their dependent children as well as in relation to other members of their immediate family who clearly need their care or support where such responsibilities restrict their possibilities of preparing for, entering, participating in or advanc-ing in economic activity. The terms ‘‘dependent children’’ and ‘‘other members of their immediate family who clearly need their care and support’’ mean persons deﬁned as such by the national legislation of the Party concerned.
+It is understood that this article applies to men and women workers with family responsibilities in relation to their dependent children as well as in relation to other members of their immediate family who clearly need their care or support where such responsibilities restrict their possibilities of preparing for, entering, participating in or advancing in economic activity. The terms ‘‘dependent children’’ and ‘‘other members of their immediate family who clearly need their care and support’’ mean persons deﬁned as such by the national legislation of the Party concerned.
 
 Articles 28 and 29
 
@@ -912,7 +912,7 @@ Teneinde de doeltreffende uitvoering van het recht van personen met een handicap
 
 79 13 in een normale werkomgeving in dienst te nemen en in dienst te houden en de arbeidsomstandigheden aan te passen aan de behoeften van de personen met een handicap, of, waar dat vanwege de handicap niet mogelijk is, zorg te dragen voor beschutte arbeid die is aangepast aan het niveau van de handicap. In bepaalde gevallen kunnen dergelijke maatregelen inschakeling van gespecialiseerde bemiddelingsbureaus inhouden;
 
-3. hun volledige sociale integratie en participatie in het gemeenschapsleven te bevorderen door in het bijzonder maatregelen te treffen, met inbegrip van technische hulpmiddelen, die gericht zijn op het over-winnen van belemmeringen met betrekking tot communicatie en mobi-liteit en op het toegang verschaffen tot vervoer, huisvesting, culturele activiteiten en vrijetijdsbesteding.
+3. hun volledige sociale integratie en participatie in het gemeenschapsleven te bevorderen door in het bijzonder maatregelen te treffen, met inbegrip van technische hulpmiddelen, die gericht zijn op het over-winnen van belemmeringen met betrekking tot communicatie en mobiliteit en op het toegang verschaffen tot vervoer, huisvesting, culturele activiteiten en vrijetijdsbesteding.
 
 Artikel 16
 
@@ -1456,7 +1456,7 @@ Artikelen 21 en 22
 
 Artikel 22
 
-1. Deze bepaling tast noch de bevoegdheden en verplichtingen van de Staten met betrekking tot het aannemen van gezondheids- en veilig-heidsvoorschriften met betrekking tot arbeidsplaatsen, noch de bevoegdheid en de verantwoordelijkheid van de lichamen die belast zijn met het toezicht op de toepassing ervan aan.
+1. Deze bepaling tast noch de bevoegdheden en verplichtingen van de Staten met betrekking tot het aannemen van gezondheids- en veiligheidsvoorschriften met betrekking tot arbeidsplaatsen, noch de bevoegdheid en de verantwoordelijkheid van de lichamen die belast zijn met het toezicht op de toepassing ervan aan.
 
 2. Onder ‘‘sociale en sociaal-culturele diensten en voorzieningen’’ wordt verstaan diensten en voorzieningen van sociale en/of culturele aard die door sommige ondernemingen aan werknemers worden geboden, zoals sociale hulpverlening, sportterreinen, ruimte voor zogende moeders, bibliotheken, vakantiekampen voor kinderen, enz.
 
@@ -1492,7 +1492,7 @@ e. zwangerschaps- of ouderschapsverlof;
 
 f. tijdelijk verzuim vanwege ziekte of letsel.
 
-4. Schadeloosstelling of een andere adequate vorm van genoegdoe-ning in geval van beëindiging van de dienstbetrekking zonder geldige redenen wordt bepaald door de nationale wet- of regelgeving, collectieve arbeidsovereenkomsten of andere bij de nationale omstandigheden passende middelen.
+4. Schadeloosstelling of een andere adequate vorm van genoegdoening in geval van beëindiging van de dienstbetrekking zonder geldige redenen wordt bepaald door de nationale wet- of regelgeving, collectieve arbeidsovereenkomsten of andere bij de nationale omstandigheden passende middelen.
 
 Artikel 25
 
