@@ -72,7 +72,7 @@ l. Nos conflitos que decorram dos contratos internacionais em matéria civil ou 
 
 ARTIGO 5
 
-E: O acordo de eleição de jurisdição pode realizarse no momento da celebração do contrato, durante sua vigência ou uma vez suscitado o litígio.
+E: O acordo de eleição de jurisdição pode realizar-se no momento da celebração do contrato, durante sua vigência ou uma vez suscitado o litígio.
 
 Es A validade e os efeitos de eleição de foro serão regidos pelo direito dos Estados-Partes que teriam jurisdição de conformidade com o estabelecido no presente Protocolo.
 
