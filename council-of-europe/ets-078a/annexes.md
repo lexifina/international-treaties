@@ -3784,7 +3784,7 @@ Institut national d'assurance maladie-invalidité, Bruxelles.
 
 (b) pour les marins: Pool des marins de la marine marchande,
 
-A n v e r s . v : - ' • " - " ' ; '" • • ' • - '••• ' • ' ' • "• •
+Anvers. v: - ' • " - " '; '" • • ' • - '••• ' • ' ' • "• •
 
 5, For the application of Article 84 of this Agreement:
 
