@@ -208,13 +208,15 @@ les regles financieres adoptes 2. Le reglement interieur et conformement a !'art
 
 Protocole, sauf decision contraire des Parties audit Protocole.
 
-.fil:I..EQ.l _m:. .QYQI les soussignes, dument habilites a cet effet par leurs gouvernements respectifs, ont signe le present Protocole •
+EN FOI DE QUOI les soussignés, dûment habilités à cet effet par leurs gouvernements respectifs, ont signé le présent Protocole.
 
-.rAII. en un seul exemplaire a Noumea (Nouvelle-Caledoni:), le vingt-cinq novembre mil neuf cent quatre-vingt-six, en anglais et en fran9ais, les deux textes faisant egalement foi.
+FAIT en un seul exemplaire à Nouméa (Nouvelle-Calédonie), le vingt-cinq novembre mil neuf cent quatre-vingt-six, en anglais et en français, les deux textes faisant également foi.
+
+Pour l'Austr
 
 Pour les Iles Cook
 
-Micronesie Pour Fidji
+Pour Fidji
 
 /.~,-, ~
 
