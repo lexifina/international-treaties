@@ -14,7 +14,7 @@ CONSIDERANDO Que a Comissão Administradora do Acordo de Complementação Econô
 
 ONVÊM EM:
 
-Artigo 12.- Substituir integralmente o Apêndice 4 do Anexo 13 "Regime de Origem" do Acordo de Complementação Econômica Nº 35 pelo registrado no Anexo ao presente Protocolo, no qual se estabelecem os requisitos específicos de origem que deverão cumprir os produtos dos setores de telecomunicações e informática, para beneficiarse das preferências estabelecidas nesse
+Artigo 12.- Substituir integralmente o Apêndice 4 do Anexo 13 "Regime de Origem" do Acordo de Complementação Econômica Nº 35 pelo registrado no Anexo ao presente Protocolo, no qual se estabelecem os requisitos específicos de origem que deverão cumprir os produtos dos setores de telecomunicações e informática, para beneficiar-se das preferências estabelecidas nesse
 
 Acordo.
 
@@ -60,7 +60,7 @@ Exceto as seguintes mercadorias:
 
 Do item 8517.40.00:
 
-- Aparelhos de fac-símile
+- Aparelhos de facsímile
 
 - Equipamentos terminais ou repetidores sobre linhas de fibras ópticas, com capacidade de transmissão superior a 140 Mbits/s.
 
@@ -280,7 +280,7 @@ Moroso 8511.80.00
 
 Exclusivamente dispositivos eletrônicos de ignição, numéricos digitais
 
-Exclusivamente aparelhos de fac-símile.
+Exclusivamente aparelhos de facsímile.
 
 Todas as mercadorias.
 
@@ -328,7 +328,7 @@ Estão isentos da montagem os seguintes módulos ou subconjuntos:
 
 1) mecanismos completos de impressão a "laser", LED (Diodos emissores de luz) ou LCS (Sistema de Cristal Líquido), montados (item 8473.30.00), para impressoras do item 8471.92.00, com largura de impressão inferior ou igual a 580mm;
 
-2) mecanismos de impressão por sistema térmico ou "laser" (item 8517.90.00) para aparelhos de "fac-símile" do item 8517.40.00; e
+2) mecanismos de impressão por sistema térmico ou "laser" (item 8517.90.00) para aparelhos de "facsímile" do item 8517.40.00; e
 
 3) banco de martelos (item 8473.30.00) para impressoras de linha (item 8471.92.00).
 
@@ -358,7 +358,7 @@ Estão isentos da montagem os seguintes módulos ou subconjuntos:
 
 A inclusão em um mesmo corpo ou gabinete de unidades de discos magnéticos, ópticos e fonte de alimentação não desnatura o cumprimento do Regime de Origem definido.
 
-- Unidades digitais de processamento de computadores de pequena capacidade (item 8471.91.00), baseadas em microprocessadores, com capacidade de instalação, dentro do mesmo gabinete, de unidades de memória da subposição 8471.93, podendo conter múltiplos conectores de expansão ("slots"), e valor FOB inferior ou igual a USS 12.500, por unidade.
+- Unidades digitais de processamento de computadores de pequena capacidade (item 8471.91.00), baseadas em micro-processadores, com capacidade de instalação, dentro do mesmo gabinete, de unidades de memória da subposição 8471.93, podendo conter múltiplos conectores de expansão ("slots"), e valor FOB inferior ou igual a USS 12.500, por unidade.
 
 Montagem e soldadura de todos os componentes nas placas de circuito impresso que implementam as funções de processamento e memória, e as seguintes interfases: em série, paralela, de unidades de discos magnéticos, de teclado e de vídeo acumulativamente.
 
@@ -424,7 +424,7 @@ Cc. Integração das placas de circuito impresso e das partes elétricas e mecâ
 
 D. Admitir-se-á a utilização de subconjuntos montados nas partes Signatárias por terceiros fabricantes, desde que a produção dos mesmos cumpra o estabelecido nos itens "A" e me .
 
-E. Para a produção de discos magnéticos com capacidade de armazenamento superior a 1 GBYTES por HDA (Head Disk Assembly ) não formatado poderá optarse entre cumprir o disposto nos itens "A" ou "B" e caso se cumpra O disposto no item "A" deverão ser soldados e montados todos os componentes nas placas de circuito impresso que implementem pelo menos duas das seguintes funções:
+E. Para a produção de discos magnéticos com capacidade de armazenamento superior a 1 GBYTES por HDA (Head Disk Assembly ) não formatado poderá optar-se entre cumprir o disposto nos itens "A" ou "B" e caso se cumpra O disposto no item "A" deverão ser soldados e montados todos os componentes nas placas de circuito impresso que implementem pelo menos duas das seguintes funções:
 
 I - Comunicação com a unidade controladora de disco; II - Posicionamento dos conjuntos de leitura e gravação; e
 
@@ -472,7 +472,7 @@ Marcação (identificação) do componente (memória). Montagem e soldadura dos 
 
 8541.40.10 Exclusivamente as células solares não montadas e os fotorresistores montados
 
-8541.40.20 Todas as mercadorias 8541.50.00 Exclusivamente montados 8542.11.00 Montados, exceto microprocessadores, microcontroladores, coprocessadores e circuitos do tipo "chipset"
+8541.40.20 Todas as mercadorias 8541.50.00 Exclusivamente montados 8542.11.00 Montados, exceto micro-processadores, microcontroladores, coprocessadores e circuitos do tipo "chipset"
 
 8542.19.00 Exclusivamente montados Montagem da pastilha semicondutora não encapsulada. Encapsulamento da pastilha montada.
 
