@@ -26,4 +26,4 @@ Secretaria Administrativa del MERCOSUR
 
 Dr, Luis Piera 1992 piso 1 - Edificio MERCOSUR
 
-Telf. 402-9024 Fax 408-0557 email:sam @netgate.com.uy http://www.algarnet.com.uy/secretariamercosur Montevideo - URUGUAY
+Telf. 402-9024 Fax 408-0557 e-mail:sam @netgate.com.uy http://www.algarnet.com.uy/secretariamercosur Montevideo - URUGUAY
