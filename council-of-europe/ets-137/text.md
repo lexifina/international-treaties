@@ -1,0 +1,3 @@
+# Fifth Protocol to the General Agreement on Privileges and Immunities of the Council of Europe
+
+A seguito dell'emanazione della legge 14 dicembre 1994, n. 703, pubblicata nel supplemento ordinario alla Gazzetta Ufficiale n. 301 del 27 dicembre 1994 che ha autorizzato la ratifica italiana, si e' provveduto a depositare lo strumento di ratifica italiano del quinto protocollo addizionale dell'accordo generale sui privilegi e le immunita' del Consiglio d'Europa, firmato a Strasburgo il 18 giugno 1990, in data 27 gennaio 1995. Ai sensi dell'art. 5, il quinto protocollo addizionale all'accordo generale sui privilegi e le immunita' del Consiglio d'Europa, firmato a Strasburgo il 18 giugno 1990 entrera' in vigore in data 24 marzo 1995 nei rapporti tra Italia e Francia.
