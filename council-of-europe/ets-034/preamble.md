@@ -12,7 +12,7 @@ JAARGANG 1964 Nr. 149
 
 A. TITEL
 
-Europese Overeenkomst betreffende de bescherming van televisieuitzendingen;
+Europese Overeenkomst betreffende de bescherming van televisie-uitzendingen;
 
 Straatsburg, 22 juni 1960
 
