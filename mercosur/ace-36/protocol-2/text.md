@@ -50,7 +50,7 @@ Exceto as seguintes mercadorias:
 
 Do item 8517.40.00:
 
-- Aparelhos de fac-símile
+- Aparelhos de facsímile
 
 - Equipamentos terminais ou repetidores sobre linhas de fibras ópticas, com capacidade de transmissão superior a 140 Mbits/s.
 
@@ -118,7 +118,7 @@ NALADI/SH DESCRIÇÃO
 
 Exceto as seguintes unidades de processamento numéricas (digitais):
 
-De pequena capacidade, baseadas em microprocessadores, com capacidade de instalação, dentro do mesmo gabinete, de unidades de memória da subposição 8471.93, podendo conter múltiplos conectores de expansão ("slots"), e valor FOB inferior ou igual a US$ 12.500, por unidade.
+De pequena capacidade, baseadas em micro-processadores, com capacidade de instalação, dentro do mesmo gabinete, de unidades de memória da subposição 8471.93, podendo conter múltiplos conectores de expansão ("slots"), e valor FOB inferior ou igual a US$ 12.500, por unidade.
 
 De média capacidade, podendo conter, no máximo, uma unidade de entrada e outra de saída da subposição 8471.92, com capacidade de instalação, dentro do mesmo gabinete, de unidades de memória da subposição 8471.93, podendo conter múltiplos conectores de expansão ("slots"), e valor FOB superior a US$ 12.500 e inferior ou igual a US$ 46.000, por unidade.
 
@@ -222,7 +222,7 @@ E m
 
 - De máquinas do tipo das utilizadas em caixas de banco, com dispositivo para autenticar.
 
-Exclusivamente dispositivos eletrônicos de ignição, numéricos digitais Exclusivamente aparelhos de fac-símile.
+Exclusivamente dispositivos eletrônicos de ignição, numéricos digitais Exclusivamente aparelhos de facsímile.
 
 Todas as mercadorias.
 
@@ -270,7 +270,7 @@ Estão isentos da montagem os seguintes módulos ou subconjuntos:
 
 1) mecanismos completos de impressão a "laser", LED (Diodos emissores de luz) ou LCS (Sistema de Cristal Liquido), montados (item 8473.30.00), para impressoras do | item 8471.92.00, com largura de impressao inferior ou igual a 580mm;
 
-2) mecanismos de impressão por sistema térmico ou "laser" (item 8517.90.00) para aparelhos de "fac-símile" do item 8517.40.00; e
+2) mecanismos de impressão por sistema térmico ou "laser" (item 8517.90.00) para aparelhos de "facsímile" do item 8517.40.00; e
 
 3) banco de martelos (item 8473.30.00) para impressoras de linha (item 8471.92.00).
 
@@ -300,7 +300,7 @@ Estão isentos da montagem os seguintes módulos ou subconjuntos:
 
 A inclusão em um mesmo corpo ou gabinete de unidades de discos magnéticos, ópticos e fonte de alimentação não desnatura o cumprimento do Regime de Origem definido.
 
-03- Unidades digitais de processamento de computadores de pequena capacidade (item 8471.91.00), baseadas em microprocessadores, com capacidade de instalação, dentro do mesmo gabinete, de unidades de memória da subposição 8471.93, podendo conter múltiplos conectores de expansão ("slots"), e valor FOB inferior ou igual a US$ 12.500, por unidade.
+03- Unidades digitais de processamento de computadores de pequena capacidade (item 8471.91.00), baseadas em micro-processadores, com capacidade de instalação, dentro do mesmo gabinete, de unidades de memória da subposição 8471.93, podendo conter múltiplos conectores de expansão ("slots"), e valor FOB inferior ou igual a US$ 12.500, por unidade.
 
 A. Montagem e soldadura de todos os componentes nas placas de circuito impresso que implementam as funções de processamento e memória, e as seguintes interfases: em série, paralela, de unidades de discos magnéticos, de teclado e de vídeo acumulativamente.
 
@@ -358,7 +358,7 @@ B. Montagem das partes elétricas e mecânicas, totalmente separadas a nível b�
 
 D. Admitir-se-á a utilização de subconjuntos montados nas Partes Signatárias por terceiros me desde que a produção dos mesmos cumpra o estabelecido nos itens "Ave "By
 
-| WN pu a produção de discos magnéticos com capacidade de armazenamento superior a 1 | por HDA (Head Disk Assembly) não formatado poderá optarse entre cumprir o o nos itens "A" ou "B" e caso se cumpra o disposto no item "A" deverão ser soldados ‘éméntados todos os componentes nas placas de circuito impresso que implementem pelo “menos duas das seguintes funções:
+| WN pu a produção de discos magnéticos com capacidade de armazenamento superior a 1 | por HDA (Head Disk Assembly) não formatado poderá optar-se entre cumprir o o nos itens "A" ou "B" e caso se cumpra o disposto no item "A" deverão ser soldados ‘éméntados todos os componentes nas placas de circuito impresso que implementem pelo “menos duas das seguintes funções:
 
 E.
 
@@ -414,7 +414,7 @@ Todas as mercadorias
 
 Exclusivamente montados
 
-Montados, exceto microprocessadores, microcontroladores, coprocessadores e circuitos do tipo "chipset"
+Montados, exceto micro-processadores, microcontroladores, coprocessadores e circuitos do tipo "chipset"
 
 Exclusivamente montados
 
