@@ -4,7 +4,7 @@ BOE núm. 92 Miércoles 17 abril 2002 14497
 
 Fecha depósito Fecha depósito Fecha firma Fecha firma Instrumento Instrumento
 
-Colombia ................ 6- 9-2000 — Rusia, Federación de .. 15- 2-2001 — C o n g o , R e p ú b l i c a San Marino ............. 5- 6-2000 — Democrática del (*) . 8- 9-2000 11-11-2001 R Santa Sede (*) .......... 10-10-2000 24-10-2001 R Costa Rica .............. 7- 9-2000 — Senegal ................. 8- 9-2000 — Cuba ..................... 13-10-2000 — Seychelles .............. 23- 1-2001 — Dinamarca .............. 7- 9-2000 — Sierra Leona ............ 8- 9-2000 — Ecuador ................. 6- 9-2000 — Singapur ................ 7- 9-2000 — Sri Lanka (*) ............. 21- 8-2000 8- 9-2000 R El Salvador .............. 18- 9-2000 —
+Colombia ................ 6- 9-2000 — Rusia, Federación de .. 15- 2-2001 — Congo , República San Marino ............. 5- 6-2000 — Democrática del (*) . 8- 9-2000 11-11-2001 R Santa Sede (*) .......... 10-10-2000 24-10-2001 R Costa Rica .............. 7- 9-2000 — Senegal ................. 8- 9-2000 — Cuba ..................... 13-10-2000 — Seychelles .............. 23- 1-2001 — Dinamarca .............. 7- 9-2000 — Sierra Leona ............ 8- 9-2000 — Ecuador ................. 6- 9-2000 — Singapur ................ 7- 9-2000 — Sri Lanka (*) ............. 21- 8-2000 8- 9-2000 R El Salvador .............. 18- 9-2000 —
 
 Eslovaquia .............. 30-11-2001 — Sudáfrica ................ 8- 2-2002 — Suecia ................... 8- 6-2000 — Eslovenia ................ 8- 9-2000 —
 
