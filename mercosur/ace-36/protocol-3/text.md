@@ -145,45 +145,45 @@ Página 9 no Anexo 1 do ACE 36 .....
 Page 10
 
 ```text
-                                                                10
-              ELIMINACAO DE PREFERENCIAS OUTORGADAS PELO MERCOSUL - ANEXO 2 -
-                                                                     --- REGIME DO ACORDO -----
-                                  DESCRICAO                           Pref.
-               : NALADI/ :                                            Perc.
-ation and the Live  /SH :                                                                   В  S  E  R  · V  Α  С  А
-               :2709   :OLEOS BRUTOS DE PETROLEO OU DE MINERAIS BETUMINO_ :
-                       :SOS.
-              :2709.00.00:01eos brutos de petroleo ou de minerais betumino_
-                       :505
-                                                                       30
-                                                                                     PREFERÊNCIA OUTORGADA PELO PARAGUAI
-                                                                                     30 - EM VIGOR DE 28/02/97 A 31/12/97
-                                                                                     35 - EM VIGOR DE 1/01/98 A 31/12/98
-                                                                                     40 - EM VIGOR DE 1/01/99 A 31/12/99
-                                                                                     45 - EM VIGOR DE 1/01/00 A 31/12/00
-                                                                                     50 - EM VIGOR DE 1/01/01 A 31/12/01
-                                                                                     60 - EM VIGOR DE 1/01/02 A 31/12/02
-                                                                                     70 - EM VIGOR DE 1/01/03 A 31/12/03
-                                                                                     80 - EM VIGOR DE 1/01/04 A 31/12/04
-                                                                                     90 - EM VIGOR DE 1/01/05 A 31/12/05
-                                                                                     100- EM VIGOR A PARTIR DE 1/01/06
-              :2711    :GAS DE PETROLEO E OUTROS HIDROCARBONETOS GASOSOS.
-              :2711.2  :Em estado gasoso:                               100
-              :2711.21.00:Gas natural
-                                                                       30
-                                                                                     PREFERÊNCIA OUTORGADA PELO PARAGUAI
-                                                                                     30 - EN VIGOR DE 28/02/97 A 31/12/97
-                                                                                     35 - EM VIGOR DE 1/01/98 A 31/12/98
-                                                                                     40 - EM VIGOR DE 1/01/99 A 31/12/99
-                                                                                     45 - EM VIGOR DE 1/01/00 A 31/12/00
-                                                                                     50 - EM VIGOR DE 1/01/01 A 31/12/01
-                                                                                     60 - EM VIGOR DE 1/01/02 A 31/12/02
-                                                                                     70 - EM VIGOR DE 1/01/03 A 31/12/03
-                                                                                     80 - EM VIGOR DE 1/01/04 A 31/12/04
-                                                                                     90 - EM VIGOR DE 1/01/05 A 31/12/05
-                                                                                     100- EM VIGOR A PARTIR DE 1/01/06
-                                                                                                             SECRETARIGENERAL
-                                                                                                         MAREGRACION  LATINOMITAL
-                                                                                                              TARIA
-                                                                       va 19
+                                                         10
+ELIMINACAO DE PREFERENCIAS OUTORGADAS PELO MERCOSUL - ANEXO 2 -
+                                                              --- REGIME DO ACORDO -----
+                      DESCRICAO                                 Pref.
+: NALADI/ :                                                     Perc.
+      /SH :                                                                              В  S  E  R  · V  Α  С  А
+:2709     :OLEOS BRUTOS DE PETROLEO OU DE MINERAIS BETUMINO_ :
+          :SOS.
+:2709.00.00:01eos brutos de petroleo ou de minerais betumino_
+          :505
+                                                                 30
+                                                                                 PREFERÊNCIA OUTORGADA PELO PARAGUAI
+                                                                                 30 - EM VIGOR DE 28/02/97 A 31/12/97
+                                                                                 35 - EM VIGOR DE 1/01/98 A 31/12/98
+                                                                                 40 - EM VIGOR DE 1/01/99 A 31/12/99
+                                                                                 45 - EM VIGOR DE 1/01/00 A 31/12/00
+                                                                                 50 - EM VIGOR DE 1/01/01 A 31/12/01
+                                                                                 60 - EM VIGOR DE 1/01/02 A 31/12/02
+                                                                                 70 - EM VIGOR DE 1/01/03 A 31/12/03
+                                                                                 80 - EM VIGOR DE 1/01/04 A 31/12/04
+                                                                                 90 - EM VIGOR DE 1/01/05 A 31/12/05
+                                                                                 100- EM VIGOR A PARTIR DE 1/01/06
+:2711     :GAS DE PETROLEO E OUTROS HIDROCARBONETOS GASOSOS.
+:2711.2   :Em estado gasoso:                                     100
+:2711.21.00:Gas natural
+                                                                 30
+                                                                                 PREFERÊNCIA OUTORGADA PELO PARAGUAI
+                                                                                 30 - EN VIGOR DE 28/02/97 A 31/12/97
+                                                                                 35 - EM VIGOR DE 1/01/98 A 31/12/98
+                                                                                 40 - EM VIGOR DE 1/01/99 A 31/12/99
+                                                                                 45 - EM VIGOR DE 1/01/00 A 31/12/00
+                                                                                 50 - EM VIGOR DE 1/01/01 A 31/12/01
+                                                                                 60 - EM VIGOR DE 1/01/02 A 31/12/02
+                                                                                 70 - EM VIGOR DE 1/01/03 A 31/12/03
+                                                                                 80 - EM VIGOR DE 1/01/04 A 31/12/04
+                                                                                 90 - EM VIGOR DE 1/01/05 A 31/12/05
+                                                                                 100- EM VIGOR A PARTIR DE 1/01/06
+                                                                                                           SECRETARIGENERAL
+                                                                                                       MAREGRACION  LATINOMITAL
+                                                                                                             TARIA
+                                                                 va 19
 ```
