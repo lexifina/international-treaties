@@ -1,24 +1,16 @@
 # Protocol for the Prevention of Pollution of the South Pacific Region by Dumping
 
-PROTOCOLE SUR LA PREVENTION DE LA POLLUTION DE
+PROTOCOLE SUR LA PREVENTION DE LA POLLUTION DE LA REGION DU PACIFIQUE SUD RESULTANT DE L'IMMERSION DE DECHETS
 
-LA REXlION DU PACIFIOUE SUD RESULTANT DE L[1]IMMERSION DE DECHETS
+LES PARTIES AU PRESENT PROTOCOLE.
 
-LES PARTIES .Al!. PRESENT PROTOCOLE.
+ETANT PARTIES à la Convention sur la protection des ressources naturelles et de l'environnement de la région du Pacifique Sud adoptée à Nouméa (Nouvelle-Calédonie), le vingt-quatre novembre mil neuf cent quatre-vingt-six;
 
-.
+RECONNAISSANT le danger que présente pour le milieu marin la pollution résultant de l'immersion de déchets ou d'autres matières;
 
-ETANT PARTIES a la Convention sur la protection ·des ressources naturelles et de l'environnement de la region du
+CONSIDERANT qu'il est de leur intérêt commun de protéger la région du Pacifique Sud de ce danger, compte tenu de la qualité sans pareille de l'environnement de ladite région;
 
-Pacifique Sud adoptee a Noumea (Nouvelle-Caledonie), le vingt-quatre novembre mil neuf cent quatre-vingt-six;
-
-RECONNAISSANT le danger que presente pour le milieu marin la pollution resultant de !'immersion de dechets ou d'autres matieres;
-
-CONSIDERANT qu'il est de leur interet commun de proteger la region du Pacifique Sud de ce danger, compte tenu de la qualite sans pareille de l'environnement de ladite region;
-
-DESIREUSES DE conclure un accord regional compatible avec la Convention de 1972 sur la prevention de la pollution des mers resultant de !'immersion de dechets, comme le prevoit !'article VIII de ladite Convention en vertu duquel les
-
-Parties contractantes a la Convention se sont engagees a agir en accord avec les objectifs et les dispositions de ces accords regionaux;
+DESIREUSES DE conclure un accord régional compatible avec la Convention de 1972 sur la prévention de la pollution des mers résultant de l'immersion de déchets, comme le prévoit l'article VIII de ladite Convention en vertu duquel les Parties contractantes à la Convention se sont engagées à agir en accord avec les objectifs et les dispositions de ces accords régionaux;
 
 SONT CONVENUES DE CE QUI SUIT:
 
@@ -26,378 +18,344 @@ Article 1
 
 DEFINITIONS
 
-Aux fins du present Protocole, on entend par "Convention", la Convention sur la protection des ressources naturelles et de l'environnement de la region du Pacifique Sud adoptee a Noumea (Nouvelle:-~aledonie), le vingt-quatre novembre mil neuf cent quatre-vingt-six.
+Aux fins du présent Protocole, on entend par "Convention", la Convention sur la protection des ressources naturelles et de l'environnement de la région du Pacifique Sud adoptée à Nouméa (Nouvelle-Calédonie), le vingt-quatre novembre mil neuf cent quatre-vingt-six.
 
 Article 2
 
 ZONE D'APPLICATION
 
-La zone a laquelle s'applique le present Protocole, denommee ci-apres "zone d'application du Protocole", est la zone d'application de la Convention telle qu'elle est definie a !'article [2] de la Convention, plus le plateau continental d'une Partie lorsque celui-ci s•etend, conformement au droit international, a l'exterieur et au-dela de la zone d'application de la Convention.
+La zone à laquelle s'applique le présent Protocole, dénommée ci-après "zone d'application du Protocole", est la zone d'application de la Convention telle qu'elle est définie à l'article 2 de la Convention, plus le plateau continental d'une Partie lorsque celui-ci s'etend, conformément au droit international, à l'extérieur et au-delà de la zone d'application de la Convention.
+
+Article 3
 
 OBLIGATIONS GENERALES
 
-1. Les Parties prennent toutes les mesures appropriees pour prevenir, reduire et combattre la pollution de la zone d'application du Protocole due a !'immersion de dechets.
+1. Les Parties prennent toutes les mesures appropriées pour prévenir, réduire et combattre la pollution de la zone d'application du Protocole due à l'immersion de déchets.
 
-2. L'immersion de dechets dans la mer territoriale et la zone economique exclusive ou sur le plateau continental d'une Partie defini par le droit international est interdite sauf approbation prealable expresse de la Partie interessee qui a le droit d'autoriser, de reglementer et de controler ces operations d'immersion en tenant dument compte des dispositions du present Protocole, et apres avoir dument examine la question avec les autres Parties qui, de par leur situation geographique, peuvent en etre affectees.
+2. L'immersion de déchets dans la mer territoriale et la zone économique exclusive ou sur le plateau continental d'une Partie défini par le droit international est interdite sauf approbation préalable expresse de la Partie intéressée qui a le droit d'autoriser, de réglementer et de contrôler ces opérations d'immersion en tenant dûment compte des dispositions du présent Protocole, et après avoir dûment examiné la question avec les autres Parties qui, de par leur situation géographique, peuvent en être affectées.
 
-3. Les lois, reglementations et mesures nationales adoptees par les Parties doivent etre au moins aussi efficaces, en matiere de prevention, de reduction et de lutte contre la pollution par l'immersion de dechets, que les regles et pratiques internationales acceptees relatives au controle de l'immersion des dechets etablies dans le cadre de la Convention de 1972 sur la prevention de la pollution des mers resultant de l'immersion de dechets.
+3. Les lois, réglementations et mesures nationales adoptées par les Parties doivent être au moins aussi efficaces, en matière de prévention, de réduction et de lutte contre la pollution par l'immersion de déchets, aue les règles et pratiques internationales acceptées relatives au contrôle de l'immersion des déchets établies dans le cadre de la Convention de 1972 sur la prévention de la pollution des mers résultant de l'immersion de déchets.
 
 Article 4
 
 SUBSTANCES INTERDITES
 
-1. L'immersion dans la zone d'application du Protocole de tous dechets ou autres matieres enumeres a l'annexe I au present Protocole est interdite, sauf dans les conditions prevues au present Protocole.
+1. L'immersion dans la zone d'application du Protocole de tous déchets ou autres matières énumérés à l'annexe I au présent Protocole est interdite, sauf dans les conditions prévues au présent Protocole.
 
-2. Aucune disposition du present Protocole ne peut etre interpretee comme empechant une Partie d'interdire, pour ce qui la concerne, l'immersion de dechets ou autres matieres ne figurant pas a l'annexe I. Cette partie notifie ces mesures d'interdiction a l'Organisation.
+2. Aucune disposition du présent Protocole ne peut être interprétée comme empêchant une Partie d'interdire, pour ce qui la concerne, l'immersion de déchets ou autres matières ne figurant pas à l'annexe I. Cette partie notifie ces mesures d'interdiction à l'Organisation.
 
 Article 5
 
-PERMIS SPECIFIOUES
+PERMIS SPECIFIQUES
 
-L'immersion dans la zone d'application du Protocole de decbets ou autres matieres enumeres a l'annexe II au present Protocole est subordonnee a la delivrance prealable d'un permis specifique.
+L'immersion dans la zone d'application du Protocole de déchets ou autres matières énumérés à l'annexe II au présent Protocole est subordonnée à la délivrance préalable d'un permis spécifique. Article 6 PERMIS GENERAUX
 
-Article 6
+L'immersion dans la zone d'application du Protocole de tous déchets ou autres matières ne figurant pas aux annexes I et II au présent Protocole est subordonnée à la délivrance préalable d'un permis général. Article 7 FACTEURS REGISSANT LA DELIVRANCE DES PERMIS . . . . . . Aucun des permis cités dans les articles 5 et 6 ne sera délivré sans un examen attentif de tous les facteurs énumérés à l'annexe III au présent Protocole. Les Parties informent l'Organisation des permis ainsi délivrés. Article 8 REPARTITION DES SUBSTANCES ENTRE LES DIFFERENTES ANNEXES
 
-PERMIS GENERAUX
+Les substances sont réparties entres les Annexes I et II du présent Protocole comme indiqué dans l'Annexe IV.
 
-'
-
-L'immersion dans la zone d'application du Protocole de tous dechets ou autres matieres ne figurant pas aux annexes I et II au present
-
-Protocole est subordonnee a la delivrance prealable d'un permis general.
-
-Article 7
-
-FACTEURS REGISSANT LA DELIVRANCE DES PERMIS
-
-Aucun des permis cites dans les articles 5 et 6 ne sera delivre sans un examen attentif de tous les facteurs enumeres a l'annexe III au present Protocole. Les Parties informent l'Organisation des permis ainsi delivres.
-
-Article 8
-
-REPARTITION DES SUBSTANCES ENTRE LES DIFFERENTES ANNEXES
-
-Les substances sont reparties entres les Annexes I et II du present
-
-Protocole comme indique dans l'Annexe IV.
+Article 9
 
 CAS DE FORCE MAJEURE
 
-Les dispositions des articles 4, 5 et 6 ne s'appliquent pas lorsqu'il est necessaire d'assurer la sauvegarde de la ~;e humaine ou la securite de navires, aeronefs, plates-formes ou ouvrages en mer dans les cas de force majeure dus a des intemperies ou a toute autre cause et qui mettent en peril des vies humaines ou qui constituent une menace directe pour un navire, un aeronef, une plate-forme ou d'autres ouvrages en mer, sous reserve que !'immersion apparaisse comme le seul moyen de faire face a la menace et qu'elle entraine, selon toute probabilite, des dommages moins graves qu'ils ne le seraient sans le recours a ladite immersion. L'immersion se fera de fa9on a reduire au minimum les risques d'atteinte a la vie humaine ainsi qu'a la faune et a la flore marines. Ces immersions sont notifiees sans delai a !'Organisation et, par son intermediaire ou directement, a toute Partie qui pourrait s'en trouver affectee, avec des informations detaillees sur les circonstances ainsi que sur la nature et les quantites de dechets ou autres matieres immerges.
+Les dispositions des articles 4, 5 et 6 ne s'appliquent pas lorsqu'il est nécessaire d'assurer la sauvegarde de la vie humaine ou la sécurité de navires, aéronefs, plates-formes ou ouvrages en mer dans les cas de force majeure dus à des intempéries ou à toute autre cause et qui mettent en péril des vies humaines ou qui constituent une menace directe pour un navire, un aéronef, une plate-forme ou d'autres ouvrages en mer, sous réserve que l'immersion apparaisse comme le seul moyen de faire face à la menace et qu'elle entraîne, selon toute probabilité, des dommages moins graves qu'ils ne le seraient sans le recours à ladite immersion. L'immersion se fera de façon à réduire au minimum les risques d'atteinte à la vie humaine ainsi qu'à la faune et à la flore marines. Ces immersions sont notifiées sans délai à l'Organisation et, par son intermédiaire ou directement, à toute Partie qui pourrait s'en trouver affectée, avec des informations détaillées sur les circonstances ainsi que sur la nature et les quantités de déchets ou autres matières immergés.
 
 Article 10
 
 CAS D'URGENCE
 
-1. Une Partie peut delivrer un permis specifique en derogation a
+1. Une Partie peut délivrer un permis spécifique en dérogation à l'article 4, dans des cas d'urgence survenant dans la zone d'application du Protocole qui présentent des risques inacceptables pour la santé de l'homme et à condition qu'aucune autre solution ne soit possible. Avant de ce faire, la Partie consultera tout autre ou tous autres pays qui pourraient en être affectés ainsi que l'Organisation qui, après avoir consulté les autres Parties et les organismes internationaux concernés, recommendera dans les meilleurs délais à la Partie les procédures les plus appropriées à adopter, conformément aux dispositions prévues à l'article 15. La Partie suivra ces recommandations dans toute la mesure du possible en fonction du temps dont elle dispose pour prendre les mesures nécessaires et compte tenu de l'obligation générale d'éviter de causer des dommages au milieu marin; elle informe l'Organisation des mesures prises. Les Parties s'engagent à se prêter mutuellement assistance en de telles circonstances.
 
-!'article 4, dans des cas d[1]urgence survenant dans la zone d'application du Protocole qui presentent des risques inacceptables pour la sante de l'homme et a condition qu'aucune autre solution ne soit possible. Avant de ce faire, la Partie consultera tout autre ou tous autres pays qui pourraient en etre affectes ainsi que !'Organisation qui, apres avoir consulte les autres Parties et les organismes internationaux concernes, recommendera dans les meilleurs delais a la Partie les procedures les plus appropriees a adopter, conformement aux dispositions prevues a l'article 15. La Partie suivra ces recommandations dans toute la mesure du possible en fonction du temps dont elle dispose pour prendre les mesures necessaires et compte tenu de !'obligation generale d'eviter de causer des dommages au milieu marin; elle informe !'Organisation des mesures prises. Les Parties s•engagent a se prater mutuellement assistance en de telles circonstances.
+2. Le présent article ne s'applique pas aux matières et matériaux visés au paragraphe 6 de la section A de l'annexe I, qui sont produits sous quelque forme que ce soit, pour la guerre biologique et chimique.
 
-2. Le present article ne s'applique pas aux matieres et materiaux vises au paragraphe 6 de la section A de l'annexe I, qui sont produits sous quelque forme que ce soit, pour la guerre biologique et chimique.
-
-3, Toute Partie peut renoncer a ses droits aux termes du paragraphe [1] au moment de !'acceptation, de ou a la suite de la ratification, !'approbation du present Protocole ou de !'adhesion a celui-ci,
+3. Toute Partie peut renoncer à ses droits aux termes du paragraphe 1 au moment ou à la suite de la ratification, de l'acceptation, de l'approbation du présent Protocole ou de l'adhésion à celui-ci.
 
 Article 11
 
 DELIVRANCE DES PERMIS
 
-1. Chaque Partie designe une ou plusieurs autorites competentes pour:
+1. Chaque Partie désigne une ou plusieurs autorités compétentes pour:
 
-a) delivrer les permis specifiques prevus a !'article [5] et dans les cas d'urgence prevus a !'article 10;
+a) délivrer les permis spécifiques prévus à l'article 5 et dans les cas d'urgence prévus à l'article 10;
 
-b) delivrer les permis generaux prevus a !'article 6;
+b) délivrer les permis généraux prévus à l'article 6;
 
-c) enregistrer la nature et les quantites de tousles dechets ou autres matieres dont 1 [1]immersion est autorisee, ainsi que le lieu, la date et la methode d'immersion; et
+e) enregistrer la nature et les quantités de tous les déchets ou autres matières dont l'immersion est autorisée, ainsi que le lieu, la date et la méthode d'immersion; et
 
-d) surveiller individuellement ou en collaboration avec d'autres Parties et les organismes internationaux competents, l'etat de la zone d'application du Protocole aux fins du present Protocole.
+d) surveiller individuellement ou en collaboration avec d'autres Parties et les organismes internationaux compétents, l'état de la zone d'application du Protocole aux fins du présent Protocole.
 
-2. La ou les autorites competentes d'une Partie delivrent les permis prevus aux articles [5] et [6] et dans les cas d'urgence prevus a !'article 10 pour les dechets et autres matieres destines a !'immersion
+2. La ou les autorités compétentes d'une Partie délivrent les permis prévus aux articles 5 et 6 et dans les cas d'urgence prévus à l'article 10 pour les déchets et autres matières destinés à l'immersion :
 
-a) charges sur son territoire ou dans ses installations terminales au large; ou
+a) chargés sur son territoire ou dans ses installations terminales au large; ou
 
-b) charges par des navires battant son pavillon ou par des navires ou aeronefs immatricules par elle lorsque ce chargement a lieu sur le territoire ou dans les installations terminales au large d'un Etat non Partie au present Protocole.
+b) chargés par des navires battant son pavillon ou par des navires ou aéronefs immatriculés par elle lorsque ce chargement a lieu sur le territoire ou dans les installations terminales au large d'un Etat non Partie au présent Protocole.
 
-Lors de la delivrance des permis vises aux alineas a) et b) du 3.
-
-paragraphe 1, la ou les autorites competentes se conforment aux dispositions de l'annexe III ainsi qu'aux criteres, mesures et conditions supplementaires qu'elles jugeraient pertinents.
+3. Lors de la délivrance des permis visés aux alinéas a) et b) du paragraphe 1, la ou les autorités compétentes se conforment aux dispositions de l'annexe III ainsi qu'aux critères, mesures et conditions supplémentaires qu'elles jugeraient pertinents.
 
 Article 12
 
 APPLICATION ET EXECUTION
 
-1. Chaque Partie applique les mesures requises pour la mise en oeuvre du present Protocole a tous :
+1. Chaque Partie applique les mesures requises pour la mise en oeuvre du présent Protocole à tous :
 
-a) les navires battant son pavillon et les navires et aeronefs immatricules par elle;
+a) les navires battant son pavillon et les navires et aéronefs immatriculés par elle;
 
-b) les navires et aeronefs chargeant sur son territoire ou dans ses installations terminales au large des dechets et autres matieres qui doivent etre immerges; et
+b) les navires et aéronefs chargeant sur son territoire ou dans ses installations terminales au large des déchets et autres matières qui doivent être immergés; et
 
-c) les navires, aeronefs et plate-formes fixes ou flottantes presumes effectuer des operations d'immersion dans des zones relevant de sa juridiction.
+c) les navires, aéronefs et plate-formes fixes ou flottantes présumés effectuer des opérations d'immersion dans des zones relevant de sa juridiction.
 
-2. Chaque Partie prend sur son territoire les mesures appropriees pour prevenir et reprimer les actes contraires aux dispositions du present Protocole.
+2. Chaque Partie prend sur son territoire les mesures appropriées pour prévenir et réprimer les actes contraires aux dispositions du présent Protocole.
 
-3. Les Parties conviennent de cooperer a l'elaboration de procedures en vue de la mise en oeuvre effective du present Protocole, particulierement en haute mer, y compris de procedures pour signaler des navires et aeronefs observes alors qu'ils se livrent a des operations d'immersion en contravention avec les dispositions du present Protocole.
+3. Les Parties conviennent de coopérer à l'élaboration de procédures en vue de la mise en oeuvre effective du présent Protocole, particulièrement en haute mer, y compris de procédures pour signaler des navires et aéronefs observés alors qu'ils se livrent à des opérations d'immersion en contravention avec les dispositions du présent Protocole.
 
-4. Le present Protocole ne s•applique pas aux nav~res et aeronefs jouissant de l'immunite souveraine qui leur est conferee par le droit international. Neamnoins, chaque Partie veille, par l'adoption de mesures appropriees, a ce que de tels navires et aeronefs dont elle est proprietaire ou exploitante agissent de maniere conforme aux buts et objectifs du present· Protocole et informe l'Organisation en consequence.
+4. Le présent Protocole ne s'applique pas aux navires et aéronefs jouissant de l'immunité souveraine qui leur est conférée par le droit international. Néammoins, chaque Partie veille, par l'adoption de mesures appropriées, à ce que de tels navires et aéronefs dont elle est propriétaire ou exploitante agissent de manière conforme aux buts et objectifs du présent Protocole et informe l'Organisation en conséquence.
 
 Article 13
 
 ADOPTION D'AUTRES MESURES
 
-Aucune des dispositions du present Protocole ne porte atteinte aux droits de chaque Partie d'adopter d'autres mesures conformes aux principes du droit international pour prevenir l'immersion de dechets.
+Aucune des dispositions du présent Protocole ne porte atteinte aux droits de chaque Partie d'adopter d'autres mesures conformes aux principes du droit international pour prévenir l'immersion de déchets.
 
 Article 14
 
-NOTIFICATION DES INCIDENTS RESULTANT
+NOTIFICATION DES INCIDENTS RESULTANT DE L'IMMERSION DES DECHETS
 
-DE L'IMMERSION DES DECHETS
-
-Chaque Partie s•engage a donner pour instruction a ses navires et aeronefs charges de l'inspection maritime ainsi qu'aux -a.utres services competents de signaler a leurs autorites tous incidents ou situations dans la zone d'application du Protocole qui font soup9onner qu'il ya eu ou qu' il va y avoir immersion contraire aux dispositions du present Protocole. Si elle le juge opportun, cette Partie en informe !'Organisation et toute autre Partie interessee.
+Chaque Partie s'engage à donner pour instruction à ses navires et aéronefs chargés de l'inspection maritime ainsi qu'aux autres services compétents de signaler à leurs autorités tous incidents ou situations dans la zone d'application du Protocole qui font soupçonner qu'il y a eu ou qu'il va y avoir immersion contraire aux dispositions du présent Protocole. Si elle le juge opportun, cette Partie en informe l'Organisation et toute autre Partie intéressée.
 
 Article 15
 
 ARRANGEMENTS INSTITUTIONNELS
 
-Les Parties designent l'Organisation pour assurer les fonctions ci-apres:
+Les Parties désignent l'Organisation pour assurer les fonctions ci-après:
 
-a) aider les Parties qui le demandent a diffuser les informations prevues aux articles 9 et 14;
+a) aider les Parties qui le demandent à diffuser les informations prévues aux articles 9 et 14;
 
-b) transmettre aux Parties concernees les notifications re9ues par l [1]0rganisation conformement aux articles 4 paragraphe 2, et 10;
+b) transmettre aux Parties concernées les notifications reçues par l'Organisation conformément aux articles 4 paragraphe 2, et 10;
 
-c) transmettre les releves et autres informations re9ues en application en sa de l'article [7] a l'Organisation maritime internationale, qualite d'organisme charge des fonctions de secretariat au titre de la Convention de 1972 sur la prevention de la pollution des mers resultant de !'immersion de dechets;
+c) transmettre les relevés et autres informations reçues en application de l'article 7 à l'Organisation maritime internationale, en sa qualité d'organisme chargé des fonctions de secrétariat au titre de la Convention de 1972 sur la prévention de la pollution des mers résultant de l'immersion de déchets;
 
-d) Se tenir au courant de l'evolution des normes internationales et des resultats des etudes et recherches, et porter a la connaissance des reunions des Parties au present Protocole ces evolutions ainsi que toute modification qu'il deviendrait souhaitable d'apporter aux annexes; et
+d) Se tenir au courant de l'évolution des normes internationales et des résultats des études et recherches, et porter à la connaissance des réunions des Parties au présent Protocole ces évolutions ainsi que toute modification qu'il deviendrait souhaitable d'apporter aux annexes; et
 
-e) s•acquitter des autres taches que lui assignent les Parties.
-
-Article 16
+e) s'acquitter des autres tâches que lui assignent les Parties. ^_ Article 16
 
 REUNIONS DES PARTIES
 
-1. Les reunions ordinaires des Parties au present Protocole se tiennnent lors des reunions ordinaires des Parties a la Convention,
+1. Les réunions ordinaires des Parties au présent Protocole se tiennment lors des réunions ordinaires des Parties à la Convention, tenues conformément à l'article 22 de ladite Convention. Les Parties au présent Protocole peuvent également tenir des réunions extraordinaires conformément à l'article 22 de la Convention.
 
-Les Parties au tenues conformement a l'article 22 de ladite Convention.
+2. Les réunions des Parties au présent Protocole ont pour objet:
 
-present Protocole peuvent egalement tenir des reunions extraordinaires conformement a l'article [22] de la Convention.
+a) d'examiner la mise en oeuvre du présent Protocole et d'étudier l'efficacité des mesures adoptées ainsi que l'opportunité de prendre d'autres mesures, notamment sous forme d'annexes;
 
-2. Les reunions des Parties au present Protocole ont pour objet:
+b) d'étudier et d'examiner le relevé des permis délivrés conformément aux articles 5, 6, 7 et dans les cas d'urgence prévus à l'article 10, et des opérations d'immersion effectuées;
 
-a) d'examiner la mise en oeuvre du present Protocole et d'etudier l'efficacite des mesures adoptees ainsi que l'opportunite de prendre d'autres mesures, notamment sous forme d[1]annexes;
+e) de réviser et d'amender le cas échéant toute annexe au présent Protocole, en tenant compte des dispositions de l'annexe IV.
 
-b) d[1]etudier et d'examiner le releve des permis delivres conformement aux articles 5, 6, [7] et dans les cas d'urgence prevus a l'article
+d) d'adopter le cas échéant des directives pour la rédaction des relevés et des procédures à suivre pour le dépôt de ces relevés conformément à l'article 7;
 
-10, et des operations d'immersion effectuees;
+e) d'élaborer, adopter et mettre en oeuvre en consultation avec l'Organisation et les autres organismes internationaux compétents, les procédures visées à l'article 10, y compris les critères fondamentaux relatifs à la définition des cas d'urgence, ainsi que les procédures relatives aux avis consultatifs et à l'évacuation, au stockage ou à la destruction en toute sécurité des matières dans de tels cas;
 
-cl de reviser et d'amender le cas echeant toute annexe au present Protocole, en tenant compte des dispositions de l'annexe IV.
+f) d'inviter le cas échéant le ou les organismes scientifiques compétents à collaborer avec les Parties et l'Organisation et à les conseiller sur tout aspect scientifique ou technique ayant trait au présent Protocole, et en particulier au contenu et à l'applicabilité de ses annexes; et
 
-d) d'adopter le cas echeant des directives pour la redaction des releves et des procedures a suivre pour le depot de ces releves conformement a l'article 7;
+g) de s'acquitter de toute autre fonction qui pourrait être nécessaire à la mise en oeuvre du présent Protocole;
 
-e) d'elaborer, adopter et mettre en oeuvre en consultation avec l [1]0rganisation et les autres organismes internationaux competents, les procedures visees a l'article 10, y compris les criteres fondamentaux relatifs a la definition des cas d'urgence, ainsi que les procedures relatives aux avis consultatifs et a l'evacuation, au stockage ou a la destruction en toute securite des matieres dans de tels cas;
-
-f) les organismes scientifiques d'inviter le cas echeant le ou competents a collaborer avec les Parties et l'Organisation et ales conseiller sur tout aspect scientifique ou technique ayant trait au present Protocole, et en particulier au contenu et a l'applicabilite de ses annexes; et
-
-g) de s•acquitter de toute autre fonction qui pourrait etre necessaire a la mise en oeuvre du present Protocole;
-
-3. Les amendements aux annexes au present Protocole, conformement a l'article 25 de la Convention, sont adoptes a la majorite des trois-quarts des Parties au present Protocole.
+3. Les amendements aux annexes au présent Protocole, conformément à l'article 25 de la Convention, sont adoptés à la majorité des trois-quarts des Parties au présent Protocole.
 
 Article 17
 
 RAPPORT ENTRE LE PRESENT PROTOCOLE ET LA CONVENTION
 
-Convention concernant ses protocoles 1 • Les dispositions de la s'appliquent au present Protocole.
+1. Les dispositions de la Convention concernant ses protocoles s'appliquent au présent Protocole. `-
 
-les regles financieres adoptes 2. Le reglement interieur et conformement a !'article 22 de la Convention s'appliquent au present
-
-Protocole, sauf decision contraire des Parties audit Protocole.
+2. Le règlement intérieur et les règles financières adoptés conformément à l'article 22 de la Convention s'appliquent au présent Protocole, sauf décision contraire des Parties audit Protocole.
 
 EN FOI DE QUOI les soussignés, dûment habilités à cet effet par leurs gouvernements respectifs, ont signé le présent Protocole.
 
-FAIT en un seul exemplaire à Nouméa (Nouvelle-Calédonie), le vingt-cinq novembre mil neuf cent quatre-vingt-six, en anglais et en français, les deux textes faisant également foi.
+FAIT en un seul exemplaire à Nouméa (Nouvelle-Calédonie), le vingt-cinq -- novembre mil neuf cent quatre-vingt-six, en anglais et en français, les deux textes faisant également foi.
 
-Pour l'Austr
+Pour l'Australie
 
 Pour les Iles Cook
 
-Pour Fidji
+Pour les États Fédérés de Micronésie
 
-/.~,-, ~
+Pour les Etats-Unis d'Amérique
 
-Pour la Republique fran9aise
+Pour Fidji. Pour la République française
 
-Pour la Republique de Kiribati
+Pour la République de Kiribati
 
-Pour la Republique des Iles Marshall
+Pour la République des Iles Marshall
 
 Pour Niue
 
-Pour la Nouvelle-Zelande
+Pour la Nouvelle-Zélande
 
-Pour la Republique de Palau
+Pour la République de Palau
 
-Pour la
+Pour la Papouasie-Nouvelle-Guinée 3/11/87.
 
 Pour le Royaume Uni de Grande-Bretagne et d'Irlande du Nord
 
-..;,_ n-. i.-,, ~ ~ A( J7; t-.-... v-;, 1-h.._~.,..., 1>-. c..i..... '1-.,f 0-4.., l-.t~,L,.
-
-/(,, ~i,1q8?
-
 Pour les Iles Salomon
 
-~~
+Pour le Samoa-Occidental
 
-""-~ w .
-
-Pour le Samoa-Occident~
-
-Pour le Royaume de Tonga
-
->>~',
-
-Pour Tuvalu J!J-/t/l :J-.
-
-Pour la Republique de Vanuatu
+Pour le Royaume de Tonga Pour Tuvalu 14/8/87. Pour la République de Vanuatu
 
 ANNEXE I
 
 - A -
 
-Les substances ou matieres suivantes sent enumerees aux fins d'application de l'article 4 du present Protocole.
+Les substances ou matières suivantes sont énumérées aux fins d'application de l'article 4 du présent Protocole.
 
-1. Les composes organohalogenes.
+1. Les composés organohalogénés.
 
-2. Le mercure et ses composes.
+2. Le mercure et ses composés.
 
-3. Le cadmium et ses composes.
+3. Le cadmium et ses composés.
 
-4. Les plastiques non destructibles et autres matieres synthetiques non destructibles, par example les filets et les cordages, susceptibles de rester en suspension dans la mer de telle faqon qu'ils constituent une gene materielle a la peche, a la navigation ou aux autres utilisations legitimes de la mer.
+4. Les plastiques non destructibles et autres matières synthétiques non destructibles, par exemple les filets et les cordages, susceptibles de rester en suspension dans la mer de telle façon qu'ils constituent une gêne matérielle à la pêche, à la navigation ou aux autres utilisations légitimes de la mer.
 
-5. Le petrole brut et ses residus, les produits du petrole raffine, les residua de produits de distillation du petrole ainsi que les melanges contenant ces produits charges a bord pour etre immerges.
+5. Le pétrole brut et ses résidus, les produits du pétrole raffiné, les résidus de produits de distillation du pétrole ainsi que les mélanges contenant ces produits chargés à bord pour être immergés.
 
-6. Les matieres et materiaux produits pour la guerre biologique et soit (solide, liquide, chimique sous quelque forme que ce semi-liquide, gazeuse ou vivante).
+6. Les matières et matériaux produits pour la guerre biologique et chimique sous quelque forme que ce soit (solide, liquide, semi-liquide, gazeuse ou vivante).
 
-7. Les composes organophosphores.
+7. Les composés organophosphorés.
 
 - B -
 
-La section A ne s [1]applique pas aux substances, autres que celles produites pour la guerre biologique ou chimique, qui sont rapidement rendues inoffensives dans la mer par des processus physiques, chimiques ou biologiques, pourvu:
+La section A ne s'applique pas aux substances, autres que celles produites pour la guerre biologique ou chimique, qui sont rapidement rendues inoffensives dans la mer par des processus physiques, chimiques ou biologiques, pourvu :
 
-qu'ils n'alterent pas le gout des organismes marina comestibles, ou qu'ils ne presentent pas de danger pour la sante de 1 [1]homme ou du biote marin.
+- qu'ils n'altèrent pas le goût des organismes marins comestibles, ou
 
-En cas de doute sur l'inocuite d'une substance, la Partie concernee a recours a la procedure consultative prevue a [1] [1]article 10.
+_ qu'ils ne présentent pas de danger pour la santé de l'homme ou du biote marin.
+
+En cas de doute sur l'inocuité d'une substance, la Partie concernée a recours à la procédure consultative prévue à l'article 10.
 
 - C -
 
-La presente annexe ne s'applique pas aux dechets et autres matieres, tels que les boues d'egouts et les deblais de dragage, qui contiennent les matieres definies aux paragraphes [1] a 5 de la Section A sous forme de
+La présente annexe ne s'applique pas aux déchets et autres matières, tels que les boues d'égouts et les déblais de dragage, qui contiennent les matières définies aux paragraphes 1 à 5 de la Section A sous forme de contaminants à l'état de traces. L'immersion de ces déchets est soumise aux dispositions des annexes II ou III, selon le cas.
 
-L'immersion de ces dechets est soumise contaminants a l'etat de traces.
+ANNEXE II . . .
 
-aux dispositions des annexes II ou III, selon le cas.
-
-ANNEXE II
-
-Les substances et matieres dont l'immersion necessite des precautions speciales sont enumerees ci-apres aux fins de l'article 5 du present
-
-Protocole.
+Les substances et matières dont l'immersion nécessite des précautions spéciales sont énumérées ci-après aux fins de l'article 5 du présent Protocole.
 
 - A -
 
-Les dechets contenant des quantites notables des matieres suivantes :
+Les déchets contenant des quantités notables des matières suivantes:
 
-arsenic ) plomb ) cuivre et leurs composes zinc ) composes organosilicies cyanures fluorures pesticides et sous-produits de pesticides non-vises a l'annexe I.
+arsenic ) plomb ) cuivre ) et leurs composés zinc )
+
+composés organosiliciés
+
+cyanures
+
+fluorures
+
+pesticides et sous-produits de pesticides non-visés à l'annexe I.
 
 - B -
 
-Pour la delivrance de permis en vue de l'immersion de grandes quantites d[1]acides et de bases, il sera tenu compte de la presence eventuelle dans ces dechets des substances enumerees a la section A et des autres substances ci-apres:
+Pour la délivrance de permis en vue de l'immersion de grandes quantités d'acides et de bases, il sera tenu compte de la présence éventuelle dans ces déchets des substances énumérées à la section A et des autres substances ci-après:
 
-beryllium ) chrome ) nickel ) et leurs composes vanadium )
+béryllium ) chrome ) nickel ) et leurs composés vanadium ) - C -
 
-- C -
-
-Les conteneurs, les dechets metalliques et autres dechets volumineux susceptibles d'etre deposes au fond de la mer et de constituer un serieux obstacle a la peche ou a la navigation.
+Les conteneurs, les déchets métalliques et autres déchets volumineux susceptibles d'être déposés au fond de la mer et de constituer un sérieux obstacle à la pêche ou à la navigation.
 
 - D -
 
-Les substances qui, bien que non toxiques par nature, peuvent devenir nocives en raison des quantites immergees, ou qui sont de nature a diminuer sensiblement les agrements.
+Les substances qui, bien que non toxiques par nature, peuvent devenir nocives en raison des quantités immergées, ou qui sont de nature à diminuer sensiblement les agréments.
 
 ANNEXE III
 
-Les dispositions qui doivent etre prises en consideration pour etablir les criteres regissant la delivrance des autorisations d [1] immersion de matieres, suivant les dispositions de l [1]article 7 du present Protocole, sent notamment les suivantes:
+Les dispositions qui doivent être prises en considération pour établir les critères régissant la délivrance des autorisations d'immersion de matières, suivant les dispositions de l'article 7 du présent Protocole, sont notamment les suivantes:
 
-- A - caracteristiaues et composition de la matiere
+- A -
 
-1. Quantite totale immergee et composition moyenne de la ma ti ere ( par exemple par an).
+Caractéristiques et composition de la matière
+
+1. Quantité totale immergée et composition moyenne de la matière (par exemple par an).
 
 2. Forme, (par exemple solide, boueuse, liquide ou gazeuse).
 
-3. Proprietes physiques (telles que solubilite et densite), chimiques et biochimiques (telles que demande en oxygene, elements nutritifs) et biologiques (telles que presence de virus, bacteries, levures, parasites).
+3. Propriétés physiques (telles que solubilité et densité), chimiques et biochimiques (telles que demande en oxygène, éléments nutritifs) et biologiques (telles que présence de virus, bactéries, levures, parasites).
 
-4. Toxicite.
+4. Toxicité.
 
 5. Persistance physique, chimique et biologique.
 
-6. Accumulation et transformation biologique dans les matieres ou sediments biologiques.
+6. Accumulation et transformation biologique dans les matières ou sédiments biologiques.
 
-7. Sensibilite aux transformations physiques, chimiques et biochimiques et interaction dans le milieu aquatique avec d'autres matieres organiques et inorganiques dissoutes.
+7. Sensibilité aux transformations physiques, chimiques et biochimiques et interaction dans le milieu aquatique avec d'autres matières organiques et inorganiques dissoutes.
 
-8. Probabilite de contamination et autres alterations diminuant la valeur commerciale des ressources marines (par example, poissons, mollusques et crustaces).
+8. Probabilité de contamination et autres altérations diminuant la valeur commerciale des ressources marines (par example, poissons, mollusques et crustacés).
 
-9. Lors de la delivrance d'un permis d'immeri!on, les Parties s'efforcent de determiner s'il existe des donnees scientifiques appropriees et des connaissances suffisantes sur la composition et les caracteristiques des dechets ou autres matieres dont 1 [1] immersion est envisagee, pour evaluer !'incidence de ces substances sur le milieu marin et la sante de l'homme.
+9. Lors de la délivrance d'un permis d'immersion, les Parties s'efforcent de déterminer s'il existe des données scientifiques appropriées et des connaissances suffisantes sur la composition et les caractéristiques des déchets ou autres matières dont l'immersion est envisagée, pour évaluer l'incidence de ces substances sur le milieu marin et la santé de l'homme.
 
-- B - caracteristigues du lieu d'immersion et methode de depot
+- B -
 
-1. Emplacement (par exemple, coordonnees de la zone d'immersion, profondeur et distance des cotes), situation par rapport a d'autres emplacements (tels que zones d'agrement, de frai, de culture et de peche, et ressources exploitables).
+Caractéristiques du lieu d'immersion et méthode de dépôt
 
-2. Cadence d'evacuation de la matiere (par exemple, quotidienne, hebdomadaire, mensuelle).
+1. Emplacement (par exemple, coordonnées de la zone d'immersion, profondeur et distance des côtes), situation par rapport à d'autres emplacements (tels que zones d'agrément, de frai, de culture et de pêche, et ressources exploitables).
 
-3. Methodes d'emballage et de conditionnement, le cas echeant.
+2. Cadence d'évacuation de la matière (par exemple, quotidienne, hebdomadaire, mensuelle).
 
-4. Dilution initiale realisee par la methode de decharge proposee.
+3. Méthodes d'emballage et de conditionnement, le cas échéant.
 
-5. Caracteristiques de dispersion (telles qu'effets des courants, des marees et du vent sur le deplacement horizontal et le brassage vertical).
+4. Dilution initiale réalisée par la méthode de décharge proposée.
 
-6. Caracteristiques de l'eau (telles que temperature, pH, salinite, stratification, indices de pollution: notamment oxygene dissous (OD), demande biochimique en oxygene (DBO), demande chimique en oxygene (DCO), presence d'azote sous forme organique ou minerale et notamment presence d'ammoniaque, de matieres en suspension, autres matieres nutritives, productivite).
+5. Caractéristiques de dispersion (telles qu'effets des courants, des marées et du vent sur le déplacement horizontal et le brassage vertical).
 
-7. Caracteristiques du fond (telles topographie, caracteristiques geochimiques et geologiques, productivite biologique).
+6. Caractéristiques de l'eau (telles que température, pH, salinité, stratification, indices de pollution: notamment oxygène dissous (OD), demande biochimique en oxygène (DBO), demande chimique en oxygène (DCO), présence d'azote sous forme organique ou minérale et notamment présence d'ammoniaque, de matières en suspension, autres matières nutritives, productivité).
 
-8. Existence et effets d'autres immersions pratiquees dans la zone d'immersion (par example, releves indiquant la presence de metaux lourds et teneur en carbone organique).
+7. Caractéristiques ďu fond (telles que topographie, caractéristiques géochimiques et géologiques, productivité biologique).
 
-9. Lors de la delivrance d'un permis d'immersion, les Parties s'efforcent de determiner s'il existe une base scientifique d'evaluation des consequences de l'immersion comme indique dans cette annexe, en tenant compte egalement des variations saisonnieres.
+8. Existence et effets d'autres immersions pratiquées dans la zone d'immersion (par exemple, relevés indiquant la présence de métaux lourds et teneur en carbone organique).
 
-- C - considerations et circonstances generales
+9. Lors de la délivrance d'un permis d'immersion, les Parties s'efforcent de déterminer s'il existe une base scientifique d'évaluation des conséquences de l'immersion comme indiqué dans cette annexe, en tenant compte également des variations saisonnières.
 
-1. Effets eventuels sur les zones d'agrement (tels que presence de materiaux flottants ou echoues, turbidite, odeurs desagreables, decoloration, ecume).
+- C -
 
-2. Effets eventuels sur la faune et la flore marines, la pisciculture et la conchyliculture, les reserves poissonnieres et les pecheries, la recolte et la culture d'algues.
+Considérations et circonstances générales :
 
-3. Effets eventuels sur les autres utilisations de la mer (tels que alteration de la qualite de l'eau pour des usages industriels, corrosion sous-marine des ouvrages en mer, perturbation du fonctionnement des navires par les matieres flottantes, entraves a la peche et a la navigation dues au depot de dechets ou d'objets solides sur le fond de la mer et protection de zones d'une importance particuliere du point de vue scientifique ou de la conservation).
+1. Effets éventuels sur les zones d'agrément (tels que présence de matériaux flottants ou échoués, turbidité, odeurs désagréables, décoloration, écume).
 
-4. Possibilites prati,ques de recourir sur la terre ferme a d'autres methodes de traitement, de rejet ou d'elimination, ou a des traitements reduisant la nocivite des matieres avant leur immersion en mer.
+2. Effets éventuels sur la faune et la flore marines, la pisciculture et la conchyliculture, les réserves poissonnières et les pêcheries, la récolte et la culture d'algues.
 
-- D -
+3. Effets éventuels sur les autres utilisations de la mer (tels que altération de la qualité de l'eau pour des usages industriels. corrosion sous-marine des ouvrages en mer, perturbation du fonctionnement des navires par les matières flottantes, entraves à la pêche et à la navigation dues au dépôt de déchets ou d'objets solides sur le fond de la mer et protection de zones d'une importance particulière du point de vue scientifique ou de la . . conservation).
 
-References
+4. Possibilités pratiques de recourir sur la terre ferme à d'autres méthodes de traitement, de rejet ou d'élimination, ou à des traitements réduisant la nocivité des matières avant leur immersion en mer.
 
-1. Il convient egalement de se referer aux Directives relatives a !'application de l'annexe III adoptees par la reunion consultative des Parties contractantes a la Convention de 1972 sur la prevention de la pollution des mers resultant de !'immersion de dechets.
+D -
+
+Références
+
+1. Il convient également de se référer aux Directives relatives à l'application de l'annexe III adoptées par la réunion consultative des Parties contractantes à la Convention de 1972 sur la prévention de la pollution des mers résultant de l'immersion de déchets.
 
 ANNEXE IV
 
 REPARTITION DES SUBSTANCES ENTRE LES ANNEXES I ET II
 
-1. Sent inscrites a l'annexe I ou II les substances possedant une ou plusieurs des proprietes suivantes
+1. Sont inscrites à l'annexe I ou II les substances possédant une ou plusieurs des propriétés suivantes :
 
-Persistance et degradabilite
+Persistance et dégradabilité
 
 Potentiel de bioaccumulation
 
-Toxicite pour la faune et la flare marines
+Toxicité pour la faune et la flore marines
 
-Toxicite pour l'homme, les animaux domestiques, les mammiferes marins et les oiseaux qui se nourrissent d[1]organismes marins
+Toxicité pour l'homme, les animaux domestiques, les mammifères marins et les oiseaux qui se nourrissent d'organismes marins
 
-Pouvoir cancerigene et mutagene
+Pouvoir cancérigène et mutagène
 
-Entrave aux autres utilisations legitimes de la mer.
+Entrave aux autres utilisations légitimes de la mer.
 
-2. Les substances de l'annexe I sent celles qui ont un baut degre de persistance allie aux caracteristiques ci-apres :
+2. Les substances de l'annexe I sont celles qui ont un haut degré de persistance allié aux caractéristiques ci-après :
 
-a Pouvoir de s•accumuler jusqu'a atteindre des niveaux dangereux sur le plan de la toxicite pour les organismes marins et leurs predateurs, les animaux domestiques ou l'bomme; ou b Pouvoir de s•accumuler par les voies de transfert marines jusqu'a des niveaux dangereux sur le plan des effets cancerigenes et mutagenes pour les animaux domestiques ou l'homme; ou c Pouvoir de gener les pecbes, les agrements et autres usages legitimes de la mer.
+a Pouvoir de s'accumuler jusqu'à atteindre des niveaux dangereux sur le plan de la toxicité pour les organismes marins et leurs prédateurs, les animaux domestiques ou l'homme ; ou
 
-3. Les substances de l'annexe II sent toutes celles dent l'inclusion dans les annexes est jugee appropriee, a l'exception des substances assignees a l'annexe I.
+b Pouvoir de s'accumuler par les voies de transfert marines jusqu'à des niveaux dangereux sur le plan des effets cancérigènes et mutagènes pour les animaux domestiques ou l'homme ; ou
+
+C Pouvoir de gêner les pêches, les agréments et autres usages légitimes de la mer.
+
+3. Les substances de l'annexe II sont toutes celles dont l'inclusion dans les annexes est jugée appropriée, à l'exception des substances assignées à l'annexe I.
