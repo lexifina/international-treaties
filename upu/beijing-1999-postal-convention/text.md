@@ -464,7 +464,7 @@ See Fin Prot arts XII, XIII and XIV.
 
 3.1 in letter-post items other than insured items:
 
-3.1.1 bees, leeches and silk-worms;
+3.1.1 bees, leeches and silkworms;
 
 3.1.2 parasites and destroyers of noxious insects intended for the control of those insects and exchanged between officially recognized institutions;
 
