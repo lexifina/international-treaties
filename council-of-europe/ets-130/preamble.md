@@ -32,7 +32,7 @@ Considering that such behaviour is also proving dangerous for the economies of t
 
 Considering that, because of the internationalisation of markets and the ease of present-day communications, operations of this nature are carried out sometimes on the market of a State by persons not resident in that State or acting through persons not resident there;
 
-Considering that efforts to counter such practices which are already being made on the domestic level in many member States make it essential to set up specific machinery to deal with these situations and coordinate endeavours at international level.
+Considering that efforts to counter such practices which are already being made on the domestic level in many member States make it essential to set up specific machinery to deal with these situations and co-ordinate endeavours at international level.
 
 Have agreed as follows:
 
