@@ -360,7 +360,7 @@ PAR LES PARTIES CONTRACTANTES
 
 1. Le Gouvernement de la République Fédérale d'Allemagne a formulé la réserve suivante:
 
-,,Lorsque la législation allemande mentionnée à l'annexe I prévoit l'octroi de subventions spéciales et d'un enseignement destinés à donner à un individu les moyens de monter une affaire ou de com-mencer une carrière, ou dans un but d'enseignement professionnel, et lorsque ces subventions dépassent le champ d'application de l'assistance prévue par la présente Convention, le Gouvernement de la République Fédérale d'Allemagne peut accorder ces subventions spéciales aux ressortissants des autres Parties Contractantes, mais n'est pas tenu de le faire."
+,,Lorsque la législation allemande mentionnée à l'annexe I prévoit l'octroi de subventions spéciales et d'un enseignement destinés à donner à un individu les moyens de monter une affaire ou de commencer une carrière, ou dans un but d'enseignement professionnel, et lorsque ces subventions dépassent le champ d'application de l'assistance prévue par la présente Convention, le Gouvernement de la République Fédérale d'Allemagne peut accorder ces subventions spéciales aux ressortissants des autres Parties Contractantes, mais n'est pas tenu de le faire."
 
 2. Le Gouvernement du Luxembourg SL formulé la réserve suivante:
 
