@@ -50,7 +50,7 @@ TENDO EM CONTA que as duas Partes consideram os processos de integração region
 
 REITERANDO a sua vontade de manter e reforçar as regras de um comércio internacional livre segundo as regras da Organização Mundial do Comércio e salientando em particular a importância de um regionalismo aberto;
 
-CONSIDERANDO que tanto a Comunidade como o Mercosul desenvolveram experiências específicas em matéria de integração regional de que poderão beneficiarse mutuamente no processo de reforço das suas relações, de acordo com as suas próprias necessidades;
+CONSIDERANDO que tanto a Comunidade como o Mercosul desenvolveram experiências específicas em matéria de integração regional de que poderão beneficiar-se mutuamente no processo de reforço das suas relações, de acordo com as suas próprias necessidades;
 
 TENDO EM CONTA as relações de cooperação desenvolvidas em acordos bilaterais entre os Estados das respetivas regiões, bem como nos acordos-quadro de cooperação assinados em nível bilateral pelos Estados Partes do Mercosul e a Comunidade Européia;
 
@@ -396,7 +396,7 @@ transferência de tecnologia;
 
 CE/Mercosur/br 19
 
-c) fomento da participação dos agentes econômicos das duas Partes em projetos comuns de desenvolvimento tecnológico ou de infraestruturas;
+c) fomento da participação dos agentes econômicos das duas Partes em projetos comuns de desenvolvimento tecnológico ou de infra-estruturas;
 
 d) programas de formação técnica;
 
