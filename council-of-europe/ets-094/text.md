@@ -68,37 +68,67 @@ Article 3 Article 3 Artikel 3
 
 Request for service Demande de notification Zustellungs ersuchen
 
-Arequest for service shall be Toute demande de notificatio"n Jedes Zustellungs ersuchen wird forwarded to. the central author- est adressee a I'autorite centrale an die zentrale Behörde des ity of the requested State. It shall de l'Etat requis. Elle doit se faire - ersuchten Staates gerichtet. Es ist 4 von 37 816 der Beilagen XV. GP - Regierungsvorlage (gescanntes Original)
+Arequest for service shall be Toute demande de notificatio"n Jedes Zustellungs ersuchen wird forwarded to. the central author- est adressee a I'autorite centrale an die zentrale Behörde des ity of the requested State. It shall de l'Etat requis. Elle doit se faire - ersuchten Staates gerichtet. Es ist 4 von 37 be made in accordance with the model form appended to the present Convention; together with the document to be served. The request and the document shall be transmitted in duplicate; but the lack of that formality shall not be sufficient cause for refusal to comply with the request.
 
-4 816 der Beilagen be made in accordance with the cDnfDrmement a la fDrmale nach dem Muster zu stellen, das diesem ÜbereinkDmmen als model fDrm appended to the pres- mDdele annexee a la presente ent CDnventiDn, tDgether with the ConventiDn, accompagnee du Anlage. beigefügt ist; das zuzu-dDcument tD be served. The dDcument a notifier. Ces pieces stellende Schriftstück ist ihm beizufügen. Das Ersuchen und das request and the dDcument shall be sont transmises en dDuble exem-transmitted in duplicate; but the plaire; l'inexecutiDn de cette for- Schriftstück sind in zwei Stücken lack Df that fDqnality shall nDt be malite ne saurait justifier un refus zu übermitteln; eine Nichtbeach-sufficient cause fDr refusal tD de dDnner suite a la demande. tung dieser FormvDrschrift recht-cDmply with the request. fertigt jedDch nicht die Ablehnung des Ersuchens.
+Article 4
 
-Ariicle 4 Article4 Artikel 4
+Exemption from legalisation
 
-Exemption from legalisation Dispense de legalisation Befreiung von der Legalisation
+The request for service and appendices thereto forwarded in pursuance of. this Convention shall be exempt from legalisation, _apostille or any equivalent formality.
 
-The request fDr service and La demande de nDtification et Ein nach diesem ÜbereinkDm-appendices thereto fDrwarded in ses annexes transmises en applica- men übermitteltes Zustellungser-pursuance 0.1, this CDnventiDn tiDn de la presente CDnvention suchen und seine Anlagen sind shall be exempt! frDm legalisatiDn, sDnt dispense es de legalisation, VDn der Legalisation, der APDC . apDstille Dr aI)Y equivalent fDr- d'apDstille et de toute formalite stille und jeder entsprechenden mality. equivalente. Förmlichkeit befreit.
+Article 5
 
-Ar~icle S Article S ArtikelS
+Conformity with the Convention
 
-ConformitYw1tb tbe Convention Regularite de la demande Ordnungsmäßigkeit des Ersuchens
+If the central authority of the requested State considers that the request does not conform with the provisions of this Convention, it shall so inform the requesting authority without delay, specifying its objections.
 
-If the central authDrity Df the Si l'autDrite centrale de l'Etat Ist die zentrale Behörde des requested State cDnsiders that the requis estime que les dispositiDns ersuchten Staates der Ansicht, daß das Ersuchen nicht diesem re quest dDes nDt cDnfDrm with de la presente CDnventiDn n'Dnt the prDvisiDns Df this CDnventiDn, pas ete respectees, elle en infDrme ÜbereinkDmmen entspricht, so. it shall so. infDrm the requesting immediatement l'autDrite reque- unterrichtet sie unverzüglich die ersuchende Behörde und führt authDrity withDut delay, specify- rante en precisant les griefs arti-ing its DbjectiDns. cules a l'encDntre de la demande. dabei die Einwände gegen das
+Article 6
 
-Ersuchen einzeln an.
+Manner of ‘service 1. The central authority of the requested State shall effect service under this Convention:
 
-Article 6 Article 6 Artikel 6
+(a) by a method prescribed by its internal law for the service of documents in domestic actions upon persons who are within its territory, or
 
-Manner ofservice Modes de notification Art der Zustellung
+(b) by a particular method : requested by the requesting authority, unless such a method is incompatible with
 
-1. The central authDrity Df the 1. L'autDrite centrale de l'Etat (1) Die zentrale Behörde des requested State shall effect service requis prDcede, aux termes de la ersuchten Staates nimmt die under this CDnventiDn: Zustellung auf Grund dieses presente CDnventiDn, a la notifi-catiDn: ' ÜbereinkDmmens vor, und zwar (a) by a meihDd prescribed by a) sDit seiDn les fDrrries pres- a) entweder in einer der FDr-its internil.l law fDr the serv- crites par la legislatiDn de men, die das Recht des ice Df dDcUmentS in dDme- l'Etat requis pour la nDtifi- ersuchten Staates für die stic actiDns upon perSDns catiDn des dDcuments dres- Zustellung der in seinem WhD are within its territDry, ses dans ~et Etat et qui sont HDheitsgebietausgesteilten Dr destines aux perSDnnes se Schriftstücke an dort trDuvant sur SDn territoire, befindliche PerSDnen VDr-schreibt,
+2. Subject to paragraph 1, sub-paragraph b of this Article, the document may always be served conformément 4 la formule modéle annexée 4 la présente Convention, accompagnée du document 4 notifier. Ces piéces sont transmises en double exemplaire; l’inexécution de cette formalité ne saurait justifier un refus de donner suite 4 la demande.
 
-(b) by a particular method, b) sDit selon la forme particu- b) Dder in einer besDnderen requested by the requesting liere demandee par l'autD- VDn der ersuchenden authDrity, unless such a rite requerante, PDUrvU que Behörde gewünschten methDd i~ incDmpatible with cette fDrme ne sDit pas Form, es sei denn, daß diese the law: of the requested incompatible avec la lDi de FDrm mit dem Recht des State. l'Etat requis. ersuchten .staates unvereinbar ist.
+Article 4
 
-2. Subject tD paragraph 1, sub- 2. Sauf le cas prevu au para- (2) VDn dem Fall des Absat-paragraph b of this Article, the graphe 1, alinea b, du present zes 1 Buchstabe b abgesehen, darf dDcument may always be served article, le dDcument peut toujDurs die Zustellung stets durch einfa-
+Dispense de légalisation La demande de notification et ses annexes transmises en application de la présente Convention sont dispensées de légalisation, d’apostille et de toute formalité équivalente.
 
-I
+Article 5
 
-816 der Beilagen XV. GP - Regierungsvorlage (gescanntes Original) 5 von 37
+Régularité de la demande
+
+Si Pautorité centrale de |’Etat - requis estime que les dispositions de la présente Convention n’ont pas été respectées, elle en informe immédiatement |’autorité requérante en précisant les griefs articulés a l’encontre de la demande.
+
+Article 6
+
+Modes de notification 1. L’autorité centrale de |’Etat requis procéde, aux termes de la présente Convention, 4 la notification:
+
+a) soit selon les formies prescrites par la législation de PEtat requis pour la notification des documents dres-sés dans cet Etat et qui sont destinés aux personnes se trouvant sur son territoire, b) soit selon la forme particuliére demandée par l’autorité requérante, pourvu que cette forme ne soit pas incompatible avec la loi de
+
+2. Sauf le cas prévu au paragraphe 1, alinéa b, du présent article, le document peut toujours nach dem Muster zu stellen, das
+
+Anlage. beigefiigt ist; das zuzustellende Schriftstiick ist ihm bei-zufiigen. Das Ersuchen und das Schriftstiick sind in zwei Stiicken zu tibermitteln; eine Nichtbeach-tung dieser Formvorschrift rechtfertigt jedoch nicht die Ablehnung des Ersuchens.
+
+Artikel 4
+
+Befreiung von der Legalisation Ein nach diesem Ubereinkommen tibermitteltes Zustellungsersuchen und seine Anlagen sind von der Legalisation, der Apostille und jeder entsprechenden Férmlichkeit befreit.
+
+Artikel 5
+
+Ordnungsmafigkeit des Ersuchens
+
+Ist die zentrale Behérde des ersuchten Staates der Ansicht, daf§ das Ersuchen nicht diesem unterrichtet sie unverztiglich die ersuchende Behérde und fihrt dabei die Einwande gegen das Ersuchen einzein an.
+
+Artikel 6
+
+Art der Zustellung ersuchten Staates nimmt die Zustellung auf Grund dieses Ubereinkommens vor, und zwar a) entweder in einer der Formen, die das Recht des ersuchten Staates fiir die Zustellung der~-in seinem Hoheitsgebiet ausgestellten Schriftstiicke an dort befindliche Personen vorschreibt,
+
+b) oder in einer besonderen von der — ersuchenden Behérde gewiinschten Form, es sei denn, daf diese Form mit dem Recht des ersuchten -Staates unvereinbar ist.
+
+zes 1 Buchstabe b abgesehen, darf die Zustellung stets durch einfa-816 der Beilagen XV. GP - Regierungsvorlage (gescanntes Original) 5 von 37
 
 816 der Beilagen 5
 
@@ -166,53 +196,77 @@ Service by post Notification par la voie de la Zustellung durch die Post poste
 
 2. J;:ach Contracting State may, (2) Jeder Vertragsstaat kann 2. Chaque Etat peut, lors de la at the time of signature or when siganture ou du depot de l'instru- bei der Unterzeichnung, bei der depositing its instrument of ratifi- ment de ratification, d'accepta- Hinterlegung seiner Ratifika-~r. t1ons-, Annahme-, Genehmi-cation, acceptance; approval tion, d'approbation ou d'adhe-accession, or within five years sion, ou atout moment dans les gungs- oder Beitrittsurkunde after the entry into force of this 'cinq ans qui suivront I'entree en oder jederzeit binnen fünf Jahren Convention in respect of itself, by vigueur de la presente Conven- nach dem Zeitpunkt, zu dem die-a declaration addressed to the tion a son egard, s'opposer, par ses Übereinkommen für ihn in Secretary General of the Council declaration adressee au Secretaire Kraft getreten ist, durch eine an of Europe, object, in a general General du Conseil de l'Europe, den Generalsekretär des Europa-manner or· partially, either d'une facon generale ou partielle, rats gerichtete Erklärung der because of the nationality of the soit en raison de la nationalite du Zustellung durch die Post in sei-addressee or for defined catego- destinataire, soit pour des catego- nem Hoheitsgebiet wegen der ries of documents, to such service ries de documents determines, :l. Staatsangehörigkeit des Empfän-within its territory. Any other I'usage de cette faculte sur son gers oder für bestimmte Arten Contracting State may claim reci- territoire. Tout autre Etat von Schriftstücken ganz oder teil-procity. contractant pourra se prevaloir weise . widersprechen. Jeder du defaut de reciprocite. andere Vertragsstaat kann sich auf das Fehlen der Gegenseitigkeit berufen.
 
-3. The declaration in pursu- 3. La declaration prevue au (3) Die Erklärung nach ance of paragraph 2 ot this' Arti- paragraphe 2 de cet article pren- Absatz 2 wird je nach Lage des c1e shall take eHect, as the case dra effet, selon le cas, au moment Falles mit dem Zeitpunkt, zu dem may be, at 'the time of the entry de I'entree en vigueur de la pre- dieses Übereinkommen für den 8 von 37 816 der Beilagen XV. GP - Regierungsvorlage (gescanntes Original)
+3. The declaration in pursu- 3. La declaration prevue au (3) Die Erklärung nach ance of paragraph 2 ot this' Arti- paragraphe 2 de cet article pren- Absatz 2 wird je nach Lage des c1e shall take eHect, as the case dra effet, selon le cas, au moment Falles mit dem Zeitpunkt, zu dem may be, at 'the time of the entry de I'entree en vigueur de la pre- dieses Übereinkommen für den 8 von 37.
 
-8 816 der Beilagen into force of the Convention with sente Convention a l'egard de die Erklärung abgebenden Staat regard to the,State which has l'Etat qui l'a formulee, ou trois in Kraft tritt, ,oder drei Monate made it or three months after its mois apres sa reception par le nach ihrem Eingang beim Gene-receipt by the Secretary General Secretaire General du Conseil de ralsekretär des Europarats wirk-of the Council ef Europe. It may l'Europe. Elle pourra etre retiree sam. Sie kann ganz oder teilweise be withdrawn, partially or wholly, en tout ou en partie par declara- durch eine an den Generalsekre-by means of a declaration tion adressee au Secretaire Gene- tär des Europarats gerichtete addressed to the Secretary Gen- ral du Conseil de l'Europe. Le Erklärung zurückgenommen eral of the Council of Europe. retrait prendra effet trois mois werden. Die Zurücknahme wird Such withdrawal shall take eHect apres la date de reception de cette drei Monate nach Eingang der three months lfter the date of declaration. Erklärung wirksam.
+into force of thé Convention with regard to the :State which has made it or three months after its receipt by the Secretary General of the Council of Europe. It may be withdrawn, partially or wholly, by means of a _ declaration addressed to the Secretary General of the Council of Europe. Such withdrawal shall take effect three months after the date of receipt of this declaration.
 
-receipt of this dJclaration.
+Article 12
 
-Article 12 Article 12 Artikel 12
+Other channels of transmission
 
-Other channels of transmission Autres voies de transmission Andere Ühermittlungswege
+1. Any Contracting State shall be free to use diplomatic or consular channels for the purpose of requesting service of documents.
 
-1. Tout Etat contractant a la (1) Jedem Vertrags staat steht 1. Any Contl'acting State shall be free to use diplomatie or con- faculte d'utiliser la voie diploma- es frei, für Ersuchen um Zustel-sular channels f~r the purpose of tique ou con,sulaire pour requerir lung von Schriftstücken den diplomatischen oder konsulari-requesting serviye of documents. la notification de documents.
+2. This Convention shall not prevent two or more Contracting States from agreeing to. permit, for the purpose ‘of service of documents, channels of transmission other than those provided in the preceding articles and, in particular, © direct communication between their respective authorities.
 
-schen Weg zu benutzen.
+Article 13
 
-I'
+1. The service! of a foreign document in accordance with Article 6, paragraph 1, subparagraph a, and paragraph 2 of this Convention shall not give rise to any payment or irefund of fees or costs for the services rendered by the requested State.
 
-2. This Contention shall not 2. La presente Convention ne (2) Dieses Übereinkommen prevent two or inon~ Contracting s'oppose pas a ce que des Etats schließt nicht aus, daß Vertrags-Statesfrom agteeing to permit, contractants s'entendent pour staaten vereinbaren, zum Zweck for the purpose bf service of doc- admettre, aux fins de notification, der Zustellung andere als die in uments, channels of transmission d'autres voies de transmission que den vorstehenden Artikeln vorge-other than thos~' provided in the celles prevues par les anicles qui sehenen Übermittlungswege preceding articles and, in particu- precedent et notamment la com- zuzulassen, insbesondere den lar, direct communication munication directe' entre leurs 'unmittelbaren Verkehr zwischen between their respective authori- autorites respectives. ihren Behörden.
+2. The requesting’ authority shall be required to pay or refund the costs incurred by the form of service it requests in accordance with Article 6, paragraph 1, sub-paragraph b.
 
-ties.
+|
 
-Article 13 Article 13 Artikel 13 ,
+Article 14
 
-"'C~sts Frais Kosten
+Refusal to ‘comply 1. The central authority of the requested State to which a request for service is addressed may refuse to‘comply with it:
 
-1. The service! of a foreign doc- 1. Lorsque la notification d'un (1) Erfolgt die Zustellung eines ument,in ac cord an ce with Arti- document etranger est eHectuee ausländischen Schriftstücks nach cle 6, paragr~ph 1, subpara- conformementa l'article 6, para- Artikel 6 Absatz 1 Buchstabe a graph a, and paragraph 2 of this graphe 1" alinea a, et para- und Absatz 2, so darf die Zahlung Convention shaU not give rise to graphe 2, de la presente Conven- oder Erstattung von Gebühren any payment odrefund of fees or . tion, elle ne peut donner lieu au und Auslagen für die Tätigkeit costs for the serYices rendered by paiement ou au remboursement des ersuchten Staates nicht ver-the requested St~te. de taxes ou de frais pour les ser- langt w~den.
+(a) if it considers that the matter to which the document
 
-vices de I'Etat requis.
+| sente Convention a l’égard de PEtat qui Pa formulée, ou trois mois aprés sa réception par le Secrétaire Général du Conseil de l'Europe. Elle pourra étre retirée en tout ou en partie par déclaration adressée au Secrétaire Général du Conseil de l’Europe. Le retrait prendra effet trois mois aprés la date de réception de cette déclaration.
 
-2. The requesting authority 2. L'autorite requerante est (2) Die ersuchende Behörde shall be required to pay or refund tenue de payer ou de rembourser hat die Kosten zu zahlen oder zu the costs incurred by the form of les frais occasionnes par l'emploi erstatten, die durch die von ihr service it reque~ts in accordance de la forme de notification qu'elle nach Artikel 6 Absatz 1 Buch-with Article 6, rlaragraph 1, sub- a demandee conformement a stabe b gewünschte Form der paragraph b. "I I'article 6, paragraphe 1, alinea b. Zustellung entstehen.
+Article 12
 
-:1 i
+Autres voies de transmission
 
-Artide 14 Article'14 Artikel 14
+1. Tout Etat contractant a la faculté d’utiliser la voie diplomatique ou consulaire pour requérir la notification de documents.
 
-!
+2. La présente Convention ne a ce que des Etats contractants s’entendent pour admettre, aux fins de notification, d’autres voies de transmission que celles prévues par les articles qui - précédent et notamment la communication directe entre leurs autorités respectives.
 
-I
+Article 13
 
-Refusal ~o comply Refus d'execution Ablehnung der Erledigung
+Frais
 
-1. The central authority of the 1. L'autorite centrale de l'Etat (1) Die zentrale Behörde des requested State to which a requis saisie d'une demande de um Zustellung ersuchten Staates request for seniice is addressed notification peut refuser d'y don- kann es ablehnen, dem Ersuchen may reftise toc0!llply with it: ner suite: stattzugeben,
+1. Lorsque la notification d’un -document étranger est effectuée conformément.-a l’article 6, paragraphe 1, alinéa a, et paragraphe 2, de la présente Conven--tion, elle ne peut donner lieu au paiement ou au remboursement de taxes ou de frais pour les services de Etat requis.
 
-(a) if it consid'ers that the mat- a) lorsqu'elle estime que l~ a) wenn sich nach ihrer ter to whi~h the document matiere sur laquelle porte ie Ansicht das zuzustellende
+2. Vautorité requérante est tenue de payer ou de rembourser les frais occasionnés par Pemploi de la forme de notification qu’elle a demandée conformément A Particle 6, paragraphe 1, alinéa b.
 
-!
+Article 14
 
-816 der Beilagen XV. GP - Regierungsvorlage (gescanntes Original) 9 von 37
+Refus d’exécution
+
+1. L’autorité centrale de [Etat requis saisie d’une demande de notification peut. refuser d’ y donner suite:
+
+a) lorsqu’ elle estime que la - matiére sur laquelle porte le die Erklarung abgebenden Staat in Kraft tritt,.oder drei Monate nach ihrem Eingang beim Gene-ralsekretar des Europarats wirk-. sam. Sie kann ganz oder teilweise durch eine an den Generalsekre-tar des Europarats gerichtete Erklarung zuriickgenommen werden. Die Zuriicknahme wird drei Monate nach Eingang der
+
+Artikel 12
+
+Andere Ubermittlungswege
+
+(1) Jedem Vertragsstaat steht es frei, fir Ersuchen um Zustellung von Schriftstiicken den diplomatischen oder konsularischen Weg zu benutzen. (2). Dieses Ubereinkommen schlieft nicht aus, daf§ Vertragsstaaten vereinbaren, zum Zweck der Zustellung andere als die in den vorstehenden Artikeln vorgesehenen Ubermittlungswege zuzulassen, insbesondere den “‘unmittelbaren Verkehr zwischen ihren Behorden.
+
+Artikel 13
+
+Kosten
+
+(1) Erfolgt die Zustellung eines auslindischen. Schriftstiicks nach Artikel6 Absatz 1 Buchstabe a und Absatz 2, so darf die Zahlung oder Erstattung von Gebiihren und Auslagen ftir die Tatigkeit des ersuchten Staates nicht verlangt werden.
+
+(2) Die ersuchende Behérde hat die Kosten zu zahlen oder zu erstatten, die durch die von ihr stabeb gewiinschte Form der Zustellung entstehen.
+
+Artikel 14
+
+Ablehnung der Erledigung (1) Die zentrale Behirde des um Zustellung ersuchten Staates kann es ablehnen, dem Ersuchen stattzugeben,
+
+a) wenn sich nach ihrer Ansicht das zuzustellende 816 der Beilagen XV. GP - Regierungsvorlage (gescanntes Original) 9 von 37
 
 8 16 der Beilagen 9 to be served relates is not an document i notifier n'est Schriftstück nicht auf eine administrative matter in the pas une matiere administra- Verwaltimgssache im Sinne sense of Article 1 of this tive au sens de l'article 1 de des Artikels 1 bezieht;
 
@@ -310,57 +364,93 @@ No reservations maybe made Aucune reserve ne sera admise Vorbehalte zu diesem Ü
 
 a la presente Convention.
 
-12 von 37 816 der Beilagen XV. GP - Regierungsvorlage (gescanntes Original)
+12 von 37
 
-12 816 d(!r Beilagen
+_ Article 22
 
-Article 22 Article 22 Artikel 22
+Denunciation of the Convention
 
-Denunciation qf the Convention Denonciation de la Convention Kündigung des Übereinkommens
+1. Any Contracting State may, in so far as ‘it is concerned, denounce this' Convention by means of a notification addressed to the Secretary General of the Council of Europe.
 
-1. Any Contracting State may, 1. Tout Etat contractant (1) J eder Vertragsstaat kann in so far asit is concerned, pourra, en ce qui le concerne, dieses Übereinkommen durch denounce this' Convention by denoncer la presente Conv'ention eine an den Generalsekretär des means of a notification addressed en adressant une notification au Europarats gerichtete Notifika-to the Secretary General of the Secretaire General du Conseil de tion für sich kündigen. Council of Eur9pe. I'Europe.
+2. Such denunciation shall take ° effect on the ‘first’ day of the month following’ the expiration of a period of six months after the date of receipt by the Secretary General of such notification. This Convention shall, however, continue to apply to requests for service received before the date on which the denunciation takes effect.
 
-2. Such denunciation shall take 2. La denonciation prendra (2) Die Kündigung wird am effect on the :first day of the effet le premier jour du mois qui ersten Tag des Monats wirksam, month followingthe expirati0J1 of suit l'expiration d'une periode de der auf einen Zeitabschnitt von aperiod of six months after the six mois apres la date de la recep- sechs Monaten nach Eingang der date of receipt by the Secretary tion de la modification par le Notifikation beim Generalsekrec General of such notification. This Secretaire General. Toutefois, la tär folgt. Jedoch findet das Über-Convention shall, however, Convention continuera a s'appli- einkommen weiterhin auf die vor contiilUe to apply to requests for quer aux demandes de notifica- Ablauf dieser Frist eingegangenen service received before the date tion rer,:ues avant l'expiration de Zustellungsersuchen Anwendung. on which the d~nunciation takes ce delai.
+t
 
-effect.
+Article 23 ©
 
-Artrcle 23 Article 23 Artikel 23
+Functions of the depositary of the Convention
 
-Functions of thc: depositary of the Fonctions du depositaire de la Aufgaben des Verwahrers des Convention Convention Übereinkommens
+The Secretary General of the Council of Europe shall notify the member States of the Council of Europe and! any State which has acceded to this Convention
 
-The Secretaey General of the Le Secretaire General du Der' Generalsekretär des Euro-Council of Eutope shall notify Conseil de I'Europe notifiera aux ,parats notifiziert den Mitglied-the member States of the Council Etats me mb res du Conseil eta staaten des Rates und jedem of Europe andi any State which tout Etat ayant adhere a la pre- Staat,' der diesem Übereinkom-has acceded to this Convention sente Convention: men beigetreten ist, of: • I
+(b) any deposit of an instrument of ratification, acceptance, approval or accession;
 
-(a) any slgnaq.lre; a) toute signature; a) jede Unterzeichnung;
+(c) any date of entry into force of this | Convention in accordance with Article 17, paragraphs 2 and 3;
 
-(b) any depo'sit of an instru- b) le depot de tout instrument b) jede Hinterlegung eIner ment of dtification, accept- de ratification; d'accepta- Ratifikations-, Annahme-, I I .
+(d) any declaration received in pursuance of the provision of Article 1, paragraphs 2, 3 and 4;
 
-ance, appr~va or acceSSlOn; tion, d'approbation ou Genehmigungs- oder Bei-d'adhesion; trittsurkunde ;
+(e) any declafation received in pursuance’ of the provisions of Article 2, paragraph 5;
 
-(c) any date bf entry into force c) toute date d'entree en c) jeden Zeitpunkt des Inkraft-of this I Convention in vlgueur de la presente tretens dieses Übereinkom-accordance with Article 17, Convention conformement mens nach seinem Artikel
+(f) any declaration received i in pursuance lof the provisions of Article ‘10, paragraphs 2 and 3;
 
-I paragraphs 2 and 3; a son article 17, para- 17 Absätze 2 und 3;
+(g) any declatation received in pursuance jof the provisions of Article 11, paragraphs 2
 
-I
+(h) any declaration or notification received in pursuance of the provisions of Article 20, paragraphs 2 and 3;
 
-" graphes 2 et 3;
+Article 22
 
-(d) any decla~ation received in d) toute declaration rer,:ue en d) jede nach Artikel 1 Absätze pursuance;1 of the provision application des dispositions 2, 3 und 4 eingegangene of Article ), paragraphs 2, 3 de l'article 1, paragraphes 2, Erklärung;
+Dénonciation de la Convention
 
-and 4; I 3 et 4;
+1. Tout Etat contractant pourra, en ce qui le concerne, dénoncer la présente Convention en adressant une notification au Secrétaire Général du Conseil de
 
-(e) any declarlation received in e) toute declaration rer,:ue en e) jede nach Artikel 2 Absatz 5 pursuance:of the provisions application des dispositions eingegangene Erklärung;, of Article 2, paragraph 5; de I' article 2, paragraphe 5;
+2. La dénonciation prendra effet le premier jour du mois qui suit expiration d’une période de six mois aprés la date de la réception de la modification par le Secrétaire Général. Toutefois, la Convention continuera 4 s’appliquer aux demandes de notification recues avant l’expiration de ce délai.
 
-(f) any decla~ation received in f) toute declaration rer,:ue en f) jede nach Artikel 10 pursuance fof the provisions application des dispositions Absätze 2 und 3 eIngegan-of Article!10, paragraphs 2 de l'article 10, paragraphes gene Erklärung;
+Article 23
 
-and 3; : 2 et 3;
+Fonctions du dépositaire de la Convention
 
-(g) any decla~ation received in g) toute declaration rer,:ue ,en g) jede nach Artikel 11 pursuancejof the provisions application des dispositions Absätze 2 und 3 eIngegan-of Article ',11, paragraphs 2 de l'article 11, paragraphes gene Erklärung;
+Le Secrétaire Général du Conseil de l'Europe notifiera aux Etats membres du Conseil et a tout Etat ayant adhéré a la présente Convention:
 
-and 3; 2 et 3;
+a) toute signature;
 
-(h) any declar~tion or notifica- h) toute declaration ou notifi- h) jede nach Artikel 20 tion recei~ed in pursuance cation rer,:ue en application Absätze 2 und 3 eingegan-of the provisions of Article des dispositions de j'article gene Erklärung oder Notifi-20, paragniphs 2 and 3; 20, paragraphes 2 et 3; kation;
+b) le dépét de tout instrument de ratification; d’accepta-‘tion, d’approbation ou d’adhésion;
 
-, ,
+c) toute date d’entrée en vigueur de la présente Convention conformément a son article 17, paragraphes 2 et 3;
+
+d) toute: déclaration recue en application des dispositions de larticle 1, paragraphes 2, 3 et 4;
+
+€) toute déclaration regue en application des dispositions de l’article 2, paragraphe 5;
+
+f) toute déclaration recue en application des dispositions . de l’article 10, paragraphes toute déclaration recue ‘en application des dispositions de larticle 11, paragraphes 2 et 3;
+
+h) toute déclaration ou notifi-‘cation regue en application des dispositions de I’article .
+
+20, paragraphes 2 et 3;
+
+Artikel 22
+
+Kiindigung des Ubereinkommens
+
+(1) Jeder Vertragsstaat kann dieses Ubereinkommen durch eine an den Generalsekretir des Europarats gerichtete Notifikation ftir sich kiindigen.
+
+(2) Die Kiindigung wird am ersten Tag des Monats wirksam, der auf einen Zeitabschnitt von sechs Monaten nach Eingang der Notifikation beim Generalsekre-tar folgt. Jedoch findet das Ubereinkommen weiterhin auf die vor Ablauf dieser Frist eingegangenen Zustellungsersuchen Anwendung.
+
+Artikel 23
+
+Aufgaben des Verwahrers des Ubereinkommens
+
+Der Generalsekretir des Euro-.parats notifiziert den Mitgliedstaaten des Rates und jedem Staat, der diesem Ubereinkom-. men beigetreten ist,
+
+a) jede Unterzeichnung;
+
+b) jede Hinterlegung . einer trittsurkunde;
+
+c) jeden Zeitpunkt des Inkrafttretens dieses Ubereinkommens nach seinem Artikel 17 Absatze 2 und 3;
+
+d) jede nach Artikel 1 Absatze 2, 3 und 4 eingegangene e) jede nach Artikel 2 Absatz 5 eingegangene Erklarung;, fy jede nach Artikel 10 Absatze 2 und 3 eingegangene Erklarung;
+
+g) jede nach Artikel 11 Absatze 2 und 3 eingegangene Erklarung;
+
+h) jede nach Artikel 20 Absatze 2 und 3 eingegangene Erklarung oder Notifikation;
 
 816 der Beilagen XV. GP - Regierungsvorlage (gescanntes Original) 13 von 37
 
@@ -1064,7 +1154,7 @@ Das Ersuche~ muß der in der Anlage zu dem Übereinkommen vorgesehenen Form ents
 
 Es ist ferner vorgesehen, daß das Ersuchen und die beigefügten Schriftstücke von der ersuchenden Behörde in zwei Stücken zu übermitteln sind. Mit dieser Forderung soll die Arbeit der ersuchten Behörde erleichtert werden, die das Schriftstück dem Empfänger sofort selbst zustellen oder zustellen lassen kann, während sie das Doppel bei ihren Akten behält.
 
-Die Forderung nach einem Doppel wird jedoch durch den letzten Satz dieses Artikels abgec schwächt, der ausdrücklich ausschließt, daß die ersuchte Behörde die Erledigung des Ersuchens mit der Begründung ablehnen kann, diese Formvor-schrift sei nicht beachtet worden.
+Die Forderung nach einem Doppel wird jedoch durch den letzten Satz dieses Artikels abgec schwächt, der ausdrücklich ausschließt, daß die ersuchte Behörde die Erledigung des Ersuchens mit der Begründung ablehnen kann, diese Formvorschrift sei nicht beachtet worden.
 
 Artikel 4
 
