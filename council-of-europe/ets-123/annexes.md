@@ -192,7 +192,7 @@ Algemene principes
 
 Artikel 1
 
-1. Deze Overeenkomst is van toepassing op elk dier dat wordt gebruikt of is bestemd voor gebruik in enige experimentele of andere wetenschappelijke procedure, welke pijn, lijden, angst of blijvend letsel teweeg kan brengen. Zij is niet van toepassing op niet-experi-menteel agrarisch of clinisch veterinair gebruik.
+1. Deze Overeenkomst is van toepassing op elk dier dat wordt gebruikt of is bestemd voor gebruik in enige experimentele of andere wetenschappelijke procedure, welke pijn, lijden, angst of blijvend letsel teweeg kan brengen. Zij is niet van toepassing op niet-experimenteel agrarisch of clinisch veterinair gebruik.
 
 2. In het verband van deze Overeenkomst verstaat men onder:
 
@@ -418,7 +418,7 @@ Artikel 25
 
 1. De procedures, uitgevoerd voor onderwijsdoeleinden, voor opleiding of voor bijscholing voor een beroep of andere activiteiten, daaronder begrepen de verzorging van dieren, die worden gebruikt of bestemd zijn voor gebruik, dienen te worden aangemeld bij de verantwoordelijke autoriteit en te worden uitgevoerd door of onder de supervisie van een deskundige, die de verantwoordelijkheid heeft erop toe te zien dat de procedures in overeenstemming zijn met de nationale wetgeving in de zin van deze Overeenkomst.
 
-2. De procedures, bestemd voor onderwijs, opleiding of bijscho-ling voor andere doeleinden dan die genoemd in het eerste lid hierboven zijn niet toegestaan.
+2. De procedures, bestemd voor onderwijs, opleiding of bijscholing voor andere doeleinden dan die genoemd in het eerste lid hierboven zijn niet toegestaan.
 
 3. De procedures genoemd in het eerste lid van dit artikel dienen beperkt te blijven tot die, welke strikt noodzakelijk zijn voor het doel van het betrokken onderwijs of de opleiding en dienen niet te worden toegestaan tenzij hun doel niet kan worden bereikt met even waarde-volle audiovisuele middelen of op welke andere passende manier dan ook.
 
@@ -488,7 +488,7 @@ Artikel 32
 
 Artikel 33
 
-1. Na de inwerkingtreding van deze Overeenkomst kan het Comité van Ministers van de Raad van Europa iedere Staat, die geen lid is van de Raad, uitnodigen toe te treden tot deze Overeenkomst, middels een besluit, genomen bij de meerderheid van stemmen voorzien in artikel 20.d van het Statuut van de Raad van Europa, en bij unanimi-teit van de vertegenwoordigers van de Overeenkomstsluitende Staten, die gerechtigd zijn zitting te hebben in het Comité.
+1. Na de inwerkingtreding van deze Overeenkomst kan het Comité van Ministers van de Raad van Europa iedere Staat, die geen lid is van de Raad, uitnodigen toe te treden tot deze Overeenkomst, middels een besluit, genomen bij de meerderheid van stemmen voorzien in artikel 20.d van het Statuut van de Raad van Europa, en bij unanimiteit van de vertegenwoordigers van de Overeenkomstsluitende Staten, die gerechtigd zijn zitting te hebben in het Comité.
 
 2. Voor iedere toetredende Staat treedt de Overeenkomst in werking op de eerste dag van de maand die volgt op het verstrijken van een termijn van zes maanden na de datum van nederlegging van de akte van toetreding bij de Secretaris-Generaal van de Raad van Europa.
 
@@ -628,7 +628,7 @@ Gebouwen die een onderdeel vormen van een groter gebouwen-complex zouden ook die
 
 1.2. Verblijfsruimten
 
-1.2.1. Alle nodige maatregelen zouden genomen moeten worden om een geregeld en doelmatig schoonmaken van de verblijven en de handhaving van behoorlijke hygiënische normen te waarborgen. Pla-fonds en rnuren zouden bestand dienen te zijn tegen beschadiging en een glad, ondoordringbaar en gemakkelijk afwasbaar oppervlak dienen te hebben. Bijzondere aandacht moet worden besteed aan de aansluiting van deuren, buizen, pijpen en kabels. De deuren en eventuele ramen zouden geconstrueerd of afgeschermd dienen te zijn op een manier die ongewenste dieren de toegang belet. Waar nodig kan in de deur een inspectieraam worden aangebracht. De vloeren zouden glad en ondoordringbaar dienen te zijn en een stroef, gemakkelijk afwasbaar oppervlak dienen te hebben, dat het gewicht van rekken en andere zware toestellen kan dragen zonder te worden beschadigd. Eventuele afvoeren zouden behoorlijk afgedekt dienen te zijn en voorzien zijn van een rooster om te voorkomen dat dieren kunnen binnenkomen.
+1.2.1. Alle nodige maatregelen zouden genomen moeten worden om een geregeld en doelmatig schoonmaken van de verblijven en de handhaving van behoorlijke hygiënische normen te waarborgen. Plafonds en rnuren zouden bestand dienen te zijn tegen beschadiging en een glad, ondoordringbaar en gemakkelijk afwasbaar oppervlak dienen te hebben. Bijzondere aandacht moet worden besteed aan de aansluiting van deuren, buizen, pijpen en kabels. De deuren en eventuele ramen zouden geconstrueerd of afgeschermd dienen te zijn op een manier die ongewenste dieren de toegang belet. Waar nodig kan in de deur een inspectieraam worden aangebracht. De vloeren zouden glad en ondoordringbaar dienen te zijn en een stroef, gemakkelijk afwasbaar oppervlak dienen te hebben, dat het gewicht van rekken en andere zware toestellen kan dragen zonder te worden beschadigd. Eventuele afvoeren zouden behoorlijk afgedekt dienen te zijn en voorzien zijn van een rooster om te voorkomen dat dieren kunnen binnenkomen.
 
 1.2.2. Verblijven waarin de dieren vrij kunnen rondlopen, zouden muren en vloeren met bijzonder slijtvaste bedekking dienen te hebben om bestand te zijn tegen de sterke slijtage veroorzaakt door de dieren en door het schoonmaken. Die bedekking zou niet schadelijk mogen zijn voor de gezondheid van de dieren en zou zodanig ontworpen dienen te zijn dat de dieren zich niet kunnen verwonden. In zulke verblijven zijn afvoeren gewenst. Toestellen of installaties zouden extra dienen te worden afgeschermd zodat zij niet kunnen worden beschadigd door de dieren of de dieren zelf kunnen verwonden. Daar waar rennen bestaan, zouden maatregelen dienen te worden getroffen om, in voorkomende gevallen, de toegang van publiek en dieren te beletten.
 
@@ -748,7 +748,7 @@ In de eerste plaats is er het systeem dat wordt toegepast in fokinstellingen, to
 
 In de tweede plaats is er het systeem, dat vaak bestaat in instellingen die procedures uitvoeren met uitsluitend landbouwhuisdieren of met dieren van een vergelijkbare grootte. De voorzieningen in dit soort instellingen zouden niet minder dienen te zijn dan krachtens de geldende veterinaire normen wordt vereist.
 
-3.6.2. Kooien en hokken zouden niet vervaardigd dienen te zijn van materiaal dat schadelijk is voor de gezondheid van de dieren; zij zouden zodanig ontworpen dienen te zijn dat de dieren zich niet kunnen verwonden en zij zouden dienen te zijn vervaardigd van stevig materiaal bestand tegen schoonmaak- en ontsmettingsmiddelen, tenzij ze na gebruik worden vernietigd. Bijzondere aandacht zou ge-schonken dienen te worden aan het ontwerp van de vloeren van de kooien en de hokken die zouden dienen te variëren al naar gelang het soort en de leeftijd van het dier en ontworpen dienen te zijn om het verwijderen van de uitwerpselen te vergemakkelijken.
+3.6.2. Kooien en hokken zouden niet vervaardigd dienen te zijn van materiaal dat schadelijk is voor de gezondheid van de dieren; zij zouden zodanig ontworpen dienen te zijn dat de dieren zich niet kunnen verwonden en zij zouden dienen te zijn vervaardigd van stevig materiaal bestand tegen schoonmaak- en ontsmettingsmiddelen, tenzij ze na gebruik worden vernietigd. Bijzondere aandacht zou geschonken dienen te worden aan het ontwerp van de vloeren van de kooien en de hokken die zouden dienen te variëren al naar gelang het soort en de leeftijd van het dier en ontworpen dienen te zijn om het verwijderen van de uitwerpselen te vergemakkelijken.
 
 3.6.3. De hokken zouden ontworpen dienen te zijn voor het welzijn van de soorten. Zij zouden de bevrediging van bepaalde ethologische behoeften (bijvoorbeeld de behoefte te klimmen, zich tijdelijk af te zonderen of beschutting te zoeken) dienen toe te laten. Zij zouden gemakkelijk schoon te houden dienen te zijn en de dieren dienen te vrijwaren van contact met andere dieren.
 
@@ -1124,7 +1124,7 @@ Algemeen
 
 De te tellen dieren zijn die die worden gebruikt voor procedures waardoor hun pijn, lijden, angst, of blijvend letsel kan worden berokkend (zie artikel 1.2.c van de Overeenkomst). Het tellen dient te geschieden wanneer de dieren voor een procedure worden gebruikt. Ieder dier mag slechts eenmaal in dezelfde tabel worden geteld. Dieren die niet aan procedures worden onderworpen van het type zoals gedefinieerd in artikel 1.2.c mogen niet worden meegeteld voor het verzamelen van statistische gegevens ingevolge deze Overeenkomst.
 
-Gezien de aard van het biologisch onderzoek is het onvermijdelijk dat er zich gelegenheden voordoen waarin het moeilijk is vast te stellen in welke kolom van een tabel een dier, dat in een procedure is gebruikt, vermeld dient te worden. Er bestaat geen goede of foute methode om dit probleem op te lossen: dat is een kwestie van persoonlijke keuze. Onder voorbehoud van richtlijnen, welke de bevoegde autoriteiten kunnen geven is het aan de onder-zoeker vast te stellen onder welke rubriek hij zijn dier behoort te vermelden.
+Gezien de aard van het biologisch onderzoek is het onvermijdelijk dat er zich gelegenheden voordoen waarin het moeilijk is vast te stellen in welke kolom van een tabel een dier, dat in een procedure is gebruikt, vermeld dient te worden. Er bestaat geen goede of foute methode om dit probleem op te lossen: dat is een kwestie van persoonlijke keuze. Onder voorbehoud van richtlijnen, welke de bevoegde autoriteiten kunnen geven is het aan de onderzoeker vast te stellen onder welke rubriek hij zijn dier behoort te vermelden.
 
 Het is echter van essentieel belang ervoor te zorgen dat geen enkel dier tweemaal wordt geteld in dezelde tabel.
 
