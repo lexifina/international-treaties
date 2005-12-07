@@ -1,0 +1,17 @@
+# Protocolo de Montevidéu sobre o Comércio de Serviços do Mercosul - Dec. nº 13/97: opening text
+
+MERCOSURICMC/DEC Nº 12/98
+
+PROTOCOLO DE MONTEVIDEO SOBRE EL COMERCIO DE SERVICIOS DEL MERCOSUR
+
+VISTO: El Tratado de Asunción, el Protocolo de Ouro Preto, la Decisión Nº 13/97 del Consejo del Mercado Común y la Resolución N* 80/97 del Grupo Mercado Común
+
+CONSIDERANDO:
+
+La necesidad de establecer principios y disciplinas para promover el libre comercio de servicios entre los paises integrantes del Mercado Común.
+
+Que el Consejo del Mercado Común instruyó al Grupo Mercado Común a elaborar la versión en portugués del Protocolo de Montevideo sobre el Comercio de Servicios del MERCOSUR.
+
+EL CONSEJO DEL MERCADO COMÚN
+
+DECIDE:
