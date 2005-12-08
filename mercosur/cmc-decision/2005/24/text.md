@@ -926,7 +926,7 @@ O procedimento anterior somente poderá ser aplicado uma vez durante a vida do p
 
 Artigo 66 - Modalidade de pagamento
 
-Os pagamentos efetuados pelo Estado beneficiário no âmbito do projeto aprovado deverão realizarse, quando sejam superiores a US$ 100, por cheque ou transferência bancária, e os pagamentos superiores a US$ 3.000, por transferência bancária.
+Os pagamentos efetuados pelo Estado beneficiário no âmbito do projeto aprovado deverão realizar-se, quando sejam superiores a US$ 100, por cheque ou transferência bancária, e os pagamentos superiores a US$ 3.000, por transferência bancária.
 
 CAPÍTULO Vi
 
@@ -962,7 +962,7 @@ Artigo 69 - Relatórios de acompanhamento.
 
 Artigo 70 - Auditorias internas
 
-Os projetos que se executem serão submetidos a auditoria interna, a realizarse de conformidade com a normativa de cada Estado Parte.
+Os projetos que se executem serão submetidos a auditoria interna, a realizar-se de conformidade com a normativa de cada Estado Parte.
 
 Artigo 71 - Auditorias externas
 
