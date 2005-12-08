@@ -344,7 +344,7 @@ Colaborar com os países e os laboratórios produtores de. vacina da região no 
 
 Prestar cooperação técnica e exigir dos países o estabelecimento de normas harmonizadas na região assim como a criação e capacitação de uma Comissão de Biossegurança Nacional. -
 
-Apoiar os países na orientação de projetos de adequação de infraestruturas destinados a manipulação do vírus aftoso.
+Apoiar os países na orientação de projetos de adequação de infra-estruturas destinados a manipulação do vírus aftoso.
 
 Fortalecimento do Sistema de Atenção Veterinária Local
 
