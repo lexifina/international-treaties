@@ -18,7 +18,7 @@ Agriculture negotiations
 
 8. On other elements of special and differential treatment, we note in particular the consensus that exists in the Framework on several issues in all three pillars of domestic support, export competition and market access and that some progress has been made on other special and differential treatment issues.
 
-9. We reaffirm that nothing we have agreed here compromises the agreement already reflected in the Framework on other issues including tropical products and products of particular importance to the diversification of production from the growing of illicit narcotic crops, longstanding preferences and preference erosion.
+9. We reaffirm that nothing we have agreed here compromises the agreement already reflected in the Framework on other issues including tropical products and products of particular importance to the diversification of production from the growing of illicit narcotic crops, long-standing preferences and preference erosion.
 
 10. However, we recognize that much remains to be done in order to establish modalities and to conclude the negotiations. Therefore, we agree to intensify work on all outstanding issues to fulfil the Doha objectives, in particular, we are resolved to establish modalities no later than 30 April 2006 and to submit comprehensive draft Schedules based on these modalities no later than 31 July 2006.
 
@@ -176,7 +176,7 @@ Commodity Issues
 
 Coherence
 
-56. We welcome the Director-General’s actions to strengthen the WTO’s cooperation with the IMF and the World Bank in the context of the WTO’s Marrakesh mandate on Coherence, and invite him to continue to work closely with the General Council in this area. We value the General Council meetings that are held with the participation of the heads of the IMF and the World Bank to advance our Coherence mandate. We agree to continue building on that experience and expand the debate on international trade and development policymaking and interagency cooperation with the participation of relevant UN agencies. In that regard, we note the discussions taking place in the Working Group on Trade, Debt and Finance on, inter alia, the issue of Coherence, and look forward to any possible recommendations it may make on steps that might be taken within the mandate and competence of the WTO on this issue.
+56. We welcome the Director-General’s actions to strengthen the WTO’s cooperation with the IMF and the World Bank in the context of the WTO’s Marrakesh mandate on Coherence, and invite him to continue to work closely with the General Council in this area. We value the General Council meetings that are held with the participation of the heads of the IMF and the World Bank to advance our Coherence mandate. We agree to continue building on that experience and expand the debate on international trade and development policymaking and inter-agency cooperation with the participation of relevant UN agencies. In that regard, we note the discussions taking place in the Working Group on Trade, Debt and Finance on, inter alia, the issue of Coherence, and look forward to any possible recommendations it may make on steps that might be taken within the mandate and competence of the WTO on this issue.
 
 Aid for Trade
 
