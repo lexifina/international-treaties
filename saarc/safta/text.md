@@ -218,7 +218,7 @@ Special and Differential Treatment for the Least Developed Contracting States
 
 In addition to other provisions of this Agreement, all Contracting States shall provide special and more favorable treatment exclusively to the Least Developed Contracting States as set out in the following sub-paragraphs:
 
-a) The Contracting States shall give special regard to the situation of the Least Developed Contracting States when considering the application of anti-dumping and/or countervailing measures. In this regard, the Contracting States shall provide an opportunity to Least Developed Contracting States for consultations. The Contracting States shall, to the extent practical, favourably consider accepting price undertakings offered by exporters from Least Developed Contracting States. These constructive remedies shall be available until the trade liberalisation programme has been completed by all Contracting States.
+a) The Contracting States shall give special regard to the situation of the Least Developed Contracting States when considering the application of antidumping and/or countervailing measures. In this regard, the Contracting States shall provide an opportunity to Least Developed Contracting States for consultations. The Contracting States shall, to the extent practical, favourably consider accepting price undertakings offered by exporters from Least Developed Contracting States. These constructive remedies shall be available until the trade liberalisation programme has been completed by all Contracting States.
 
 b) Greater flexibility in continuation of quantitative or other restrictions provisionally and without discrimination in critical circumstances by the Least Developed Contracting States on imports from other Contracting States.
 
