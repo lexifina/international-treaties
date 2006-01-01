@@ -28,7 +28,7 @@ Convinced that market-driven industrial development in the production of goods a
 
 Cognisant that a fully integrated and liberalised internal market will create favourable conditions for sustained, market-led production of goods and services on an internationally competitive basis;
 
-Desirous further of establishing and maintaining a sound and stable macroeconomic environment that is conducive to investment, including cross-border investments, and the competitive production of goods and services in the Community;
+Desirous further of establishing and maintaining a sound and stable macro-economic environment that is conducive to investment, including cross-border investments, and the competitive production of goods and services in the Community;
 
 Believing that differences in resource endowment and in the levels of economic development of Member States, may affect the implementation of the Community Industrial Policy;
 
@@ -44,7 +44,7 @@ Recognising further the importance of the establishment and structured developme
 
 Conscious also of the importance of promoting adequate air and maritime transport services for the continued viability of the tourism industry and of reducing the vulnerability of the CARICOM Region resulting from its reliance on extra-regional carriers;
 
-Convinced also that a viable transport policy for the Community will make a significant contribution in satisfying the demands for the intraregional movement of people and products in the CSME;
+Convinced also that a viable transport policy for the Community will make a significant contribution in satisfying the demands for the intra-regional movement of people and products in the CSME;
 
 Acknowledging further that some Member States, particularly the Less Developed Countries, are entering the CSME at a disadvantage by reason of the size, structure and vulnerability of their economies; and
 

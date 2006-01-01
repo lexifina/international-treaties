@@ -128,7 +128,7 @@ COMMUNITY ORIGIN
 
 This Schedule consists of -
 
-(a) A List comprising goods referred to in subparagraph (b) (ii) of paragraph 1 of Article 84 of the Treaty (hereinafter referred to as “the List”);
+(a) A List comprising goods referred to in sub-paragraph (b) (ii) of paragraph 1 of Article 84 of the Treaty (hereinafter referred to as “the List”);
 
 (b) the Rules regarding Community Origin.
 
@@ -582,7 +582,7 @@ NUMBER | | MDCs | LDCs ---------------------------------------------------------
 
 | | |
 
-12.02| Groundnuts, not roasted or |Wholly produced |Wholly produced | otherwise cooked, whether or | |
+12.02| Ground-nuts, not roasted or |Wholly produced |Wholly produced | otherwise cooked, whether or | |
 
 | not shelled or broken | |
 
@@ -766,7 +766,7 @@ HEADING | PRODUCT |-----------------|---------------
 
 NUMBER | | MDCs | LDCs ---------------------------------------------------------------------------
 
-15.08| Groundnut oil and its |Produced from |Produced from | fractions, whether of not re- |regional |regional | fined, but not chemically |materials of |materials of | modified |12.02 |12.02
+15.08| Ground-nut oil and its |Produced from |Produced from | fractions, whether of not re- |regional |regional | fined, but not chemically |materials of |materials of | modified |12.02 |12.02
 
 | | |
 
@@ -996,7 +996,7 @@ NUMBER | | MDCs | LDCs ---------------------------------------------------------
 
 | spirit, not elsewhere specified|12.05 to 12.07 |12.03, 12.05 to | or included (excluding peanut |and 17.01 |12.07 and 17.01
 
-| butter, groundnuts and cashew | |
+| butter, ground-nuts and cashew | |
 
 | nuts) | |
 
@@ -1950,7 +1950,7 @@ NUMBER | | MDCs | LDCs ---------------------------------------------------------
 
 | | |per cent of the | | |export price | | |of the finished | | |product | | |
 
-| | | ex 39.26| Other articles of plastics and|Produced from |Produced from | articles of other materials of |blocks, lumps, |blocks, lumps, | headings Nos. 39.01 to 39.14 |powders, flakes, |powders, flakes | (excluding motor vehicle |granules, pastes,|granules, | licence plates, signs, letter- |liquids, putties |pastes, liquids | ing, nameplates, badges and |and similar bulk |putties and | anti-static vinyl computer |forms of plas- |similar bulk | covers) |tics, provided |forms of | |that extra-re- |tics, provided | |gional parts and |that extra-re-
+| | | ex 39.26| Other articles of plastics and|Produced from |Produced from | articles of other materials of |blocks, lumps, |blocks, lumps, | headings Nos. 39.01 to 39.14 |powders, flakes, |powders, flakes | (excluding motor vehicle |granules, pastes,|granules, | licence plates, signs, letter- |liquids, putties |pastes, liquids | ing, name-plates, badges and |and similar bulk |putties and | anti-static vinyl computer |forms of plas- |similar bulk | covers) |tics, provided |forms of | |that extra-re- |tics, provided | |gional parts and |that extra-re-
 
 | |fittings may be |gional parts | |used if the value|and fittings | |of such parts and|may be used if | |fittings does not|the value of | |exceed 10 per |such parts and | |cent of the |fittings does | |export price of |not exceed 10
 
@@ -2630,7 +2630,7 @@ NUMBER | | MDCs | LDCs ---------------------------------------------------------
 
 | | |
 
-| | | ex 70.09| Glass mirrors, whether or not |Produced from |Produced from | framed, excluding rearview |materials of |materials of | mirrors |70.09 |70.09
+| | | ex 70.09| Glass mirrors, whether or not |Produced from |Produced from | framed, excluding rear-view |materials of |materials of | mirrors |70.09 |70.09
 
 | | |
 
@@ -2802,7 +2802,7 @@ NUMBER | | MDCs | LDCs ---------------------------------------------------------
 
 84.04| Auxiliary plant for use with |Production in |Production in | boilers of heading No. 84.02 |which the value |which the value | or 84.03 (for example, |of extra-regional|of extra-re-
 
-| economisers, superheaters, |materials used |gional materials | soot removers, gas recoverers);|does not exceed |used does not | condensers for steam or other |50 per cent of |exceed 60 per | vapour power units |the export price |cent of the ex-
+| economisers, super-heaters, |materials used |gional materials | soot removers, gas recoverers);|does not exceed |used does not | condensers for steam or other |50 per cent of |exceed 60 per | vapour power units |the export price |cent of the ex-
 
 | |of the finished |port price of | |product |the finished | | |product | | |
 
@@ -5432,7 +5432,7 @@ NUMBER | | MDCs | LDCs ---------------------------------------------------------
 
 | | |
 
-96.15| Combs, hairslides and the |Production in |Production in | like; hairpins, curling pins, |which the value |which the value | curling grips, hair-curlers and|of extra-regional|of extra-re-
+96.15| Combs, hair-slides and the |Production in |Production in | like; hairpins, curling pins, |which the value |which the value | curling grips, hair-curlers and|of extra-regional|of extra-re-
 
 | the like, other than those of |materials used |gional materials | heading No. 85.16, and parts |does not exceed |used does not | thereof |50 per cent of |exceed 60 per | |the export price |cent of the | |of the finished |export price of | |product |the finished | | |product | | |
 
@@ -5512,7 +5512,7 @@ In this paragraph nationals of Member States shall have the same meaning as in p
 
 6. "Chapter" and "tariff heading" in article 84 or in this Schedule shall mean the Chapters and headings of the Harmonised Commodity Description and Coding System.
 
-7. For the purpose of subparagraph (f) of paragraph 5, the expression "finished parts or components" refers to those articles which are imported into the Community in a form or condition which does not require any further fabrication, change in shape or form, resulting in a change in identity or use or the application of permanent protective/decorative coating for the purposes of incorporation in the finished product.
+7. For the purpose of sub-paragraph (f) of paragraph 5, the expression "finished parts or components" refers to those articles which are imported into the Community in a form or condition which does not require any further fabrication, change in shape or form, resulting in a change in identity or use or the application of permanent protective/decorative coating for the purposes of incorporation in the finished product.
 
 8. Paragraphs 5(f) and 7 in this Rule shall take effect one year after the entry into force of the amendment of this Schedule, pursuant to the decision of the Council at its Special Meeting in July 1990.
 
@@ -5558,7 +5558,7 @@ RULE 3 - Application of the criterion of substantial transformation
 
 (b) if the origin of any materials cannot be determined, such materials shall be deemed to have been imported from outside the Community;
 
-(c) the export price of the goods shall be the value accepted for this purpose by the Customs Authority in the Member State in which they were produced. It shall be based, mutatis mutandis, on the provision set out in subparagraph (a), but shall not include the amounts of transport and insurance costs incurred after the exportation of the goods.
+(c) the export price of the goods shall be the value accepted for this purpose by the Customs Authority in the Member State in which they were produced. It shall be based, mutatis mutandis, on the provision set out in sub-paragraph (a), but shall not include the amounts of transport and insurance costs incurred after the exportation of the goods.
 
 3. In the application of the List the conditions to be complied with other than a percentage value-added condition applicable to any goods shall be fulfilled in respect of the whole of the goods, excluding any packing.
 
@@ -5730,7 +5730,7 @@ In this Schedule, unless the context otherwise requires:
 
 (a) to support and encourage the viability and expansion and diversification of the Oils and Fats Sub-Sector in the Community;
 
-(b) to promote intraregional trade in oils and fats and exports to third countries;
+(b) to promote intra-regional trade in oils and fats and exports to third countries;
 
 (c) to increase competitiveness of the Oils and Fats Sub-Sector;
 
@@ -5762,7 +5762,7 @@ Scope of the Schedule
 
 (4) In the determination of the quantities of coconut oil to be supplied by the sellers, the Committee of Buyers and Sellers shall give consideration to information on the availability of copra and coconut oil from the less developed countries.
 
-4. COTED shall, as necessary, determine the conditions for intraregional trade in oils and fats, other than coconut oil.
+4. COTED shall, as necessary, determine the conditions for intra-regional trade in oils and fats, other than coconut oil.
 
 5. COTED shall, as necessary, determine the conditions for the importation and exportation of substitutes.
 
