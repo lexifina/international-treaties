@@ -10,7 +10,7 @@ E DA VENEZUELA, PAÍSES-MEMBROS DA COMUNIDADE ANDINA,
 
 Trigésimo Segundo Protocolo Adicional »
 
-Os Plenipotenciários da República Federativa do Brasil e da República do Peru, devidamente autorizados por seus respectivos Governos, de acordo com os poderes-apresentados em boa e devida forma, oportunamente depositados na Secretaria-Geral da Associação Latinoamericana de Integração (ALADI),
+Os Plenipotenciários da República Federativa do Brasil e da República do Peru, devidamente autorizados por seus respectivos Governos, de acordo com os poderes-apresentados em boa e devida forma, oportunamente depositados na Secretaria-Geral da Associação Latino-americana de Integração (ALADI),
 
 TENDO EM VISTA o Acordo de Complementação Econômica assinado entre a Argentina, o Brasil, o Paraguai e o Uruguai, Estados Partes do MERCOSUL, e o Peru, pelo qual se estabelece uma Zona de Livre-Comércio;
 
