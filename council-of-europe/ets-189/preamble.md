@@ -78,7 +78,7 @@ Recognising that this Protocol is not intended to affect established principles 
 
 Taking into account the relevant international legal instruments in this ﬁeld, and in particular the Convention for the Protection of Human Rights and Fundamental Freedoms and its Protocol No. 12 concerning the general prohibition of discrimination, the existing Council of Europe conventions on cooperation in the penal ﬁeld, in particular the Convention on Cybercrime, the United Nations International Convention on the Elimination of All Forms of Racial Discrimination of 21 December 1965, the European Union Joint Action of 15 July 1996 adopted by the Council on the basis of Article K.3 of the Treaty on European Union, concerning action to combat racism and xenophobia;
 
-Welcoming the recent developments which further advance international understanding and cooperation in combating cybercrime and rac-ism and xenophobia;
+Welcoming the recent developments which further advance international understanding and cooperation in combating cybercrime and racism and xenophobia;
 
 Having regard to the Action Plan adopted by the Heads of State and Government of the Council of Europe on the occasion of their Second Summit (Strasbourg, 10-11 October 1997) to seek common responses to the developments of the new technologies based on the standards and values of the Council of Europe;
 
