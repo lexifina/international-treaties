@@ -46,7 +46,7 @@ Total de importações CIF de peças de terceiros países (1- )x100
 
 Preço FOB de exportação do veículo
 
-b. No caso de veículos de modelos novos, os índices de conteúdo regional poderão ajustarse à seguinte evolução.
+b. No caso de veículos de modelos novos, os índices de conteúdo regional poderão ajustar-se à seguinte evolução.
 
 ANO ICR
 
