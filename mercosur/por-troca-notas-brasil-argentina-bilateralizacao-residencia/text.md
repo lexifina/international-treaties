@@ -88,7 +88,7 @@ c) Declaração, sob as penas da lei, de ausência de antecedentes nacionais ou 
 
 d) Pagamento das taxas legais.
 
-ARTIGO 7° A residência temporária poderá transformarse em permanente, a pedido do imigrante, perante a autoridade migratória do país de recepção, nos noventa (90) dias anteriores ao seu vencimento, mediante a apresentação da seguinte documentação:
+ARTIGO 7° A residência temporária poderá transformar-se em permanente, a pedido do imigrante, perante a autoridade migratória do país de recepção, nos noventa (90) dias anteriores ao seu vencimento, mediante a apresentação da seguinte documentação:
 
 a) Comprovação de residência temporária conforme previsto neste Acordo;
 
