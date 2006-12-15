@@ -42,8 +42,6 @@ ARTIGO 4
 
 O Mecanismo de Diálogo Político entre as Partes será coordenado pelo Foro de Consulta e Concertação Política do MERCOSUL e pelo Ministério dos Negócios Estrangeiros da Federação da Rússia.
 
-COURS AND SOME SOME STATES
-
 MERCOSUL MERCOSUR
 
 Celebrar-se-ão Reuniões de Chanceleres a cada dois anos e terão lugar, de forma alternada, no território das Partes.
