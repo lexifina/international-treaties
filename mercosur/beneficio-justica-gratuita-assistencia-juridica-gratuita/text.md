@@ -114,7 +114,7 @@ Artigo 12º
 
 A autoridade competente para a concessão do benefício da justiça gratuita poderá solicitar informação sobre a situação econômica do requerente dirigindo-se às autoridades dos outros Estados Partes contratantes por meio da Autoridade Central, a ser designada no momento da ratificação, ou por via diplomática ou consular. Tratando-se de informação em zonas fronteiriças, as autoridades poderão, conforme as circunstâncias, efetuá-las de forma direta e sem necessidade de legalização,
 
-A autoridade encarregada do reconhecimento do benefício da justiça gratuita manterá, dentro de suas atribuições, o direito de verificar a suficiência dos certificados, declarações e informações que lhe sejam fornecidas e de solicitar informação complementar para documentarse suficientemente.
+A autoridade encarregada do reconhecimento do benefício da justiça gratuita manterá, dentro de suas atribuições, o direito de verificar a suficiência dos certificados, declarações e informações que lhe sejam fornecidas e de solicitar informação complementar para documentar-se suficientemente.
 
 DESPESAS E CUSTAS
 
