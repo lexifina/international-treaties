@@ -18,7 +18,7 @@ Appendix
 
 8. Protocol for the Suppression of Unlawful Acts Against the Safety of Fixed Platforms Located on the Continental Shelf, done at Rome on 10 March 1988;
 
-9. International Convention for the Suppression of Terrorist Bombings, adopted in New York on 15 December 1997;
+9. International Convention for the Suppression of Terrorist Bomb-ings, adopted in New York on 15 December 1997;
 
 10. International Convention for the Suppression of the Financing of Terrorism, adopted in New York on 9 December 1999.
 
@@ -66,7 +66,7 @@ Geleid door de wens doeltreffende maatregelen te nemen om terrorisme te voorkome
 
 Zich bewust van de gevoelens van grote ongerustheid die veroorzaakt worden door de toename van terroristische misdrijven en de toenemende terroristische dreiging;
 
-Zich bewust van de onzekere situatie waarin degenen die onder terrorisme te lijden hebben verkeren, en in dit verband opnieuw hun gevoe-lens van diepe solidariteit bevestigend met de slachtoffers van terrorisme en hun familie;
+Zich bewust van de onzekere situatie waarin degenen die onder terrorisme te lijden hebben verkeren, en in dit verband opnieuw hun gevoelens van diepe solidariteit bevestigend met de slachtoffers van terrorisme en hun familie;
 
 Erkennend dat terroristische misdrijven en de misdrijven vervat in dit Verdrag, door wie ook gepleegd, onder geen enkele omstandigheid te rechtvaardigen zijn door overwegingen van politieke, ﬁlosoﬁsche, ideo-logische, raciale, etnische, religieuze of soortgelijke aard, en herinnerend aan de verplichting van alle Partijen dergelijke misdrijven te voorkomen en, indien zij niet voorkomen worden, te vervolgen en te waarborgen dat er straffen op worden gesteld die rekening houden met de ernst ervan; Herinnerend aan de noodzaak de strijd tegen het terrorisme te versterken en opnieuw bevestigend dat bij alle maatregelen die genomen worden om terroristische misdrijven te voorkomen of te bestrijden de rechtsstaat en democratische waarden, mensenrechten en fundamentele vrijheden alsmede andere bepalingen van het internationaal recht, met inbegrip van, wanneer van toepassing, het internationaal humanitair recht, dienen te worden geëerbiedigd;
 
@@ -642,13 +642,13 @@ New York, 14 december 1973
 
 Tekst : Trb. 1981, 69 (Engels, Frans en vertaling) Laatste Trb. : Trb. 1994, 214
 
-Titel : Internationaal Verdrag tegen het nemen van gijze-laars;
+Titel : Internationaal Verdrag tegen het nemen van gijzelaars;
 
 New York, 17 december 1979
 
 Tekst : Trb. 1981, 53 (Engels, Frans en vertaling) Laatste Trb. : Trb. 1995, 246
 
-Titel : Verdrag inzake de fysieke beveiliging van kernmate-riaal;
+Titel : Verdrag inzake de fysieke beveiliging van kernmateriaal;
 
 Wenen, 3 maart 1980
 
