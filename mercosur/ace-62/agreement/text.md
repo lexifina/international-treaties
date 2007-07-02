@@ -12,7 +12,7 @@ Que é necessário fortalecer e aprofundar o processo de integração da Améric
 
 A conveniência de oferecer aos agentes econômicos regras claras e previsíveis para o desenvolvimento do comércio e do investimento, que constituam um incentivo para a sua ativa participação nas relações econômicas e comerciais entre o MERCOSUL e a República de Cuba;
 
-Que o Acordo de Marraqueche, pelo qual se cria a Organização Mundial do Comércio (OMC), estabelece o marco de direitos e obrigações a que deverão ajustarse as políticas comerciais e os compromisos assumidos no presente Acordo;
+Que o Acordo de Marraqueche, pelo qual se cria a Organização Mundial do Comércio (OMC), estabelece o marco de direitos e obrigações a que deverão ajustar-se as políticas comerciais e os compromisos assumidos no presente Acordo;
 
 Que a liberalização comercial na América Latina, sobre a base dos acordos sub-regionais e bilaterais existentes, constitui um dos instrumentos para o desenvolvimento econômico e social;
 
@@ -120,7 +120,7 @@ Medidas Antidumping e Compensatórias
 
 Artigo 15
 
-Na aplicação de medidas antidumping e compensatórias, as Partes Signatárias se regerão pelas suas respectivas legislações, as quais deverão ajustarse ao estabelecido pelos Artigos VI e XVI do GATT 1994, o Acordo de Implementação do Artigo VI do GATT 1994 e o Acordo sobre Subsídios e Medidas Compensatórias da OMC.
+Na aplicação de medidas antidumping e compensatórias, as Partes Signatárias se regerão pelas suas respectivas legislações, as quais deverão ajustar-se ao estabelecido pelos Artigos VI e XVI do GATT 1994, o Acordo de Implementação do Artigo VI do GATT 1994 e o Acordo sobre Subsídios e Medidas Compensatórias da OMC.
 
 No caso da República de Cuba, até que se adite a legislação nacional correspondente a estas matérias, a aplicação de medidas antidumping e compensatórias se ajustará ao estabelecido nos artigos VI e XVI do GATT 1994, o Acordo de Implementação do Artigo VI do Acordo Geral sobre Tarifas Aduaneiras e Comércio de 1994 e o Acordo Sobre Subsídios e Medidas Compensatórias da OMC.
 
@@ -260,7 +260,7 @@ Convergência
 
 Artigo 30
 
-As Partes propiciarão a convergência deste Acordo com outros acordos de integração dos países latinoamericanos, em conformidade com os mecanismos estabelecidos no Tratado de Montevidéu 1980.
+As Partes propiciarão a convergência deste Acordo com outros acordos de integração dos países latino-americanos, em conformidade com os mecanismos estabelecidos no Tratado de Montevidéu 1980.
 
 Capítulo XVI
 
@@ -968,7 +968,7 @@ NALADI/ DESCRIÇÃO Referência Pref / Pref / Pref / Pref / SH 2002 em NCM 2002 
 
 49011000 Em folhas soltas, mesmo dobradas 49011000 1.M 1.D 1.A 1.C 49019900 Outros 49019900 1.M 1.M 1.M 1.M 49021000 Que se publiquem pelo menos 4 vezes por semana 49021000 10.B 10.B 10.B 10.B Publicações periódicas 49029000 Outros 49029000 10.B 10.B 10.B 10.B Publicações periódicas 49030000 Álbuns ou livros de ilustrações e álbuns para desenhar ou 49030000 1.D 1.M 1.M 1.M colorir, para crianças.
 
-49040000 Música manuscrita ou impressa, ilustrada ou não, mesmo 49040000 10.B 10.B 10.B 10.B Música manuscrita de autores latinoamericanos encadernada.
+49040000 Música manuscrita ou impressa, ilustrada ou não, mesmo 49040000 10.B 10.B 10.B 10.B Música manuscrita de autores latino-americanos encadernada.
 
 49059100 Sob a forma de livros ou brochuras 49059100 1.D 1.M 1.A 1.C 49059900 Outros 49059900 1.D 1.M 1.A 1.C 49060000 Planos, plantas e desenhos, de arquitetura, de 49060000 1.D 1.M 1.A 1.C engenharia e outros planos e desenhos industriais, comerciais, topográficos ou semelhantes, originais, feitos à mão; textos manuscritos; reproduções fotográficas em papel sensibilizado e cópias a papel-carbono (papel químico*) dos planos,plantas, desenhos ou textos acima referidos 49070000 Selos postais, fiscais e semelhantes, não obliterados, 49070010 ; 1.D 1.M 1.A 1.C tendo curso ou destinando-se a ter curso no país no qual 49070020 ;
 
@@ -4014,13 +4014,13 @@ Certificação de origem e emissão de certificados
 
 Artigo 13
 
-O certificado de origem é o documento que certifica que os produtos cumprem com as disposições sobre origem do presente Anexo e, por isso, podem beneficiarse do tratamento preferencial acordado pelas Partes.
+O certificado de origem é o documento que certifica que os produtos cumprem com as disposições sobre origem do presente Anexo e, por isso, podem beneficiar-se do tratamento preferencial acordado pelas Partes.
 
 O certificado a que se refere o parágrafo anterior deverá ser emitido no formato único acordado pelas Partes, incluído no Apêndice I, o qual será expedido com base numa declaração jurada do produtor final ou do exportador do produto segundo o caso e na respectiva fatura comercial de uma empresa domiciliada no país de origem, ficando nele manifesto o total cumprimento das disposições sobre origem do Acordo e a veracidade da informação assentada no mesmo.
 
 O certificado de origem ampara uma só importação de um ou vários produtos ao território de uma das Partes, declarados em um único documento aduaneiro de importação, e o importador deverá cumprir com os procedimentos legais da parte importadora.
 
-As Partes manterão vigente o uso do modelo de certificado de origem da Resolução N° 252 da Associação Latinoamericana de Integração (ALADI), da qual as Partes Signatárias são membros.
+As Partes manterão vigente o uso do modelo de certificado de origem da Resolução N° 252 da Associação Latino-americana de Integração (ALADI), da qual as Partes Signatárias são membros.
 
 Artigo 14
 
@@ -4344,7 +4344,7 @@ Se as autoridades competentes concluírem que uma petição que contém informa�
 
 Artigo 10
 
-Os Governos das Partes Signatárias e as demais partes interessadas no processo de investigação poderão acessar, no curso da investigação, a informação contida no expediente administrativo criado para tal efeito, com exceção da informação confidencial, e poderão, no momento processual oportuno estabelecido pela autoridade competente, apresentar elementos de prova, expor suas opiniões e manifestarse sobre o apresentado por outras partes interessadas, por escrito, e solicitar a realização de audiências, para que se esclareçam as questões objeto de investigação.
+Os Governos das Partes Signatárias e as demais partes interessadas no processo de investigação poderão acessar, no curso da investigação, a informação contida no expediente administrativo criado para tal efeito, com exceção da informação confidencial, e poderão, no momento processual oportuno estabelecido pela autoridade competente, apresentar elementos de prova, expor suas opiniões e manifestar-se sobre o apresentado por outras partes interessadas, por escrito, e solicitar a realização de audiências, para que se esclareçam as questões objeto de investigação.
 
 Artigo 11
 
@@ -4664,7 +4664,7 @@ b) A Parte Signatária importadora deverá responder a tal solicitação, por es
 
 1º. Está em conformidade com uma norma, diretriz ou recomendação internacional. Neste caso a Parte importadora deverá identificá-la; ou 2º. Baseia-se em normas, diretrizes ou recomendações internacionais. Neste caso, a Parte importadora deverá apresentar a justificativa científica e outras informações que sustentem os aspectos que difiram das normas, diretrizes ou recomendações internacionais; ou 3º. Representa um maior nível de proteção para a Parte importadora do que se lograria mediante uma norma, diretriz ou recomendação internacional. Neste caso, a Parte importadora deverá apresentar a justificativa científica da medida, incluindo uma descrição dos riscos que a medida pretende evitar e, quando proceder, a avaliação de risco sobre a qual está baseada; ou 4º. Na ausência de norma, diretriz ou recomendação internacional, a Parte importadora deverá fornecer a justificativa científica da medida, incluindo uma descrição dos riscos que a medida pretende evitar e, quando proceder, a avaliação de risco sobre a qual está baseada.
 
-c) Quando for necessário, poderão realizarse consultas técnicas adicionais para a análise e sugestão de cursos de ação para superar as dificuldades. Essas consultas terão um prazo máximo de sessenta (60) dias.
+c) Quando for necessário, poderão realizar-se consultas técnicas adicionais para a análise e sugestão de cursos de ação para superar as dificuldades. Essas consultas terão um prazo máximo de sessenta (60) dias.
 
 d) No caso em que as consultas efetuadas sejam consideradas satisfatórias pela Parte Signatária exportadora, se elevará um relatório conjunto relatando à Comissão Administradora a solução alcançada.
 
@@ -4820,13 +4820,13 @@ Esta solicitação deverá conter as circunstâncias de fato e os fundamentos ju
 
 Artigo 8
 
-A Comissão deverá reunirse dentro de trinta e cinco (35) dias, contados a partir do recebimento por todas as Partes Signatárias da solicitação a que se refere o Artigo anterior.
+A Comissão deverá reunir-se dentro de trinta e cinco (35) dias, contados a partir do recebimento por todas as Partes Signatárias da solicitação a que se refere o Artigo anterior.
 
 Para efeitos de cálculo do prazo indicado no parágrafo anterior, as Partes Signatárias acusarão imediatamente o recebimento da referida solicitação.
 
 Se dentro do prazo estabelecido neste Artigo não for possível realizar a reunião da Comissão, por motivos alheios à vontade de qualquer das partes, tal prazo poderá ser prorrogado por acordo das mesmas.
 
-Quando a Comissão não tiver podido reunirse no prazo estabelecido e as partes não tenham convencionado a prorrogação do prazo previsto neste artigo, qualquer das Partes poderá solicitar a convocação do Grupo de Peritos Ad Hoc.
+Quando a Comissão não tiver podido reunir-se no prazo estabelecido e as partes não tenham convencionado a prorrogação do prazo previsto neste artigo, qualquer das Partes poderá solicitar a convocação do Grupo de Peritos Ad Hoc.
 
 Artigo 9
 
@@ -4918,7 +4918,7 @@ A Comissão emitirá sua recomendação, a qual, regularmente, se ajustará às 
 
 Sempre que possível, a solução da controvérsia consistirá na não-execução ou na derrogação da medida que viola o Acordo.
 
-A Comissão também poderá decidir, por meio do intercâmbio de comunicações fidedignos, que não será necessário reunirse. Nesse caso, se entenderá que o Relatório será adotado automaticamente.
+A Comissão também poderá decidir, por meio do intercâmbio de comunicações fidedignos, que não será necessário reunir-se. Nesse caso, se entenderá que o Relatório será adotado automaticamente.
 
 Artigo 19
 
