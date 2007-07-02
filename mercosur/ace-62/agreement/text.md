@@ -2298,7 +2298,7 @@ NALADI/ DESCRIÇÃO Referência Pref / Observações Pref / Observações Pref /
 
 40021919 Outras 40021900 8.D 8.A 8.D 8.C 40022010 Látex 40022000 1.A 1.M 1.M 1.C 40023110 Látex 40023100 1.A 1.M 1.M 1.C 40023910 Látex 40023900 1.A 1.M 1.M 1.C 40024100 Látex 40024100 1.A 1.M 1.M 1.C 40025100 Látex 40025100 1.A 1.M 1.M 1.C 40025910 Em chapas, folhas ou tiras 40025900 8.D 8.A 8.D 8.C 40025990 Outras 40025900 8.D 8.A 8.D 8.C 40026010 Látex 40026000 1.A 1.M 1.M 1.C 40027010 Látex 40027000 1.A 1.M 1.M 1.C 40028010 Látex 40028000 1.A 1.M 1.M 1.C 40029110 De borracha de acrilonitrila- 40029100 1.A 1.M 1.M 1.C clorobutadieno (NCR)
 
-40051010 Misturas-mestras ("masterbatches") 40051000 8.D 8.A 8.D 8.C 40051020 Chapas, folhas ou tiras dos tipos das 40051000 8.D 8.A 8.D 8.C utilizadas para a reparação a quente de câmaras-dear ou de pneumáticos 40051090 Outras 40051000 8.D 8.A 8.D 8.C 40052000 Soluções; dispersões, exceto as da 40052000 8.D 8.A 8.D 8.C subposição 4005.10
+40051010 Misturas-mestras ("masterbatches") 40051000 8.D 8.A 8.D 8.C 40051020 Chapas, folhas ou tiras dos tipos das 40051000 8.D 8.A 8.D 8.C utilizadas para a reparação a quente de câmaras-de-ar ou de pneumáticos 40051090 Outras 40051000 8.D 8.A 8.D 8.C 40052000 Soluções; dispersões, exceto as da 40052000 8.D 8.A 8.D 8.C subposição 4005.10
 
 40059190 Outras 40059100 8.D 8.A 8.D 8.C 40059990 Outras 40059900 1.H 1.A 1.M 1.M 40081100 Chapas, folhas e tiras 40081100 1.M 1.M 1.M 1.C 40081900 Outros 40081900 1.M 1.M 1.M 1.C 40082100 Chapas, folhas e tiras 40082100 1.M 1.M 1.M 1.C 40082900 Outros 40082900 1.M 1.M 1.M 1.C 40091100 Sem acessórios 40091100 1.D 1.M 1.M 1.C 40091200 Com acessórios 40091200 1.D 1.M 1.M 1.C 40092100 Sem acessórios 40092100 1.D 1.M 1.M 1.C 40092200 Com acessórios 40092200 1.D 1.M 1.M 1.C
 
@@ -4220,7 +4220,7 @@ conforme se detalha a seguir:
 
 No. de
 
-N O R M A S (3)
+NORMAS (3)
 
 Ordem
 
@@ -4748,7 +4748,7 @@ RELATIVAS A MEDIDAS SANITÁRIAS E
 
 FITOSSANITÁRIAS
 
-Medida consultada:________________________________________________ País que aplica a medida:___________________________________________ Instituição responsável pela aplicação da medida:________________________ Número de Notificação à OMC (se couber):_____________________________ País que consulta:_________________________________________________ Data da consulta:__________________________________________________ Instituição responsável pela consulta:__________________________________ Nome da Divisão:__________________________________________________ Nome do Funcionário Responsável:___________________________________ Cargo do Funcionário Responsável:___________________________________ Telefone, fax, email e endereço postal:________________________________ Produto(s) afetado(s) pela medida:____________________________________ Subposição(ões) tarifária(s):_________________________________________ Descrição do(s) produto(s) (especificar):________________________________ Existe norma internacional? SIM _______ NÃO ________ Se existe, listar a(s) norma(s), diretriz(es) ou recomendação(ões) internacional(is) específica(s):________________________________________________________ Objetivo ou razão de ser da consulta:______________________________________________________________ _____________________________________________________________________ _____________________________________________________________________ _____________________________________________________________________ ____________________________________________________________________
+Medida consultada:________________________________________________ País que aplica a medida:___________________________________________ Instituição responsável pela aplicação da medida:________________________ Número de Notificação à OMC (se couber):_____________________________ País que consulta:_________________________________________________ Data da consulta:__________________________________________________ Instituição responsável pela consulta:__________________________________ Nome da Divisão:__________________________________________________ Nome do Funcionário Responsável:___________________________________ Cargo do Funcionário Responsável:___________________________________ Telefone, fax, e-mail e endereço postal:________________________________ Produto(s) afetado(s) pela medida:____________________________________ Subposição(ões) tarifária(s):_________________________________________ Descrição do(s) produto(s) (especificar):________________________________ Existe norma internacional? SIM _______ NÃO ________ Se existe, listar a(s) norma(s), diretriz(es) ou recomendação(ões) internacional(is) específica(s):________________________________________________________ Objetivo ou razão de ser da consulta:______________________________________________________________ _____________________________________________________________________ _____________________________________________________________________ _____________________________________________________________________ ____________________________________________________________________
 
 212
 
