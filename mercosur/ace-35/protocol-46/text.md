@@ -190,9 +190,9 @@ sanitária;
 
 NOaAPPwWN
 
-c. Atividades e Projeto de erradicação da febre e Projeto de Erradicação da Febre aftosa na subregião do Cone Sul; Aftosa na Sub-Região do Cone Sul; PLANO DE AÇÃO ACORDOS DE Plano de Ação Acordos de FRONTEIRA... Fronteira...; e
+c. Atividades e Projeto de erradicação da febre e Projeto de Erradicação da Febre aftosa na sub-região do Cone Sul; Aftosa na Sub-Região do Cone Sul; PLANO DE AÇÃO ACORDOS DE Plano de Ação Acordos de FRONTEIRA... Fronteira...; e
 
-* .. subregião amazônica e Brasil não | ...Sub-Região Amazônica e Brasil Não amazônico; PLANO DE AÇÃO Amazônico; Plano de Ação Acordos ACORDOS DE FRONTEIRA... de Fronteira...
+* .. sub-região amazônica e Brasil não | ...Sub-Região Amazônica e Brasil Não amazônico; PLANO DE AÇÃO Amazônico; Plano de Ação Acordos ACORDOS DE FRONTEIRA... de Fronteira...
 
 2.a. Objetivos: Objetivos
 
