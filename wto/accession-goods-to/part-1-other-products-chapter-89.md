@@ -1,0 +1,28 @@
+# Schedule CLIX — Schedule of Concessions and Commitments on Goods of Kingdom of Tonga: Part I, other products: chapter 89
+
+| HS code | Description | Bound rate at date of accession | Implementation | Initial negotiating rights | Other duties and charges |
+| --- | --- | --- | --- | --- | --- |
+| 8901 | Cruise ships, excursion boats, ferry-boats, cargo ships, barges and similar vessels for the transport of persons or goods. |  |  |  |  |
+| 890110 | - Cruise ships, excursion boats and similar vessels principally designed for the transport of persons; ferry-boats of all kinds | 15 |  |  | 0 |
+| 890120 | - Tankers | 15 |  |  | 0 |
+| 890130 | - Refrigerated vessels, other than those of subheading 8901.20 | 15 |  |  | 0 |
+| 890190 | - Other vessels for the transport of goods and other vessels for the transport of both persons and goods | 15 |  |  | 0 |
+| 890200 | Fishing vessels; factory ships and other vessels for processing or preserving fishery products. | 20 |  |  | 0 |
+| 8903 | Yachts and other vessels for pleasure or sports; rowing boats and canoes. |  |  |  |  |
+| 890310 | - Inflatable | 15 |  |  | 0 |
+|  | ­ Other: |  |  |  |  |
+| 890391 | -- Sailboats, with or without auxiliary motor | 15 |  | NZ | 0 |
+| 890392 | -- Motorboats, other than outboard motorboats | 15 |  | US | 0 |
+| 890399 | -- Other | 15 |  | US | 0 |
+| 890400 | Tugs and pusher craft. | 20 |  |  | 0 |
+| 8905 | Light-vessels, fire-floats, dredgers, floating cranes and other vessels the navigability of which is subsidiary to their main function; floating docks; floating or submersible drilling or production platforms. |  |  |  |  |
+| 890510 | - Dredgers | 20 |  |  | 0 |
+| 890520 | - Floating or submersible drilling or production platforms | 20 |  |  | 0 |
+| 890590 | - Other | 20 |  |  | 0 |
+| 8906 | Other vessels, including warships and lifeboats other than rowing boats. |  |  |  |  |
+| 890610 | - Warships | 15 |  | US | 0 |
+| 890690 | - Other | 15 |  | US | 0 |
+| 8907 | Other floating structures (for example, rafts, tanks, coffer-dams, landing-stages, buoys and beacons). |  |  |  |  |
+| 890710 | - Inflatable rafts | 20 |  |  | 0 |
+| 890790 | - Other | 20 |  |  | 0 |
+| 890800 | Vessels and other floating structures for breaking up. | 20 |  |  | 0 |
