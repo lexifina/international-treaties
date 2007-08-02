@@ -32,7 +32,7 @@ LAS PAFRICANA sua
 
 GENERAL
 
-(2) O programa de liberalização comercial não se aplica a resíduos farmacêuticos tal como os classifica o SH 2002 em sua versão NALADI/SH. outra snas \boldsymbol{\omega} a importação outra snas de uso automotivo. A partir de 01/01/2012 aplica-se a preferência novos que hão tiverem sido fabricados no ano no qual se realiza acesso iniciarão
+(2) O programa de liberalização comercial não se aplica a resíduos farmacêuticos tal como os classifica o SH 2002 em sua versão NALADI/SH. outra snas a importação outra snas de uso automotivo. A partir de 01/01/2012 aplica-se a preferência novos que hão tiverem sido fabricados no ano no qual se realiza acesso iniciarão
 
 República Federativa idos a algum processo para restituir suas características ou remanufaturadas ou qualquer algum processo para restituir suas características ou qualquer A500
 
@@ -42,11 +42,9 @@ Brasil e a República da Colômbia definam, de comum acordo, a regra de origem a
 
 (8) O reinício do cronograma de desgravação, previsto no Apêndice 4.4, depois de 31/12/2005 ocorrerá quando a reconstruídas, recuperadas, reconstruídas, recuperadas, anos
 
-15
+15 especificações originais, ou para dar-lhes a funcionalidade que tiiveram quando novos.
 
-\boldsymbol{\omega} especificações originais, ou para dar-lhes a funcionalidade que tiiveram quando novos.
-
-especificações originais, ou para dar-lhes a funcionalidade que tiveram quando novos. tarifária \boldsymbol{\omega} designação similar que seja dada a bens que após seu uso foram submetidos desgravação
+especificações originais, ou para dar-lhes a funcionalidade que tiveram quando novos. tarifária designação similar que seja dada a bens que após seu uso foram submetidos desgravação
 
 (5) O programa de liberalização comercial se aplica às motocicletas novas q (7) O programa de liberalização comercial se aplica até 31/12/2011para bens seu uso foram submet
 
