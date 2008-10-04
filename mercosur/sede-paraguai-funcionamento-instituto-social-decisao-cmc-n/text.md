@@ -48,7 +48,7 @@ Que, o artigo 36 do Protocolo de Ouro Preto estabelece a prerrogativa que tem o 
 
 Que, a inviolabilidade, as imunidades, as isenções e as facilidades previstas não se concedem em benefício ou interesse das pessoas, mas com a finalidade de garantir o cumprimento das atribuições dos integrantes do ISM e de seus funcionários.
 
-A C O R D A M:
+ACORDAM:
 
 CAPITULO I
 
