@@ -56,7 +56,7 @@ b. Elaborar o anteprojeto de orçamento do ISM.
 
 c. Executar o orçamento do ISM.
 
-A elaboração e a execução do orçamento deverão ajustarse ao previsto na Resolução GMC Nº 50/08.
+A elaboração e a execução do orçamento deverão ajustar-se ao previsto na Resolução GMC Nº 50/08.
 
 DEPARTAMENTOS
 
