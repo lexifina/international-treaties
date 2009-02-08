@@ -176,9 +176,9 @@ Artigo 6
 
 Forma e Conteúdo da Solicitação
 
-1. A solicitação de assistência deverá formularse por escrito.
+1. A solicitação de assistência deverá formular-se por escrito.
 
-2. Se a solicitação for transmitida por telex, fac-símile, correio eletrônico ou meio equivalente, deverá ser confirmada por documento original firmado pela autoridade requerente dentro dos 10 (dez) dias seguintes a sua formulação, de acordo com o estabelecido por este Acordo.
+2. Se a solicitação for transmitida por telex, facsímile, correio eletrônico ou meio equivalente, deverá ser confirmada por documento original firmado pela autoridade requerente dentro dos 10 (dez) dias seguintes a sua formulação, de acordo com o estabelecido por este Acordo.
 
 3. A solicitação deverá conter as seguintes indicações:
 
