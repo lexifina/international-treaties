@@ -62,7 +62,7 @@ Manner of Indicating Names and Addresses
 
 (b) Where a communication to the Office of a Contracting Party is in the name of two or more persons with different addresses, that Contracting Party may require that such communication indicate a single address as the address for correspondence.
 
-(c) The indication of an address may contain a telephone number, a telefacsimile number and an email address and, for the purposes of correspondence, an address different from the address indicated under subparagraph (a).
+(c) The indication of an address may contain a telephone number, a telefacsimile number and an e-mail address and, for the purposes of correspondence, an address different from the address indicated under subparagraph (a).
 
 (d) Subparagraphs (a) and (c) shall apply, mutatis mutandis, to addresses for service.
 
@@ -340,7 +340,7 @@ The reference number allotted by the applicant and/or the reference number allot
 
 2.3 Address (including postal code and country):
 
-Telephone number(s): Telefacsimile number(s): Email address:
+Telephone number(s): Telefacsimile number(s): E-mail address:
 
 (with the area code) (with the area code)
 
@@ -380,7 +380,7 @@ Where several applicants are listed on the additional sheet with different addre
 
 3.2.1.2 Address (including postal code and country):
 
-Telephone number(s): Telefacsimile number(s): Email address:
+Telephone number(s): Telefacsimile number(s): E-mail address:
 
 (with the area code) (with the area code)
 
@@ -618,7 +618,7 @@ If the said person is the holder (or one of the holders), the name to be indicat
 
 3.2 Address (including postal code and country):
 
-Telephone number(s): Telefacsimile number(s): Email address:
+Telephone number(s): Telefacsimile number(s): E-mail address:
 
 (with the area code) (with the area code)
 
@@ -724,7 +724,7 @@ Where the application number of an application has not yet been issued or is not
 
 3.3 Address (including postal code and country):
 
-Telephone number(s): Telefacsimile number(s): Email address:
+Telephone number(s): Telefacsimile number(s): E-mail address:
 
 (with the area code) (with the area code)
 
@@ -738,7 +738,7 @@ ___________________________________________________________________________
 
 4.2 Address (including postal code and country):
 
-Telephone number(s): Telefacsimile number(s): Email address:
+Telephone number(s): Telefacsimile number(s): E-mail address:
 
 (with the area code) (with the area code)
 
@@ -876,7 +876,7 @@ ___________________________________________________________________________ 5. H
 
 5.3 Address (including postal code and country):
 
-Telephone number(s): Telefacsimile number(s): Email address:
+Telephone number(s): Telefacsimile number(s): E-mail address:
 
 (with the area code) (with the area code)
 
@@ -892,7 +892,7 @@ ___________________________________________________________________________
 
 6.2 Address (including postal code and country):
 
-Telephone number(s): Telefacsimile number(s): Email address:
+Telephone number(s): Telefacsimile number(s): E-mail address:
 
 (with the area code) (with the area code)
 
@@ -922,7 +922,7 @@ ___________________________________________________________________________
 
 8.3 Address (including postal code and country):
 
-Telephone number(s): Telefacsimile number(s): Email address:
+Telephone number(s): Telefacsimile number(s): E-mail address:
 
 (with the area code) (with the area code)
 
@@ -964,7 +964,7 @@ Where several new owners are listed on the additional sheet with different addre
 
 9.2.1.2 Address (including postal code and country):
 
-Telephone number(s): Telefacsimile number(s): Email address:
+Telephone number(s): Telefacsimile number(s): E-mail address:
 
 (with the area code) (with the area code)
 
@@ -1066,7 +1066,7 @@ ___________________________________________________________________________ 4. T
 
 4.3 Address (including postal code and country):
 
-Telephone number(s): Telefacsimile number(s): Email address:
+Telephone number(s): Telefacsimile number(s): E-mail address:
 
 (with the area code) (with the area code)
 
@@ -1090,7 +1090,7 @@ The names to be indicated under (a) and (b) are those which were indicated in th
 
 5.3 Address (including postal code and country):
 
-Telephone number(s): Telefacsimile number(s): Email address:
+Telephone number(s): Telefacsimile number(s): E-mail address:
 
 (with the area code) (with the area code)
 
@@ -1176,7 +1176,7 @@ ___________________________________________________________________________ 4. T
 
 4.3 Address (including postal code and country):
 
-Telephone number(s): Telefacsimile number(s): Email address:
+Telephone number(s): Telefacsimile number(s): E-mail address:
 
 (with the area code) (with the area code)
 
@@ -1200,7 +1200,7 @@ The names to be indicated under (a) and (b) are those which were indicated in th
 
 5.3 Address (including postal code and country):
 
-Telephone number(s): Telefacsimile number(s): Email address:
+Telephone number(s): Telefacsimile number(s): E-mail address:
 
 (with the area code) (with the area code)
 
@@ -1322,7 +1322,7 @@ Where the application number of an application has not yet been issued or is not
 
 3.3 Address (including postal code and country):
 
-Telephone number(s): Telefacsimile number(s): Email address:
+Telephone number(s): Telefacsimile number(s): E-mail address:
 
 (with the area code) (with the area code)
 
@@ -1336,7 +1336,7 @@ ___________________________________________________________________________
 
 4.2 Address (including postal code and country):
 
-Telephone number(s): Telefacsimile number(s): Email address:
+Telephone number(s): Telefacsimile number(s): E-mail address:
 
 (with the area code) (with the area code)
 
@@ -1424,7 +1424,7 @@ The reference number allotted by the holder and/or the reference number allotted
 
 3.3 Address (including postal code and country):
 
-Telephone number(s): Telefacsimile number(s): Email address:
+Telephone number(s): Telefacsimile number(s): E-mail address:
 
 (with the area code) (with the area code)
 
@@ -1438,7 +1438,7 @@ ___________________________________________________________________________
 
 4.2 Address (including postal code and country):
 
-Telephone number(s): Telefacsimile number(s): Email address:
+Telephone number(s): Telefacsimile number(s): E-mail address:
 
 (with the area code) (with the area code)
 
@@ -1494,7 +1494,7 @@ Check this box if the present request for renewal is filed by a person other tha
 
 7.3 Address (including postal code and country):
 
-Telephone number(s): Telefacsimile number(s): Email address:
+Telephone number(s): Telefacsimile number(s): E-mail address:
 
 (with the area code) (with the area code)
 
@@ -1584,7 +1584,7 @@ ___________________________________________________________________________
 
 3.3 Address (including postal code and country):
 
-Telephone number(s):[3] Telefacsimile numbers(s):[3] Email address:
+Telephone number(s):[3] Telefacsimile numbers(s):[3] E-mail address:
 
 3.4 Check this box if there is more than one holder/applicant; in that case, list the additional holders/applicants on a separate sheet and indicate, in respect of each of them, the data referred to in items 3.1 or 3.2 and 3.3.
 
@@ -1604,7 +1604,7 @@ Even where the Office elects to request this information, the holder/applicant o
 
 4.2 Address (including postal code and country):
 
-Telephone number(s):[4] Telefacsimile number(s):[4] Email address:
+Telephone number(s):[4] Telefacsimile number(s):[4] E-mail address:
 
 4.3 Registration number, if registered with the Office:
 
@@ -1648,7 +1648,7 @@ According to Article 4(2)(b), an address for service must be indicated in the sp
 
 6.3 Address (including postal code and country):
 
-Telephone number(s):[7] Telefacsimile numbers(s):[7] Email address:
+Telephone number(s):[7] Telefacsimile numbers(s):[7] E-mail address:
 
 6.4 State of nationality of the licensee:
 
@@ -1666,7 +1666,7 @@ ___________________________________________________________________________
 
 7.2 Address (including postal code and country):
 
-Telephone number(s):[8] Telefacsimile number(s):[8] Email address:
+Telephone number(s):[8] Telefacsimile number(s):[8] E-mail address:
 
 7.3 Registration number, if registered with the Office:
 
@@ -1806,7 +1806,7 @@ ___________________________________________________________________________
 
 3.3 Address (including postal code and country):
 
-Telephone number(s):[3] Telefacsimile number(s):[3] Email address:
+Telephone number(s):[3] Telefacsimile number(s):[3] E-mail address:
 
 3.4 Check this box if there is more than one holder/applicant; in that case, list the additional holders/applicants on a separate sheet and indicate, in respect of each of them, the data referred to in items 3.1 or 3.2 and 3.3.
 
@@ -1826,7 +1826,7 @@ Even where the Office elects to request this information, the holder/applicant o
 
 4.2 Address (including postal code and country):
 
-Telephone number(s):[4] Telefacsimile number(s):[4] Email address:
+Telephone number(s):[4] Telefacsimile number(s):[4] E-mail address:
 
 4.3 Registration number, if registered with the Office:
 
@@ -1850,7 +1850,7 @@ ___________________________________________________________________________ 5. L
 
 5.3 Address (including postal code and country):
 
-Telephone number(s):[5] Telefacsimile number(s):[5] Email address:
+Telephone number(s):[5] Telefacsimile number(s):[5] E-mail address:
 
 ___________________________________________________________________________
 
@@ -1880,7 +1880,7 @@ ___________________________________________________________________________
 
 6.2 Address (including postal code and country):
 
-Telephone number(s):[6] Telefacsimile number(s):[6] Email address:
+Telephone number(s):[6] Telefacsimile number(s):[6] E-mail address:
 
 6.3 Registration number, if registered with the Office:
 
@@ -2016,7 +2016,7 @@ ___________________________________________________________________________
 
 3.3 Address (including postal code and country):
 
-Telephone number(s):[3] Telefacsimile number(s):[3] Email address:
+Telephone number(s):[3] Telefacsimile number(s):[3] E-mail address:
 
 3.4 Check this box if there is more than one holder/applicant; in that case, list the additional holders/applicants on a separate sheet and indicate, in respect of each of them, the data referred to in items 3.1 or 3.2 and 3.3.
 
@@ -2038,7 +2038,7 @@ Even where the Office elects to request this information, the holder/applicant o
 
 4.2 Address (including postal code and country):
 
-Telephone number(s):[4] Telefacsimile number(s):[4] Email address:
+Telephone number(s):[4] Telefacsimile number(s):[4] E-mail address:
 
 4.3 Registration number, if registered with the Office:
 
@@ -2064,7 +2064,7 @@ ___________________________________________________________________________
 
 5.3 Address (including postal code and country):
 
-Telephone number(s):[5] Telefacsimile number(s):[5] Email address:
+Telephone number(s):[5] Telefacsimile number(s):[5] E-mail address:
 
 ___________________________________________________________________________
 
@@ -2094,7 +2094,7 @@ ___________________________________________________________________________
 
 6.2 Address (including postal code and country):
 
-Telephone number(s):[6] Telefacsimile number(s):[6] Email address:
+Telephone number(s):[6] Telefacsimile number(s):[6] E-mail address:
 
 6.3 Registration number, if registered with the Office:
 
@@ -2224,7 +2224,7 @@ ___________________________________________________________________________
 
 3.3 Address (including postal code and country):
 
-Telephone number(s):[3] Telefacsimile number(s):[3] Email address:
+Telephone number(s):[3] Telefacsimile number(s):[3] E-mail address:
 
 3.4 Check this box if there is more than one holder/applicant; in that case, list the additional holders/applicants on a separate sheet and indicate, in respect of each of them, the data referred to in items 3.1 or 3.2 and 3.3.
 
@@ -2246,7 +2246,7 @@ Even where the Office elects to request this information, the holder/applicant o
 
 4.2 Address (including postal code and country):
 
-Telephone number(s):[4] Telefacsimile number(s):[4] Email address:
+Telephone number(s):[4] Telefacsimile number(s):[4] E-mail address:
 
 4.3 Registration number, if registered with the Office:
 
@@ -2272,7 +2272,7 @@ ___________________________________________________________________________
 
 5.3 Address (including postal code and country):
 
-Telephone number(s):[5] Telefacsimile number(s):[5] Email address:
+Telephone number(s):[5] Telefacsimile number(s):[5] E-mail address:
 
 ___________________________________________________________________________ ___________________________________________________________________________
 
@@ -2302,7 +2302,7 @@ ___________________________________________________________________________
 
 6.2 Address (including postal code and country):
 
-Telephone number(s):[6] Telefacsimile number(s):[6] Email address:
+Telephone number(s):[6] Telefacsimile number(s):[6] E-mail address:
 
 6.3 Registration number, if registered with the Office:
 
