@@ -146,7 +146,7 @@ c. Atividades
 
 As atividades desta linha de ação estão contidas nos documentos:
 
-e Projeto de erradicação da febre aftosa na subregião do Cone Sul; PLANO DE AÇÃO ACORDOS DE FRONTEIRA (Anexo Nº 5 do Plano de Ação do PHEFA) e Projeto de Erradicação da Febre Aftosa, subregião amazônica e Brasil.
+e Projeto de erradicação da febre aftosa na sub-região do Cone Sul; PLANO DE AÇÃO ACORDOS DE FRONTEIRA (Anexo Nº 5 do Plano de Ação do PHEFA) e Projeto de Erradicação da Febre Aftosa, sub-região amazônica e Brasil.
 
 - não amazônico; PLANO DE AÇÃO ACORDOS DE FRONTEIRA (Anex rd Nº 5 do Plano de Ação do PHEFA). a
 
@@ -358,7 +358,7 @@ c. Atividades
 
 4. Prestar cooperação técnica e exigir dos países o estabelecimento de normas harmonizadas na região assim como a criação e capacitação da Comissão de Biossegurança Nacional.
 
-5. Apoiar os países na orientação de projetos de adequação de infraestruturas destinados a manipulação do vírus aftoso.
+5. Apoiar os países na orientação de projetos de adequação de infra-estruturas destinados a manipulação do vírus aftoso.
 
 4. Fortalecimento do Sistema de Atenção Veterinária Local
 
