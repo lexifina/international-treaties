@@ -268,7 +268,7 @@ Tal compromisso escrito será dirigido ao Secretário-Geral da ALADI e nele se m
 
 Artigo 37 - Em qualquer etapa do procedimento, a parte que apresentou a reclamação poderá desistir da mesma. Além disso, as partes poderão chegar a um acordo, dando-se por concluída a controvérsia em ambos os casos. As desistências ou os acordos deverão ser comunicados por escrito à Comissão ou ao Tribunal Arbitral para que estes adotem as medidas cabíveis.
 
-Artigo 38 - Para efeito do cumprimento do presente Regime, o intercâmbio de documentação poderá ser efetuado pelos meios mais expeditos de envio disponíveis, incluindo o fac-símile e o correio eletrônico, sempre e quando for remetida de forma imediata a documentação original.
+Artigo 38 - Para efeito do cumprimento do presente Regime, o intercâmbio de documentação poderá ser efetuado pelos meios mais expeditos de envio disponíveis, incluindo o facsímile e o correio eletrônico, sempre e quando for remetida de forma imediata a documentação original.
 
 A referida documentação original dará fé de data certa a menos que o Tribunal ou, conforme o caso, as partes, decidam conferir tal caráter àquela indicada pelo meio eletrônico ou digital utilizado.
 
@@ -276,7 +276,7 @@ Artigo 39 - As controvérsias entre os membros de uma Parte Contratante serão r
 
 Artigo 40 - Nenhuma das atuações realizadas nem a documentação apresentada no curso dos procedimentos previstos neste Regime prejulgará sobre os direitos ou obrigações que as partes detenham no âmbito de outros acordos.
 
-A Secretaria-Geral da Asociação Latinoamericana de Integração (ALADI) será depositária do presente Protocolo, do qual enviará cópias devidamente autenticadas aos Governos das Partes Signatárias.
+A Secretaria-Geral da Asociação Latino-americana de Integração (ALADI) será depositária do presente Protocolo, do qual enviará cópias devidamente autenticadas aos Governos das Partes Signatárias.
 
 EM FÉ DO QUE, os respectivos Plenipotenciários assinam o presente Protocolo na cidade de Montevidéu, aos dezoito dias do mês de outubro de dois mil e quatro, em um original nos idiomas português e espanhol, sendo ambos os textos igualmente válidos.
 
