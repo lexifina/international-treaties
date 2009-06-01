@@ -2072,7 +2072,7 @@ PROVA DE ORIGEM
 
 Artigo 14. Certificação de Ongem
 
-1. O Certificado de Origem é o documento que certifica que as mercadorias cumprem com as disposições sobre origem, conforme estabelecidas neste Anexo, a fim de que possam beneficiarse do tratamento preferencial estabelecido no presente Acordo. O dito Certificado é válido apenas para uma única operação de importação relativa a uma ou mais mercadorias, devendo sua cópia original ser incluída na documentação a ser apresentada às autoridades aduaneiras na Parte Signatária importadora,
+1. O Certificado de Origem é o documento que certifica que as mercadorias cumprem com as disposições sobre origem, conforme estabelecidas neste Anexo, a fim de que possam beneficiar-se do tratamento preferencial estabelecido no presente Acordo. O dito Certificado é válido apenas para uma única operação de importação relativa a uma ou mais mercadorias, devendo sua cópia original ser incluída na documentação a ser apresentada às autoridades aduaneiras na Parte Signatária importadora,
 
 Zz; A emissão e o controle dos Certificados de Origem estarão a cargo de uma Entidade Governamental em cada uma das Partes Signatárias. O Certificado de Origem será emitido de forma direta por essas autoridades ou por delegação conforme estabelecido no Artigo 16 5
 
