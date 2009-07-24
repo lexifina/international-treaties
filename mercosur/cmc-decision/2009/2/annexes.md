@@ -1,10 +1,58 @@
 # Decisão CMC nº 02/09 - Fundo para a Convergência Estrutural do MERCOSUL, Projeto de Implantação…: annexes
 
-Anexo 1- Portaria Ministerial instituindo a Comissão de Implantação da UNILA
+Anexo 11 - Texto metodologia e memórias de cálculo
 
-Anexo 2 ~ Termo de Cooperação entre o Ministério da Educação e a Universidade Federal do Paraná
+Malefícios associados
 
-Anexo 3 - Organograma indicando as Relações Institucionais dos Órgãos Executores , com a(s) instituição(ões) pública(s) vinculada(s)
+Não detectados
+
+Citar fonte(s) de onde foi(ram) extraído(s) o(s) dado(s) e/ou informação(ões)
+
+Informações fornecidas pelo Ministério da Educação do Brasil (Comissão de Implantação da UNILA) e pesquisas socioeconômicas pertinentes.
+
+Explicitar metodologia utilizada
+
+- Texto metodologia e memórias de cálculo (Anexo 11)
+
+Fluxo de caixa socioeconômico - Detalhamento (Anexo 11)
+
+Valor Presente Líquido Socioeconômico Total em US$ 60,9 milhões
+
+Relação Benefício/Custo Socioeconômica
+
+Relação 6,65 benefício/custo Socioeconômic а
+
+Taxa Interna de Retorno Socioeconômico (% a.a.)
+
+Valor 13,45%.
+
+Tempo de Recuperação dos Custos Socioeconômicos (payback em anos)
+
+Valor 8º ano de operação
+
+Análise de Sensibilidade Socioeconômica - Detalhamento (Anexo 11)
+
+Se houver redução de 15% na clientela beneficiada, reduz-se a TIR a 11,03% e payback mantém-se. Se os custos aumentarem, em 20% por exemplo, a TIR continua elevada (12,91%). Por fim, mesmo com redução de 40% no valor unitário dos benefícios, afetando fortemente a rentabilidadade do projeto, a TIR (6,31%) ainda será ligeiramente vantajosa em relação ao patamar atual da TJLP
+
+Análise de Risco -
+
+Os riscos tendem a ser mínimos, porquanto os serviços a serem providos pela BIUNILA se tornarão muito importantes para a qualidade da formação e pesquisa na UNILA e na UNIOESTE e nos demais círculos de influência do projeto assegurando dimensões adequadas de clientela; os custos dificilmente se elevarão, em termos reais, na proporção testada; tampouco se reduziria desse modo o valor dos benefícios unitários, dada possibilidade de continuo desenvolvimento tecnológico nesta área, abrindo novas frentes de oferta e de inovações de produtos, conforme ensina a experiência de bibliotecas/centros de gestão de conhecimentos nos EUA e Europa.
+
+6) Glossário
+
+AUGM - Associação de Universidades Grupo de Montevidéu BIUNILA - Biblioteca da Universidade Federal da Integração Latino-Americana CAPES - Coordenação de Aperfeiçoamento do Pessoal de Nível Superior CESUFOZ - Centro de Ensino Superior de Foz do Iguaçu CGU - Controladoria-Geral da União FOCEM - Fundo para a Convergência Estrutural e o Fortalecimento da Estrutura Institucional do Mercosul IBGE - Instituto Brasileiro de Geografia e Estatística IDH - Índice de Desenvolvimento Humano IES - Instituições de Ensino Superior IFES – Instituições Federais de Ensino Superior IMEA - Instituto Mercosul de Estudos Avançados LANIC - Latin American Collections & Libraries MEC – Ministério da Educação PNUD - Programa das Nações Unidas para o Desenvolvimento PTI - Parque Tecnológico de Itaipu REUNI - Programa de Apoio a Planos de Reestruturação e Expansão das Universidades Federais SESU - Secretaria de Educação Superior TCU - Tribunal de Contas da União TIR - Taxa Interna de Retorno UDC - União Dinâmica de Faculdades Cataratas UFPR - Universidade Federal do Paraná UMA - Universidad Nacional de Assunción UNAM - Universidad Nacional Autónoma de México UNE - Universidad Nacional del Este UNESCO - Organização das Nações Unidas para a Educação, a Ciência e a Cultura UNI - Universidad Nacional de Itapúa UNIFOZ – Faculdades Unificadas de Foz do Iguaçu UNILA - Universidade Federal da Integração Latino-Americana UNIOESTE – Universidade Estadual do Oeste do Paraná UNP - Universidad Nacional de Pilar UPE - Universidad Privada del Este UTCD - Universidad Técnica de Comercializacion y Desarrollo UTF - Universidad de Las Tres Fronteras UTFPR - Universidade Tecnológica Federal do Paraná UTIC - Universidad Tecnologica Intercontinental
+
+M D .
+
+7) Anexos
+
+Anexo 1 - Portaria Ministerial instituindo a Comissão de Implantação da UNILA
+
+Anexo 2 – Termo de Cooperação entre o Ministério da Educação e a Universidade
+
+Federal do Paraná
+
+Anexo 3 – Organograma indicando as Relações Institucionais dos Órgãos Executores com a(s) instituição(ões) pública(s) vinculada(s)
 
 Anexo 4 - Termo de Cooperação Técnica entre Universidade Federal do Paraná e a Itaipu Binancional
 
@@ -16,467 +64,335 @@ Anexo 7 - Diagrama: BIUNILA/IMEA e suas relações com o Espaço Trinacional; a 
 
 Anexo 8 - Beneficiários da BIUNILA & IMEA
 
-Anexo 9 - IMEA ~ Perfil de concepção
+Anexo 9 - IMEA - Perfil de concepção
 
-Anexo 10 - a) Quadro Geral de Custos de Implantação e Operação do Projeto b) Mobiliário e Equipamentos para BIUNILA/IMEA
+Anexo 10 - a) Quadro Geral de Custos de Implantação e Operação do Projeto
 
-Anexo 11 - Análise Socioeconémica
+b) Mobiliário e Equipamentos para BIUNILA/IMEA
 
-Anexo 12 - Vista da Moradia Estudantil
+Anexo 11 - Análise Socioeconômica
+
+Anexo 12 – Vista da Moradia Estudantil
 
 Anexo 13 - Panorâmica do Projeto Arquitetônico e seu cronograma da UNILA
 
-Anexo 14 - Escritura do Termo de Doação do Terreno da UNILA
+Anexo 14 - Escritura do Termo de Doação do Terreno da UNILA ANEXO 01 Portaria Ministerial criando a Comissão de Implantação da UNILA
 
-ANEXO 01
+Nº 13, sexta-feira, 18 de janeiro de 2008 - Diário Oficial da União - seção 2 ISSN 1677-7050 11
 
-Portaria Ministerial criando a Comissão de Implantação da UNILA
-
-N° 13, sexta-feira, 18 de janeiro de 2008 - Diário Oficial da União - seção 2
-
-ISSN 1677-7050 11
-
-SECRETARIA DE EDUCAÇÃO SUPERIOR
-
-<!D858640-0>
-
-Educação Superior
+SECRETARIA DE EDUCAÇÃO SUPERIOR <!ID858640-0> Educação Superior
 
 O SECRETÁRIO DE EDUCAÇÃO SUPERIOR DO MINISTÉRIO DA EDUCAÇÃO, no uso de suas atribuições legais e considerando a tramitação do Projeto de Lei que criará a Universidade Federal da Integração Latino-Americana - UNILA, resolve:
 
-Art. 1o- - Instituir a Comissão de Implantação da futura Universidade, integrada pelos professores Hélgio Henrique Casses Trindade, Alessandro Warley Candeas, Carlos Roberto Antunes dos Santos, Célio da Cunha, Marcos Ferreira da Costa Lima, Mercedes Maria Loguércio Cánepa, Gerónimo de Sierra, Ingrid Piera Andersen Sarti, Paulino Motter, Raphael Perseghini De! Sarto, Ricardo Brisolla Balestreri, Paulo Mayall Guillayn, Stela Maria Meneghel, sob a presidência do primeiro.
+Art. 10- - Instituir a Comissão de Implantação da futura Universidade, integrada pelos professores Hélgio Henrique Casses Trindade, Alessandro Warley Candeas, Carlos Roberto Antunes dos Santos, Célio da Cunha, Marcos Ferreira da Costa Lima, Mercedes Maria Loguércio Cánepa, Gerónimo de Sierra, Ingrid Piera Andersen Sarti, Paulino Motter, Raphael Perseghini Del Sarto, Ricardo Brisolla Balestreri, Paulo Mayall Guillayn, Stela Maria Meneghel, sob a presidência do primeiro.
 
 Parágrafo Único: Os membros da Comissão exercem função de interesse publico relevante, não remunerada, sem caracterizar vínculo com a Secretaria, e quando convocados farão jus a transporte e diárias.
 
 Art.2º- Compete a Comissão de Implantação realizar estudos e atividades para o planejamento institucional, a organização da estrutura acadêmica e curricular e a administração de pessoal, patrimônio, orçamento e finanças, visando atender os objetivos no Projeto de Lei.
 
-Art. 3°- A Comissão de Implantação será instalada no Departamento de Desenvolvimento da Rede de Instituições Federais de Ensino Superior da Secretaria de Educação Superior - SESU, que proporcionará, dentro de seus limites, o necessário apoio institucional e será sediada no Parque Tecnológico de Itaipu, em Foz do Iguaçu, Estado do Paraná.
+Art. 3º- A Comissão de Implantação será instalada no Departamento de Desenvolvimento da Rede de Instituições Federais de Ensino Superior da Secretaria de Educação Superior - SESU, que proporcionará, dentro de seus limites, o necessário apoio institucional e será sediada no Parque Tecnológico de Itaipu, em Foz do Iguaçu, Estado do Paraná.
 
 Parágrafo Único: Tendo em vista o caráter da UNILA, a Comissão de Implantação contará com o apoio de especialistas, escolhidos por sua competência no âmbito latinoamericano e internacional, bem como buscará atuar em rede com universidades brasileiras, em intercâmbio com instituições universitárias dos demais países da América Latina e organismos de integração regional.
 
 Art 4º As atividades da Comissão de Implantação encerrarse-ão em 31 de dezembro de 2008 ou quando da designação de Reitor pro tempore.
 
-Art. 5º Esta Portaria entra em vigor na data de sua publicação.
-
-RONALDO MOTA tt hy
-
-J
-
-A
+Art. 5º Esta Portaria entra em vigor na data de sua publicação. RONALDO MOTA ANEXO 02
 
 Termo de Cooperação entre o Ministério da Educação e a
 
-ANEXO 02
-
 Universidade Federal do Paraná.
 
-Temo de Cooperação Técnica que entre si celebram a Unido.
+Tenno de Cooperação Técnica que entre si celebram a União. representada pelo Ministério da Educação e Universidade Féderal do Paraná - UFPR.
 
-répreseninda “pelo Ministério. da
+A UNIÃO, representada pelo MINISTÉRIO DA EDUCAÇÃO, doravante denominado MEC por intermedio da SECRETARÍA DE EDUCAÇÃO SUPERIOR, inscrita no CNP1 nº 00.394.445/0074-59, localizada na Esplanada dos Ministerios, Bloco L. 3º andar, Brasilia/DF, duravante denominada SESu, neste ato representada pelo seu Secretário, RONALDO MOTA, brasileiro, casado, portador da Carteira de Identidade nº nº 6406329 SSP-SP, CPF nº 132.650.085-68, residente e domiciliado à SQSW, Quadra 102, Bloco I, Apto 201, Ed. San Francisco, Brasilia, DF consoante delegação de competência que the foi arribuida pela Portaria nº 343 do Ministério da Educação, de 12 de abril, publicada no D.O.U. de 13 de abril de 2007, a UNIVERSIDADE FEDERAL DO PARANA - UFPR, inscrita no UNPI/MF n.º 75.095.679/0001-49, representada por seu Magnifico Reitor CARLOS AUGUSTO MOREIRA JUNIOR, brasileiro, RG n.º 1.111.489-0 SSP/PR. CPF 428.164.169-68, considerando:
 
-Ediscação e Universidade Federal do
+• que a releváncia da expansão da rede de ensino superior e sua interiorização; a ampliação do acesso à educação superior, promovendo a inclusão social; o incremento do investimento em ciencia e tecnologia e em formação qualificada de recursos humanos de alto nível são objetivos centrais do governo federal;
 
-Paranã - UFPR.
+• que, num contexto de integração regional na América Latina, as universidades são chamadas o interagir em termos nacionais e transnacionais, para compartilhar - solidariamente e cóm respeito múnico, o saber e a tecnología com os demais países latino-americanos;
 
-A UNIÃO. eepresêntida pelo MINISTÉRIO DA EDUCAÇÃO, doravante. denóininado MEC por --intemhúdio da SECRETARIA DF, EDUCAÇÃO SUPERIOR, inscrita no CNP nº 00,394.4450074-59,. Iocalizado ná Esplanada dos Ministérios; Bloco L, 2” andar. Brastta/DE, docavante denoniinads SESui teste ato representada pelo seu Secretário; RONALDO MOTA, brasileiro. casado, pontador da Cantcira de” Identidade nº nº 6406329 -SSP-SP, CPF nº 132.650.085-68, .residante é domiciliado à SQSW. Quadra 102, Bloco É; Apto 201, Ed. San Francisco, Br Consonate delegação de competência que lho fol awibuida pela ‘Portaria aº 343 do Ministério da Educação, de 12 de abril, publicada no DOU. de 13 decabril de 2007, à UNIVERSIDADE: FEDERAL DO PARANA - UEPR. inscrita no CNPYME nº
+• que as IFES implantadas em todo o território nacional devem contribuir para a solução dos grandes desafios do país nas próximes décadas, na busca da
 
-75.093:679000]-49, -ropresentada ‘por sei Magnifico Reitor CARLOS AUGUSTO MOREIRA JUNIOR, brasileiro, RG nº 114890 SSP/PR, CPF S2A,T64.169-68,
+ŧ 2......................................
 
-“considerando: . É
+SUBCLÁUSULA PRIMEIRA - Caberá ao MEC/SESU atuar por meio da Comissão já instituida pela Portaria MEC/SESU nº 43 de 17 de janeiro de 2008, parte integrante deste Termo:
 
-© “que a relevántia da expanido da réde de ensino superior € sua interiorizaçãor a . ampliação. do acesso-à educação superior. promovendo a inclusão sociwi: é incrementa do investimento em ciêncit-e tcenologia é em formação qualificada de recursos humanos de alto nível são cbjctives centrais do governo federal:
+SUBCLAUSULA SEGUNDA - Caberá a UFPR instituir comissão específica para executar o objeto deste instrumento, em consonância com as diretrizes da Comissão referida na Subeláusula Primeira e autorizar, em confirmidade com a legislação correlata. os providências necessárias à efetivação de ações relativas à implantação e funcionamento da UNILA.
 
-© que, aún contexto de iútegração regional na América Latina, as universidades são ghiintadas à imeragir em tejmos nacionais, & irânsancionais, para ‘ompartithar+- solidariamente e cóm respeito mútiro, o saber-é à tecnologia vom us demais países fating-ameriganus, .
+CLÁUSULA QUARTA - DOS RECURSOS FINANCEIROS
 
-+ queas IFES implantadas.em todo e territário nacional deve cuatribnir para a saheto dos prandes desatios do pais nas próximos décadas na busca da
+O presente Termo de cooperação não envolve transferência de recursos linunceiros entre os participes.
 
-4
+SUBCLÁUSULA PRIMEIRA - As dotações ou destinações de verbas específicas por demandas ou projetos que venham a ser objeto de negociação serão devidamenteprocessadas na forma da lei, sempre com instrumento próprio.
 
-/ v ba
+SUBCLAUSULA SEGUNDA - As despesas necessárias à consecução do objeto deste Instrumento serão assumidas pelo Ministério da Educação por intermédio da Secretaria de Educação Superior.
 
-44
+CLÁUSULA QUINTA - DA VIGÊNCIA
 
-SUBCLÁUSULA” PRIMEIRA — Coberd.ao MEC/SESU atuar por meio da Comissão já
+O presente Termo de cooperação entra em vigor a partir da data de sua assinatura, com vigéncia de 36 (trinta é seis) meses, podendo ser prorrogado, mediante celebração de Termo Aditivo, por acordo dos paraicipes.
 
-Anstituida pefix Partita MECISESU nº 43 de 17 de janciro de 2008, pane imegraite dese Terma;
+CLÁUSULA SEXTA - DA DENÚNCIA E RESCISÃO
 
-SUBCLAUSULA SEGUNDA - Caberá o UFPR instituir comissta especifica” para executa o objeto deste. Justramento,. em consnância com. as diretrizes da Comissão referida na Subelávivla Primeita e autorizar, em ceimierinidade cow a legisláção correlata. as providências necessárias á efetivação de ações relativas 4 imjlantação e funcionamento da UNILA.
+O presente Termo de cooperação poderá ser denunciado por iniciativa de qualquer dos participes, mediante troca de avisos, com antecedência mínima de trinta dias ou rescindido por descumprimento de qualquer de suas clausulus, assumindo cada participe os respectivos onus decorrentes das obrigações acordadas.
 
-CLÁUSULA QUARTA ~ DOS RECURSOS FINANCEIROS
+CLÁUSULA SÉTIMA – DA PUBLICAÇÃO
 
-O presente Terma de eaoperação nite envolve trunsfecência de recursos tesnceitos entre as partícipes,
+O presente Instrumento será publicado, em extrato, no Diário Oficial da União, às expensas do MEC, do conformidade com a partigrafo único do art.61 da Lei 8.666/93.
 
-SUBCLAUSULA PRIMEIRA — As dotações pit destinagbes: verbas espeet por demaridas qu projetos quevenham a-ser objeto do negociação -sesão devidamente processadas na forma da lei sempre com instramento próprio,
+Haror-
 
-SUBCLAUSULA SEGUNDA ~ As-despesas necessárias à consecução de objeto deste nstramento. serie assumidas pelo Ministério da Educação por intermédio da Secretaria de Educação Superior.
+superição das designaldades e da construção de um modelo de desenvolvimento. sustentável, capaz de conciliar crescimento econômico com justica social e equilibrio ambiental:
 
-“CLÁUSULA QUINTA - DA VIGÊNCIA
+• que a educação superior tem um papel estratégico para países latino ansericanos que aspiram legitimamente ocupar um lugar relevante na divisão internacional do conhecimento:
 
-O presente Terma de cooperição- entra em vigor a partirda data de sua assinatura, Com vigência de 36 (uints e scis) meses, podendo: ser prorrogado. mediante celebração de Tecino Aditivo, por aconto dás panicipes:
+que a Universidade Federal da Integração Latino-Americana (UNILA) terá como missão desenvolver uma integração solidária através do conhecimento. fundada no reconhecimento mútuo e na equidade;
 
-CLÁUSULA SEXTA - DA DENÚNCIA É RESCISÃO o presente Termo de oupera¢ia podetá ser denúniciado por iwivistiva de qualquer dos particines, mediante troca de avisos, com antecedência minima de trinta dias ou rescindido por descumprimento de qualquer de suas cláusulas, assuniindo cada partivipe ns respéctivas ônus decuiventes dis obripações acordadas:
+que sua vocação terá como fundamento a cooperação e o intercâmbio entre instituições, docentes, pesquisadores e estudantes brasileiros e dos outros palsos, da América Latina, pautados por princípios ético-políticos que respeiten mutuamente a associação de parceiros iguais nas relações entre as regiões e os paises envolvidos;
 
-CLÁUSULA SÉTIMA - DA PUBLICAÇÃO
+a necessidade de ampliar a oferia de educação superior no Brasil, favorecendo a integração com os paises da América Latina;
 
-O presente Instruntento Será. publicado. em extrato: no Diário Ofteial da União, às expensac de MEC, de conformidade vom o parigrafo único do ar.6! da Lei $.666/93,
+RESOLVE celebrar o presente Termo de Cooperação, em conformidade, no que conbercom a Lei 8.666/93, e com a Lei nº 9.394/96 e legislação correlata, mediante as Cláusulas e condições segulates.
 
-Né sustêntável, capaz de conciliar: crestimento. “econôniico cots justiça. social ¢ equilitiga ambiental:
+CLAUSULA PRIMEIRA - DO OBJETO
 
-fatind-ansericahos do intemacional educação Superior tem um papel estratégica para pais ant legitimamente euepar um lugar tetevanite nad do Conbechisenta:
+O presente Termo de Cooperoção tem por objeto a conjugação de esforços entre os participes para a implantação da finara Universidade Federal da Integração Latino-Americana - UNILA com vistas à promoção do ensino, da pesquisa e da extensão.
 
-s quê a Univenidade Federal do Integração Latico- Americana (UNILA) ted como missão desenvolver una integração solidâria através da conhecimento, Tunidada no reconhecimento mina e na coitado, e que sua vocação tend como fundanento a covprração e O inturcâmbio entro instituições, docentes. pesquisadores e estudantes brasileiros e dos euros palitos, wi, patos por princípios divo-politivos que respeitem So de parceitos iguais nas relações entoo as resides ¢ os mutuamente associ paises envolvidos e a necessidade de ampliar a oferta de educagio superior ne Brasil favorecende a integração vom os paises da América Latina,
+1.,, CLÁUSULA SEGUNDA - DA OPERACIONALIZAÇÃO
 
-RESOLVE celchrar o presente Termo de Cooperação, cm conformidade uu que cauker, com a Let 8.66693, e com a Lei n® 9.59396 ¢ legislação cocrelats, medisme as Ciiusalas e& condigdes segulates.
-
-CLAUSULA PRIMEIRA ~ DO OBJETO
-
-. q ‘presente Termo de Conperação tem por objeto à conjugação de esforços entro os paticipeé para a implantação da fimira Universidade federal da-Integrayae Latine-Anierinana --UNILA com vistas à promoção do ensitte, da pesquisa e da extetisdo.
-
-CLÁUSULA SEGUNDA - DA OPERACIONALIZAÇÃO
-
-A operucionalização dá presente Acordo de Cospiração darse mediante a celebração de instrumentos especificos, de conformidade. com 4 legistação corretata.
+A operacionalização do presente Acordo de Cooperação dar-se-ámediante a celebração de instrumentos específicos, de conformidade com a legislação correlata.
 
 CLÁUSULA TERCEIRA - DOS COMPROMISSOS
 
-Os participes manifestam sans intenções de tinbilizar, dentro de suas.
+Os participes manifestam suas intenções de viubilizar, dentro de suas. respectivas competências e de acordo com a legislação vigente e Portaria nº 43 de 17 de juneiro de 2008 que instituiu a Comissão de Implantação da Universidade Federal da Integração Latino-Americana que tem a comperência de realizar estudos e atividades para o planejamento institucional, o organização da estrutura acadêmica e curricular e a administração de pessoal, património, organiento e finanças, vistado atender os objetivos no Projeto de Lei 2878/2008.
 
-réspentivas competências ede acordo com & legislação vigente € Port a? $3 ded de juncing de 2008 que instituiu a Comissão de Implantagio da Universidade: Federst da Integeação Latino-Americana que tem 4 competência de réslizie estudos e atividades para o. plaocjamente institucional, a organização da: estuturo ucadêmica e comicolar e a administração de pessoal, patrimônio, ergamente é finanças, visanto atender vs ebjetivos no Projeto de Lef 28782008.
+₹e čor
 
-CLÁUSULA OITAVA - DO FORO
+CLAUSULA OLTAVA - DO FORO
 
-O fore para dirimir quaisquer questões oriundas do presente Instrumento E o da Circunscrição Judiciáriade Brasilia, Distrito Federal,
+O foro para dirimir quaisquer questões oriundas do presente Instrumento é o da Circunscrição Judiciária de Brasilia, Distrito Federal.
 
-_.. Evassim por estarem liveemente justos e acordados, os participes firmam entre si O presente Termo de cooperação, em'02 (duas) vias de igual teor e forma, para às mesmos efeitos jurídicos c legáis. na presença das testemunhas abaixo nomeadas.
+E, assim por estarem livremente justos e acordados, os participes firmam entre si o presente Termo de cooperação, em 02 (duas) vias de igual teor e forma, para os mesmos efeitos jurídicos e legais, na presença das testemunhas abaixo nomeadas.
 
-; t
+Brasilia, 29 de maio de 2008.
 
-Brasitis, 27 de rt dE 2008.
+FERNADO HADDAD Ministro de Estado da Educação
 
-Can ttt
+RONALDO MOTA Secretário de Educação Superior
 
-FERNADO HADDAD, _
-
-Ministro de Estado da Ediicação a] . 4
-
-OA.
-
-* RONALDO MOTA
-
-Seeretirio de Extucação Su
-
-CARLOS aver MQ ak sexton
-
-Reitor da UFPR
+CARLOS AUGUSTO MOREIRAJUNIOR.Rejior da LEPPR
 
 Testemunhas:
 
-n leceio Heurique Casses Trindane CPE ge ore cto 26 .
+11 HELGIO HENRIQUE CASSES TRINDADE (PF005X864020
 
-3
-
-Du ala EPA Coma maia (4 eee BS p00: ad y 48
-
-ANEXO 03
+HARIA TERM COMMY TOWNIZSPF: M7-337-052-68 ANEXO 03
 
 Organograma indicando as relações institucionais órgão executores com as instituições públicas vinculadas
 
-UFPR - Universidade Federal 20"
+Ministério ItaipuBinacional da Educação do Brasil
 
-«do Parana ©
+Secretaria de Educação Superior 142634
 
-UNILA - Universidade Federal da Integração Latino Americana
-
-¢
-
-Le
-
-ANEXO 04
+1. 50 UNILA - Universidade Federal da UFPR - Universidade Integração Latino Americana Federal do Paraná ANEXO 04
 
 Termo de cooperação técnica entre UFPR e ITAIPU
 
-= - À
+TERMO DE COOPERAÇÃO №. 032/08-UFPR
 
-AI ITAIBLY
+TERMO DE COOPERAÇÃO TÉCNICA QUE ENTRE SI CELEBRAM A UNIVERSIDADE FEDERAL DO PARANA E A ITAIPU.
 
-TERMO DE COOPERAÇÃO Nº. 032/08-UFPR
+ITAIPU, Entidade Binacional, constituída nos termos do Artigo III do Tratado firmado entre a República Federativa do Brasil e a República do Paraguar, em 26 de abril de 1973, com sedes em Brasília-DF, Brasil, no Edificio CA - 01 da Petrobras, no Setor das Autarquias Norte na Avenida N/2; em Assunção - Paraguai, na Calle da La Residenta nº 1075, com escritório na Cidade de Curitiba-PR, na Rua Comendador Araújo nº 551, inscrita no Cadastro Nacional da Pessoa Jurídica do Ministèrio da Fazenda do Brasil, sob nº 00.395.988/0001-35, neste Instrumento denominada simplesmente ITAIPU, neste ato representada por seu Diretor-Geral Brasileiro, JORGE MIGUEL SAMEK, e por seu Diretor-Geral Paraguaio, CARLOS QUINTO MATEO BALMELLI; e
 
-TERMO DE COOPERAÇÃO TÉCNICA QUE. ENTRE SI
+a UNIVERSIDADE FEDERAL DO PARANA, doravante denominada UFPR, autarquia tederal com sede na Rua XV de Novembro, 1299, Curitiba - PR, CEP 80060-000, inscrita no CNPJ nº 75.095.679/0001-49, neste ato representada por sua Vice-Reitora em exercicio da Reitoria MÁRCIA HELENA MENDONÇA considerando:
 
-CELEBRAM A UNIVERSIDADE FEDERAL DO PARANÁ E A
+que a relevância da expansão da rede de ensino superior e sua interiorização; a ampliação do acesso à educação superior, promovendo a inclusão social, o incremento do investimento em ciência e tecnología e em formação qualificada de recursos humanos de alto nivel são objetivos centrais do Governo Federal;
 
-! ITAIPU. o -
+. . que, num contexto de integração regional na América Latina, as universidades são chamadas a interagir em termos nacionais e transnacionais, para compantihar - solidariamente e com respeito mútuo, o saber e a tecnológia com os demais países latino-americanos;
 
-ITAIPU, Entidade Binacional, constituída nos temos do Artigo ul do Tratadó fifmado entre a República Federativa do Brasil e a República do Paraguai, em 26 de abril de 1973. com sedes em Brasília-DF, Brasil, nó Edificio GA - 01 da Petrobrás, no Setor das Autarquias Norte na Avenida Nizyem Ássunção « Paraguai, na Calle da La Residenta nº 4075, com escritório na Cidade de Curitiba-PR, na Rua Comendador Araújó n° 55t, inscrita no Cadasto Nacional da Pessoa Juridica do Ministério da Fazenda do Brasil, sob nº D0,395.888/0001-35, neste Instrumenta denominada simplesmente ITAIPU; nesta ato representada por ses Diretor-Geta! Brasileiro, JORGE MIGUEL SAMEK, e por seu Diretor-Geral Paraguaio, CARLOS QUINTO MATEO BALMELLI; &
+• que as IFES implantadas em todo o território nacional devem contribuir para a solução dos grandes desaflos do país nas próximas décadas, na busca da superação das desigualdades e da construção de um modelo de desenvolvimento sustentável, capaz de conciliar crescimento econômico com justica social e equilibrio ambiental;
 
-. a UNIVERSIDADE FEDERAL DO PARANÁ, dotavante | ~ denominada UFPR, autarquia federal, com sede na Rua XV'de Novembro, 1299, Curitiba ~ PR CEP 80050-000, inscrita. no CNP nº 75.095.679/0001-49,. neste ato representada por sua Vice-Reitora em exercicio da Reitoria MARCIA HELENA MENDONÇA tonsidsrêndo: .
+• que a educação superior tem um papel estratógico para países latino-americanos que aspiram legitimamente ocupar um lugar relevante na divisão internacional do conhecimento;
 
-| “que relavancia da expansão da tade-de ensino superior é sua interiorização: a ampliação do acesso 4 educação superior, promovendo. a inclusão social, O incremento do investimento em ciência é tacnologla e em formação qualificada da recursos humanos de alto fivel são objetivos centrais do Governo Federal,
+que a Universidade Federal da Integração Latino-Americana (UNILA) terá como missão desenvolver uma integração solidária através do conhecimento, fundada no reconhecimento mútuo e na equidade;
 
-«que, num contexto. de infegração regional na Ainérica Latina, as universidades são chamadas à intéragir em termos nacionais e transnacionais; para compartilhar «solidariamente e com respeito mútuo, 9 saber e a techologia cam ds demais paises tatino-americanos;
+• que sua vocação terá como fundamento a ocoperação e o intercâmbio entre instituições, docentes, pesquisadores e estudantes brasileiros e dos outros países da América Latina, pautados por principios éticos políticos que respeitem mutuamente a associação de parceiros iguais nas relações entre as regiões e os países envolvidos;
 
-« Gus ag IFES implantadas Em todo o territério nacional devent contribuir para à solução dos grandes desafios do país nas próximas décadas. na busca da: superação das desigualdades e. da construção de um modelo de desenvolvimento sustentável, capaz de conciliar crescimento econômico com justiça social. equilíbrio ambiental, . . .
+a necessidade de ampliar a oferta de educação superior no Brasil, favorecendo a integração com os países da América Latina;
 
-* que a educação superior tem um papel estratégico para paises Istino-americanos que aspsram tegitiniamente ocupar um lugar relevante na divisão internacional do conhecimento;
+PROPLAN
 
-* que a Universidade Federal da Integração Latino-Americana. (UNILA} terá como missão desenvolvêr uma Integração solidária através do conhecimento, fundada no reconhecimento mútuo
+RESOLVEM celebrar o presente Termo de Cooperação, em conformidade, no que couber, com a NGL - Norma Geral de Licitação da ITAIPU e a Lei 8.666/93, Lei nº. 9.394/96 e demais normas correlatas, mediante as Cláusulas e condições seguintes.
 
-& na equidade;
+CAPITULO DO OBJETO
 
-s que sua Vocação terá come fundamento a ocoperação & 6 intercâmbio entre instituições, docentes, pesquisadores e estudantes -brasileiros e dos outros. paises da América Latina, pautados’ por principios” áticos-pollticos que 'respeitem mutuamente “a associação de parceiros iguais nas relações entre as regiões e os paises envolvidos, '
+CLÁUSULA PRIMEIRA - O presente Termo de Cooperação tem por objeto a conjugação de esforços entre os participes para a implantação da futura Universidade Federal da Integração Latino-Americana - UNILA com vistas à promoção do ensino, da pesquisa e da extensão.
 
-» a necessidade de ampliar à cfarta de educação superior no Brasil, favorecendo a integração bah os paises da Antérica Latina, fo o CG
+CAPITULO II DA OPERACIONALIZAÇÃO
 
-EU ITK
+CLÂUSULA SEGUNDA - A operacionalização do presente Termo de Cooperação dar-se-a mediante a celebração de instrumentos específicos, de conformidade com a legislação correlata,
 
-47s TARY
+CAPÍTULO III DOS COMPROMISSOS
 
-. o e RESOLVEM celebrar O presente Termo de Cooperação, em conformidade, no que couber. com a NGL ~ Norma Geral de Licitação da ITAIPU e à Lei 8.666193, Lei nº. 9394/98 e demais normas correlatas, mediante as Cláusulas e condições seguintes. .
+CLÁUSULA TERCEIRA - Os participes manifestam suas interções de viabilizar, dentro de suas respectivas competências e de acordo com a legislação vigente e a Portaria nº. 43 de 17 de janeiro de 2008 - que instituiu a Comissão de Implantação da Universidade Federal da Integração Latino-Americana (UNILA) que tem a competência de realizar estudos e atividades para o planejamento institucional - a organização da estrutura acadêmica e curricular e a administração de pessoal, patrimônio, orçamento e finanças, visando atender os objetivos no Projeto de Lei 2878/2008.
 
-CAPÍTULO!
-
-DO OBJETO
-
-CLÁUSULA PRIMEIRA = O presente Termo de Cooperação tem por objato a conitigação de estorços entre os participas para 8 implantação da futura Universidade Faderal da Integração Latino-Americana + | UNILA com vistas à promoção do ensino, da pesquisa é da extensão.
-
-CAPÍTULO
-
-DA OPERACIONALIZAÇÃO
-
-CLÁUSULA SEGUNDA - A operacinnalização do presente Termo de Caoperação dar-se-á mediante a “celebração de instrumentos espacíficos, de conformidade com a legislação correlata,
-
-CAPITULO IH
-
-DOS COMPROMISSOS
-
-CLÁUSULA TERCEIRA - Os: participes manifestam suas intenções de .viabilizar; dentro ds suas respectivos competências e de acordo com a legistação vigente e a Portaria nº, 43 de. 47 de janeiro de 2008 - que instituiu a Comissão de implantação da Universidade Federal da Integração Latino-Americana (UNILA) que tem à competência da reailzar estudos @ atividadas para o planejamento institucional - a organização da estrututa acadêmica e curricular é @ administração de pessoal, patrimônio, orçamento & finanças, visando atender às objetivas no Projeto de Lei 287812008.
-
-CLÁUSULA QUARTA - Caberá a UFPR, através da sua comissão especifica para implantação da UNHA, em consonância com as diretrizes da Comissão noméada pela Portaria MEC/SESU nº.43 ds 17 de janeiro de 2008 e legislação correlata, as providências necessárias a efetivação de ações relativas à implantação & funcionamento da UNILA. É
+CLÁUSULA QUARTA - Caberá a UFPR, através de sua comissão especifica para implantação da UNILA. em consonância com as diretrizes da Comissão nomeada pela Portaria MEC/SESU nº 43 de 17 de janeiro de 2008 e legislação correlata, as providências necessárias à efetivação de ações relativas à implantação e funcionamento da UNILA.
 
 CLAUSULA QUINTA - Caberá a ITAIPU:
 
-a) coordenação técnica dos trabathos de proposta conceitual e efaboração do projeto básico da UNILA, * “com a necessária Interface entre as partes envalvidas.e o escritório responsável pela sua concepção e execução. - .
+a) a coordenação técnica dos trabalhos de proposta conceitual e elaboração do projeto básico da UNILA, com a necessária interface entre as partes envolvidas e o escritório responsável pela sua concepção e execução.
 
-b) arcar, com os custos com o. projeto básico de arquitetura e engenharia, observadas as normas aplicáveis. . . . N
+b) arcar com os custos com o projeto básico de arquitetura e engenharia, observadas as normas
 
-e) quando da conclusão e aprovação do projeto básico da UNILA e desde que autorizada palo escritório respensáva! pata concepção do projeto, a ITAIPU se compromete 3 tealizar doação dos mesmos à
+apiicaveis.
 
-UFPR, sem qualquer tips de ônus. .
+c) quando da conclusão e aprovação do projeto básico da UNILA e desde que autorizada pelo escritório responsável pala concepção do projeto, a ITAIPU se compromete a realizar doação dos mesmos à UFPR, sem qualquer tipo de ônus.
 
-Parágrafo único-- A cuórderiação técnica compreenda a interlócução com a equipe do escritório de “arquitetura” envolvida na etaboração do projeto, de medo. a assegurar à perfeita sintonia entre o projeto politico-pedagógico; a cargo da CIUNILA, 8 à concepção: atquitetânica do campus e suas instalações. j
+Parágrafo único - A cuordenação técnica compreende a interlocução com a equipe do escritório de arquitetura envolvida na elaboração do projeto, de modo a assegurar a perfeita síntonia entre o projeto político-pedagógico, a cargo da CI-UNILA, e a concepção arquitetónica do campus e suas instalações.
 
-{\ “7 —
+ŧ PROPLAN
 
-HS ter, ag)
+BINACIONA
 
-(© (Ge i
+CAPÍTULO IV DOS RECURSOS FINANCEIROS
 
-N
+CLÁUSULA SEXTA · O presente Termo de Cooperação não envolve transferência de recursos financeiros entre os participes.
 
-A
+CLAUSULA SÉTIMA - As dotações ou destinações de verbas específicas por demandas ou projetos que venham a ser objeto de negociação serão devidamente processadas com observância das normas aplicaveis, sempre com instrumento proprio.
 
-Es
+CLÁUSULA OITAVA - As despesas necessarias à consecução do objeto deste instrumento serão assumidas pelo Ministério da Educação por intermédio da Secretaria de Educação Superior, exceto as expressamente previstas na alínea "b" da Cláusula Quinta, conforme Termo de Cooperação nº. 019/08- UFPR, assinado entre o Ministério da Educação / Secretaria da Educação Superior - MEC/SESU é UFPR em 29 de Maio de 2008.
 
-ER a oe
+CAPÍTULO V DA VIGENCIA
 
-E
+CLÁUSULA NONA - O presente Termo de Cooperação entra em vigor a partir da data de sua assinatura, com vigência de 60 (sessenta) meses...
 
-ME E ag
+CAPÍTULO VI DA DENÚNCIA E RESCISÃO
 
-UFPR SA
+CLÁUSULA SEXTA - O presente Termo de Cooperação poderá ser denunciado por iniciativa de qualquer dos participes, mediante troca de avisos, com antecedência mínima de trinta dias ou rescindido por descumprimento de qualquer de suas cláusulas, assumindo cada participa os respectivos onus decorrentes das obrigações acordadas.
 
-CAPÍTULO IV
+CAPÍTULO VII DA PUBLICAÇÃO
 
-DOS RECURSOS FINANCEIROS
+CLÁUSULA SÉTIMA - O presente instrumento sera publicado, em extrato, no Diário Oficial da União, às expensas da UFPR, de conformidade com o parágrafo único do art. 61 da Lei 8.666/93.
 
-CLÁUSULA “SEXTA - O presenta Termo dé Coaperação não érivolie "tránnferência de recuísos financeiros entre os participes: o . .
+CAPÍTULO VIII DO FORO
 
-CLÁUSULA SÉTIMA - As dotações ou desiinações de verbas especificas por demandas du prójeios que venham à Ber objeto de negociação serão devidamente processadas com observância das normas aplicaveis, sempre com instrumento próprio.
+CLÁUSULA OITAVA - Para dirimir quaisquer questões oriundas do presente instrumento fica eleito o Foro da Subseção de Curitiba.
 
-1
+CRI PROFILAN
 
-CLÁUSULA OITAVA - As dospesas necessárias à consecução do- objeto deste Insttumento serão
+EPR À. BINACIONAL
 
--assumidas pelo Ministério da Educação por intermédio da Secretaria de Educação Superior, exceto as expressamente previstas na alinea “b” da Cláusula. Quinta, conforms Termo de: Codperação nº. 019/08.
+E, assim por estarem livremente justos e acordados, os participes firmam entre si o presente Termo de Cooperação, em 03 (três) vias de igual teor e forma, para os mesmos efeitos jurídicos e logais, na presença das testemun
 
-“UFPR, assinado entre o Ministário-da Educação / Secretaria da Educação Superior — MECISESU eUFPR em 29 ds Maio tle 2008.
+Mudliba, 09 de Outre Seo de 2008. P/ITAIPU:
 
-CAPÍTULO V
+OS QUINTO MATEO BALMELLI JORGE MIGUEL SAMEK Diretor-Geral Parapuaio P/UFPR White Care دنا المهارية MARCIA HELENA MENDONGAVice Reltora em exercício da Reitoria
 
-“DA VIGÊNCIA
+Testemunhas
 
-CLÁUSULA NONA - O presente Termo de Cooperação entra em vigor a partif da data de sua assinatura, com vigência de 60 (sessenta) meses...
+cetificals
 
-CAPÍTULO VI .
+ì ANEXO 05
 
-DA DENÚNCIA E RESCISÃO
+Mapa da localização física da UNILA, Planta Baixa e Projeto do Campus De Oscar Niemeyer
 
-“CLÁUSULA SEXTA - O presente Témo de Cooperação póderá ser denunciado por iniciativa de qualquer dos participos, mediante troca de- avisos, eam antecedência minima de trinta dias ou rescindido por descumprimento de qualquer de 'Suas clausulas, assumindo cada participa os respectivos ônus decorrentes das obrigações acordadas. :
+N TOTAL 100 Talk Hilliam . or Usaniya week n ٠ . .
 
-CAPÍTULO Vil
+٧٠- O.
 
-DA PUBLICAÇÃO
+LDTE: $ 349A4CA: 260.696,7km738.07 he
 
-CLÁUSULA SÉTIMA « O presente instrumento sera publicado, eri ejárato, no Diário Oficial da União, às
+. . . . .
 
-“expensas da UFPR, de conformidade com 0 parágrafo único do art. 61 da Lei 8.08593. -
+er Constant Ť
 
-“CAPÍTULO Vill
+. (*)
 
-DO FORO.
+V.J...
 
-CLÁUSULA OITAVA - Para dirimir quaisquer questões oriundas do presente instrumento fica Sleito o Faro
+.VU:–2∮
 
-“da Subseção de Curitiba.
+S(±2052±1
 
-52 fes
-
-UFPR o AS
-
-E, assim por estarem livremente justos & acordados, o9 participes finnam entre si O presente Termo de Cooperagao, em 03 (três) vias de igual teor e forma, para os mesmos. efeitos jurídicos e tegais, na presença das testemunhas, ábsixo nómeadas. ustiba, OF chy Gula Bea de DOF :
-
-Os QUINFOIMATEO BANKELLI
-
-DirBtor-Gera! Pjrâpuaio
-
-+
-
-» ER ON ar dies
-
-MARCIA HELENA MENDONGA
-
-Vicg-Reitora em exercicio da Reitoria
-
-SJ
-
-Citi 53
-
-ANEXO 05
-
-Mapa da localização física da UNILA, Planta Baixa e Projeto do Campus De Oscar Niemeyer 54
-
-ANEXO 06
-
-DOCUMENTOS DE APOIO À BIUNILA E IMEA
+P ANEXO 06 DOCUMENTOS DE APOIO À BIUNILA E IMEA
 
 Documento de apoio da AUGM à rede virtual da BIUNILA e IMEA;
 
-Documento da Diretora do Ibero-Amerikanisches Institut de Preussischer Kulturbesitz de Berlim de oferta de assistência técnica a BIUNILA e Carta de apoio a BIUNILA do Secretario Executivo do
+Documento da Diretora do Ibero-Amerikanisches Institut de Preussischer Kulturbesitz de Berlim de oferta de assistência técnica a BIUNILA e Carta de apoio a BIUNILA do Secretario Executivo do Consejo Latinoamericano de Ciências Sociales
 
-À Consejo Latinoamericano de Ciências Sociales
+Asociación de Universidades GRUPO MONTEVIDEO Montevideo, 24 de septiembre de 2008
 
-AM,
-
-=>
-
-AIN
-
-Asociaçiôn de Universidades
-
-D
-
-GRUPO MONTEVIDEO Montevideo, 24 de septiembre de 2008
-
-Prof. Hélgio Trindade
-
-Presidente de la Comisión de Implantación de la UNILA
+Prof. Hélgio Trindade Presidente de la Comisión de Implantación de la UNILA
 
 Estimado Prof. Hélgio Trindade:
 
 Hemos leído atentamente el proyecto de la Biblioteca de la Universidad Federal de Integración Latino-Americana (UNILA), cuyo texto tuvo a bien enviármelo oportunamente.
 
-En dicho texto se exponen con extensión y profundidad los objetivos de la creación de la Biblioteca UNILA como un “espacio institucional de la generación de saberes a través de la ensefianza, la investigación y el intercambio entre investigadores de la región en todas las áreas del conocimiento...” y a renglón seguido se sefiala que este se hará tomando como “ejemplo de trabajo ejemplar y pionero” el de nuestra Asociación de Universidades Grupo Montevideo.
+En dicho texto se exponen con extensión y profundidad los objetivos de la creación de la Biblioteca UNILA como un "espacio institucional de la generación de saberes a través de la enseñanza, la investigación y el intercambio entre investigadores de la región en todas las áreas del conocimiento..." y a renglón seguido se señala que este se hará tomando como "ejemplo de trabajo ejemplar y pionero" el de nuestra Asociación de Universidades Grupo Montevideo.
 
 Por otra parte en el texto del proyecto se encuadra a la referida Biblioteca en el plan de acción del Sector Educacional del MERCOSUR-SEM (2006-2010) aprobado por la XXX Reunión de Ministros de Educación del MERCOSUR (junio 2006).
 
-Por lo expuesto precedentemente, queremos manifestarie el interés de AUGM en este proyecto de importante proyección regional ya expuesto por usted en la XLIX Reunión del Consejo de Rectores que se Ilevara a cabo en Mar del Plata, República Argentina. En aquella oportunidad, la exposición suya concitó diversas manifestaciones de apoyo al proyecto, proveniente de los Rectores integrantes del Consejo.
+Por lo expuesto precedentemente, queremos manifestarle el interés de AUGM en este proyecto de importante proyección regional ya expuesto por usted en la XLIX Reunión del Consejo de Rectores que se llevara a cabo en Mar del Plata, República Argentina. En aquella oportunidad, la exposición suya concitó diversas manifestaciones de apoyo al proyecto, proveniente de los Rectores integrantes del Consejo.
 
 Saludo a usted atentamente.
 
-Ing. Rafael Guarga
+Ing. Rafael Guarga Secretario General AUGM Keriseje Lulianuraerieune de Conscion Services CLACSO rie Carcini Sagari
 
-Secretario General AUGM
+Iluanos Aires, 3 de novembro de 2008
 
-Ú
+Professor Helpio Trindade Reitor Universidade Pederal da Integração Latino-americana – UNILA Brasil
 
-R
+Prezado Frof.
 
-És
+Venho, por meio desta, manifestar, em nome do Conselho Latinoamericano de Ciencias Sociais (CLACSO) nosso apoio à criação da Universidade Federal da Integração Latino-americana – UNILA e nossa disposição de colaborar, em todos os planos em que atua a nossa instituição, para ajudar a dar vida e a fortalecer esta iniciativa.
 
-Sarseje Luliauaraciicana Ne Gein LAL) de fpenciog Garistey gLAcSO ‘du Greta Saas
+Propomos a assinatura de um convênio que permita todas as formas possíveis de colaboração entre nossas duas instituições, a começar pela Riblioteca e pelo Instituto de Altes Estudos que a UKILA projeta criar.
 
-Tlawnos Aires,.3 da novembro de 2005
+Reiteramos a proposta de uma visita sua a Buenos Aires, quando poderemos materializar essa e outras formas de colaboração:
 
-Professer Heigio Trindade
+Sem mais, receba o abraço solidario de CLACSO.
 
-Raitor
+Emir Sader Secretario Executivo
 
-“Universids: da Fadaral de integração Latina-sunari Cana — UNILA
+Secialaria Ejetativa
 
-Erasil
+NA Cubus 875, jour 97, Chillian Bearda Aires, Aigarthea Tel: (54 11) 4811-4816 + Text (54-11) 40:2-6450 ingleacel. Faceto's ginarchian IBERO-AMERIKANISCHES INSTITUT PREUSSISCHER KULTURBESITZ DIE DIREKTORIN
 
-Prezado Fraf,
+Postfach 1247, D-10722 Berlin Potsdamer Straße 37 D-10785 Berlin (Tiergarten) Telefon 030 266-2500 Ibero-Amerikanisches Institut PIC Poisdamer Str; 37, D-10785 Berlin Telefax 030 266-2503 E-Mail: goebel@lal.spk-berlin.de Señor Prof. Dr. Hélgio Trindade http://www.iai.spk-berlin.de Presidente da Commissão da Universidade Federal de Integração Latino-Americana Berlin, 28 de octubre de 2008
 
-, Yanho, par maio desta; “matifoctar, am nome do Conzalio Latind-
+Estimado Señor Prof. Dr. Hélgio Trindade:
 
-: aiicrican¢ dé Ciências Socisis (CLACSO! noice apoio à A criação aa Unirarsidada
+El Instituto Ibero-Americano de Berlin (Alemania) está muy interesado en participar desde el principio en el importante proyecto de la Universidade Federal de Integração Latino- Americana. En nuestras conversaciones con Stela Meneghel y Laura Amato concluimos que es sumamente importante que una institución de educación terciaria esté provista desde su inicio de una adecuada infraestructura de información científica.
 
-Fúdsra da integração Latinoamericana — UNICA q most a disposição de cataborar, am todos as pi sm qua atin a mOaaR instituição, para. ajudar adar vida & a. fortalucar 65 i
+El Instituto Ibero-Americano es una institución de orientación interdisciplinaria que se ocupa del intercambio científico y cultural con América Latina, el Caribe, España y Portugal, Fundado en 1930, el Instituto Ibero-Americano alberga hoy en día la biblioteca especializada en el ámbito cultural iberoamericano más grande de Europa con 830 000 libros, 30 000 títulos de revistas y varias colecciones de materiales especiales como mapas, películas y fotografías. El Instituto cuenta con diferentes servicios de préstamo para sus usuarios y fundó la Biblioteca Virtual Iberoamérica "Cibera". Tanto la biblioteca presencial como la biblioteca virtual ofrecen sus servicios en cuatro idiomas (español, portugués, inglés y alemán) para posibilitar el acceso internacional.
 
-Propomas’ nas siniatára datum convênio qa parteira todas as formas paz csiveis dé colabaração entro nossas dar instituições. a commager pals. Eibiioteca a Palo j Institute de tes Estudos qua a UNILA projeta. Esiar.
+Será un placer para nosotros compartir las experiencias de nuestra biblioteca, especialmente en las areas de construcción de colecciones, digitalización de materiales y creación de bibliotecas virtuales, con los colegas de la nueva Universidade Federal de Integração Latino-Americana. Con este fin proponemos un programa de asesoramiento cuyos detalles incluimos en el documento adjunto. Para llevarlo a cabo, dos directores de distintos departamentos de la biblioteca con buen nivel tanto de portugués como de español, viajarían al Brasil para conocer la situación de la futura biblioteca de la UNILA, responder a las preguntas de los colegas brasileños y presentar posibles modelos. Para mayor sustentabilidad y mejor evaluación de los progresos logrados en la construcción de las colecciones, proponemos además una reunión para el año 2010.
 
-Fadtaramos a proposta deuma visits sus a Trzanos “Alras, quando, padsremos materializar assa a outras Formas de colaboração:
+En espera de una próspera cooperación con la Universidade Federal de Integração L/atino-Americana, le saluda atentamente
 
-Sem mais, raceba.o =oraço solifário da CLAGEO.
+Dřa, Barbara Göbel Directora SPORANTAMENTED PROTECTION
 
-A
+Potedamen Str. 37, D-10079 Ethiles ANEXO 07
 
-Emir Sader . Sesradario Eeacutive
+Diagrama: BIUNILA/IMEA - Rede Trinacional - Rede AUGM - Rede Universidades da América Latina
 
-Secteteria Eprtctizs
+Bolivia:UniversidadAutonomaAz UuanW Misael
 
-Ae Cates O78, pias O Cig Bewaga diria, digardios Tels Sd GP) ABE 2288 + fa Haia Bat rea Chutdeip o daca iso io ai
+Sancio
 
-VE
+UrugualUniversidaddeLa Republica Brasil:UFRGS, UFPR:UFSC, UFSM:USP, UNESP: UNICAMPUFSCAR: UIEMG
 
-A
+BIUNILA
 
-4
+C/-344 IMEA
 
-57
+REDE REGIÃO⊕TRINACIONAL
 
-IBERO-AMERIKANISCHES INSTITUT
+REDE Paraguai:Universidad Argentina:UBA, UNC,UNER,UNMAPUNIL, UNILF,UNIR, UNIT de  UNIVERSIDADES
 
-PREUSSISCHER KULTURBESITZ ' DIE DIREKTORIN
+Assunction eUniversidadDel l'este AMERICA LATIN
 
-Postfach 1247, D-10722 Berlin
+REDE AUGM
 
-Potsdamer Strate 37
-
-D-10785 Berlin (Tiergarten) a Telefon 030 266-2500 lberosAmericaniacives Institer PK Porstamer Str; 37, 0-10785 Benin Telefax 030 266-2503 . . E-Mail: goebel@lal.spk-berlin.de
-
-Sefior Prof, Dr. Hélgio Trindade http:/Anww.ial.spk-berlin.de Presidente da Commissão da
-
-Universidade Federal de integração Latino-Americana Bertin, 28 de octubre de 2008
-
-Estimado Senior Prof. Dr. Hélgio Trindade:
-
-El Instituto Ibero-Americano de Berlin (Alemania) está muy interesado en participar desde el principio en el importante proyecto de la Universidade Federal de Integração Latino-Americana. En nuestras conversaciones con Stela Meneghel y Laura Amato concluimos que es sumamente importante que una institución de educación terciaria esté provista desde su inicio de una adecuada infraestrutura de información científica.
-
-El Instituto Ibero-Americano es una institucién do orlentacién interdisciplinaria que se ocupa de! intercambio cientifico y cultural con América Latina, el Caribe, Espafia y Portugal. Fundado en 4930, e! Instituto Ibero-Americano alberga hoy en dia la biblioteca especializada en el âmbito cultural iberoamiericano más grande de Europa con 830 000 libros, 30 000 títulos de revistas y varias colecciones de materiales especialés como mapas, películas y fotográfias. El Instituto cuenta con diferentes servicios de préstamo . para sus usuarios y fundo la Biblioteca Virtual Iberoamérica “Cibera”, Tanto la biblioteca preseticial como la biblioteca virtual ofrecen sus servicios en cuatro idiomas (espariol... portugués, inglés y alemán) para posibilitar el acceso internacional.
-
-Sera un placer para nosotros compartir las experiencias de nuestra biblioteca, especialmente en las areas de construcción de colecciones, digitalización de materiales y creacién de bibliotecas virtuales, con los colegas de la nueva Universidade Federal de Integração Latino-Americana. Con este fin proponemos un programa de asesoramiento cuyos detalles incluimos en el daéumento adjunto. Para Ilevarlo a cabo, dos directores de distintos departamentos de la biblioteca con buen nivel tanto de portugués como de espariol, viajarian al Brasil para conocer la situación de la futura biblioteca de la UNILA, responder a las preguntas de fos colegas brasilefios y presentar posibles modelos. Para mayor sustentabilidad y mejor evaluación de los progresos logrados en la construcción de las colecciones, proponemos además una reunión para el afio 2010, —
-
-En espera de una próspera cooperación con la Universidade Federal de Integração tino-Americana, le ange atentamente . .
-
-Dra. Lu Ú a ld)
-
-Directora "
-
-“x 58
-
-ANEXO 07
-
-Diagrama: BIUNILA/IMEA - Rede Trinacional - Rede AUGM - Rede Universidades da América Latina BIUNILA
+Just .
 
 ANEXO 8
 
@@ -496,67 +412,51 @@ Os públicos-alvo que devem ser atingidos pelas atividades a ser desenvolvidas p
 
 5. Instituições de educação profissional.
 
-2 EDUCAÇÃO BÁSICA: ENSINO MépIo NA REGIÃO SUL DO BRASIL (ESTADOS DO PARANÁ,
-
-SANTA CATARINA E RIO GRANDE DO SUL)
+2 EDUCAÇÃO BÁSICA: ENSINO MÉDIO NA REGIÃO SUL DO BRASIL (ESTADOS DO PARANÁ, SANTA CATARINA E RIO GRANDE DO SUL)
 
 2.1 Estabelecimentos de educação básica
 
-Com base no censo de 2006 realizado pelo INEP, o Ensino Médio no Brasil conta com 24.131 estabelecimentos de ensino, dos quais 3.717 estão localizados na Região Sut do Brasil. Dentro desse panorama, o Paraná perfaz 1.529, dividido entre as esferas federais, estaduais, municipais e privadas, estando o maior número concentrado no setor público estadual (1.187).
+Com base no censo de 2006 realizado pelo INEP, o Ensino Médio no Brasil conta com 24.131 estabelecimentos de ensino, dos quais 3.717 estão localizados na Região Sul do Brasil. Dentro desse panorama, o Paraná perfaz 1.529, dividido entre as esferas federais, estaduais, municipais e privadas, estando o maior número concentrado no setor público estadual (1.187).
 
 Número de Estabelecimentos no Ensino Médio, por Dependência Administrativa, segundo a Região Geográfica e a Unidade da Federação - 2005-2006
 
-2005
+Unidade da ESTABELECIMENTOS ENSINO MÉDIO Federação Municipa Total Federal Estadual Privada
 
-Unidade da ESTABELECIMENTOS ENSINO MÉDIO ]
+Brasil 23.561 161 15.637 772 6.991
 
-Federação Total Federal | Estadual Municipa Privada
+Sul 3.573 29 2.641 20 883 3.35 Sw. Paraná 1.454 8 1.134 1 311
 
-161 15.637 772 6.991
+Santa Catarina 835 8 598 5 224
 
-29 2.641 20 883
+R. G. do Sul 1,284 13 909 14 348 Fonte: MEC/INEP. - Censo 2005
 
-Parana 8 1.134 1 311
+Unidade da ESTABELECIMENTOS ENSINO MÉDIO Federação Total Federal Estadual Municipal Privada
 
-Santa Catarina 8 598 5 224
+in ned by Brasil 24,131 162 16.078 832 7.059
 
-R. G. do Sul 284) 13 909 14 348
+Sul 3.717 28 2.760 26 903
 
-Fonte: MEC/INEP. - Censo 2005
+Paraná 1.529 7 1.187 335
 
-2006 |
+Santa Catarina 844 8 611 8 217
 
-Unidade da ESTABELECIMENTOS ENSINO MEDIO ]
-
-Federação Total Federal | Estadual | Municipal Privada 162 16.078 832 7.059
-
-28 2.760 26 903
-
-Paraná 7 1,187 - 335
-
-Santa Catarina Basa! 8 611 8 217
-
-R.G dosul fo 1,344] 13 962 18 351
-
-Fonte: MEC/INEP - Censo 2006
-
-Notas: (1) O mesmo estabelecimento pode oferecer mais de um nível/modalidade de ensino.
-
-(2) Inclui Ensino Médio Integrado à Educação Profissional.
+R. G. do Sul 1.344 13 962 18 351 Fonte: MEC/INEP - Censo 2006 Notas: (1) O mesmo estabelecimento pode oferecer mais de um nível/modalidade de ensino. (2) Inclui Ensino Médio Integrado à Educação Profissional.
 
 2.2 Matrículas
 
 O recenseamento escolar realizado em âmbito nacional sobre a Educação Básica no ano de 2006 contabilizou aproximadamente 55,9 milhões de matrículas distribuídas em diferentes etapas e modalidades de ensino. Embora seja um número considerável, ele decresceu se comparado ao ano de 2005, em algumas modalidades de ensino, entre as quais o ensino médio. Com exceção do Paraná que apresentou uma pequena ampliação no número de matrículas nas séries finais do ensino médio, os dados nacionais e dos demais Estados da Região Sul confirmam a variação negativa mencionada.
 
-Número de Matrículas no Ensino Médio, por Série, | segundo a Região Geográfica e a Unidade da Federação 2004-2006
+Número de Matrículas no Ensino Médio, por Série, segundo a Região Geográfica e a Unidade da Federação 2004-2006
 
-2004 2005 2006
+2004 2005 2006 R.G/U.F 3ª Série 4ª Série 3ª Série 4ª Série 3ª Série 4ª Série
 
-R.G/U.F 32 Série | 42Série | 32Série | 4 Série 3a Série | 44 Série Paraná 125.917 737 125.397 940 126.261 2.218
+Brasil 2.358.908 76.740 2.412.701 69.541 2.385.919 55.914
+
+Sul 303,432 7,357 306,283 8.130 301,940 8.571 Paraná 125.917 737 125.397 940 126.261 2.218
 
 Santa
 
-Catarina 69.087 1.151 75.453 2.301 73.425 2,149
+Catarina 69.087 1.151 75.453 2.301 73.425 2.149
 
 R. G. do
 
@@ -564,87 +464,169 @@ Sul 108.428 5.469 105.433 4.889 102.254 4.204
 
 Fonte: MEC/INEP - 2004-2006
 
-Número de Matrículas nas últimas séries do Ensino Médio, segundo a Região Sul - 2004-2006 o 4 Série
+Número de Matrículas nas últimas séries do
 
-O
+Ensino Médio, segundo a Região Sul - 2004-2006
 
-N38 Série + OR. G. do Sul 9 4º Série O Santa Catarina a 3? Série @ Paraná
+4ª Série
 
-Sul + 4ºSérie act
+3ª Série R. G. do Sul
 
-Sor + o
+4ª Série □ Santa Catarina
 
-N 3 Série
+3ª Série Paraná
+
+□ Sul
+
+4ª Série
+
+3ª Série
 
 0 100.000 200.000 300.000 400.000
 
-3 EDUCAÇÃO BÁSICA: ENSINO MEDIO NO ESTADO DO PARANÁ (BRASIL)
+3 EDUCAÇÃO BÁSICA: ENSINO MÉDIO NO ESTADO DO PARANÁ (BRASIL)
 
-A Secretaria de Estado da Educação - SEED é responsável pela gestão da Educação Básica (Ensino Fundamental, Educação Infantil e o Ensino Médio) no Estado do Paraná. Os 32 Núcleos Regionais de Educação - NREs distribuídos pelo Estado representam a extensão da Secretaria nas diversas regiões e tem como objetivo auxiliar na implementação das políticas educacionais. Eles estão sediados nos municípios identificados no mapa abaixo.
+A Secretaria de Estado da Educação - SEED é responsável pela gestão da Educação
 
-30 Núcleos Regionais de Educação no Estado do Paraná
+Básica (Ensino Fundamental, Educação Infantil e o Ensino Médio) no Estado do Paraná.
 
-A Região Sudoeste do Estado do Paraná, que abrange o município de Foz do Iguaçu, onde será instalada a Universidade Federal de Integração Latino-Americana - UNILA, é composta por cinco Núcleos Regionais de Educação - NRE, cujas sedes se localizam nos municípios de: Assis Chateaubriand, Cascavel, Foz do Iguaçu, Francisco Beltrão e Toledo. Os NREs com suas respectivas áreas de abrangência se encontram em destaque no mapa abaixo.
+Os 32 Núcleos Regionais de Educação - NREs distribuídos pelo Estado representam a
 
-Núcleos Regionais de Educação — reo Sudoeste do Parana
+extensão da Secretaria nas diversas regiões e tem como objetivo auxiliar na
 
-7 N E Es Ur O SE net Fe area FE pe Pe punpras da ony of Pane ono De PAO. corde Ya iss er anna O Ser =. f a nee ro fee bogs Wear damos RR] o É med “A ; re a “Eus Rd o lá rlsggaco Abri de Fu 4 í
+implementação das políticas educacionais. Eles estão sediados nos municípios
 
-[Gunira ama Rana
+identificados no mapa abaixo.
 
-¥ dnb eT
+LOANDA PAHAHAVAI LONGREVA CORNELIOPROCOPIO
 
-$ Kone? É Spa tf A tgecods 9. fe f sa asia Reta
+wathgā TACARCZIE
 
-| VES
+CIANDRIE AMAGIALIMITY APRICARANA C MAITE
 
-‘ Cura Pyne wal a eanarde Ree pen”
+TO ENVIOR BORBA WEJKESLAU E CAMPO MOURAD GOIDERÉ APONIA/I ASSISCHATEAUSHIAND
 
-Fat gee Toda .
+DESTRUCT
 
-Ena Rios du Oia See, nn tese, re re : f S60 bid damos. O ots rã 7 f +. Coro Merde do dono” a Vóiagãa do Parada - it — 7 a Ed gta pego A, e Bef tamem abla cada tran .
+MIANTA AZZGPIN ATNOT AREA NORTE
 
-Nag ny z 1 ls ns “eee . . br
+THEFT
 
-E x ECA »
+FATANKTIA KINGTVOT SO (ARANICHAS) CHRUTTEN PENNAPUAYA TRATI
 
-“e Ud entra tg 2 Costa É o iarananh Su eetom o pus
+COLS VIZINGOS ÅREA SIN
 
-So domo) o A Bo ae a sok eer A oe
+MUNICISCO MUNDO, UNIÃO DA VITÔNU D. WARB DING 30 Núcleos Regionais de Educação no Estado do Paraná
 
-Add nn)
+A Região Sudoeste do Estado do Paraná, que abrange o município de Foz do Iguaçu,
 
-FA od eats .
+onde será instalada a Universidade Federal de Integração Latino-Americana - UNILA, é
 
-por + posit à Cows lo Saher / Do iso bum “a ooo A rs oud pa $ FP eae Aro gf tyne f PEN Wptoanad À Ebay ig wes, a papai do nuded 2 A en 7 i We ae a e plo ponto ao naa form | acu? 3 Ly
+composta por cinco Núcleos Regionais de Educação - NRE, cujas sedes se localizam
 
-5 do Teoria la we whe 3 a É tm E matt A 7 aa my pn Ni ” bo É tecno do taça “4 NEE A, Fa Ret, A Pote a gt caine No ; Ng di teta o gut 2 à EE
+nos municípios de: Assis Chateaubriand, Cascavel, Foz do Iguaçu, Francisco Beltrão e
 
-1 EA E Pnsto dia pec soa AO std ,
+Toledo. Os NREs com suas respectivas áreas de abrangência se encontram em
 
-| GE ge MA oe x Creginnrho í
+destaque no mapa abaixo.
 
-& 2 cp gel '
+Núcleos Regionais de Educação - Região Sudoeste do Paraná
 
-Pom d 4 i hey ee Ss ae í - Reserra do Iguape À | Pri, ami” ~ tn pai ieee ce: a A a, ie A Se ‘ile to avis dia j ra a AA
+Pigale Calante, do Oelde CHARGE Outile do Son Anna
 
-+ e 1 Bape É , aan ts Rhian de Francis B50 4 E: wet 7 ã cof per tim miada Cori, É vA « Apa To Beans sonara Serpa 7 } oh ot ng St 2 ‘ mnt E a Ne po ny R E Vintno no pet Tb, ER A a : ny 2, a d ue vot Comelânidia E. 3, te Sr oa Ra /
+у ипотав по Опис Pantru
 
-J à ~ eal oh
+Peyt ob cook of Carcial do Sul Parubal Arania
 
-ANTA Estas cant Pater ' mia win
+MINUTE LUNGS BE Pakosa Faraz (pinanje)
 
-[Assis Chateaubriand
+te erà Сапро Мошао
 
-¢ (Jcascavel
+Forgrain Almis Alto Figur Farol Contributation Sulphi)
 
-A [1] Foz do Iguaçu
+(essenda do Sul (Buchan) Jakim Aleges
 
-“ [Francisco Beltrao [Toledo : -
+Gunna Tana Busa βορ Ευροματικά Immore Fontosa de Obsto Paložna 140 in Rencho Aligna a Castill Luizina bétami Mareboré
 
-63
+Styrica 1 A articupal. Jumnda
 
-Se nos concentrarmos nos dados educacionais de alguns municipios do entorno de Foz do Iguaçu (IBGE/MEC 2007), mais especificamente nos municípios sede dos Núcleos Regionais de Educação, observamos que a Educação Básica, composta de escolas publica e privada, conta com um total de 166.196 alunos, sendo que 126.801 estão matriculados no Ensino Fundamental e 39.395 no Ensino Médio. No caso específico de Foz do Iguaçu, 45.195 estão inscritos no Ensino Fundamental e 13.190 no Ensino Médio, perfazendo um total de 58.374 estudantes de Educação Básica.
+Ageis Chatooubrand) Tebag Mercodo: Airmal Foliac
+
+Anna Barra Rusa (Carata
+
+Na Ano Roncador
+
+Church Person ADDO Maidetial Concide Receptor x Nova Canta Pilanga Palo Smudda Totodo [TUC 535i } Mais Rico رخوا كدام Ca'-tànda Entre Rice de Ospie Se
+
+Séc José day l'Ameros Cortiefa
+
+Curo Xarda de Cos Aligna do Paraba Braganay Laranjai செல்லின் துள்ள Marke do Ores Sonia Helent
+
+Séo Pédia da Iduagu PARAGER Canto - Bankho Diame نباه غذا آن بط Distriction do Sul 15
+
+Santa tomas do Oosto Coaraniacu
+
+ina Cruz da C Marquinho Cascaled
+
+^n, Maskat الفحو يوواها Campina do BirAS (Romfándia_ `X-\ (Ibama, Gulorani
+
+diamenda t BF65
+
+in district Circ ANI (Lindoesle inningala
+
+I do Eguação
+
+Capitán Aro cá buscu (Company) angla Lusto
+
+Ministratid Úgžugi ob tabouď SAG AT LCC Boo Yolo da Ademoido QuesTristificada da Parana
+
+Samphoppie do Τόμαςυ Candòl
+
+řoz da řijuscu i Capt. 'econitas Magrinos' la Bonta da Iguacy
+
+Santa Topozonna do III Courage do Iguaria Posto Baza
+
+Nova Prote de Iguero 3
+
+إلحمرنان فزوملرطفاة For co Jonista
+
+Augioza; Bank spanish (pa da krumpi
+
+Pansio Printer Santa Izbesi da Desse Dois Vizinhos
+
+ato de Lee/la Chopinanho.
+
+V x/c Párola d'Opina Reserva do Iguaço
+
+Endris Menjues TRICKATINA Amoére Manguainnha
+
+Frittige Ser Benia Coponel Vakia
+
+Santa Aniónio de Sudodése  Francisco Bellião
+
+"May group has kom Sugu saa da Sel 44 Bandina
+
+Sasjada Fixo Palo Branco Serpe
+
+Commet Domingos Sostes Fig ca Sum do Sid Bounscoop
+
+Bagracalo Vicena
+
+Magiopoles) Clevelinnia
+
+Paleus santa catarina
+
+Description of iko a
+
+Assis Chateaubrland
+
+☐ Cascave!
+
+Foz do Iguaçu
+
+Francisco Beitrão
+
+Toledo Se nos concentrarmos nos dados educacionais de alguns municípios do entorno de Foz do Iguaçu (IBGE/MEC 2007), mais especificamente nos municípios sede dos Núcleos Regionais de Educação, observamos que a Educação Básica, composta de escolas publica e privada, conta com um total de 166.196 alunos, sendo que 126.801 estão matriculados no Ensino Fundamental e 39.395 no Ensino Médio. No caso específico de Foz do Iguaçu, 45.195 estão inscritos no Ensino Fundamental e 13.190 no Ensino Médio, perfazendo um total de 58.374 estudantes de Educação Básica.
 
 4 EDUCAÇÃO SUPERIOR NO ESTADO DO PARANÁ
 
@@ -654,437 +636,255 @@ Em pesquisa recente realizada pela Coordenadoria de Ensino Superior - CES, da Se
 
 Gráfico 01 - Cursos de Graduação ofertados pelas IEES do Paraná - 2008
 
-Cursos de Graduação -IEES - PR
+Cursos de Graduação - IEES - PR
 
-ClAdministr (34) mLetras (30) mPedagog (28) DEngenhar (27)
+Administr (34)  Letras (30) Pedagog (28) Engenhar (27)
 
-@Artes (24) DiTecnotog (24) MC.Contab (22) [3C.Biologic (20)
+• Artes (24) ☐ Tecnolog (24) ☐ C.Contab (22) ☐ C.Biologic (20)
 
-MEFisica (14) EMavEstat (14) [CEconom (13) a Geografia (12)
+• E.Fisica (14) Mat/Estat (14) ☐ C.Econom (13) ☐ Geografia (12)
 
-WHistoria (12) minfo/Comp (11) MEntermag (9) mB Quimica (8)
+• Historia (12) ■ Info/Comp (11) ■ Enfermag (9) ■ Quimica (8) Agronom (7) ☐ Direito (7) ☐ S.Social (7) ComunSoc (6) ☐ Fisio/Fono (6) ☐ Filosofia (5) Turismo (5) ☐ Fisica (4) MedVeter (4)  Odontol (4) Csociais (3) ☐ Medicina (3) Bib/Arquiv (2) BArquit/Urb (1) Nesse universo, a Universidade Estadual do Oeste do Paraná - UNIOESTE, cuja sede está situada na cidade de Cascavel com campi espalhados pelos municípios de Foz do Iguaçu, Francisco Beltrão, Marechal Candido Rondon e Toledo, apresenta o terceiro maior número de cursos ofertados ((34) ficando atrás somente das Universidades de Londrina (41) e de Maringá (42).
 
-@Agronom(7) Direito (7) OS.Social (7) OComunSoc (5)
+Número de cursos de graduação presenciais, segundo IES públicas estaduais do PR - 2007 □ UNIOESTE 45 W. 44. 3. 17 ■ UNICENTRO 40 □ UEL 35 □ UEM 30 ■ UEPG DUENP
 
-DFisio/Fono (6) Filosofia (5) Turismo (5) OFisica (4) mMedVveter (4) Ey Odontol (4) mCsociais (3) Medicina (3)
+• FECEA @ FECILCAM
 
-CIBib/Arquiv (2) EIArquiyUrb (4)
+• EMBAP
 
-64
+• FAP FAFIPAR ☐ FAFIPA PRESENCIAIS
 
-Nesse universo, a Universidade Estadual do Oeste do Paraná - UNIOESTE, cuja sede está situada na cidade de Cascavel com campi espalhados pelos municípios de Foz do Iguaçu, Francisco Beltrão, Marechal Candido Rondon e Toledo, apresenta o terceiro maior número de cursos ofertados ((34) ficando atrás somente das Universidades de Londrina (41) e de Maringá (42).
+• FAFIUV
 
-Número de cursos de graduação presenciais, segundo IES públicas estaduais do PR - 2007
-
-BUNIOESTE mUNICENTRO
-
-QUEL
-
-GUEM mUEPG
-
-@UENP
-
-MS FECEA
-
-O FECILCAM
-
-= EMBAP mFAP
-
-DFAFIPAR
-
-E FAFIPA mFAFIUV
-
-PRESENCIAIS
-
-A referida Instituição é formada de 10.298 estudantes de graduação (CES/SETI, 2007), cujo numero de matriculas, distribuídos nos seus respectivos Campus, se apresenta conforme se segue: Cascavel (3.378); Foz do Iguaçu (2.123); Francisco Beltrão (1.448); Mal C. Rondon (1.946) e Toledo (1.403). Se adicionarmos o número de acadêmicos matriculados no Campus de Foz do Iguaçu aos inscritos em outras Instituições do Município (UDC, UNIAMÉRICA e ANGLO), teremos um número superior a 8.000 alunos.
+A referida Instituição é formada de 10.298 estudantes de graduação (CES/SETI, 2007), cujo numero de matriculas, distribuídos nos seus respectivos Campus, se apresenta conforme se segue: Cascavel (3.378); Foz do Iguaçu (2.123); Francisco Beltrão (1.448); Mai C. Rondon (1.946) e Toledo (1.403). Se adicionarmos o número de acadêmicos matriculados no Campus de Foz do Iguaçu aos inscritos em outras Instituições do Município (UDC, UNIAMÉRICA e ANGLO), teremos um número superior a 8.000 alunos.
 
 Relação de cursos superiores ofertados pelas IEES do Paraná e sua localização - 2008
 
-UNIVERSIDADES ESTADUAIS
+UNIVERSIDADES ESTADUAIS UEL UEM 8 UNIOESTE UNICENTRO UEPG UENP
 
-UEL : ) E UNIOESTE UNICENTRO
+41 Cursos de 42 Cursos de 34 Cursos de 32 Cursos de 30 Cursos de 22 Cursos de Graduação Graduação Graduação Graduação Graduação Graduação Londrina - Sede Maringá - Sede Cascavel - Sede Guarapuava - Ponta Grossa - Jacarezinho/ Sede Sede
 
-41 Cursos de 4 4 -- 34 Cursos de 32 Cursos de 30 Cursos de®
+Administração Administração Administração (7) Administração Administração (2) Administração
 
-Graduação Graduação Graduação “Graduação
+Agronomia Agronomia Agronomia Agronomia Agronomia Biologia Arg.e Urbanismo Agronomia (2) Ciência da : Análise de Artes Ciências Computação * Sistemas Arquivologia Arquitetura e Ciências Biológicas Arte Educação Ciências Ciências Urbanismo (2) Biológicas Biológicas (2) Artes Cênicas Ciência da Ciências Contábeis Ciência da Ciências Ciências Computação (4) * Computação Contábeis (2) Contábeis Biblioteconomía Ciências Ciências Ciências Ciências Ciências Econômicas (3) Econômicas (2) Econômicas Biomedicina Ciências Biológicas Ciências Sociais Ciências Comunicação Direito Biológicas Social Ciência Computação Ciências Contábeis Direito (3) * Ciências Direito Educação Física (2) Contábeis (6) Ciência do Esporte Ciências Economia Ciências Educação Física Enfermagem Econômicas Doméstica Econômicas (2) (3) Ciências Biológicas Ciências Sociais Educação Física (2) Comunicação Enfermagem Engenharia Social Agronômica Ciências Contábeis Design Enfermagem (2) * Educação Física Eng.Computação Fisioterapia
 
-Londrina - Sede Maringá - Sede | Cascavel - Sede | Guarapuava - Ponta Grossa — É Jacarezinho/ . i E Sede i Sede :
+Ciências Econômicas Direito Engenharia Enfermagem Eng.de Alimentos Geografia Agrícola Ciências Sociais Educação Física Engenharia Civil Eng.de Eng.de Materiais História Alimentos Comunicação Social Enfermagem Engenharia de  Engenharia Engenharia Civil Informática Pesca Ambiental Design de Moda Engenharia Civil Engenharia Elétrica Engenharia Farmácia Letras (2) Florestai Design Gráfico Engenharia de Engenharia Farmácia Física Matemática (2) Alimentos Mecânica * Direito Engenharia de Engenharia Filosofia Geografia Medicina Produção Química Veterinária Educação Artística Engenharia Farmácia Física História Pedagogia (2) Mecânica Educação Física Engenharia Filosofia Fisioterapia Informática Química Enfermagem Engenharia Têxtil Fisioterapia Fonoaudiologia Letras (2) Engenharia Civil Estatística Geografia Geografia (2) Matemática Engenharia Elétrica Farmácia História História (3) Normal Superior Farmácia Filosofia Hotelaria * Letras (4) Odontologia Filosofia Física Informática Matemática (2) Pedagogia (2) Física Geografia Letras (3) * Med.Veterinária Química/Quim Tecnol (2) Fisioterapia História Matemática (2) * Nutrição Serviço Social Geografia Informática Medicina Pedagogia (6) Turismo História Letras Odontologia Psicologia Zootecnia (2) UNIVERSIDADES ESTADUAIS UEL UEM UNIOESTE UNICENTRO UEPG 3 UENP
 
-Administração Administração” | Administração (7) Administração | Administração (2) Administração aa no i = * :t4 A . i _Agronomia | Agronomia Agronomia Agronomia Agronomia i Biologia Arq.e Urbanismo i Ciência da: de Artes i Ciências ão * : . :
+41 Cursos de 42 Cursos de 34 Cursos de 32 Cursos de 30 Cursos de 22 Cursos de Graduação Graduação Graduação S Graduação Graduação Graduação Letras Matemática Pedag./ Ped | Química Educad. Campo
 
-Arquivologia Arquitetura eiClências Biológica | Ciências | Ciências oe Urbanismo . 12) 'Biológicas | ||. ; Biológicas (2)
+Matemática Medicina Química (1) Secretariado Executivo Medicina Medicina Secr.Exec.Bilingüe Serviço Social Veterinária Medicina Veterinária Moda Serviço Social Turismo Música Música Zootecnia
 
-Artes Cênicas Ciência da;Ciências Contábei da ; Ciências | Ciências nn e Computação (9 * | Contábeis (2) |. Contábeis .
+Odontologia Odontologia Pedagogia Pedagogia (2) Psicologia Psicologia * cursos Foz do Iguaçu Química Química Secret.Executivo Secretariado Executivo Trilingüe Serviço Social Tecnologia de i Alimentos Zootecnia Tecnologia em Construção Civil Tecnología em Meio Ambiente Zootecnia Fonte: Coordenadoria de Ensino Superior - CES/SETI Ps- Sede e municípios : UEL - Londrina / UEM - Cianorte, Cidade Gaúcha, Goioerê, Umuarama / UNIOESTE
 
-Biblioteconomia Ciências | Ciências i Ciências Ciências no oe. _ Econômicas (3) : Econômicas (2) |. Econômicas Biomedicina Ciências Biológicas iéncias Sociais ' Comunicação Direito nr | i Social
+- Cascavel, Mal. Cândido Rondon, Santa Helena, Palotina, Francisco Beltrão, Foz do Iguaçu, Toledo, Medianeira / UNICENTRO- Guarapuava, Chopinzinho, /Irati, Laranjeiras do Sul, Pitanga/, Prudentópolis / UEPG- Ponta Grossa, Jaguariaiva/S.Mateus do Sul, Palmeira, Castro, Telêmaco Borba / UENP - Jacarezinho, Cornélio Procópio (FAFIJA,/FAEFIJA/FUNDINOP/FAFI-CP/ALM.
 
-Ciência Computação | Ciéncias Contábeis | Direito (3) * i Educação Fisica . nn (2)... oe fs “Contábeis (6) _ _ c a do Esporte Ciências ; Economia ; Ciências Física : Enfermagem a . i Econômicas cá é : ômicas (2) :;(3) . :
+Com relação a oferta de Cursos de Pós-Graduação pelas IEES, observa-se que os doutorados e mestrados estão concentrados em sua maioria nas Universidades Estaduais de Londrina e de Maringá, enquanto que as outras três Universidades
 
-Ciéncias Biolégicas Ciéncias Sociais i ! Comunicação Enfermagem Engenharia no a _ .., Social É . Agronômica
+(Unioeste, Ponta Grossa e Unicentro) oferecem quase que exclusivamente cursos de
 
-Ciências Contábeis Design Enfermagem (2) * | Educação Fisica; Eng.Computação | Fisioterapia . AD
+mestrado. Gráfico 02 - Cursos de Mestrado e Doutorado nas Universidades do Estado do Paraná
 
-Ciências Econômicas | Direito Engenharia Enfermagem Eng.de Alimentos | Geografia na ee 7 “+ Agricola A O i =
+15- Mestrado
 
-Ciências Sociais Educação Física ' Engenharia Civil : Eng.de Eng.de Materiais | História ee o . o il __j Alimentos a e
+Doutorado
 
-Comunicação Social Enfermagem | Engenharia d Engenharia Civil Informática nn . . “| Pesca . coud nn .
+UEL UEM UNICESTE UEPG UNICENTRO
 
-Design de Moda Engenharia Civil ' Engenharia Elétrica, ; Farmácia ' Letras (2) 5 = ix ; Florestal : É
+5. Instituições Federais de Ensino Superior do Parana
 
-Design Gráfico Engenharia de; Engenharia : Farmácia | Física Matemática (2) mirra. Alimentos : Mecânica * i :
+Segue abaixo os Cursos ofertados pelas Instituições Federais de Ensino Superior, de
 
-Direito ' Engenharia de; Engenharia : Filosofia Geografia Medicina oe . | Produção | Química oa. no Veterinária Educação Artística Engenharia : Farmácia Física | História : Pedagogia (2) = 7 Mecânica : i _ :
-
-Educação Fisica Engenharia ; Filosofia : Fisioterapia | Informática o) QUÍMICA :
-
-Enfermagem | Engenharia Têxtil | Fisioterapia . : Foncaudiologia : Letras (2) ] | Estatística | Geografia | Geografia (2) | Matemática “Engenharia Elétrica Farmácia . | História História (3) | Norma! Superior . Farmácia Filosofia | ; Hotelaria * | letras (4) "|| Odontologia Física | o | Informática Matemática (2) | Pedagogia (2)
-
-Geografia | Letras (3) * Med.Veterinária Quimica/Quim nn Í ns no Tecnol (2)
-
-História | Matemática (2) * | Nutrição Serviço Social 7 Informática |; Medicina | Pedagogia (6) Turismo .
-
-História Letras {Odontologia Psicotogia | Zootecnia (2) =
-
-UNIVERSIDADES ESTADUAIS
-
-UNIOESTE UNICENTRO
-
-34 Cursos de 32 Cursos de
-
-UEL
-
-41 Cursos de
-
-30 Cursos d
-
-Graduação Graduação Graduação Graduação Letras i Pedag./ Ped; Quimica : Educad. Campo; |
-
-_ . (5) ni a i
-
-Matematica i Medicina : Quimica (1) i Secretariado ; : _Executivo _
-
-Medicina i Secr.Exec.Bilingiie | Serviço Social
-
-| Veterinária :
-
-Moda : Serviço Social Turismo Música : Música | Zootecnia :
-
-Odontologia ! Odontologia : H
-
-Pedagogia | Pedagogia (2). i ee _
-
-Psicologia ! Psicologia ; * cursos Foz do a :Iguaçu a a . nn
-
-Química Qu i
-
-Secret.Executivo Secretariado —_ ml Executivo Trilingte |
-
-Serviço Social Tecnologia de; H o | Alimentos . i . e ee Zootecnia i Tecnologia em
-
-| Construção Civil i nn i Do . no . no | Tecnologia em Meio
-
-Ambiente | Zootecnia =
-
-Fonte: Coordenadoria de Ensino Superior - CES/SETI
-
-Ps- Sede e municípios : UEL - Londrina / UEM - Cianorte, Cidade Gaúcha, Goioerê, Umuarama / UNIOESTE - Cascavel,Mal.Cândido Rondon, Santa Helena,Palotina, Francisco Beitrão, Foz do Iguaçu, Toledo Medianeira / UNICENTRO- Guarapuava, Chopinzinho, /Irati, Laranjeiras do Sul, Pitanga/, Prudentópolis / UEPG- Ponta Grossa, Jaguariaiva/S.Mateus do Sul,Palmeira, Castro, Telêmaco Borba / UENP - Jacarezinho, Cornélio
-
-Procópio (FAFIJA,/FAEFIJA/FUNDINOP/FAFI-CP/ALM.
-
-Com relação a oferta de Cursos de Pós-Graduação pelas IEES, observa-se que os doutorados e mestrados estão concentrados em sua maioria nas Universidades Estaduais de Londrina e de Maringá, enquanto que as outras três Universidades (Unioeste, Ponta Grossa e Unicentro) oferecem quase que exclusivamente cursos de mestrado.
-
-Gráfico 02 - Cursos de Mestrado e Doutorado nas Universidades do Estado do Paraná
-
-30
-
-25+
-
-20
-
-@ Mestrado @ Doutorado
-
-15
-
-10
-
-UNIOESTE UEPG UNICENTRO
-
-UEM
-
-5. INSTITUIÇÕES FEDERAIS DE ENSINO SUPERIOR DO PARANA
-
-Segue abaixo os Cursos ofertados pelas Instituiçoes Federais de Ensino Superior, de acordo com seus respectivos Campi, distribuídos no Estado do Paraná.
+acordo com seus respectivos Campi, distribuídos no Estado do Paraná.
 
 5.1 Cursos Oferecidos Pelas Universidades Federais
 
 5.2.2. Universidade Federal do Paraná (UFPR)
 
-Gráfico 03 - 47 Cursos de Graduação ofertados pela UFPR, segundo a localização nos Campi 2008
+Gráfico 03 - 47 Cursos de Graduação ofertados pela UFPR, segundo a
 
-' Graduação Medicina Veterinária
+localização nos Campi 2008
 
-Sraduag
+-------------------------------------- Graduação Graduaç
 
-7 Administ Gac i Internatio:
+Medicina Veterinária Administração / Adm Educação Artística, Letras ...
 
-E Negócios ”
+• to more Arternational printing representa- Tecnológico em Biocombustíveis * Internacional de Desenho- Port/Espanhol Negócios: Educação Física Letras- Port/Ingles Tecnológico em Biotecnológia * Administração Enfermagem Letras-Francês:
 
-“Administração “Internacional “Negócios “ao pe hi nnaas Tecnológico em Biotecnologia ** ecnológico em Aquicultura *-*
+Tecnológico em Aquicultura Internacional de l Engenharia Ambiental Letras- Negócios Engenharia Port/Alemão Ciências Biológicas com ênfase em Agronomia: Cartográfica Italiano-Grego ou Gestão Ambiental ** Arquitetura: Engenharia Civil Latim;
 
-Ciências Blológicas: com: “ênia Engenharia
+EKONERA SOLOOO ALLA ALLA SILONGANISTIS ANI Agronomia *** Urbanismo: Engenharia . Matemática Bacharelado em' Bioprocessos Matemática Ciência da  Biotecnologia : Industrial 3 * curso a ser implantado em 2009 Computação - Engenharia . • Eletrica Medicina ** curso a ser implantado em 2010 Ciências Biológicas (Eletron., Eletroteci, Tel Medicina Ciências Contábeis ecom. Transfer of Veterinária *** curso a ser implantado em 2011 Ciências Econômicas Engenharia Florestal (Curitiba/Palotina)
 
-Gestã Ambiental ** eee oy
+Ciências Sociais Engenharia Industria Música - Produção Comunicação Social - Madeireira Sonora/ Educação Jornalismo Engenharia Mecânica Musical Comunicação Social - Engenharia Química Nutrição Publicidade e Estatistica 47.0 Oceanografia Propaganda Farmácia .54 Odontologia ØPaloti Graduação
 
-Agronomia ae O ei Urbanismo Engenharia
+Agroecologia
 
-Bacharelad Bioprocessos -
+Artes (Licenciatura)
 
-Ciência Biotecnologia Industrial’ urso a seri imotantado em 2009. Computação Engenharia. « cd. Medicina
+Ciências (Licenciatura
 
-Ciências Biológici Ciências Conta Ciências Econô
+Curiti Fisioterapia
 
-Ciências Soci Comunicação Sor
+Matinh  Gestão Ambiental
 
-‘ell Medicina. -
+Gestão
 
-Veterinaria ee curso a ser implantado em 2010 pe “as cúrsp a ser Implantado em 2! 1i
+Gestão Pública Na Pós-Graduação, oferece 45 Mestrados, 27 Doutorados e 2 Mestrados
 
-(Eletron.,Elet ecom.
+Profissionalizantes
 
-Engenharia Florestal
+्राद्वाराम् द्वाराम्यदः स्राटना सार्श्वरामा स्राट्वराम् . . . . . . . . . . . . . . . . . . . . Métodos Numéricos e Engenharia(M/D) Ciências Biológicas Recursos Hídricos e Ambientais(M) Microbiologia/Parasitologia/Patologia Processos Biotecnológicos(M/D) Geral (M) Tecnologia de Alimentos(M/D) Agronomia - Produção Vegetal Entomologia (M/D) Engenharia PIPE (M/D) (M/D) Biologia Celular (M/D) Engenharia Elétrica (M) Engenharia Florestal (M) (D) Ecologia e Conservação(M) (pD) Educação Física(M) Construção Civil (M)Engenharia Mecânica (M/D) Ciências Veterinárias (M Farmacologia(M/D)
 
-Engenharia ‘Industri:
+Bioquímica(M/D) Genética(M/D) Zoologia(M/D) Botânica(M)
 
-Madeireira
+Saúde da Criança e do Adolescente (M/D) Ciências Farmacêuticas(M) Clínica Cirúrgica(M/D) Medicina Interna e Ciências da
 
-Jornalismo . Engenharia Mecânica. ? Comunicação Social: Engenharia Quimica . , Nutrição Ro: Publicidade e! Estatística “| Oceanografia ã q Propaganda “+ Farmácia Odontologia a Paloti “Gradu eee a “agroecologia” Tt es icenciatura)” me
+Ciências Geodésicas(M/D) Geologia(M/D) Geografia (M/D) Meio Ambiente e Desenvolvimento(D) Sistemas Costeiros e Oceânicos(M)
 
-Ências (Licenciatura ot cement
+RITI
 
-Fisioterapia Gestão Ambiental
+Matemática Aplicada(M) Informática(M) Antropologia(M) Química(M/D) Sociologia(M/D) Desenvolvimento Fisica(M/D) Econômico(M/D) Fducacão(M/D) História (M/D) Filosofia(M) Administração(M/D) Letras(M/D) Contabilidade e Finanças (M) Design(M) Direito(M/D/nD)
 
-Curiti
+Música(M)) 5.2.2 Universidade Tecnológica Federal do Paraná - UTFPR
 
-Matinh E
+Gráfico 04 - Cursos de Graduação ofertados pela UTFPR, segundo a
 
-Na Pós-Graduação, Profissionalizantes oferece 45 sercmpes sp méricos e Engenharia(M/D)
+localização nos Campi - 2008
 
-Em odos Nu é Recursos Hídricos e Ambientais(M) | processos Biotecnológicos(M/D) Tecnologia de Alimentos(M/D) Engenharia PIPE (M/D) Engenharia Elétrica (M) Construção Civil (M) + Engenharia Mecânica (M/D)
+en in programme and a more Engenharia:
 
-Antropologia(M)
+DEPTHENDING THE PER PER A SHOW HOW THE -Engenharia Ambiental
 
-“Sociologia(M/D) * é História (M/D)' é Filosofia(M) ©.’ | Letras(M/D) :
+Tec. Design de -Tecnologia em Alimentos Industrial Elétrica
 
-+ Design(M);
+moda **Eletrotécnica
 
-, Música)
+- Industrial Mecânica
 
-/
+Tecnologia: 100 Tecnologia:
 
-Mestrados,
+-Análise e Desenv. de Sistemas
 
-27 Doutorados e
+-Ambiental 0 -Automação Industrial
 
-Agronomia - Produção Veggtal (M/D)<
+-Alimentos LONDRINA O Manutenção Industrial -Produção Civil CORNÉLIO
 
-Engenharia: Florestal ( (D) tpD) arias Veterinárias ( é Econômico(M/D)
+O PROCÓPIO
 
-Administração(M/D) “Contabilidade e Finanças (M)
+-Sistemas para APUCARANA Bacharelado:
 
-Enireita(M/Dinpy
+Internet Ø -Design CAMPO MOURÃO -Educação Física
 
-68
+CONTRACTOR OF THE PROPERTY. Proc Químicos TOLEDO -Química
 
-2 Mestrados
+Ω Engenharia:
 
-Ciências Biológicas - * Microbiologia/Parasitologia/Patologia : Geral (M)
+-Computação
 
-; Entomologia (M/D) * Biologia Celular (M/D) F Ecologia e Conservaçõo(M) * Educação Fisica(M) ; Farmacologia(M/D) i Bioquimica(M/D) é Genética(M/D)
+MEDIANEIRA -Produção Civil Engenharia de O а Industrial Prod.Agroindust PONIA rial: 0 Elétrica: Automação GROSSA
 
-Zoologia(M/D)
+Tecnologia: FRANCISCO CURITIBA ( /Eletrotécnica е DOIS -Alimentos BELTRÃO VIZINHOS Telecomunic.
 
-Botânica(M)
+-Analise е Ø Ø -Industrial Mecânica
 
-- Saúde da Criança e do Adolescente (M/D)
+Desenv. de Licenciatura:
 
-“Ciências Farmacêuticas(M)
+PATOBRANCO Sistemas -Letras Port./Inglês
 
-“Clínica Cirúrgica(M/D)
+-Gestão Q -Química
 
-{Medicina Interna e
+to the state of the Tecnologia:
 
-Ciências da
+-Automação Industrial Tecn. em Bacharelado: -Matemática -Comunicação -Administração -Química Alimento Institucional -Agronomia STEEL SHEET STREET, ST. Tecnologia: Engenharia: -Désign Gráfico -Ciências Contábeis -Análise de -Bacharelado -Produção Mecân Mecatrônica Industrial em Química Sistemas Zootecnia 1 Engenharia: -Produção -Automação -Engenharia Industrial Elétric Controle/Automação Industrial Florestal -Produção Civil Tecnologia:
 
-Ciências Geodésicas(M/D) Geologia(M/D)
+-Manutenção -Tecnologia em -Prod. -Alimentos Industrial Eletromecânica -Análise e Desenv. de
 
-* Geografia(M/D)
+Licenclatura: Sistemas Na Pós-Graduação, oferece 60 especializações, 06 mestrados e 02 doutorados
 
-: Meio Ambiente e Desenvolvimento(D) Sistemas Costeiros e Oceânicos(M)
+garagesyr to the engage car of the Especialização (6)
 
-Matemática Aplicada(M) Informatica(M)
+Automação
 
-2 Química(M/D)
+Educação
 
-Fisica(M/D)
+Ensino de Matemática
 
-E FducacãotMiDY o
+Informática
 
-5.2.2 Universidade Tecnológica Federal do Paraná — UTFPR
+Produção Doutorado (2)
 
-Gráfico 04 - Cursos de Graduação ofertados pela UTFPR, segundo a localização nos Campi - 2008
+Especialização Segurança do Trabalho Engenharia Elétrica e
 
-E Tec. Design de | Industrial Elétrica erEletrotécnica = Industrial Mecânica
+(1) Informática Industrial
 
-“Tecnologia:
+Tecnologia
 
-: -Ambiental -
+Gerenciamento Mestrado (3)
 
-| Alimentos é Produção Civil
+O Engenharia Elétrica e CORNELIO Informática Industrial PROCÓPIO Especialização Engenharia Mecânica O (7) CAMPO e de Materiais
 
-- -Sistémas: para ;
+Alimentos MOURÃO Tecnologia
 
-| Engenharia. de - Prod. Agroindust rial Tecnologia:
+Educação Especialização (16)
 
-; «Alimentos ErAnalise
+Ciências
 
-| “Bacharelado: em
+Eletromecânica MERIANEIRA
 
-MEDIANEIRA
+Informática Comunicação/Literatur PONTA
 
-LONDRINA
+• Meio OROSSA 0 а
 
-FRANCISCO pois BELTRÃO viZINHOS
+CURTTIBA Design Ambiente
 
--Química “.
+Segurança do Educação
 
-Tecnologia:
+PATO Educação Física BRANCO . Eletroeletrônica Mestrado (1) O
 
--Análise de
+• . Engenharia Civil Agronomia Estudos Sociais
 
-CORNÉLIO
+Especialização (8) Gestão e Economia Administração Mestrado (2) Engenharia de Produção - Informática
 
-PROCÓPIO
-
-Sistemas Zootecnia! -Automação Engenharia |, * Industrial : ; Florestal -Manutenção . À jo Tecnalonia.. em Induetrial 4
-
-Eletromecânica nclatura:
-
-Tecnologia:
-
-qoremegenro o à Engenharia: nálise e Desenv. de Sistemas Utomação Industrial Manutenção Industrial eoscmiréiado:
-
-“Design
-
-“Educação Física “Química Engenhart *Compiitação
-
-+ Produção Civil s-Industrial | Elétrica: Automação
-
-Eletrotécnica
-
-; Telecomunic. e-Industrial Mecânica
-
-“Automação Industrial “Comunicação
-
-Produção MecSni. Ne catrônica Industrial Na Pós-Graduação, oferece 60 especializações, 06 mestrados e 02 doutorados
-
-[Especialização (6) pe Automação |
-
-+ “Educação '”
-
-Se Ensino de Matemática é © Informatica * Produção * Segurança do Trabalho
-
-FDoutorado (2) e Engenharia Elétrica e “Informática Industrial “e Tecnologia
-
-Mestrado (3)
-
-*e Engenhariá Elétrica e | Informática Industrial
-
-* Engenharia Mecânica te de Materiais
-
-Especialização ED eee le E
-
-É Gerenciamento à
-
-É Especialização 77)
-
-‘e Alimentos
-
-+ e Educação -.*
-
-fo
-
-: Eletromecânica
-
-: e Informática Pool” Meio
-
-É Ambiente
-
-Segurança do
-
-- « Educação * Educação Física letroeletrônica “Engenharia Civil Estudos Sociais © Gestão. e Economia
-
-Mestrado (1) i'e Agronomia ; Especialização (8) per eeye eras os e Administração ' Mestrado (2) o O. bes Automação ie Engenharia de Produção = Informática “Industrial ie “Ensino de Ciências e * Mecânica is Estrangeiras mbiente é Contabilidades Especialização (5) he :
-
-Ciências. Agrárias Tecnologia imentos io Lica Fº Informatica fe Meio Ambiente jo Educação Científica e wees Tecnológica
+• • • Automação Mecânica Ensino de Ciências e Industrial • Linguas Estrangeiras Ciências Agrárias Tecnologia Especialização (5) Meio Ambiente Contabilidades -Química Alimentos Educação Informática Informática Educação Científica e Meio Ambiente Tecnológica
 
 6 REDE PRIORITÁRIA: ASSOCIAÇÃO UNIVERSITÁRIA DO GRUPO DE MONTEVIDÉU (AUGM)
 
-O projeto da BIUNILA & IMEA tem como foco prioritário a rede de 22 universidades públicas da Associação Grupo de Montevidéu, que se constitui na rede pioneira de cooperação inter-universitária do Mercosul, Fundada em 1991, a AUGM era originalmente constituída por um pequeno numero de instituições dos países do Mercosul: 10 Universidades. Progressivamente foi expandindo-se a rede que conta atualmente com 8 universidades argentinas, 9 brasileiras, 2 paraguaias, 1 uruguaia, 1 chilena e 1 boliviana.
+O projeto da BIUNILA & IMEA tem como foco prioritário a rede de 22 universidades
 
-O princípio organizador dessa rede se estruturou através de Grupos Acadêmicos mobilidade de docentes e estudantes e jornadas de investigação cientifica. A escolha da rede como prioridade busca valorizar esta rede já consolidada, oferecendo através dessa rede mais um instrumento para a sua consolidação acadêmica. A interação entre a BIUNILA & IMEA visa colocar à disposição da rede uma biblioteca, com um centro de documentação e informação sobre a América Latina, apoiada nos mais modernos meios de multimídia, para uma efetiva circulação de livros, e-books, documentos e informações disponíveis no seu acervo, bem como os acervos das diferentes universidades conectados em rede.
+públicas da Associação Grupo de Montevidéu, que se constitui na rede pioneira de
 
-Associado à BIUNILA, como centro de referência, o IMEA, como centro de estudos avançados, tem como vocação reunir e articular, através de Cátedras Latino-Americanas nas diversas áreas de conhecimento, pesquisas interdisciplinares avançadas e programas de pós-graduação da UNILA ou consorciados com outras instituições da rede, visando produzir conhecimento novo capaz de alavancar as instituições da AUGM na direção de área de conhecimento e pesquisa inovadores.
+cooperação inter-universitária do Mercosul. Fundada em 1991, a AUGM era
+
+originalmente constituída por um pequeno numero de instituições dos países do
+
+Mercosul: 10 Universidades. Progressivamente foi expandindo-se a rede que conta
+
+atualmente com 8 universidades argentinas, 9 brasileiras, 2 paraguaias, 1 uruguaia, 1
+
+chilena e 1 boliviana.
+
+O princípio organizador dessa rede se estruturou através de Grupos Acadêmicos
+
+mobilidade de docentes e estudantes e jornadas de investigação científica. A escolha da rede como prioridade busca valorizar esta rede já consolidada, oferecendo através dessa rede mais um instrumento para a sua consolidação acadêmica. A interação entre a BIUNILA & IMEA visa colocar à disposição da rede uma biblioteca, com um centro de documentação e informação sobre a América Latina, apoiada nos mais modernos meios de multimídia, para uma efetiva circulação de livros, e-books, documentos e informações disponíveis no seu acervo, bem como os acervos das diferentes universidades conectados em rede.
+
+Associado à BIUNILA, como centro de referência, o IMEA, como centro de estudos avançados, tem como vocação reunir e articular, através de Cátedras Latino- Americanas nas diversas áreas de conhecimento, pesquisas interdisciplinares avançadas e programas de pós-graduação da UNILA ou consorciados com outras instituições da rede, visando produzir conhecimento novo capaz de alavancar as instituições da AUGM na direção de área de conhecimento e pesquisa inovadores.
 
 Para configurar as potencialidades da rede da AUGM apresentaremos alguns dados para estabelecer o perfil das referidas instituições:
 
 Nota: é importante colocar também como foco prioritário a educação básica, incluindo sobretudo formação de professores e ainda as instâncias de gestão da educação básica dos diversos países que formulam e executam políticas de educação básica
 
-6. 1 Rede da Associação de Universidades do Grupo de Montevideo (AUGM) BRASIL
+6. 1 Rede da Associação de Universidades do Grupo de Montevideo (AUGM)
 
-Universidade de São Paulo (USP)
+BRASIL
 
-Universidade Estadual Paulista (UNESP)
-
-Universidade Estadual de Campinas (UNICAMP)
-
-Universidade Federal de Minas Gerais (UFMG)
-
-Universidade Federal do Paraná (UFPR)
-
-Universidade Federal do Rio Grande do Sul (UFRGS)
-
-Universidade Federal de Santa Maria (UFSM)
-
-Universidade Federal de Santa Catarina (UFSC)
-
-Universidade Federal de São Carlos (UFSCar)
+Universidade de São Paulo (USP) Universidade Estadual Paulista (UNESP) Universidade Estadual de Campinas (UNICAMP) Universidade Federal de Minas Gerais (UFMG) Universidade Federal do Paraná (UFPR) Universidade Federal do Rio Grande do Sul (UFRGS) Universidade Federal de Santa Maria (UFSM) Universidade Federal de Santa Catarina (UFSC) Universidade Federal de São Carlos (UFSCar)
 
 ARGENTINA
 
-Universidad de Buenos Aires (UBA)
-
-Universidad Nacional de Córdoba (UNC)
-
-Universidad Nacional de Entre Rios (UNER)
-
-Universidad Nacional de Mar del Plata (UNMdP)
-
-Universidad Nacional del Litora! (UNL)
-
-Universidad Nacional de La Plata (UNLP)
-
-Universidad Nacional de Rosario (UNR)
-
-Va Universidad Nacional de Tucumán (UNT)
+Universidad de Buenos Aires (UBA) Universidad Nacional de Córdoba (UNC) Universidad Nacional de Entre Ríos (UNER) Universidad Nacional de Mar del Plata (UNMdP) Universidad Nacional del Litoral (UNL) Universidad Nacional de La Plata (UNLP) Universidad Nacional de Rosario (UNR) Universidad Nacional de Tucumán (UNT)
 
 PARAGUAI
 
-Universidad Nacional de Asunción
-
-Hb \
-
-Universidad Nacional del Este
+Universidad Nacional de Asunción Universidad Nacional del Este
 
 URUGUAI
 
@@ -1104,33 +904,19 @@ A AUGM, com suas 22 universidades, reúne um número importante de Faculdades, I
 
 Unidades de Ensino da Rede AUGM
 
-Brasil 134 *
-
-Argentina 92
-
-Uruguai 14
-
-Paraguai 18
-
-Chile 9
-
-Bolívia 9
-
-. TOTAL “s 247
+Brasil 134 * Argentina 92 Uruguai 14 Paraguai 18 Chile 9 Bolívia 9 TOTAL - 247
 
 *No Brasil, o nome das unidades é variado, segundo a época da criação das IFES: Faculdades (92), Institutos (37), Escolas (21) e Centros (14), sendo que este último designa unidades mais complexas contendo vários cursos profissionais ou acadêmicos agrupados.
 
 6.3 Cursos de Graduação e de Pós-Graduação (Mestrado e Doutorado)
 
-Na graduação, as universidades da AUGM reunem em suas 22 instituições um número significativo de cursos de nível de graduação: 1419, dos quais 44% estão nas 10 universidades brasileiras, 38% nas argentinas e na sequência por ordem decrescente estão o Uruguai, Paraguai, Chile e Bolívia
+Na graduação, as universidades da AUGM reúnem em suas 22 instituições um número significativo de cursos de nível de graduação: 1419, dos quais 44% estão nas 10 universidades brasileiras, 38% nas argentinas e na seqüência por ordem decrescente estão o Uruguai, Paraguai, Chile e Bolívia
 
-Na pós-graduação, apesar da tradição brasileira, juntamente com o México, O desenvolvimento de mestrados e doutorados na Região está também associado ao tamanho do país, sem considerar o fato que a taxa de cobertura em educação superior no Brasil é mais baixa do que na maioria dos países do MERCOSUL. A distribuição dos cursos de pós-graduação concentra-se em primeiro lugar no Brasil (57% dos mestrados e 69% dos doutorados), seguida da Argentina (31% dos mestrados e 28% dos doutorados). O Chile e Uruguai reúnem uma proporção muito menor de mestrados e doutorados comparada com o Brasil e Argentina: 8% dos mestrados e 4% dos doutorados. .
+Na pós-graduação, apesar da tradição brasileira, juntamente com o México, o desenvolvimento de mestrados e doutorados na Região está também associado ao tamanho do país, sem considerar o fato que a taxa de cobertura em educação superior no Brasil é mais baixa do que na maioria dos países do MERCOSUL. A distribuição dos cursos de pós-graduação concentra-se em primeiro lugar no Brasil (57% dos mestrados e 69% dos doutorados), seguida da Argentina (31% dos mestrados e 28% dos doutorados). O Chile e Uruguai reúnem uma proporção muito menor de mestrados e doutorados comparada com o Brasil e Argentina: 8% dos mestrados e 4% dos doutorados.
 
 Número de cursos de graduação e pós-graduação
 
-País : [A '
-
--| Graduação“ : Doutorado
+1.38.5 País Mestrado Graduação Doutorado
 
 Brasil 622 508 392
 
@@ -1142,79 +928,59 @@ Paraguai 83 17 4
 
 Chile 57 38 11
 
-Bolivia 31 20 3
+Bolívia 31 20 3
 
 TOTAL 1419 885 586
 
-Fonte: Fichas institucionais AUGM
-
-* Dados fornecidos pela CONEAU (Argentina)
+Fonte: Fichas institucionais AUGM * Dados fornecidos pela CONEAU (Argentina)
 
 6.4 Estudantes de graduação e pós-graduação (ingressantes e concluintes)
 
-A quantidade de ingressantes nas universidades da AUGM atinge a 227.114 na graduação e 83.587 na pós-graduação em todos os seus níveis, sendo que o Brasil e a Argentina, com suas 17 universidades, têm um peso preponderante em termos de alunos: O Brasil tem praticamente a metade dos alunos de graduação (49,8%) e a Argentina (38,2%). No entanto, o peso do Brasil aumenta com relação aos alunos de pós-graduação (88,3%) e a Argentina (9,8%). O dado mais preocupante, porém, para o conjunto da rede é a baixa proporção de concluintes com relação aos ingressantes: menos de % dos ingressantes concluem a graduação e a pós-graduação.
+A quantidade de ingressantes nas universidades da AUGM atinge a 227.114 na graduação e 83.587 na pós-graduação em todos os seus níveis, sendo que o Brasil e a Argentina, com suas 17 universidades, têm um peso preponderante em termos de alunos: O Brasil tem praticamente a metade dos alunos de graduação (49,8%) e a Argentina (38,2%). No entanto, o peso do Brasil aumenta com relação aos alunos de pós-graduação (88,3%) e a Argentina (9,8%). O dado mais preocupante, porém, para
 
-a
+• conjunto da rede é a baixa proporção de concluintes com relação aos ingressantes: menos de ¼ dos ingressantes concluem a graduação e a pós-graduação.
 
-País Graduação Graduação Pós- Pós-
+País Graduação Graduação Pós- Pós- (ingressantes) (concluintes) Graduação graduação (ingressantes) (concluintes) Brasil 112.996 24.220 73.762 1.636 Argentina 86.729 19.818 8.172 2.878 Uruguai 17.806 4.114 916 520 Paraguai 6.555 2.981 195 17 Chile 3.028 2.641 542 ~~~~ Bolívia --- ---- ---- TOTAL 227.114 53.802 83.587 19.866 6.5 Pesquisadores e Bolsistas de Pesquisa
 
-, ‘| (ingressantes) | (concluintes) Graduação graduação . (ingressantes) | (concluintes)
+Ressalte-se finalmente a importância do contingente de pesquisadores e bolsistas de pesquisa na AUGM. O número total de pesquisadores atinge a 34.493 e o de bolsistas de pesquisa é da ordem de 16.703. Em função dos diferentes formas de financiamento da pesquisa em alguns países do Cone Sul os pesquisadores são bolsistas de pesquisa e, no caso do Brasil, pode haver uma superposição entre as duas categorias. De qualquer modo, o número de pesquisadores e bolsistas de pesquisa é bastante
 
-Brasil 112.996 24.220 73.762 1.636
+significativo (51.196).
 
-Argentina 86.729 19.818 8.172 2.878
+País Nº pesquisadores bolsistas de
 
-Uruguai 17.806 4.114 916 520
+pesquisa
 
-Paraguai 6.555 2.981 195 17
+Brasil 13.511 14.741
 
-Chile 3.028 2.641 542. [om
+Argentina 18.596 1.675
 
-Bolívia .. ooo wert eee
+Uruguai 2.013 ----
 
-TOTAL 227.114 53.802 83.587 19.866
+Paraguai 22 287
 
-6.5 Pesquisadores e Bolsistas de Pesquisa
+Chile 263 -----
 
-Ressalte-se finalmente a importância do contingente de pesquisadores e bolsistas de pesquisa na AUGM. O número total de pesquisadores atinge a 34.493 e o de bolsistas de pesquisa é da ordem de 16.703. Em função dos diferentes formas de financiamento da pesquisa em alguns países do Cone Sul os pesquisadores são bolsistas de pesquisa e, no caso do Brasil, pode haver uma superposição entre as duas categorias. De qualquer modo, o número de pesquisadores e bolsistas de pesquisa é bastante significativo (51.196).
+Bolívia 88 -----
 
-País “Nº pesquisadores bolsistas de . : : “pesquisa 0
+TOTAL 34.493 16.703
 
-| Brasil 13.511 14.741
+PoliceOntravidenceOntravidenceOntologieOpeni OlevalPolice
 
-| Argentina 18.596 1.675
+BrasilUFRGS UruguaiUniversidadede laRepública
 
-| Uruguai 2.013 =-—-
+BIBLIOTECA UFPR, UFSC,UFSM, USP,HMESO UNILA
 
-| Paraguai 22 287
+IMEA AUGM
 
-Chile 263 o mama
+Paraguai:
 
-Bolívia BB rena
-
-TOTAL 34.493 16.703 e a # BIBLIOTECA
-
--UNILA
-
-.
-
-IMEA
-
-Instituições Pal
-
-Federais e Públicas do Brasil e da
-
-América Latina
-
-=
-
-7 CONTEXTO LATINO-AMERICANO DE EDUCAÇÃO SUPERIOR
+Universidade Argentina:UBA, UNC,UNER, de Assunción e i UNMAP, UNL Universidade UNLP, UNR Instituições Del Leste Federais e Públicas do Brasil e da Rèce da Augmamentea la lini América Latina 7 CONTEXTO LATINO-AMERICANO DE EDUCAÇÃO SUPERIOR
 
 7.1 Contexto educacional latinoamericano
 
 O projeto da BIBLIOTECA UNILA & IMEA, embora tenha como foco principal a rede de universidades da AUGM, formada por 22 universidades públicas dos países do MERCOSUL, tem um campo de abrangência mais ampla em termos latino-americanos. Nesta perspectiva, é importante referir a ampla oferta de ensino superior na América Latina a partir da própria evolução do sistema na região.
 
-Na Conferencia Mundial de Paris (1998), a América Latina mostrou sua liderança internacional, com inúmeras propostas que foram fundamentais para a configuração das orientações centrais do importante evento a partir de diagnósticos que tem relação direta com o objeto de nosso projeto, especialmente quando são analisadas dentre as tendências da educação superior na Região duas tendências relevantes: de um lado, notável expansão da matrícula estudantil e, de outro, a persistência de desigualdades para a democratização do conhecimento. Neste sentido, apesar desta expansão, em varios países as taxas de escolarização pós-secundarias estavam longe de atingir a cobertura e as qualidades requeridas para os processos de globalização, regionalização e abertura das economias para alcançar uma verdadeira democratização do conhecimento. Daf a Conferência Regional de Educação Superior da América Latina e Caribe (CRES, 1996) ter recomendado que “as instituições de educação superior devem adotar estrutura organizativas e estratégias educativas que lhes confiram um alto grau de agilidade e flexibilidade, assim como a rapidez de resposta e antecipação necessária para encarar criativa e eficientemente um futuro incerto” (Tunnerman, p.14-15).
+Na Conferencia Mundial de Paris (1998), a América Latina mostrou sua liderança internacional, com inúmeras propostas que foram fundamentais para a configuração das orientações centrais do importante evento a partir de diagnósticos que tem relação direta com o objeto de nosso projeto, especialmente quando são analisadas dentre as tendências da educação superior na Região duas tendências relevantes: de um lado, notável expansão da matrícula estudantil e, de outro, a persistência de desigualdades para a democratização do conhecimento. Neste sentido, apesar desta expansão, em vários países as taxas de escolarização pós-secundarias estavam longe de atingir a cobertura e as qualidades requeridas para os processos de globalização, regionalização e abertura das economias para alcançar uma verdadeira democratização do conhecimento. Daí a Conferência Regional de Educação Superior da América Latina e Caribe (CRES, 1996) ter recomendado que "as instituições de educação superior devem adotar estrutura organizativas e estratégias educativas que lhes confiram um alto grau de agilidade e flexibilidade, assim como a rapidez de resposta e antecipação necessária para encarar criativa e eficientemente um futuro incerto" (Tunnerman, p.14-15).
 
 Os principais dados sobre a educação superior na América Latina são eloquentes:
 
@@ -1222,7 +988,9 @@ Observa-se a uma forte expansão do número de instituições universitárias na
 
 Instituições Universitárias na América Latina
 
-ANO Número de Instituições 1950 75
+ANO Número de Instituições
+
+1950 75
 
 1975 330
 
@@ -1232,15 +1000,15 @@ ANO Número de Instituições 1950 75
 
 2000 +2000**
 
-Fontes: N,Fernandez Lamarra, 2008; UNESCO, Institute of Statistics 2007; GUNI, 2008; IESALC, López Segrera, 2007 * 319 públicas e 493 privadas ** estimativa Mais relevante, porém, que o crescimento das instituições é o crescimento geométrico da matrícula na América Latina quando comparado com o número de estudantes na década de 1950. O elitismo das instituições de educação superior limitava-se a 267.000 estudantes, em 1950, quando se compara com a velocidade a partir de 1970, ano em que a matrícula cresce mais de cinco vezes (1.640.000). Em 2005, a expansão acelera-se ainda mais com relação a 1970, dando um salto de quase dez vezes. Um dado a destacar no crescimento institucional é natureza jurídica das instituições, com uma expansão crescente das instituições privadas.
+Fontes: N.Fernandez Lamarra, 2008; UNESCO, Institute of Statistics 2007; GUNI, 2008; IESALC, López Segrera, 2007 * 319 públicas e 493 privadas ** estimativa Mais relevante, porém, que o crescimento das instituições é o crescimento geométrico da matrícula na América Latina quando comparado com o número de estudantes na década de 1950. O elitismo das instituições de educação superior limitava-se a 267.000 estudantes, em 1950, quando se compara com a velocidade a partir de 1970, ano em que a matrícula cresce mais de cinco vezes (1.640.000). Em 2005, a expansão acelera-se ainda mais com relação a 1970, dando um salto de quase dez vezes. Um dado a destacar no crescimento institucional é natureza jurídica das instituições, com uma expansão crescente das instituições privadas.
 
 De 1995 a 2002, o número absoluto deste crescimento, em termos de IES, é alto proporcionalmente ao setor público: sobe de 5.438 IES (das quais 53,7% são privadas) para 7.514 com o correspondente crescimento mais rápido do setor privado (69,2%). Este fenômeno ocorre também entre as universidades, cujo percentual é semelhante, segundo Carmen Guadilla (2006, p.261).
 
 Numero de Estudantes em Ensino Superior na América Latina
 
-ANO | -NºESTUDANTES..
+ANO Nº ESTUDANTES
 
-1950 267.000 E
+1950 267.000
 
 1970 1.640.000
 
@@ -1248,7 +1016,7 @@ ANO | -NºESTUDANTES..
 
 1990 7.350.000
 
-2000 11.500.000
+2000 11,500,000
 
 2005 15.293.000
 
@@ -1258,17 +1026,11 @@ Finalmente, cabe referir a importância do crescimento da taxa bruta de escolari
 
 Importa ressaltar, porém, que este crescimento não é homogêneo, com países que estão patamar inferior a 15%. Este crescimento também, como ocorre com a expansão das IES, tem uma participação crescente do setor privado: em 2003, o crescimento médio da matrícula em IES privadas era de 50%, embora distribuídos de forma desigual: países como México (40%), Argentina (20%), Uruguai (10%) estão abaixo dos 40%, enquanto em outros países esta participação é superior aos 60%, como são os casos da Colômbia, Chile e Brasil em que o percentual da matrícula privada cresce, respectivamente, de 60% para 75%.
 
-2
-
-\
-
 Taxa bruta de escolarização terciária na América Latina
 
-AO . % Taxa Bruta de
+% Taxa Bruta de ANO Escolarização
 
-Ras Escolarização
-
-1950 CT 20%
+1950 2,0%
 
 1970 6,3%
 
@@ -1280,99 +1042,77 @@ Ras Escolarização
 
 2003 28,7%*
 
-|
+Fontes: N.Fernandez Lamarra, 2008; UNESCO, Institute of Statistics 2007; GUNI, 2008; IESALC, López Segrera, 2007
 
-|
+Esta foi um das preocupações centrais na concepção e na estratégia do Projeto de Lei que cria a Universidade Federal da Integração Latino-Americana (UNILA), na medida em que ela se propõe a atuar em rede na Região, adotando uma concepção de "cooperação solidária" entre as instituições de educação superior. A base de sua concepção e estratégia de ação baseia-se no texto da Declaração Mundial no que concerne à cooperação internacional: ao propor que esta seja "fundada na solidariedade e no reconhecimento e apoio mútuo, uma autêntica associação que redunde, de modo equitativo em benefício de todos os interessados e a importância de por em comum os conhecimentos teóricos e práticos em nível internacional deveriam reger as relações entre os estabelecimentos de ensino superior nos países desenvolvidos e em desenvolvimento, em particular em benefício dos países menos desenvolvidos".
 
-|
-
-|
-
-| Fontes: N.Fernandez Lamarra, 2008; UNESCO, Institute of Statistics 2007; GUNI, 2008; IESALC, López Segrera, 2007
-
-|
-
-Esta foi um das preocupações centrais na concepção e na estratégia do Projeto de Lei que cria a Universidade Federal da Integração Latino-Americana (UNILA), na medida em que ela se propõe a atuar em rede na Região, adotando uma concepção de “cooperação solidária” entre as instituições de educação superior.
-
-A base de sua concepção e estratégia de ação baseia-se no texto da Declaração Mundial no que concerne à cooperação internacional: ao propor que esta seja “fundada na solidariedade e no reconhecimento e apoio mútuo, uma autêntica associação que redunde, de modo eqilitativo em benefício de todos os interessados e a importância de por em comum os conhecimentos teóricos e práticos em nível internacional deveriam reger as relações entre os estabelecimentos de ensino superior nos países desenvolvidos e em desenvolvimento, em particular em benefício dos países menos desenvolvidos”.
-
-Na América Latina os sistemas de educação superior são diferenciados em seu tamanho e desiguais no seu desenvolvimento. Há megasistemas de educação superior com mais de quatro milhões de estudantes (Brasil, com mais de 4 milhões; México e Argentina, com mais de 2 milhões); medianos, como a Venezuela, Colômbia, Peru e Chite, que estão num intervalo entre 1 milhão e quinhentos mil estudantes respectivamente; e pequenos, de 500 a 150 mil estudantes, como Cuba, Bolívia, Equador, Guatemala e República Dominicana em ordem decrescente; muito pequenos, com menos de 150 mil estudantes (Costa Rica, El Salvador, Honduras, Nicarágua, Uruguai, Panamá, Paraguai).
+Na América Latina os sistemas de educação superior são diferenciados em seu tamanho e desiguais no seu desenvolvimento. Há megasistemas de educação superior com mais de quatro milhões de estudantes (Brasil, com mais de 4 milhões; México e Argentina, com mais de 2 milhões); medianos, como a Venezuela, Colômbia, Peru e Chile, que estão num intervalo entre 1 milhão e quinhentos mil estudantes respectivamente; e pequenos, de 500 a 150 mil estudantes, como Cuba, Bolívia, Equador, Guatemala e República Dominicana em ordem decrescente; muito pequenos, com menos de 150 mil estudantes (Costa Rica, El Salvador, Honduras, Nicarágua, Uruguai, Panamá, Paraguai).
 
 Embora o foco da UNILA da BIBLIOTECA UNILA & IMEA seja prioritariamente as universidades do MERCOSUL, pertencentes à AUGM, a vocação da UNILA se estende ao conjunto das instituições de educação superior, preferencialmente públicas, da América Latina e Caribe.
 
-(~ Na perspectiva da nova BIBLIOTECA UNILA & IMEA sua proposta está centrada nessa orientação da CRES e que se traduziu na Declaração da Conferência Mundial de Paris,
+Na perspectiva da nova BIBLIOTECA UNILA & IMEA sua proposta está centrada nessa orientação da CRES e que se traduziu na Declaração da Conferência Mundial de Paris, no Documento "Da visão a ação" de que "não se pode esquecer que a nova tecnologia da informação não faz com que os docentes deixem de ser dispensáveis (o que fundamenta a proposta da UNILA), senão que modifica seu papel em relação ao processo de aprendizagem, e que o dialogo permanente que transforma a informação em conhecimento e compreensão passa a ser fundamental".
 
-= no Documento “Da visão a ação” de que “não se pode esquecer que a nova tecnologia da informação não faz com que os docentes deixem de ser dispensáveis (o que fundamenta a proposta da UNILA), senão que modifica seu papel em relação ao processo de aprendizagem, e que o dialogo permanente que transforma a informação em conhecimento e compreensão passa a ser fundamental”.
+Hoje, diante dos desafios da sociedade do conhecimento e da integração regional, deve-se considerar a importância das mudanças nas áreas de ciência e tecnologia, suas transformações futuras e incidência sobre a educação, na perspectiva das próximas duas décadas. Como ressalta Hebe Vessuri, estas mudanças têm a ver com "a estrutura estratificada e hierárquica da ciência nessa fase de globalização; a nova convergência tecnológica, em particular as nanotecnologias, as biociências e a TIC; o papel da ciência e seu impacto sobre a educação superior; a produção e consumo do conhecimento, e o tipo de "sistema ciência" que se promove cada vez mais para apoiar a busca do desenvolvimento sustentável" (Habe Vessuri, Tendências de la Educación Superior en América Latina y el Caribe, 2008, p.12). Nesta perspectiva, a desigualdade nos sistemas educativos na Região precisa articular-se, através da diferentes formas de cooperação e de integração regional, para enfrentar esses novos desafios.
 
-Hoje, diante dos desafios da sociedade do conhecimento e da integração regional, deve-se considerar a importância das mudanças nas áreas de ciência e tecnologia, suas transformações futuras e incidência sobre a educação, na perspectiva das próximas duas décadas. Como ressalta Hebe Vessuri, estas mudanças têm a ver com “a estrutura estratificada e hierárquica da ciência nessa fase de globalização; a nova convergência tecnológica, em particular as nanotecnologias, as biociências e a TIC; o papel da ciência e seu impacto sobre a educação superior; a produção e consumo do conhecimento, e o tipo de “sistema ciência” que se promove cada vez mais para apoiar a busca do desenvolvimento sustentável” (Habe Vessuri, Tendências de la Educación Superior en América Latina y el Caribe, 2008, p.12). Nesta perspectiva, a desigualdade nos sistemas educativos na Região precisa articular-se, através da diferentes formas de cooperação e de integração regional, para enfrentar esses novos desafios.
-
-A proposta da BIBLIOTECA UNILA & IMEA é a de contribuir, no contexto de uma universidade inovadora, para desenvolver a interação científica e tecnológica nesse contexto da educação superior da Região. A sinergia entre a BIBLIOTECA como centro de documentação e informação utilizando-se das mais modernas tecnologias e o IMEA, como centro de estudos avançados nos campo das pesquisas interdisciplinares e da pós-graduação, atuará contribuindo para fazer avançar a atuação em rede cooperativa entre as instituições, pondo em pratica uma concepção teorizada por um dos mais importantes atores na luta em favor da educação superior na América Latina. “Há que superar algumas modalidades tradicionais ou convencionais de cooperação assimétricas e unilaterais (...) é possível desenvolver políticas de cooperação regional concretas e viáveis, além do mais urgentes, que evitem esses conceitos de assimetria e unilaterariedade. (...) o novo paradigma da cooperação internacional deve estar centrado na compatibilidade de interesses entre os que cooperam, na participação ativa e transparente de quem as pratica, na simetria política dos vínculos e na pluralidade dos enfoques.” (Jorge Brovetto, Espacio comun de la educación superior en America Latina. In: Educación Superior y Sociedad, ano 13, n. 1, febrero de 2008, p 115).
-
-Nr / yf
-
-79
+A proposta da BIBLIOTECA UNILA & IMEA é a de contribuir, no contexto de uma universidade inovadora, para desenvolver a interação científica e tecnológica nesse contexto da educação superior da Região. A sinergia entre a BIBLIOTECA como centro de documentação e informação utilizando-se das mais modernas tecnologias e o IMEA, como centro de estudos avançados nos campo das pesquisas interdisciplinares e da pós-graduação, atuará contribuindo para fazer avançar a atuação em rede cooperativa entre as instituições, pondo em pratica uma concepção teorizada por um dos mais importantes atores na luta em favor da educação superior na América Latina. "Há que superar algumas modalidades tradicionais ou convencionais de cooperação assimétricas e unilaterais (...) é possível desenvolver políticas de cooperação regional concretas e viáveis, além do mais urgentes, que evitem esses conceitos de assimetria e unilaterariedade. (...) o novo paradigma da cooperação internacional deve estar centrado na compatibilidade de interesses entre os que cooperam, na participação ativa e transparente de quem as pratica, na simetria política dos vínculos e na pluralidade dos enfoques." (Jorge Brovetto, Espacio comun de la educación superior en America Latina. In: Educación Superior y Sociedad, ano 13, n. 1, febrero de 2008, p 115).
 
 ANEXO 9
 
-IMEA — Perfil de concepção
+IMEA – Perfil de concepção
 
 MINISTÉRIO DE EDUCAÇÃO
 
-.. SECRETARIA DE EDUCAÇÃO SUPERIOR
-
-COMISSÃO DE IMPLANTAÇÃO DA UNIVERSIDADE FEDERAL
+SECRETARIA DE EDUCAÇÃO SUPERIOR COMISSÃO DE IMPLANTAÇÃO DA UNIVERSIDADE FEDERAL
 
 INSTITUTO MERCOSUL DE ESTUDOS AVANÇADOS (IMEA)
 
-O INSTITUTO MERCOSUL DE ESTUDOS AVANCADOS (IMEA) será a unidade da UNILA de altos estudos, com vocação internacional e inserção latino-americana, instalado em sede própria (4.000 m2), no prédio a ser compartilhado com a Biblioteca LATINITAS (14.000 m2), como parte integrante do projeto arquitetônico de Oscar Niemeyer para o Campus da UNILA, ambos financiados pelo FOCEM.
+O INSTITUTO MERCOSUL DE ESTUDOS AVANCADOS (IMEA) será a unidade da UNILA de altos estudos, com vocação internacional e inserção latino-americana, instalado em sede própria (4.000 m²), no prédio a ser compartilhado com a Biblioteca LATINITAS (14.000 m²), como parte integrante do projeto arquitetônico de Oscar Niemeyer para
 
-I. ATRIBUICOES
+• Campus da UNILA, ambos financiados pelo FOCEM.
 
-O IMEA, como órgão da UNILA, terá como atribuição principat constituir-se no laboratório para a elaboração e definição das linhas de pesquisa, do ensino de graduação e de pós-graduação e extensão da Universidade e seu espaço de reflexão institucional e planejamento estratégico, tendo como foco a integração regional por meio do conhecimento compartilhado nos campos das ciências e engenharias, humanidades, ciências sociais e aplicadas, letras e artes.
+I. ATRIBUÏCOES
 
-Suas atribuições serão desdobradas em várias atividades estratégicas para a construção do perfil! da UNILA como universidade sem fronteiras e vocação latino-americana, aberta ao dialogo em escala mundial como uma universidade para o século XXI na perspectiva da sociedade do conhecimento.
+O IMEA, como órgão da UNILA, terá como atribuição principal constituir-se no laboratório para a elaboração e definição das linhas de pesquisa, do ensino de graduação e de pós-graduação e extensão da Universidade e seu espaço de reflexão institucional e planejamento estratégico, tendo como foco a integração regional por meio do conhecimento compartilhado nos campos das ciências e engenharias, humanidades, ciências sociais e aplicadas, letras e artes.
 
-= planejar a articulação entre o espaço físico do campus da UNILA, sua estruturação acadêmica e seu projeto político-pedagógico dentro de uma concepção contemporânea ao seu tempo, com o objetivo precipuo de contribuir, por meio da convivência intelectual e democrática, para a formação dos futuros atores da integração continental em todas as suas dimensões;
+Suas atribuições serão desdobradas em várias atividades estratégicas para a construção do perfil da UNILA como universidade sem fronteiras e vocação latinoamericana, aberta ao dialogo em escala mundial como uma universidade para o século XXI na perspectiva da sociedade do conhecimento.
 
-* promover o desenvolvimento da pós-graduação e da pesquisa inter e transdisciplinar avançada, em parceria, com as universidades latino-americanas, como também de outros países no plano internacional, a partir da rede de 22 universidades do Grupo de Montevidéu, visando a formação qualificada de professores e estudantes para a região.
+planejar a articulação entre o espaço físico do campus da UNILA, sua estruturação acadêmica e seu projeto político-pedagógico dentro de uma concepção contemporânea ao seu tempo, com o objetivo precípuo de contribuir, por meio da convivência intelectual e democrática, para a formação dos futuros atores da integração continental em todas as suas dimensões;
 
-* formar quadros de alto nível para impulsionar o desenvolvimento da América Latina como instência de reflexão prospectiva e produção de conhecimentos tp IR para subsidiar a construção dos novos cenários diante dos impasses gerados pela crise do capitalismo.
+promover o desenvolvimento da pós-graduação e da pesquisa inter e transdisciplinar avançada, em parceria, com as universidades latinoamericanas, como também de outros países no plano internacional, a partir da rede de 22 universidades do Grupo de Montevidéu, visando a formação qualificada de professores e estudantes para a região.
 
-= interagir com o centro de documentação da Biblioteca da UNILA e desta na difusão das suas atividades e produção cientifica para a rede de universidades associadas, organismos governamentais, latino-americanos e internacionais gerando uma sinergia permanente entre ambos
+formar quadros de alto nível para impulsionar o desenvolvimento da América Latina como instância de reflexão prospectiva e produção de conhecimentos para subsidiar a construção dos novos cenários diante dos impasses gerados pela crise do capitalismo.
+
+interagir com o centro de documentação da Biblioteca da UNILA e desta na difusão das suas atividades e produção cientifica para a rede de universidades associadas, organismos governamentais, latino-americanos e internacionais gerando uma sinergia permanente entre ambos
 
 II - VOCACÃO
 
 O IMEA terá uma dupla vocação:
 
-» contribuir, dentro de suas atribuições, para o desenvolvimento institucional e acadêmico-cientifico da UNILA que, enquanto universidade bilingue, terá seu eixo de atuação no plano internacional, aberta em igualdade de condições para professores e estudantes brasileiros e dos demais países da América Latina
+contribuir, dentro de suas atribuições, para o desenvolvimento institucional e acadêmico-cientifico da UNILA que, enquanto universidade bilíngüe, terá seu eixo de atuação no plano internacional, aberta em igualdade de condições para professores e estudantes brasileiros e dos demais países da América Latina
 
-= atender, com qualidade acadêmica e inclusão social, a demanda por educação | superior na tríplice fronteira argentino-brasileira e paraguaia e nos diferentes , países latino-americanos, por meio de uma instituição internacional de estudos avançados, em todos os campos do conhecimento estratégicos para a região;
+atender, com qualidade acadêmica e inclusão social, a demanda por educação superior na tríplice fronteira argentino-brasileira e paraguaia e nos diferentes , países latino-americanos, por meio de uma instituição internacional de estudos avançados, em todos os campos do conhecimento estratégicos para a região;
 
 III - OBJETIVOS ESPECIFICOS
 
-* contribuir por suas atividades de ensino, pesquisa e extensão para fazer avançar o Espaço Regional de Educação Superior do Mercosul, nos termos das recomendações do FORUM Educação Superior do Mercosu! e da XXXI RME
+contribuir por suas atividades de ensino, pesquisa e extensão para fazer avançar o Espaço Regional de Educação Superior do Mercosul, nos termos das recomendações do FORUM Educação Superior do Mercosul e da XXXI RME (Belo Horizonte, 23-11-06);
 
-(Belo Horizonte, 23-11-06);
+promover, por sua vocação nacional e internacional, através de parcerias com universidades da região, a formação de professores e estudantes, em cursos de pós-graduação e pesquisas de ponta, visando contribuir para a sua qualificação em termos acadêmicos, científicos e profissionais para atender as demandas de suas respectivas regiões;
 
-|
+desenvolver seu trabalho acadêmico-cientifico em cooperação com centros de ensino e pesquisa nacionais e internacionais, com a vocação de formar, desde a graduação, quadros acadêmicos, científicos e lideranças para construção da integração latino-americana;
 
-|
+oferecer, além de sua vocação para o intercambio e cooperação com instituições nacionais, latino-americanas e internacionais, cursos regulares, seminários especializados, conferencias sobre temas inovadores em cooperação com instituições universitárias brasileiras e dos países latino-americados, com
 
-| = promover, por sua vocação nacional e internacional, através de parcerias com
+• objetivo de estimular a mobilidade de professores e estudantes.
 
-| universidades da região, a formação de professores e estudantes, em cursos de pós-graduação e pesquisas de ponta, visando contribuir para a sua qualificação em termos acadêmicos, científicos e profissionais para atender as demandas de suas respectivas regiões;
+IV - ESTRUTURA
 
-= desenvolver seu trabalho acadêmico-cientifico em cooperação com centros de ensino e pesquisa nacionais e internacionais, com a vocação de formar, desde a graduação, quadros acadêmicos, científicos e lideranças para construção da integração latino-americana;
+O IMEA será formado, em sua fase de implantação por dois órgãos principais:
 
-= oferecer, além de sua vocação para o intercambio e cooperação com instituições nacionais, latino-americanas e internacionais, cursos regulares, seminários especializados, conferencias sobre temas inovadores em cooperação com instituições universitárias brasileiras e dos países latino-americados, com o objetivo de estimular a mobilidade de professores e estudantes.
+por um Conselho Consultivo (CONSULTIN), de abrangência latino-americana, presidido pelo Presidente da CI-UNILA, com a atribuições de planejamento institucional, acadêmico e de avaliação do IMEA, que deverá propor diretrizes e orientações visando estabelecer as bases das áreas acadêmico-cientificas inovadoras e estratégicas para a América Latina, articulando a pesquisa interdisciplinar avançada e o ensino de pós-graduação e graduação
 
-IV — ESTRUTURA
+• por Cátedras Latino-Americanas (CATELAM), nos diferentes campos do saber visando reunir no IMEA um grupo sênior de humanistas, cientistas ou literatos de alto nível, associados a um grupo de recém-doutores (Prodoc), para organizar e implementar em torno das mesma as atividades de pesquisa associadas ao ensino graduado e pos-graduado, realizar conferencias, debates públicos, cursos e seminários avançados, presenciais e virtuais, a serem difundidos por meio de tele-conferencias para rede de instituições universitárias parceiras e abertas ao publico interessado
 
-O IMEA será formado, em sua fase de implantação por dois órgãos principais: = por um Conselho Consultivo (CONSULTIN), de abrangência latino-americana, presidido pelo Presidente da CI-UNILA, com a atribuições de planejamento institucional, acadêmico e de avaliação do IMEA, que deverá propor diretrizes e orientações visando estabelecer as bases das áreas acadêmico-cientificas inovadoras e estratégicas para a América Latina, articulando a pesquisa interdisciplinar avançada e o ensino de pós-graduação e graduação
-
-* por Cátedras Latino-Americanas (CATELAM), nos diferentes campos do saber visando reunir no IMEA um grupo sênior de humanistas, cientistas ou literatos de alto nível, associados a um grupo de recém-doutores (Prodoc), para organizar e implementar em torno das mesma as atividades de pesquisa associadas ao ensino graduado e pos-graduado, realizar conferencias, debates públicos, cursos e seminários avançados, presenciais e virtuais, a serem difundidos por meio de tele-conferencias para rede de instituições universitárias parceiras e abertas ao publico interessado
-
-= uma secretaria de apoio para dar suporte as atividades do IMEA
+uma secretaria de apoio para dar suporte as atividades do IMEA
 
 V - DO FUNCIONAMENTO
 
@@ -1384,9 +1124,7 @@ A instalação das Cátedras terá a apoio inicial do Programa de Altos Estudos 
 
 ANEXO 10
 
-10 a - Quadro Geral de Custos de
-
-Implantação e Operação do Projeto
+10 a - Quadro Geral de Custos de Implantação e Operação do Projeto
 
 Faz-se a construção do quadro geral de custos/dispêndios do projeto a partir de dois vetores: o de investimentos para implantação e o de operação/manutenção do complexo de serviços da BIUNILA.
 
@@ -1394,99 +1132,43 @@ O primeiro é constituído a partir das previsões de edificações e infra-estr
 
 O segundo - custos de operação - se compõe justamente da adição destes custos de capital aos de operação corrente.
 
-Os custos correntes têm nas despesas com recursos humanos, seu componente mais volumoso e determinante. Eles são estimados a partir de pesquisas sobre as remunerações mensais e anuais para as categorias profissionais que atuarão na BIUNILA, supondo concursos para posição inicial das respectivas carreiras. Os quantitativos de pessoa! demandados em cada classe foram dimensionados para as várias funções operacionais de uma organização bibliotecônoma.
+Os custos correntes têm nas despesas com recursos humanos, seu componente mais volumoso e determinante. Eles são estimados a partir de pesquisas sobre as remunerações mensais e anuais para as categorias profissionais que atuarão na BIUNILA, supondo concursos para posição inicial das respectivas carreiras. Os quantitativos de pessoal demandados em cada classe foram dimensionados para as várias funções operacionais de uma organização bibliotecônoma.
 
-Do mesmo modo, pesquisou-se a estrutura orçamentária de uma biblioteca-tipo para cafcular os demais custos correntes em função das dimensões dos serviços prestados e que têm pessoal como insumo predominante e, pois, como referência para as frações de custos de materiais e serviços correntes.
+Do mesmo modo, pesquisou-se a estrutura orçamentária de uma biblioteca-tipo para calcular os demais custos correntes em função das dimensões dos serviços prestados e que têm pessoal como insumo predominante e, pois, como referência para as frações de custos de materiais e serviços correntes.
 
-E por último, aplicaram-se coeficientes de depreciação aos itens de edificações, equipamentos e acervos, para chegar aos custos de capital; que se supõem contínuos ao longo da vida do projeto (incluindo, pois, no tempo oportuno, reposição dos bens originais e nova depreciação após a reposição). A Tabela Unica deste Anexo agrega yt estas informações, mostrando-as tanto a preços de mercado quanto a custo de fatores.
+E por último, aplicaram-se coeficientes de depreciação aos itens de edificações, equipamentos e acervos, para chegar aos custos de capital; que se supõem contínuos ao longo da vida do projeto (incluindo, pois, no tempo oportuno, reposição dos bens originais e nova depreciação após a reposição). A Tabela Única deste Anexo agrega estas informações, mostrando-as tanto a preços de mercado quanto a custo de fatores.
 
-Py
+Tabela Única - Dados da Análise Financeira Quadro Geral de Custos e Dispêndios de Implantação e Operação do Projeto Valores a Preço de а custo de Mercado fatores US$ DESCRITORES R$ MIL US$ MIL R$ MIL MIL R$/US$ R$/US$ = 1,95 = 1,95
 
-N) co decesasgepm raia cm
+1) com implantação (inclui terreno) 23.200 19.837 II-S = 0,855 Edificações 33.150 17.000 14.536 Projeto Construção Fiscalização Infraestrutura (terreno - doação ITAIPU) 1.200 1.026
 
-Tabela Única ~ Dados da Análise Financeira
+Equipamentos 7.313 3.750 3.206 Instalações e Mobiliário 1.619 1.119 957 Parque Informático 819 131 112 Acervo Físico e Virtual 4.875 2.500 2.138
 
-83
+Assessoramento Especializado (implantação) 1.250 1.069
 
-Quadro Geral de Custos e Dispéndios.de Implantação e Operação do Projeto Valores a Preço de a custo de
+TOTAL (FOCEM + MEC) 22,000 18,811 Nota: Não inclui valor do terreno
 
-Mercado fatores uss
+2) com operação/manutenção CSS = 0,890
 
-DESCRITORES R$ MIL US$ MIL R$ MIL MIL R$/US$ R$/US$
+1. Custos correntes (ano base=2011) 1.027.898 905.523
 
-= 1,95 = 1,95
+1.1 Pessoal 762.000 678.180 1.1.1.Biblioteconomia e documentação 408.000 363.120 1.1.2.Tecnologia da informação 195.667 174.143 1.1.3. Serviços de Apolo 158.333 140.917
 
-1) com implantação (inclui terreno) 23.200 19,837 H-S = 0,855
+1.2 Custeios de operação 265.898 227.343 1.2.1.materiais 78.205 66.866 1.2.2.serviços técnicos 117.308 100.298 1.2.3.serviços logísticos 70.385 60.179
 
-Edificações 33.150 17.000 14.536
+2. Custos de Capital 693 v 592 2.1 terrenos 40 30 34
 
-Projeto
+2.2 edificações 528 30 451
 
-Construção
+2.3 móveis e equipamentos 125 10 107 2.4 parque de informática 63 8 53
 
-Fiscalização Infraestrutura (terreno - doação ITAIPU) 1.200 1.026 Equipamentos 7.313 3.750 3.206
+2.5 acervos 250 214
 
-Instalações e Mobiliário 1.619 1.119 957 Parque Informático 819 131 112
-
-Acervo Físico e Virtual 4.875 2.500 2.138 Assessoramento Especializado (implantação 1.250 1.069
-
-TOTAL (FOCEM + MEC) 22.000 18,811
-
-Nota: Não inclui valor do terreno 2) com operação /manutenção css = 0,890 1. Custos correntes (ano base=2011 1.027.898 905.523 1.1 Pessoal 762.000 678,180
-
-1.1.1.Biblioteconomia e documentação 408.000 363.120 1.1.2.Tecnologia da informação 195.667 174.143 1.1.3.Servicos de Apoio 158.333 140.917 1.2 Custeios de operação 265.898 227.343 1.2.1.materiais 78.205 66.866
-
-1.2.2.serviços técnicos 117.308 100.298 1.2.3.serviços logísticos 70.385 60.179 2. Custos de Capital 93 Vv 592 a h
-
-2.1 terrenos
-
-2.2 edificações
-
-2.3 móveis e equipamentos
-
-2.4 parque de informática
-
-2.5 acervos
-
-Custo Anual de Operação no Ano-Base
-
-40
-
-528
-
-125
-
-63
-
-250
-
-1.028.590
-
-30
-
-30
-
-10
-
-84
-
-34
-
-451
-
-107
-
-53
-
-214
-
-906.115
+Custo Anual de Operação no Ano-Base 1.028.590 906.115
 
 Nota: v + período de depreciação
 
-10. b - MOBILIÁRIO E EQUIPAMENTOS PARA BIUNILA/IMEA
-
-(Listagem e Orçamento Básico)
+10. b - MOBILIÁRIO E EQUIPAMENTOS PARA BIUNILA/IMEA (Listagem e Orçamento Básico)
 
 1. AMBIENTES PREVISTOS
 
@@ -1496,308 +1178,258 @@ Pavimento Térreo
 
 Da entrada para a esquerda Recepção (mesas, cadeiras, poltronas)
 
-Sala de apoio administrativo ao lado da recepção poltronas).
+• Sala de apoio administrativo ao lado da recepção
 
-Sala para videoconferência Sala para reunião
+• Sala do coordenador (mesas, cadeiras, balcão com portas e gavetas, sofás e poltronas).
 
-Da entrada para a direita
+• Sala de espera (poltronas e estantes para a produção do Instituto). Sala da secretaria (uma sala grande ou duas pequenas) Sala para videoconferência Sala para reunião
 
-Sala do coordenador (mesas, cadeiras, balcão com portas e gavetas, sofás e
+Da entrada para a direita Salas individuais para professores (conjunto padrão de sala de estudo e recepção) Salas para Seminários e Videoconferências Sala para reunião Auditório
 
-Sala de espera (poltronas e estantes para a produção do Instituto). Sala da secretaria (uma sala grande ou duas pequenas)
-
-* Salas individuais para professores (conjunto padrão de sala de estudo e recepção)
-
-Salas para Seminários e Videoconferências Sala para reunião Auditório e Salão para coquetéis e Sala de estar para convidados e Sala de apoio administrativo e Cabines para telefone e internet
-
-Ar
+• Salão para coquetéis Sala de estar para convidados Sala de apoio administrativo Cabines para telefone e internet
 
 Reservado para BIUNILA
 
-— fn
+Pavimento 1
 
-Portaria com guarda-volumes
+• Portaria com guarda-volumes Expositores Antenas antifurto Terminais para consulta online ao acervo Ilha com balcão de atendimento, empréstimo e devolução do acervo (telefones, computadores, impressoras) Salas de trabalho dos profissionais da biblioteca (mesas, cadeiras, computadores e impressoras) Setor de Aquisição (telefones, fax, computadores, impressoras)
 
-Expositores
+• Sala da direção (telefones, fax, computadores, scanners, impressoras) com banheiro Sala de reunião Acervo de referência (dicionários, enciclopédias, catálogos, guias etc)
 
-Antenas antifurto
+• Mesas para leitura junto ao acervo de referência com suporte ao uso de laptops Seção de referência e serviço de comutação bibliográfica (telefones, fax, computadores, scanners, impressoras)
 
-Terminais para consulta online ao acervo Ilha com balcão de atendimento, empréstimo e devolução do acervo (telefones, computadores, impressoras)
+• Sala com suporte para acesso a bases de dados, bibliotecas virtuais (computadores, impressoras)
 
-Salas de trabalho dos profissionais da biblioteca (mesas, cadeiras, computadores e impressoras)
+• Sala para treinamento e capacitação do uso da biblioteca e acessos virtuais (mesas com computadores) Acervo de periódicos Expositores Poltronas próximas aos expositores
 
-Setor de Aquisição (telefones, fax, computadores, impressoras)
+• Mesas para leitura junto ao acervo de periódicos com suporte ao uso de laptops
 
-Sala da direção (telefones, fax, computadores, scanners, impressoras) com banheiro
+• Salas de estudos em grupo com suporte ao uso de laptops
 
-Sala de reunião
+• Espaço para reprografia Banheiros para funcionários e para consulentes
 
-Acervo de referência (dicionários, enciclopédias, catálogos, guias etc) Mesas para leitura junto ao acervo de referência com suporte ao uso de laptops Seção de referência e serviço de comutação bibliográfica (telefones, fax, computadores, scanners, impressoras)
-
-Sala com suporte para acesso a bases de dados, bibliotecas virtuais (computadores, impressoras)
-
-Sala para treinamento e capacitação do uso da biblioteca e acessos virtuais (mesas com computadores)
-
-Acervo de periódicos
-
-Expositores
-
-Poltronas próximas aos expositores
-
-Mesas para leitura junto ao acervo de periódicos com suporte ao uso de laptops Salas de estudos em grupo com suporte ao uso de laptops Espaço para reprografia
-
-Banheiros para funcionários e para consulentes Cafeteria (parte externa)
+• Cafeteria (parte externa)
 
 Pavimento 2
 
-Antenas antifurto
-
-Terminais para consulta online do acervo Ilha com balcão para empréstimo e devolução do acervo (telefones, computadores, impressoras)
-
-Sala de trabalho dos profissionais da biblioteca (telefones, computadores, impressoras)
-
-Acervo de livros com aproximadamente 300 mil títulos durante 10 anos Mesas para leitura junto ao acervo de tivros com suporte ao uso de laptops Sala de Coleções especiais - mapoteca, com mesas de consulta aos mapas Sala de Coleções especiais - CDS, DVDS, com equipamentos multimídia áudio Sala com CDs, DVDs, computadores, TVs
-
-Salas de estudos em grupo com suporte ao uso de laptops Sala para o desenvolvimento de tarefas de coleta, higienização, acondicionamento, conservação, arquivamento e catalogação eletrônica de documentos (junto a reserva técnica)
-
-Banheiros para funcionários e para consulentes
+Antenas antifurto Terminais para consulta online do acervo Ilha com balcão para empréstimo e devolução do acervo (telefones, computadores, impressoras) Sala de trabalho dos profissionais da biblioteca (telefones, computadores, impressoras) Acervo de livros com aproximadamente 300 mil títulos durante 10 anos Mesas para leitura junto ao acervo de livros com suporte ao uso de laptops Sala de Coleções especiais - mapoteca, com mesas de consulta aos mapas Sala de Coleções especiais - CDS, DVDS, com equipamentos multimídia áudio Sala com CDs, DVDs, computadores, TVs Salas de estudos em grupo com suporte ao uso de laptops Sala para o desenvolvimento de tarefas de coleta, higienização, acondicionamento, conservação, arquivamento e catalogação eletrônica de documentos (junto a reserva técnica) Banheiros para funcionários e para consulentes
 
 2. RESUMO DE AQUISIÇÕES POR ESPÉCIE
 
 Espécie Quantidade Valor (R$ 1,00)
 
-Computadores 120 160.800,00
+Computadores 120 160.800,00 * Controle de acervos 70 * Atendimento 40 * Treinamento 10
 
-* Controle de acervos 70
+Periféricos 59.000,00 Comunicações 35.200,00
 
-* Atendimento 40
+Mobiliário e Equipamentos Biblioteconômicos 2.182.500,00
 
-* Treinamento 10
-
-Periféricos - 59.000,00
-
-. Comunicações - 35.200,00
-
-Mobiliário e Equipamentos
-
-Biblioteconômicos - 2.182.500,00
-
-Total (R$ 1,00) 2.437.500,00
-
-Total (US$ 1,00) 1.250.000,00 -
+Total (R$ 1,00) 2.437.500,00 Total (US$ 1,00) 1.250.000,00
 
 10 c - OPERAÇÕES DE AUTOMAÇÃO DA BIUNILA/IMEA
 
-Estima-se que estas operações - a serem concretizadas por meio das ações em cooperação com o Ibero-Amerikanisches Institut de Preussischer Kulturbesitz de Berlim e de compra em licitação pública de serviços de criação, desenvolvimento e implementação de softwares e de capacitação de seus gestores e operadores - poderão implicar nos seguintes custos:
+Estima-se que estas operações - a serem concretizadas por meio das ações em cooperação com o Ibero-Amerikanisches Institut de Preussischer Kulturbesitz de Berlim e de compra em licitação pública de serviços de criação, desenvolvimento e implementação de softwares e de capacitação de seus gestores e operadores poderão implicar nos seguintes custos:
 
 TABELA 10 c
 
 Estimativa de Valores para as Operações de Automação da BIUNILA
 
-Cooperação Alemã 342.600,00
-
-Consultores (7) 166.000,00
-
-Viagens 14.650,00
-
-Hospedagens 21.600,00
-
-Transporte local 3.600,00
-
-Apoio Administrativo Local 14.100,00
+Cooperação Alemã 342.600,00 Consultores (7) 166.000,00 Viagens 14.650,00 Hospedagens 21.600,00 Transporte local 3.600,00 Apoio Administrativo Local 14.100,00
 
 Aquisição de 2 licenças de uso de sistemas de automação e gestão 102.650,00 Outras despesas 20.000,00
 
-Desenvolvimento de sistemas para Knowledge Network 189.600,00
+Desenvolvimento de sistemas para Knowledge Network 189.600,00 (aquisição de produtos completos e testados) ANEXO 11
 
-(aquisição de produtos completos e testados)
+Analise Socioeconômica
 
-/
-
-N
-
-Ff
-
-ANEXO 11
-
-Analise Socioeconémica
-
-Subsídios para a Análise Socioeconémica
+Subsídios para a Análise Socioeconômica
 
 Construção de Modelos de Custos e Benefícios
 
 As normas de elaboração e análise de projetos para o FOCEM solicitam que a Análise Socioeconômica tome como ponto de partida os dados da Análise Financeira, esclarecendo os critérios e fontes de referência empregados para identificação dos seguintes elementos:
 
-fiuxo de caixa socioeconômico do projeto conversão dos valores de mercado em custos de fatores cálculo do valor presente líquido socioeconômico cálculo da taxa interna de retorno socioeconômico análise de sensibilidade e risco noosse
+a. fluxo de caixa socioeconômico do projeto
+
+b. conversão dos valores de mercado em custos de fatores
+
+c. cálculo do valor presente líquido socioeconômico
+
+d. cálculo da taxa interna de retorno socioeconômico
+
+e. análise de sensibilidade e risco
 
 Nota: o horizonte temporal a ser considerado é o mesmo que o utilizado nos demais itens do projeto (no caso, trinta anos).
 
-1, Para o fluxo de caixa sócio-econômico, retomamos a base geral de orçamentação do projeto, cujos valores principais foram enquadrados na Tabela Unica do Anexo 10. Note-se que nesta tabela figuram os cálculos de valores a custo de fatores. Inicialmente os preços considerados foram os “de mercado”. Em vista das complexas controvérsias a respeito da incidência efetiva de tributos sobres preços de produtos e serviços, optou-se, para os cálculos destinados à análise sócio-econômica, considerar nas aquisições de bens e serviços valores a custo de fatores obtidos pelo desconto da incidência de uma alíquota de 14,5% sobre os preços de mercado (II-S). Esta alíguota corresponde à média dos valores de 2006, 2007 e dos dois primeiros trimestres de 2008, dados pelo IBGE, no cômputo do PIB p.m e c.f, nas contas nacionais. Para os valores de pagamento de pessoal considerar-se-á um desconto de 11% referente à contribuição para a seguridade social (CSS).
+1. Para o fluxo de caixa sócio-econômico, retomamos a base geral de orçamentação do projeto, cujos valores principais foram enquadrados na Tabela Única do Anexo 10. Note-se que nesta tabela figuram os cálculos de valores a custo de fatores. Inicialmente os preços considerados foram os "de mercado". Em vista das complexas controvérsias a respeito da incidência efetiva de tributos sobres preços de produtos e serviços, optou-se, para os cálculos destinados à análise sócio-econômica, considerar nas aquisições de bens e serviços valores a custo de fatores obtidos pelo desconto da incidência de uma alíquota de 14,5% sobre os preços de mercado (II-S). Esta alíquota corresponde à média dos valores de 2006, 2007 e dos dois primeiros trimestres de 2008, dados pelo IBGE, no cômputo do PIB p.m e c.f, nas contas nacionais. Para os valores de pagamento de pessoal considerar-se-á um desconto de 11% referente à contribuíção para a seguridade social (CSS).
 
 2. Um segundo passo consistiu em projetar, para a vida útil de referência do projeto os custos correntes e de capital que entraram nesse quadro geral. A Tabela 1 mostra como ficariam as grandezas básicas dos contingentes acadêmicos da UNILA ao longo do período; e, neles, o efetivo de estudantes que serão considerados como clientela primária dos serviços, para efeito de estimação dos indicadores socioeconômicos de rendimento do projeto. A Tabela 2 agrega a projeção dos efetivos de estudantes das instituições de ensino superior da região adjacente, de acesso direto à BIUNILA (travelling access almost zero), baseada na evolução recente da UNIOESTE.
 
-3. Isto feito, foi construído teoricamente um bloco de benefícios típicos de uma moderna biblioteca universitária, com base em experiências, principalmente norte-americanas, de avaliação de public libraries e de universities libraries. E a ele se aplicaram valores específicos dos serviços que compõem este bloco segundo os custos estimados para um caso no Brasil (Tabela 3). Do seguinte modo:
+Isto feito, foi construído teoricamente um bloco de benefícios típicos de uma moderna biblioteca universitária, com base em experiências, principalmente norteamericanas, de avaliação de public libraries e de universities libraries. E a ele se aplicaram valores específicos dos serviços que compõem este bloco segundo os custos estimados para um caso no Brasil (Tabela 3). Do seguinte modo:
 
-I. Assume-se que a disponibilidade de serviços da BIUNILA (portfólio de serviços) constituirá (ao potencializar a qualidade do ensino dos alunos das universidades-alvo ) fator de incremento dos benefícios líquidos da aquisição de graduação numa universidade brasileira média; computar-se-á um inteiro do fator para os egressos da UNILA (beneficiários diretos 1) e 75% do fator de incremento relativo aos egressos das universidades do entorno (beneficiários diretos 2: UNIOESTE e universidades próximas da Argentina e Paraguai). Esses benefícios de certo afetariam os demais círculos de influência (ensino fundamental e médio do entorno e outras universidades), mas não serão computados, atribuindo-se-lhes um efeito correspondente às externalidades do projeto.
+I. Assume-se que a disponibilidade de serviços da BIUNILA (portfólio de serviços) constituirá (ao potencializar a qualidade do ensino dos alunos das universidades-alvo ) fator de incremento dos benefícios líquidos da aquisição de graduação numa universidade brasileira média; computar-seá um inteiro do fator para os egressos da UNILA (beneficiários diretos 1) e 75% do fator de incremento relativo aos egressos das universidades do entorno (beneficiários diretos 2: UNIOESTE e universidades próximas da Argentina e Paraguai). Esses benefícios de certo afetariam os demais círculos de influência (ensino fundamental e médio do entorno e outras universidades), mas não serão computados, atribuindo-se-lhes um efeito correspondente às externalidades do projeto.
 
-II. Serão considerados, também, como benefícios diretos computáveis os valores de serviços proporcionados pela BIUNILA aos seus usuários em geral, utilizando como base o conceito de excedente do consumidor que eles proporcionam - tal como se emprega em avaliação de bibliotecas públicas nos EUA (cf. St Louis). A idéia geral é a de que os usuários recorrem ao portfólio de serviços da biblioteca algumas vezes em média por ano como alternativa e/ou complemento à aquisição desses serviços no mercado. Como os serviços são gratuitos para o usuário, mas não-gratuitos para o setor público, eles constituem, essencialmente, em uma transferência fiscal a seu favor. De modo geral, este valor será expresso do seguinte modo:
+II. Serão considerados, também, como benefícios diretos computáveis os valores de serviços proporcionados pela BIUNILA aos seus usuários em geral, utilizando como base o conceito de excedente do consumidor que eles proporcionam - tal como se emprega em avaliação de bibliotecas públicas nos EUA (cf. St Louis). A idéia geral é a de que os usuários recorrem ao portfólio de serviços da biblioteca algumas vezes em média por ano como alternativa e/ou complemento à aquisição desses serviços no mercado. Como os serviços são gratuitos para o usuário, mas nãogratuitos para o setor público, eles constituem, essencialmente, em uma transferência fiscal a seu favor. De modo geral, este valor será expresso do seguinte modo:
 
-Benefício por usuário = E (valor unitário do serviços X quantidade de usos por ano)
+Beneficio por usuário = \Sigma (valor unitário do serviços X quantidade de usos por ano)
 
-IH.Com esta nova dimensão, os benefícios totais seriam a composição da aplicação de um fator adicional na taxa de retorno aos investimentos em obtenção da graduação na UNILA - decorrente de aumento da qualidade proporcionado pelo diferencial de ter à mão uma biblioteca especial - com a geração de benefícios diretos do portfólio de serviços correntes da biblioteca aos alunos da UNILA e das universidades vizinhas. O valor presente deste compósito de benefícios se comparará, ao final, com o dos custos de implantação (investimentos em obras, equipamentos e implementação do projeto) e dos custos de operação ao longo do período considerado (2011-2040)
+III.Com esta nova dimensão, os benefícios totais seriam a composição da aplicação de um fator adicional na taxa de retorno aos investimentos em obtenção da graduação na UNILA - decorrente de aumento da qualidade proporcionado pelo diferencial de ter à mão uma biblioteca especial - com a geração de benefícios diretos do portfólio de serviços correntes da biblioteca aos alunos da UNILA e das universidades vizinhas. O valor presente deste compósito de benefícios se comparará, ao final, com o dos custos de implantação (investimentos em obras, equipamentos e implementação do projeto) e dos custos de operação ao longo do período considerado (2011-2040)
 
 4. Seguindo esta lógica, para economia de cálculo, partiu-se do Anexo 8 para construir uma nova série, para o tempo de vida do projeto, da clientela imediata a ser atendida e que receberia este bloco de benefícios como bem semi-público (fundado no conceito de excedente do consumidor). Assumiu-se que a UNILA terá que incrementar paulatinamente o número de vagas, para primeiro acesso ao fluxo acadêmico de graduação; e estes alunos matriculados seguirão uma dinâmica de fluxo padrão até completar a meta de cerca de 10,5 mil alunos em 2015. A partir daí o número de vagas será mantido e, em alguns pontos futuros, retomado um seu lento crescimento, para assegurar um efetivo manejável com os recursos docentes e técnico-materiais disponíveis. Ao mesmo tempo, a UNIOESTE também crescerá seu alunado segundo seu próprio padrão passado recente. Com o que se tem a série de beneficiários diretos imediatos para o período 2011-2040, que aparece na Tabela 2 e Tabela 4
 
-5. Uma vez de posse dos fluxos para benefícios e custos ao longo da vida do projeto, calcularam-se (Tabelas 4 e 5):
+Uma vez de posse dos fluxos para benefícios e custos ao longo da vida do projeto, calcularam-se (Tabelas 4 e 5):
 
-a) o Valor Presente Liquido Socioeconémico b) Relação Benefício/Custo Socioeconômica x. R rm ioecondmi
+a) o Valor Presente Líquido Socioeconômico
+
+b) Relação Benefício/Custo Socioeconômica
+
+c) Taxa Interna de Retorno Socioeconômico
 
 d) Tempo de recuperação dos custos socioeconômicos (payback)
 
-Tabela 1 - Grandezas Básicas UNILA se TABELA 1
+Tabela 1 - Grandezas Básicas UNILA
 
-1 UNILA - Grandezas Básica 2011,a. 2040 :
+TABELA 1 carrier Sec. UNILA - Grandezas Básicas 2011 a 2040
 
-ANO Vagas Efetivo de | Graduado |Docente Oferecidas | Estudante s s s
+ANO Vagas Efetivo de Graduado Docente Oferecidas Estudante S S S
 
-2011 800 800 -
+2011 800 800
 
-2012 1.500 2.300 -
+2012 1.500 2.300 _
 
-2013 2.200 4.500 -
+2013 2.200 4.500 _
 
-2014, 2.750 7.250 -
+2014 2.750 7.250
 
-2015 3.200 10.483 567 655 2016 3.203 13.171 1.280 823 2017 3.206 15.165 1.996 948 2018 3,210 16.459 2.604 1.029 2019 3.213 17.151 3.106 1.072 2020 3.216 17.346 3.250 1.084 2021 3.219 17.399 3.283 1.087 2022 3.222 17.423 3.292 1.089 2023 3.226 17.441 3.296 1.090 2024 3.229 17.459 3.299 1.091 2025 3.232 17.476 3.303 1.092 2026 3.235 17.494 3.306 1.093 2027 3.239 17.511 3.309 1.094 2028 3.242 17.529 3.313 1.096 2029 3.245 17.546 3.316 1.097 2030 3.248 17.564 3.319 1.098 2031 3.252 17.582 3.323 1.099 2032 3.255 17.599 3.326 1.100 2033 3.258 17.617 3.329 1.101 2034 3.261 17.634 3.333 1,102 2035 3.265 17.652 3.336 1.103 2036 3.268 17.670 3.339 1.104 2037 3.271 17.687 3.343 1.105 2038 3.274 17.705 3.346 1.107 2039 3.278 17.723 3.349 1.108 2040 3.281 17.740 3.353 1.109
+2015 3.200 10.483 567 655 2016 3.203 13.171 1.280 823 2017 3.206 15.165 1.996 948 2018 3.210 16.459 2.604 1.029 2019 3.213 17.151 3.106 1.072 2020 3.216 17.346 3.250 1.084 2021 3.219 17.399 3.283 1.087 2022 3.222 17.423 3.292 1.089 2023 3.226 17.441 3.296 1.090 2024 3.229 17.459 3.299 1.091 2025 3.232 17.476 3.303 1.092 2026 3.235 17.494 3.306 1.093 2027 3.239 17.511 3.309 1.094 2028 3.242 17.529 3.313 1.096 2029 3.245 17.546 3.316 1.097 2030 3.248 17.564 3.319 1.098 2031 3.252 17.582 3.323 1.099 2032 3.255 17.599 3.326 1.100 2033 3.258 17.617 3.329 1.101 2034 3.261 17.634 3.333 1.102 2035 3.265 17.652 3.336 1.103 2036 3.268 17.670 3.339 1.104 2037 3.271 17.687 3.343 1.105 2038 3.274 17.705 3.346 1.107 2039 3.278 17.723 3.349 1.108 2040 3.281 17.740 3.353 1.109
 
-Fonte: Modelo de Fluxo, elaboração própria
+AF ON Fonte: Modelo de Fluxo, elaboração própria Tabela 2 - Projeção dos Contingentes de Beneficiários Diretos e Imediatos do projeto
 
-89
+TABELA 2 Projeção dos Contingentes de Beneficiários Diretos e Imediatos do projeto
 
-A f
+2011 - 2040
 
-90
+ANO UNILA IES regionais TOTAL
 
-Tabela 2 - Projeção dos Contingentes de Beneficiários Diretos e Imediatos do projeto 5 . TABELA 2 no : Projeção dos Contingentes de Beneficiários Diretos e Imediatos: do projeto ' É
+2011 800 2.670 3.470 2012 2.300 2.737 5.037 2013 4.500 2.805 7.305 2014 7.250 2.875 10.125 2015 10.483 2.947 13.430 2016 13.171 3.021 16.192 2017 15.165 3.096 18.262 2018 16.459 3.174 19.633 2019 17.151 3.253 20.404 2020 17.346 3.334 20.680 2021 17.399 3.418 20.817 2022 17.423 3.503 20.926 2023 17.441 3.591 21.032 2024 17.459 3.681 21.140 2025 17.476 3.773 21.249 2026 17.494 3.867 21.361 2027 17.511 3.964 21.475 2028 17.529 4.063 21.592 2029 17.546 4.164 21.711 2030 17.564 4.268 21.832 2031 17.582 4.375 21.957 2032 17.599 4.484 22.084 2033 17.617 4.597 22.213 2034 17.634 4.712 22.346 2035 17.652 4.829 22.481 2036 17.670 4.950 22.620 2037 17.687 5.074 22.761 2038 17.705 5.201 22.906 2039 17.723 5.331 23.053 2040 17.740 5.464 23.204
 
-: a 2011 - 2040... hs ANO UNILA IES regionais TOTAL 2011 800 2.670 3.470 2012 2.300 2.737 5.037 2013 4.500 2.805 7.305 2014 7.250 2.875 10.125 2015 10.483 2.947 13.430 2016 13.171 3.021 16.192 2017 15.165 3.096 18.262 2018 16.459 3.174 19.633 2019 17.151 3.253 20.404 2020 17.346 3.334 20.680 2021 17.399 3.418 20.817 2022 17.423 3.503 20.926 2023 17.441 3.591 21.032 2024 17.459 3.681 21.140 2025 17.476 3.773 21.249 2026 17.494 3.867 21.361 2027 17.511 3.964 21.475 2028 17.529 4.063 21.592 2029 17.546 4.164 21.711 2030 17.564 4.268 21.832 2031 17.582 4.375 21.957 2032 17.599 4,484 22.084 2033 17.617 4,597 22.213 2034 17.634 4,712 22.346 2035 17.652 4.829 22.481 2036 17.670 4.950 22.620 2037 17.687 5,074 22.761 2038 17.705 5.201 22.906 2039 17.723 §.331 23.053 2040 17.740 5.464 23.204
+Taxa Média de Crescimento 2,1 2,5 6,8 Anual (2015/2030)
 
-Taxa Média de
+Tabela 3 - Computação do Custo do Portfólio a Custo de Fatores TABELA 3 COMPUTAÇÃO DO CUSTO DO PORTFOLIO A CUSTO DE FATORES
 
-Crescimento
+Valor Valor padrão (p/ Ref usuário) (US$) US$ unit Qtdade/ano US$ ano
 
-Anual 2,1 2,5 6,8
+Opção 1
 
-(2015/2030)
+empréstimos valor de livro / 8 usos-ano 38,5 4,8 24 115,4 acesso portal tarifa/acessos-ano 2,8 45 125,1 sal hora biblio * 0,5 hs*10 assistência em busca usos 20,6 10,3 10 103,1
 
-Tabela 3 - Computação do Custo do Portfólio a Custo de Fatores \
+sal hora biblio * 2,5 hs*4 pesq bibliográfica usos 20,6 51,5 4 206,1 cópias de objetos(pg) R$ 0,13 * 45 *15 txt ano 0,3 675 195,8 TOTAL 745,5
 
-TABELA 3
+Opção 2
 
-COMPUTAGAO DO CUSTO DO PORTFOLIO A CUSTO DE FATORES
+empréstimos valor de livro / 8 usos-ano 38,5 3,2 8,5 27,3 acesso portal tarifa/acessos-ano 2,8 44 122,3 sal hora biblio * 0,5 hs* 8 assistência em busca usos 20,6 10,3 8 82,4
 
-91
+sal hora biblio * 2,5 hs*2 pesq bibliográfica usos 20,6 51,5 2 103,1 cópias de objetos R$ 0,15 * 40 * 29 txt ano 0,1 1160 89,6 TOTAL 424,6
 
-Valor
+Obs.: simulado com a opção (bibliotecas em Brasília) de menor valor; a outra opção (EUA/Europa) funcionaria como limite superior menos
 
-Valor padrão (p/ Ref usuário) (US$) US$ unit Qtdade/ano US$ ano Opção 1 empréstimos valor de livro / 8 usos-ano 38,5 48 24 115,4 acesso portal tarifa/acessos-ano 28 45 125,1 sal hora biblio * 0,5 hs*10 assistência em busca usos 20,6 10,3 10 103,1 sal hora biblio * 2,5 hs*4 pesq bibliográfica usos 20,6 51,5 4 206,1 cópias de objetos(pg) R$ 0,13 * 45 *15 txt ano 0,3 675 195,8 TOTAL 745,5
+534 1.080 1.808 2.630 3,501 4,100 4.425 4.514 4.429 4.224 3.998 3.777 3.568 3.371 3.185 3.009 2.843 2.687 2.539 2.400 2.268 5 80.721 13,45% -19.836
 
-Opção 2 empréstimos valor de livro / 8 usos-ano 38,5 32 85 27,3 acesso portal tarifa/acessos-ano 28 44 122,3 sal hora biblio * 0,5 hs* 8 assisténcia em busca usos 20,6 10,3 8 82,4 sal hora biblio * 2,5 hs*2 pesq bibliográfica usos 20,6 51,5 2 103,1 cópias de objetos R$ 0,15 * 40 * 29 txt ano 0,1 1160 89,6 TOTAL 424,6
+1,063 1,129 1,199 1,274 1,354 1,439 1,529 1,624 1,726 1,834 1,948 2,070 2,199 2,337 2,483 2,638 2,803 2,978 3,164 3,362 572 4 11 60.885 TIR m
 
-Obs.: simulado com a opção (bibliotecas em Brasília) de menor valor; a outra opção (EUA/Europa) funcionaria como limite superior 897% es‘ O'EOT'S 686°ZOT'S DOTOZTT Z6S B09°6T?'T BBT'Ecr'6 £56°T2 3 =SLE'b eesz = TENT oor'z = _zae'e Z’890°8 EbZ'B90B GLTTOZT Z6S veSTOCT Ochorzo = ZEBTZ sorb «= HOS'ZT OZ EST por E'PEOS PPEPEOS 6IbbBIT 765 LLBEBTT ELIZ TILTE bob 9bSZI 6rOL
+Saldo (1000) 567,3 1.219,0 2.168,4 3.351,9 4.741,1 5.899,4 6.763,5 7.331,0 7.643,4 7.745,3 7.787,7 7.818,3 7.847,4 7.876,7 7.906,8 7.937,5 7.969,0 8.001,3 8.034,3 8.068,2 8.103,0
 
-(897 BL6% ETOO'S 6NTTOOB +Z699TT 765 ZEESOT'T ZOT'BOT'S TESTE E90b 6ESLI groz eve'z cost 0'696'L 466896L L896PT'T 76S S60°6PT'T IB9BITO SZbIZ 496E TISZI Lz0z 600'c ge9% SLE6L L6PLEGL SOLTETT 76S vIT'ZEl'T EOTOLO6 ISCTL L98€ PSbLT 9z0z sere esbz 8906L LSL°906'2 SZS'SITT 265 ESESIVI ZELTZO'G GbEIz ELE GLber Seoz Wee Lee’ L'SLBL vbL'9L8'L 16660T 265 668°860'T DEZ'NL6B ObIIZ IME 6SbLI bzoz esse 66T% b'irer secLveL 2STESOT 76S 6S9Z80T 6EMOE6B ZEOIZ TSE IbbZl czar ur 040° EBIBL GhEBIBZ ZSZL90T 76S 099°990'T TOSSsMB 9260z LOSE Ezbit qror eee GT CLBL'L OELUBLL SBWISOT 765 9680S0T GIT6LBB LIBOL SIbE GGT 1207 ver est ESbLL TTSPLL B56SEOT 76S QOE'SEO'T OETTBLB —089°0Z «EEE 9bEZI 0ZOZ ser sur vEPoZ SLEEPI'L LS9OLOT 265 S90'0ZO'T SEOP99B bObOz ESTE ISTZI 60% vIs'y best O'TEEL OTOTECL Z8SS00T 765 O6S'PO0T ZES'9EE'R «ELDEST DIE 6SboT aTOL ser eesT SOLO GOSEMLO 0E/066 Z6S BETO66 GEZPSLL ZMBT «GENE S9TST (TO Ooty 6EbT v'668'S OLE66BS 60946 265 SOS'SL6 L9pSL8'9 Z6T9T TZE ILTET 910 TSE psET TIbl'p SELTDLP T89TOS 65 680196 GIBTOLS OEhET Zb6T Espor sTO 097 prt 6TSEE OIGTSCE BLpzb6 76S 988°9P6 LBE66LD SETor Set OSTL brOz Sos Tt 66T'T pest? beraoTt veres 76S ToBTEs GOGTONE SOEL SOBT COSp ETO O8OT 6ZrT O'6TZ'T G66BITT B6N6I6 Z6S QOT'ETS 969'RET'Z LES LET GOT zIO% ves egot ELOS TIEZ9S STT'906 265 EXS'SO6 OebeLbT Lhe 097 008 TIL seg'6T-
+Saldo 567.311 1.218.999 2.168.424 3.351.910 4.741.138 5.899.370 6.763,509 7,331,010 7.643.378 7.745.272 7,787,730 7.818.349 7.847.388 7.876.744 7.906.757 7.937.497 7.968.994 8.001.269 8.034,344 8.068.243 8.102.989
 
-YSp'ET MIL
+Taxa Interna de Retorno (TIR) Valores em US$ 906.115 919.698 933.484 947.478 961,681 976,097 990,730 1.005.582 1.020.657 1.035.958 1.051.488 1.067.252 1.083.252 1.099.491 1.115.975 1.132.706 1.149.687 1.166.924 1.184.419 .202.176 1.220.200 Total
 
-(0007) ops teor oro asno. sopisusg «LOL Gou/SII VIINN
+TABELA ESTIMATIVAS DE VALOR PRESENTE LÍQUIDO E TAXA INTERNA DE RETORNO (TIR) Custo K 592 592 592 592 592 592 592 592 592 592 592 592 592 592 592 592 592 592 592 592 592
 
-SES GE TELOS S8509 $sn we sosojeA 9pzr == Oltoog ap sojea AUT = souaw dA = dA
+Custo Corrente 905.523 919.106 932.892 946.886 961.089 975.505 990.138 1.004.990 1.020.065 1.035.366 1.050.896 1,066,660 1.082.659 1.098.899 1.115.383 1.132.114 1.149.095 1.166.332 1,183,827 1.201.584 1.219.608
 
-(8002 IX € Wa J ap 2 E So}sNd a SOIdysuaq ap SeEANEWNSS ap SaQsiAaI aseg) (4IL) ONUOLAY Jd VNUALNI VXVL A OaGIndr JLNaISIUA YOTVA Ad SVAILVNILSI
+(Base revisões de estimativas de benefícios e custos a c de f em 3 XI 2008) 424,6 1.473,426 2.138.696 3.101.909 4.299.387 5.702.819 6.875.467 7,754,239 8.336.592 8.664.035 8.781.230 8.839.219 8.885.601 8.930.639 8.976.236 9.022.732 9.070.203 9.118.681 9.168.192 9.218.763 9.270.420 9.323.188 Estimativas de Valor Presente Líquido e Benefícios Diretos
 
-+ viagvL
+707 3.470 5.037 7.305 10.125 13.430 16.192 18.262 19.633 20.404 20.680 20.817 20.926 21.032 21.140 21.249 21.361 21.475 21.592 21.711 21.832 21.957
 
-(UIL) cu10j2y Sp eusaqUT Exel o opinbn aquesaitg JOJ2A Op Seageunsa - p ejoqei £6 tzz'o8
+Valor de Portfolio IES/Reg 2.670 2.737 2.805 2.875 2.947 3.021 3.096 3.174 3.253 3.334 3.418 3.503 3,591 3.681 3.773 3.867 3.964 4.063 4.164 4.268 4.375
 
-TIS'T ost est
+Tabela 4 - 800 2.300 4.500 7.250 10.483 13.171 15,165 16.459 17.151 17.346 17.399 17.423 17.441 17.459 17.476 17.494 17.511 17.529 17.546 17.564 17.582 UNILA
 
-Test bIL'T
+2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026 2027 2028 2029 2030 2031 2.144 2.027 1.917 1.813 1.714 1.621 1.533 1.450 1.611 80.721 . 3,795 4,0324,284 4,552 4,837 5,139 5,460 5,801 5,251 δ
 
-EIS'T
+8.138,6 8.175,18.212,5 8.250,9 8.330,6 8.372,0 8.414,4 8.457,9 8.138.604 8.175.113 8.212.541 8.250.9148.290.2588.330.6008.371.967 8.414.388 8.457.893
 
-LT6'T
+1.238.494 1.257.063 1.275.910 1.295.039 1.314.456 1.334.164 1.354.168 1.374.471 1.395.079 592 592 592 592 592 592 592 592 592
 
-£20°7 bee
+1.237.902 1.256.470 1.275.317 1.294.447 1,313,864 1.333.572 1.353.575 1.373.879 1.394.487
 
-Ts2’s
+9.377.098 9.432.175 9,488,451 9.545.953 9.604.714 9.664.764 9.726.135 9.788.859 9.852.972 22.084 22.213 22.346 22.620 22.906 23.053 8′9 22.481 22.761 23.204 4.484 4.597 4.712 4.829 4.950 5.074 5.201 5.331 2,5 17.599 17.61717.634 17.652 17.670 17.687 17.705 17.723 17.740 2,1 (2015/2030) 2032 2033 2034 2035 2036 2037 2038 2039 2040 11 Inv 19,836 Payback 534 1.614 3.422 6.052 9.553 13.654 18.078 22.592 27.021 31.245 35.243 39.020 42.588 45.959 49.144 52.153
 
-Tos’S
+8 menos ш anos anos anos
 
-096'S
+\sim Φ ; 534 3 60.885 13,45% -19.836 1.080 1.808 2.630 3.501 4.100 4.425 4.514 4.429 4.224 3.998 3.777 3.568 3.371 3.185 3.009
 
-6ET'S
+2019 2018 2022 П 41.049 1,063 1,129 1,199 1,274 1,354 1,439 1,529 1,624 1,726 1,834 1,948 2,070 2,199 2,337 2,483 2,638 Ϊ Z
 
-LE8'b css 38z'b 2e0'b
+567,3 1.219,0 2.168,4 3.351,9 4.741,1 5.899,4 6.763,5 7.331,0 7.643,4 7.745,3 7,787,7 7.818,3 7.847,4 7.876,7 7.906,8 7.937,5 Payback: Payback: Payback: Saldo (1000)
 
-S64'€
+48.863 60.651 24.459 567.311 1,218,999 2.168.424 3.351.910 4.741.138 5.899.370 6.763.509 7.331.010 7.643.378 7.745.272 7.787.730 7.818.349 7.847.388 7.876.744 7.906.757 7.937.497 Saldo
 
-(og0z/stoz)
+Taxa Interna de Retorno (TIR) 906.115 919.698 933.484 947.478 961.681 976.097 990.730 1.005.582 1.020.657 1.035.958 1.051.488 1.067.252 1.083.252 1.099.491 1.115.975 1.132.706
 
-8'9 sz Vz ma 6'LSh'8 €68'2Gb'8 620'56€'T 26S L8rP6ET TLETSL'6 Pozer ops ObZ'Zl oboz brip's eeetrps IZb'pre't 76S 6Z8°ELET 6S8'882'6 €S0°€Z TEE'S EZL°LZT 6E0Z O'Z/£'8 L96T/£'8 89T'PSE'T 76S GLSESE'T SET97L'E 906°22 = T0z'S SOL'ZT = BENZ 9'orE'8 OO9'DEE'S POTPEE'T 76S TS EEET +9L'b99'6 I92'tz LOS L89'L1 = LENZ £'06Z°8 BSTOSTS 9ShPTE'T 76S POBETE’T PIZ'PO96 0z9°7Z 0s6+ 02921 9E0L 60ST'8 PIGOST'8 G6EO'S6Z'T 26S Lop'p6e'T ESGSPS'6 T8bzz es» TS9z1 = SEOZ S'ZIT's TIbSTITS OT6SLT 26S LTESLTT Tst'eeb'6 9PETL ZIP PEL teoz T'SZT'8 ELTSZT'S €S0LSTI 76S OLb'9S7'T SLT'ZEp'6 EIUTL L6S'b LI9ZT £Eoz 9'BET'B +POSBEI'S b6b'8EZT 76S ZOG'ZEZ'T B60'LL€'6 vsotz tab 66SZ1 teor ta
+Valores em US$ Total
 
-ZA des
+DE RETORNO (TIR) 11,03% VPL cai a: VPL cai a: VPL cai a:
 
-OE
+6,31% 592 592 592 592 592 592 592 592 592 592 592 592 592 592 592 592
 
-EST'TS 600'€ seg'z S'zE6'L L6b'LE6L 9O0Z'CETT 26S PIT'ZETT t0Z'0Z0'6 T9ETS L98°E v6 LT 9202 ppl 6b S8Te csb'z 8'906' £52°906'L SL6'STE'T les ESE'STT'T CEL 'cco6 6be' Te ELLE 9LH'ZI $202 6S6'Sb TLOE Lec'z L'9L8°L we 9L8°L T6t'660'T 76S 668°860'T 9€2'9Z6'8 Opt te T89'€ 6S¢°2T teor sBs'cr 89s'€ 66T'Z b'Lb8'£ B8E'Z4B'Z eSZ°€80'T 76S 6S9°780'T 6€9'0€6'8 2e0'Te T6S'€ Ter dt €70Z O0z0'6€ LlrE 0Z0'z E'BTB'Z 6PE'STS'Z etS2°Z90'T tes 099°990'T TO9's88'8 976°02 €0S"€ Ech'zr troz Ebe'se 866°E 8b6'T LLBLL 0EZ'282'L 88h TSO'T Z6s 968'050'T 6T7'6E8'S £T8°02 STIPE 66€'ZT Tcoz Sspete bear tes'T E'SdL'L CLesbi'L 8S6°SE0'T les 99€'SEO'T oce'Tez's 08902 pees Ove’ dT 0z0z T20°Lz 6cb'> 92Z'T EPL BLE'EP9'Z 259°020'T tes S90'020'T seo'bos's +ob'oz ESTE TST'Zi 6TOZ cost a bIS'd beat 0'TEE'Z OTO'TEE'Z 285'S00'T 26S 066'b00'T tos'sct'8 €€9°6T terre 6sp'9T 810Z 820°ST Stee 67S'T S’€92'9 605°€92'9 O€2°066 ces 8€T'066 6ET'bSL'L 97ST 960'€ S9T'ST £102 PSSET 00T'+ 6Eb't »'668'5 02€'668'5 £60'926 tes SOs'sZ6 L9p'SL8'9 T6T'aT TZ0'€ TLE ET 9TOZ ESS'6; : TOS'E +se'T Vib.’ BET Tbl’b T89°T96 c6s 680'T96 6T8°Z02'S Ocb'et Lo6°T €8r'ot ST0z es0'9 0E9'z PLT'T 6'TSE'E OT6'TSE'€ Ble Lye 26S 988'°9b6 L8E°667'P SeT‘oT ses OsT'L +IOZ vw terre 808'T 66T'T v'BoT'T versar tevcr6 ces 76876 606°TOT'E soc'Z sos 00s'p ETOZ
+a) 12,91% Custo K
 
-+IST Q80'T 62r'T 0'6TZ'T 666'8T7'T 869°6T6 6S 9OT’6T6 969'BET'Z LEO'S LELT 0oe'e TIoZ ves ves €90'T E'Z95 TI£'Z9S STT'906 Z6s €TS's06 Seb ELV'T OLb'E 0£9°% 008 TIOZ
+Custo Corrente 905.523 919.106 932.892 946.886 961.089 975.505 990.138 1.004.990 1.020.065 1.035.366 1.050.896 1.066.660 1.082.659 1.098.899 1.115.383 1.132.114
 
-9EB'6T-
+424,6 1.473.426 2.138.696 3,101,909 4.299.387 5.702.819 6.875.467 7.754.239 8.336.592 8.664.035 8.781.230 8.839.219 8.885,601 8.930,639 8.976,236 9.022.732 9.070.203
 
-»pegied SPET WIL
+Benefícios Diretos
 
-(oo0T) ajuauoy sojand oples oples 1eq0L NM oysno oJsn3 sopyaueg LOL u/sal WIINN
+TABELA 5 - Estimativas de Valor Presente Líquido ESTIMATIVAS DE VALOR PRESENTE LÍQUIDO E TAXA INTERNA
 
-$SN Wo Salo[eA 9'pzb O1103340g ap JOJEA
+현 3.470 5.037 7.305 10.125 13.430 16,192 18.262 19.633 20,404 20.680 20.817 20.926 21.032 21.140 21.249 21.361
 
-9€8'6T s88'09 6v0'Tr
+b) com aumento de 20% nos custos totais: TIR cai para c) com redução de 40% no valor dos benefícios cai para (Base revisões de estimativas de benefícios e custos a c de f em 1 XI 2008) Valor de Portfolio
 
-Aur sououw dA = WA (3002 IX T Wa 3 ap 2 E soysNd a SopIjauaq ap SEAgeLugsa ap sagsind aseg) soue TI TTOL Dpegied 6sb'bz PIC TA %IE’9 ested [22 soloyauaq Sop JOJCA OU 90 ap ORSnpa. UIO> (2 soue 9 gl0z mpeqhed 59°09 te le dA %T6'ZT esed Ie ULL 21270} SOJSND sou 9,07 op OJUaUINe WD (q soue 4 610z rypeqded cog'sb 22 122 dA %EO'TT eJed 1e> MIL IEJojuo!p eu 96ST op OeSnpai wos (e SPEGAE Sp CANEWNSa > oPepiliqisuas op osljeuy Ly (4LL) ONSOLIU Jd VNHILNE VXVL A oarnor ALNASIUd HOTVA Ad SVAILVWELSA - S VISEVL z
+Análise de Sensibilidade e Estimativa de Payback a) com redução de 15% na clientela: TIR cai para IES/R 2.670 2.737 2.805 2.875 2.947 3.021 3.096 3.174 3.253 3.334 3.418 3.503 3.591 3.681 3.773 3.867
 
-(ULL) ous0}0y Op BUJDJUT exes 9 Opinb] 9qussa.d JOJ2A ap SeAgeunsa - S WIaaVL b6
+800 2.300 4.500 7.250 10.483 13.171 15.165 16.459 17.151 17.346 17.399 17.423 17.441 17.459 17.476 17.494 UNILA
 
-SdWODINO SOU apepiligisuas eys3 Opuesuaduos zanjey ‘soSiasas snas ap esolpuadsip siew apepijenh e no 'sojsno ap soyuawine e enNsisas 'ojuejua ON (O asaiodiy eu dc ep oxiege 2Je YLL ens 4Iznpa. tuspod anb ‘sauuooyno snas sou sagônpai e jaAlsues Sle 2 ojafoJd sonb 2195ns oplbal eu EoISEG Oeseonpa ap SoJossajoJd sop sagSeayijenb se aiqos opssnaJaday sossaJba sop oeSewuos ep apepijenb ap sieiouaJajip e sepeloosse ouJ0Jal ap sexe} Se aiqos epuENnyul
+TABELA 5 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026 2.843 2.687 2.539 2.400 2.268 2.144 2.027 1.917 1.813 1.714 1.621 1.533 1.450 1.611 60.885
 
-SIBUODIPY seHoYypaN soInauaq ap ojojuod op Jojea O opuguBa oJpenb op oyuewej no souejes - oeSe1ado ap sojsno opuetIpA
+2,803 2,978 3,164 3,362 3,572 3,795 4,032 4,284 4,552 4,837 5,139 5,460 5,801 5,251 talvez compensando esta
 
-PjequaIp ep oyuewe OPUBLIBA opepIjqisuos op osijeuy
+7.969,0 8.001,3 8.034,3 8.068,2 8.103,0 8.138,6 8.175,1 8.212,5 8.250,9 8.290,3 8.330,6 8.372,0 8.414,4 8.457,9
 
-S9'9 = 9/8
+7.968.994 8.001.269 8.034.344 8.068.243 8.102.989 8.138.604 8.175.113 8.212.541 8.250.914 8.290.258 8.330.600 8.371.967 8.414.388 8.457.893 que podem reduzir sua TIR até abaixo da TJLP na hipótese c) ade mais dispendiosa de seus serviços,
 
-Etr) letal
+1.149.687 1.166.924 1.184.419 1.202.176 1.220.200 1.238.494 1.257.063 1.275.910 1.295.039 1.314.456 1.334.164 1.354.168 1.374.471 1.395.079 ção Benefício/Custo Sócio-econômica 592 592 592 592 592 592 592 592 592 592 592 592 592 592 educação básica na região
 
-PDILUQUODI-0120S 0ISNJ /0DIfaUDg 0BÍejoy
+Rela Influência sobre as taxas de retorno associadas a diferenciais de qualidade da formação dos egressos 1.149,095 1.166.332 1.183.827 1.201.584 1.219.608 1.237,902 1.256.470 1.275.317 1.294.447 1.313.864 1.333.572 1.353.575 1.373.879 1.394.487
 
-S88'09 =dA
+9.118.681 9.168.192 9.218.763 9.270.420 9.323.188 9.377.098 9.432.175 9.488.451 9.545.953 9.604.714 9.664.764 9.726.135 9.788.859 9.852.972 variando custos de operação - salários ou tamanho do quadro variando o valor do portfólio de benefícios Repercussão sobre as qualificações dos professores de Projeto é mais sensível a reduções nos seus outcomes, No entanto, resistiria a aumentos de custos, ou a qualid
 
-Ti9't TS2’S s'sp's E6B'LSP'B 6/0'S6E'T es L8b' PET CL6°2S8°6 poc'Ec pop's 0bL'L Ov0e OTT'6Z ost'T TOS's b'pIb'e ese brb's IZhpzet 26S 628'€ELET 6S8°882'°6 €SO°ES TESS €tL°2T 6€02 099°22 EES'T 094's o'zze's L96'TLE'B B9TPSET 6S SLS°ESET SET97L'6 906'tz Toes SOL*LT 807 LOV9L Teo 6ET'S 9'oce'g O09'0EE'S = POT PEE'T ces CLS EEET b92'499'6 ToZ'te pzo's 89°21 £02 SOS*bL bizt LE8'p £'062'8 8S2'062°S = OSPPTE'T 26S poset bTL'y09°6 ozo°ce 0s6'p 029°ZT 9€0c TELL ETS'T tss'» s'ose's PT6OST's 6E0'S6CT 26S Lop v62'T €S6°SbS°6 Teb'cz 628't 25941 SEOZ 6L6°02 ZT6'T +ez'p S'cir's Tiscic'ê OTESLCT 26S LTESL2'T TSP’88r'6 OES cizt bE9ZT +EOZ 290'69 £20°% ZE0"b T'szr'e ELT'SZI'B €90'4S0'1 76S OLb'9S7'T SLV'CEP'S Eze .65't LT9'LT €£07 Seo'Z9 pels s6Z’e 9'8ET'S bos'ser's GP 8E7'T 26S 206 ZETT 860'Z2€'6 +Bo'ze ter 66S'ZI ceor 068°79 897% CLS o'cor's 686'c01'8 .00C'0CCT 76S 809°6TZ'T asT'EcE'6 LS6 TT Ste'p 285'Z1 TED troco 00b'z coe'E 2'890°8 Ebc'890'8 9ZT'TOTT ces +8S'TOT'T OztozT'6 ces'Tc 89e't +9S'ZT 0€0e ter'os 6ES'T boT'€ e'peo's Pre bros STHP8TT 76S LEB E8T'T E9L'BIC'6 FELT? polo 9bS°ZT 6207 €89°4s L89°% 826'7 €’T00'8 692'T00'8 ZE 99TT 76S CEE SOT T Z6L'S9T6 ces Te £90'p 6es'z1 8202 966" Ps eve'e cog'z 0'696' b66'896'Z Z89'6PI'T 26S S60'6PT'T T89'8TT'6 SLb'Iz +96'€ TIS'ZI £202 s6
+21.475 21.592 21.711 21.832 21.957 22.084 22.213 22.346 22.481 22.620 22.761 22.906 23.053 23.204 Análise de Sensibilidade variando tamanho da clientela sensibilidade nos outcomes 3.964 4.063 4.164 4.268 4.375 4.484 4.597 4.712 4.829 4.950 5.074 5.201 5.331 5.464 \Sigma [B/(1+i)^{J}] / \Sigma [C/(1+i)^{J}]B/C = 6,65 Melhorias Adicionais Sugere que:
 
-+ p º Ministério do Planejamento, Orçamento e Gestão +
+17.511 17.529 17.546 17.564 17.582 17.599 17.617 17.634 17.652 17.670 17.687 17.705 17.723 17.740
 
-— Secretaria de Planejamento e Investimentos Estratégicos MERCOSUR
+2027 2028 2029 2030 2031 2032 2033 2034 2035 2036 2037 2038 2039 2040 Ministério do Planejamento, Orçamento e Gestão Secretaria de Planejamento e Investimentos Estratégicos MERCOSUR
 
-REFERENCIAS BIBLIOGRAFICAS
+REFERÊNCIAS BIBLIOGRÁFICAS
 
 Daniel D. Barron et al. The Economic Impact of Public Libraries on South Carolina. Executive Summary, The School of Library and Information Science - University of South Carolina, 2005
 
-Fernando de Holanda Barbosa Filho & Samuel Pesséa. Retorno da Educação no Brasil, São Paulo, Instituto Futuro Brasil, 2006 (Estudos IFB)
+Fernando de Holanda Barbosa Filho & Samuel Pessôa. Retorno da Educação no Brasil, São Paulo, Instituto Futuro Brasil, 2006 (Estudos IFB)
 
 Glen E. Holt (Coord) . Public Library Benefits Valuation Study Final Report, Institute of Museum and Library Services, April 2001
 
-José-Marie Griffiths et al . Taxpayer Return on Investment in Florida Public Libraries: Summary Report, State Library and Archives of Florida, September 2004
+José-Marie Griffiths et al . Taxpayer Return on Investment in Florida Public Libraries: Summary Report, State Library and Archives of Florida, September
 
-Maria da Penha Franco Sampaio & Clarice Muhlethaler de Souza Impacto dos projetos financiados para as bibliotecas universitarias da UFF, Natal, XIII Seminario
+Maria da Penha Franco Sampaio & Clarice Muhlethaler de Souza Impacto dos projetos financiados para as bibliotecas universitárias da UFF, Natal, XIII Seminário Nacional de Bibliotecas Universitárias/III Simpósio de Diretores de Bibliotecas Universitárias da América Latina e Caribe, 2004
 
-Naciona! de Bibliotecas Universitárias/III Simpósio de Diretores de Bibliotecas Universitárias da América Latina e Caribe, 2004
+AM ZW
