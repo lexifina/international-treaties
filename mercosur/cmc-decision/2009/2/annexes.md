@@ -1212,7 +1212,7 @@ América Latina
 
 7.1 Contexto educacional latinoamericano
 
-O projeto da BIBLIOTECA UNILA & IMEA, embora tenha como foco principal a rede de universidades da AUGM, formada por 22 universidades públicas dos países do MERCOSUL, tem um campo de abrangência mais ampla em termos latinoamericanos. Nesta perspectiva, é importante referir a ampla oferta de ensino superior na América Latina a partir da própria evolução do sistema na região.
+O projeto da BIBLIOTECA UNILA & IMEA, embora tenha como foco principal a rede de universidades da AUGM, formada por 22 universidades públicas dos países do MERCOSUL, tem um campo de abrangência mais ampla em termos latino-americanos. Nesta perspectiva, é importante referir a ampla oferta de ensino superior na América Latina a partir da própria evolução do sistema na região.
 
 Na Conferencia Mundial de Paris (1998), a América Latina mostrou sua liderança internacional, com inúmeras propostas que foram fundamentais para a configuração das orientações centrais do importante evento a partir de diagnósticos que tem relação direta com o objeto de nosso projeto, especialmente quando são analisadas dentre as tendências da educação superior na Região duas tendências relevantes: de um lado, notável expansão da matrícula estudantil e, de outro, a persistência de desigualdades para a democratização do conhecimento. Neste sentido, apesar desta expansão, em varios países as taxas de escolarização pós-secundarias estavam longe de atingir a cobertura e as qualidades requeridas para os processos de globalização, regionalização e abertura das economias para alcançar uma verdadeira democratização do conhecimento. Daf a Conferência Regional de Educação Superior da América Latina e Caribe (CRES, 1996) ter recomendado que “as instituições de educação superior devem adotar estrutura organizativas e estratégias educativas que lhes confiram um alto grau de agilidade e flexibilidade, assim como a rapidez de resposta e antecipação necessária para encarar criativa e eficientemente um futuro incerto” (Tunnerman, p.14-15).
 
@@ -1324,13 +1324,13 @@ COMISSÃO DE IMPLANTAÇÃO DA UNIVERSIDADE FEDERAL
 
 INSTITUTO MERCOSUL DE ESTUDOS AVANÇADOS (IMEA)
 
-O INSTITUTO MERCOSUL DE ESTUDOS AVANCADOS (IMEA) será a unidade da UNILA de altos estudos, com vocação internacional e inserção latinoamericana, instalado em sede própria (4.000 m2), no prédio a ser compartilhado com a Biblioteca LATINITAS (14.000 m2), como parte integrante do projeto arquitetônico de Oscar Niemeyer para o Campus da UNILA, ambos financiados pelo FOCEM.
+O INSTITUTO MERCOSUL DE ESTUDOS AVANCADOS (IMEA) será a unidade da UNILA de altos estudos, com vocação internacional e inserção latino-americana, instalado em sede própria (4.000 m2), no prédio a ser compartilhado com a Biblioteca LATINITAS (14.000 m2), como parte integrante do projeto arquitetônico de Oscar Niemeyer para o Campus da UNILA, ambos financiados pelo FOCEM.
 
 I. ATRIBUICOES
 
 O IMEA, como órgão da UNILA, terá como atribuição principat constituir-se no laboratório para a elaboração e definição das linhas de pesquisa, do ensino de graduação e de pós-graduação e extensão da Universidade e seu espaço de reflexão institucional e planejamento estratégico, tendo como foco a integração regional por meio do conhecimento compartilhado nos campos das ciências e engenharias, humanidades, ciências sociais e aplicadas, letras e artes.
 
-Suas atribuições serão desdobradas em várias atividades estratégicas para a construção do perfil! da UNILA como universidade sem fronteiras e vocação latinoamericana, aberta ao dialogo em escala mundial como uma universidade para o século XXI na perspectiva da sociedade do conhecimento.
+Suas atribuições serão desdobradas em várias atividades estratégicas para a construção do perfil! da UNILA como universidade sem fronteiras e vocação latino-americana, aberta ao dialogo em escala mundial como uma universidade para o século XXI na perspectiva da sociedade do conhecimento.
 
 = planejar a articulação entre o espaço físico do campus da UNILA, sua estruturação acadêmica e seu projeto político-pedagógico dentro de uma concepção contemporânea ao seu tempo, com o objetivo precipuo de contribuir, por meio da convivência intelectual e democrática, para a formação dos futuros atores da integração continental em todas as suas dimensões;
 
@@ -1338,7 +1338,7 @@ Suas atribuições serão desdobradas em várias atividades estratégicas para a
 
 * formar quadros de alto nível para impulsionar o desenvolvimento da América Latina como instência de reflexão prospectiva e produção de conhecimentos tp IR para subsidiar a construção dos novos cenários diante dos impasses gerados pela crise do capitalismo.
 
-= interagir com o centro de documentação da Biblioteca da UNILA e desta na difusão das suas atividades e produção cientifica para a rede de universidades associadas, organismos governamentais, latinoamericanos e internacionais gerando uma sinergia permanente entre ambos
+= interagir com o centro de documentação da Biblioteca da UNILA e desta na difusão das suas atividades e produção cientifica para a rede de universidades associadas, organismos governamentais, latino-americanos e internacionais gerando uma sinergia permanente entre ambos
 
 II - VOCACÃO
 
@@ -1346,7 +1346,7 @@ O IMEA terá uma dupla vocação:
 
 » contribuir, dentro de suas atribuições, para o desenvolvimento institucional e acadêmico-cientifico da UNILA que, enquanto universidade bilingue, terá seu eixo de atuação no plano internacional, aberta em igualdade de condições para professores e estudantes brasileiros e dos demais países da América Latina
 
-= atender, com qualidade acadêmica e inclusão social, a demanda por educação | superior na tríplice fronteira argentino-brasileira e paraguaia e nos diferentes , países latinoamericanos, por meio de uma instituição internacional de estudos avançados, em todos os campos do conhecimento estratégicos para a região;
+= atender, com qualidade acadêmica e inclusão social, a demanda por educação | superior na tríplice fronteira argentino-brasileira e paraguaia e nos diferentes , países latino-americanos, por meio de uma instituição internacional de estudos avançados, em todos os campos do conhecimento estratégicos para a região;
 
 III - OBJETIVOS ESPECIFICOS
 
@@ -1362,13 +1362,13 @@ III - OBJETIVOS ESPECIFICOS
 
 | universidades da região, a formação de professores e estudantes, em cursos de pós-graduação e pesquisas de ponta, visando contribuir para a sua qualificação em termos acadêmicos, científicos e profissionais para atender as demandas de suas respectivas regiões;
 
-= desenvolver seu trabalho acadêmico-cientifico em cooperação com centros de ensino e pesquisa nacionais e internacionais, com a vocação de formar, desde a graduação, quadros acadêmicos, científicos e lideranças para construção da integração latinoamericana;
+= desenvolver seu trabalho acadêmico-cientifico em cooperação com centros de ensino e pesquisa nacionais e internacionais, com a vocação de formar, desde a graduação, quadros acadêmicos, científicos e lideranças para construção da integração latino-americana;
 
 = oferecer, além de sua vocação para o intercambio e cooperação com instituições nacionais, latino-americanas e internacionais, cursos regulares, seminários especializados, conferencias sobre temas inovadores em cooperação com instituições universitárias brasileiras e dos países latino-americados, com o objetivo de estimular a mobilidade de professores e estudantes.
 
 IV — ESTRUTURA
 
-O IMEA será formado, em sua fase de implantação por dois órgãos principais: = por um Conselho Consultivo (CONSULTIN), de abrangência latinoamericana, presidido pelo Presidente da CI-UNILA, com a atribuições de planejamento institucional, acadêmico e de avaliação do IMEA, que deverá propor diretrizes e orientações visando estabelecer as bases das áreas acadêmico-cientificas inovadoras e estratégicas para a América Latina, articulando a pesquisa interdisciplinar avançada e o ensino de pós-graduação e graduação
+O IMEA será formado, em sua fase de implantação por dois órgãos principais: = por um Conselho Consultivo (CONSULTIN), de abrangência latino-americana, presidido pelo Presidente da CI-UNILA, com a atribuições de planejamento institucional, acadêmico e de avaliação do IMEA, que deverá propor diretrizes e orientações visando estabelecer as bases das áreas acadêmico-cientificas inovadoras e estratégicas para a América Latina, articulando a pesquisa interdisciplinar avançada e o ensino de pós-graduação e graduação
 
 * por Cátedras Latino-Americanas (CATELAM), nos diferentes campos do saber visando reunir no IMEA um grupo sênior de humanistas, cientistas ou literatos de alto nível, associados a um grupo de recém-doutores (Prodoc), para organizar e implementar em torno das mesma as atividades de pesquisa associadas ao ensino graduado e pos-graduado, realizar conferencias, debates públicos, cursos e seminários avançados, presenciais e virtuais, a serem difundidos por meio de tele-conferencias para rede de instituições universitárias parceiras e abertas ao publico interessado
 
@@ -1390,7 +1390,7 @@ Implantação e Operação do Projeto
 
 Faz-se a construção do quadro geral de custos/dispêndios do projeto a partir de dois vetores: o de investimentos para implantação e o de operação/manutenção do complexo de serviços da BIUNILA.
 
-O primeiro é constituído a partir das previsões de edificações e infraestruturas para instalar a BIUNILA e dos equipamentos, parque de tecnologia de informação e comunicação e mobiliários destinados a seu funcionamento futuro. Segundo o projeto arquitetônico e urbanístico, será necessário alocar US$ 16 milhões ao primeiro propósito e outros US$ 5 milhões ao segundo; além de US$ 1 milhão em atividades de assessoramento especializado nesta fase de implantação. Estes valores, em suas respectivas alocações específicas, serão tomados em conta na construção dos custos de capital de operação.
+O primeiro é constituído a partir das previsões de edificações e infra-estruturas para instalar a BIUNILA e dos equipamentos, parque de tecnologia de informação e comunicação e mobiliários destinados a seu funcionamento futuro. Segundo o projeto arquitetônico e urbanístico, será necessário alocar US$ 16 milhões ao primeiro propósito e outros US$ 5 milhões ao segundo; além de US$ 1 milhão em atividades de assessoramento especializado nesta fase de implantação. Estes valores, em suas respectivas alocações específicas, serão tomados em conta na construção dos custos de capital de operação.
 
 O segundo - custos de operação - se compõe justamente da adição destes custos de capital aos de operação corrente.
 
