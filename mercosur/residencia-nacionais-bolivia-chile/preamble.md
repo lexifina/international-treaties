@@ -164,7 +164,7 @@ MERCOSUR MERCOSUR
 
 6. DIREITO DOS FILHOS DOS IMIGRANTES: Os filhos dos imigrantes, que houverem nascido no território de uma das Partes, terão direito a ter um nome, ao registro de seu nascimento e a ter uma nacionalidade, em conformidade com as respectivas legislações internas.
 
-Os filhos dos imigrantes gozarão, no território das Partes, do direito fundamental de acesso à educação em condições de igualdade com os nacionais do pais de recepção. O acesso às instituições de ensino pré-escolar ou às escolas públicas não poderá ser negado ou limitarse a circunstancial situação irregular de permanência dos pais.
+Os filhos dos imigrantes gozarão, no território das Partes, do direito fundamental de acesso à educação em condições de igualdade com os nacionais do pais de recepção. O acesso às instituições de ensino pré-escolar ou às escolas públicas não poderá ser negado ou limitar-se a circunstancial situação irregular de permanência dos pais.
 
 Artigo 10
 
