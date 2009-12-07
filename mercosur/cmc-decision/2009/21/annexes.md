@@ -892,7 +892,7 @@ Eletrônico de Dados
 
 (EDI) (CPC 7523**)
 
-5) Fac-símile avançado, incluindo “store-and-forward” e “store-and-retrieve” (CPC
+5) Facsímile avançado, incluindo “store-and-forward” e “store-and-retrieve” (CPC
 
 7523**)
 
@@ -944,7 +944,7 @@ SETOR OU SUB- LIMITAÇÕES LIMITAÇÕES COMPROMISSOS SETOR AO ACESSO A MERCADOS 
 
 37 Modos de prestação: 1) Prestação Transfronteiriça 2) Consumo no Exterior 3) Presença Comercial 4) Presença de Pessoas Físicas
 
-SETOR OU SUB- LIMITAÇÕES LIMITAÇÕES COMPROMISSOS SETOR AO ACESSO A MERCADOS AO TRATAMENTO NACIONAL ADICIONAIS programação. A produção no Brasil de obra audiovisual estrangeira deve ser comunicada a órgão regulador, e sua produção ou adaptação deverá realizarse mediante contrato com empresa produtora brasileira
+SETOR OU SUB- LIMITAÇÕES LIMITAÇÕES COMPROMISSOS SETOR AO ACESSO A MERCADOS AO TRATAMENTO NACIONAL ADICIONAIS programação. A produção no Brasil de obra audiovisual estrangeira deve ser comunicada a órgão regulador, e sua produção ou adaptação deverá realizar-se mediante contrato com empresa produtora brasileira
 
 4) A produção, no Brasil, de obra 2) Nenhuma cinematográfica e videofonográfica estrangeira deverá ser realizada mediante contrato com empresa produtora brasileira, que será a responsável pela produção perante as leis brasileiras .
 
@@ -2508,11 +2508,11 @@ A seguinte lista de compromissos específicos substitui os compromissos consigna
 
 2.C. b. Serviços de transmissão de dados com comutação de pacotes (CCP 7523 ), c. Serviços de transmissão de dados com comutação de circuitos (CCP 7523 ),
 
-2.C. f. Serviços de fac-símile (CCP 7521 + 7529 ),
+2.C. f. Serviços de facsímile (CCP 7521 + 7529 ),
 
 2.C. g. Serviços de circuitos privados alugados (CCP 7522 + 7523 ),
 
-2.C. h. Correio eletrônico (CCP 7523 ), i. Correio de voz (CCP7523), j. Extração de informação online e de banco de dados (CCP 7523), k. Serviços de intercâmbio eletrônico de dados IED (CCP 7523).Serviços de fac-símile ampliados/ de valor agregado, incluídos os de armazenamento e retransmissão e os de armazenamento e recuperação (CCP 7523)
+2.C. h. Correio eletrônico (CCP 7523 ), i. Correio de voz (CCP7523), j. Extração de informação online e de banco de dados (CCP 7523), k. Serviços de intercâmbio eletrônico de dados IED (CCP 7523).Serviços de facsímile ampliados/ de valor agregado, incluídos os de armazenamento e retransmissão e os de armazenamento e recuperação (CCP 7523)
 
 2.D.d. Serviços de transmissão de som e imagens (CCP 7524 ).
 
@@ -2936,7 +2936,7 @@ b. Serviços de comunicação de 1) Nenhuma 1) Nenhuma dados por comutação de 
 
 c. Serviços de comunicação de 4) Não consolidado, exceto o indicado nos 4) Não consolidado, exceto o indicado dados por comutação de circuitos compromissos horizontais nos compromissos horizontais (CCP 7523 )
 
-f. Serviços de fac-símile 1) Nenhuma 1) Nenhuma (CCP 7521 + 7529 ) 2) Nenhuma 2) Nenhuma
+f. Serviços de facsímile 1) Nenhuma 1) Nenhuma (CCP 7521 + 7529 ) 2) Nenhuma 2) Nenhuma
 
 3) Nenhuma 3) Nenhuma
 
@@ -2956,7 +2956,7 @@ i. Correio de voz 3) Nenhuma 3) Nenhuma (CCP7523) 4) Não Consolidado, exceto o 
 
 k. Serviços de intercâmbio eletrônico de dados EDI (CCP 7523
 
-l. Serviços de fac-símile ampliados/ de valor agregado, incluídos os de armazenagem e retransmissão e os de armazenagem e recuperação (CCP 7523 )
+l. Serviços de facsímile ampliados/ de valor agregado, incluídos os de armazenagem e retransmissão e os de armazenagem e recuperação (CCP 7523 )
 
 m. Conversão de códigos e 1) Não consolidado 1) Não consolidado protocolos (CCP n.d.) 2) Não consolidado 2) Não consolidado
 
@@ -4110,7 +4110,7 @@ Uruguai e a República Federativa do Brasil sobre transporte marítimo estabelec
 
 4. Não consolidado
 
-b. Serviços de leasing ou aluguel de 1. Em caso de tratarse de um condomínio, o 1. Os proprietários de aeronaves, para aeronaves sem tripulação 83104 requisito de domicílio deverá verificarse a solicitar matrícula das mesmas, deverão ter respeito dos 51% do valor da aeronave. domicílio na República. Sem prejuízo do 2. Nenhuma expresso requisito domiciliário, as aeronaves 3. Em caso de tratarse de um condomínio, o de empresas nacionais deverão ter matrícula requisito de domicílio deverá verificarse a uruguaia. No entanto, excepcionalmente, a respeito dos 51% do valor da aeronave. fim de garantir a prestação dos serviços ou 4. Não consolidado, exceto para o indicado por razões de conveniência nacional, a nos compromissos horizontais. autoridade aeronáutica poderá permitir a utilização de aeronaves de matrícula estrangeira.
+b. Serviços de leasing ou aluguel de 1. Em caso de tratar-se de um condomínio, o 1. Os proprietários de aeronaves, para aeronaves sem tripulação 83104 requisito de domicílio deverá verificarse a solicitar matrícula das mesmas, deverão ter respeito dos 51% do valor da aeronave. domicílio na República. Sem prejuízo do 2. Nenhuma expresso requisito domiciliário, as aeronaves 3. Em caso de tratar-se de um condomínio, o de empresas nacionais deverão ter matrícula requisito de domicílio deverá verificarse a uruguaia. No entanto, excepcionalmente, a respeito dos 51% do valor da aeronave. fim de garantir a prestação dos serviços ou 4. Não consolidado, exceto para o indicado por razões de conveniência nacional, a nos compromissos horizontais. autoridade aeronáutica poderá permitir a utilização de aeronaves de matrícula estrangeira.
 
 Nas aeronaves nacionais só poderão exercer funções os cidadãos uruguaios, salvo disposição expressa em contrário da autoridade competente.
 
@@ -4414,9 +4414,9 @@ d. Serviços de telex (CCP 7523**) 1, 2 , 3 e 4. Monopólio da Antel. 1, 2 , 3 e
 
 e. Serviços de telégrafo (CCP 75232**) 1, 2 , 3 e 4. Monopólio da Antel. 1, 2 , 3 e 4. Monopólio da Antel.
 
-f. Serviços de fac-símile (CCP 1 e 3 Nenhum, salvo as prestações 1 e 3 Nenhuma, salvo as prestações decorrentes 7521**+7529**) decorrentes dos serviços de dos serviços de telecomunicações que suportam telecomunicações que suportam o serviço de o serviço de fac-símile.
+f. Serviços de facsímile (CCP 1 e 3 Nenhum, salvo as prestações 1 e 3 Nenhuma, salvo as prestações decorrentes 7521**+7529**) decorrentes dos serviços de dos serviços de telecomunicações que suportam telecomunicações que suportam o serviço de o serviço de facsímile.
 
-fac-símile. 2. Nenhuma
+facsímile. 2. Nenhuma
 
 2. Nenhuma 4 Não consolidado, exceto para o indicado nos 4 Não consolidado, exceto para o indicado compromissos horizontais.
 
@@ -4478,9 +4478,9 @@ Antel. Antel.
 
 4. Não consolidado, exceto para o indicado 4. Não consolidado, exceto para o indicado nos nos compromissos horizontais. compromissos horizontais.
 
-l. Serviços de fac-símile ampliados/de valor 1 e 3 Nenhuma, salvo as prestações 1 e 3 Nenhuma, salvo as prestações decorrentes adicionado, incluídos os de decorrentes dos serviços de dos serviços de telecomunicações que suportam armazenamento e comunicação e os de telecomunicações que suportam o serviço de o serviço de fac-símile.
+l. Serviços de facsímile ampliados/de valor 1 e 3 Nenhuma, salvo as prestações 1 e 3 Nenhuma, salvo as prestações decorrentes adicionado, incluídos os de decorrentes dos serviços de dos serviços de telecomunicações que suportam armazenamento e comunicação e os de telecomunicações que suportam o serviço de o serviço de facsímile.
 
-armazenamento e recuperação CCP fac-símile. 2. Nenhuma 7523** 2. Nenhuma 4 Não consolidado, exceto para o indicado nos 4 Não consolidado, exceto para o indicado compromissos horizontais.
+armazenamento e recuperação CCP facsímile. 2. Nenhuma 7523** 2. Nenhuma 4 Não consolidado, exceto para o indicado nos 4 Não consolidado, exceto para o indicado compromissos horizontais.
 
 nos compromissos horizontais.
 
