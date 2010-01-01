@@ -1,0 +1,5 @@
+# FINAL PROTOCOL TO THE UNIVERSAL POSTAL CONVENTION
+
+FINAL PROTOCOL TO THE UNIVERSAL POSTAL CONVENTION · 15 articles · <https://assets.publishing.service.gov.uk/media/5a74ad14ed915d0e8e39a20e/7968.pdf>
+
+In this record from 2010-01-01: day of entry into force, from the Netherlands treaty database.
