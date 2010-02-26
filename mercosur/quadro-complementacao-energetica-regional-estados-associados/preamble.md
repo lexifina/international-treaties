@@ -22,7 +22,7 @@ RATIFICANDO o direito dos países de administrar soberanamente seus recursos ene
 
 CONSIDERANDO
 
-1.:O Tratado de Montevidéu de 1980, que cria a Associação Latinoamericana de Integração (ALADI), a qual tem por fim o estabelecimento de um mercado comum latinoamericano.
+1.:O Tratado de Montevidéu de 1980, que cria a Associação Latino-americana de Integração (ALADI), a qual tem por fim o estabelecimento de um mercado comum latinoamericano.
 
 2. O Tratado de Assunção, de 26 de março de 1991, pelo qual as partes contratantes resolvem criar o Mercado Comum do Sul (MERCOSUL).
 
