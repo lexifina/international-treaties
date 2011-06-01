@@ -34,6 +34,6 @@ Considering that the Convention on Mutual Administrative Assistance in Tax Matte
 
 Considering that a new cooperative environment has emerged since the Convention was concluded;
 
-Considering that it is desirable that a multilateral instrument is made available to allow the widest number of States to obtain the benefit of the new cooperative environment and at the same time to implement the highest international standards of cooperation in the tax field;
+Considering that it is desirable that a multilateral instrument is made available to allow the widest number of States to obtain the benefit of the new co-operative environment and at the same time to implement the highest international standards of cooperation in the tax field;
 
 Have agreed as follows:
