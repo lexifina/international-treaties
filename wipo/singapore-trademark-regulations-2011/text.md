@@ -64,7 +64,7 @@ Manner of Indicating Names and Addresses
 
 52 Regulations Under the Singapore Treaty
 
-(c) The indication of an address may contain a telephone number, a telefacsimile number and an email address and, for the purposes of correspondence, an address different from the address indicated under subparagraph (a).
+(c) The indication of an address may contain a telephone number, a telefacsimile number and an e-mail address and, for the purposes of correspondence, an address different from the address indicated under subparagraph (a).
 
 (d) Subparagraphs (a) and (c) shall apply, mutatis mutandis, to addresses for service.
 
