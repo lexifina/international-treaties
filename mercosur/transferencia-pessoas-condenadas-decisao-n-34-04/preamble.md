@@ -72,7 +72,7 @@ INFORMAÇÃO ÀS PESSOAS CONDENADAS
 
 ARTIGO 4º
 
-1. - Cada Estado parte do presente Acordo informará o conteudo deste Acordo a toda pessoa condenada que possa beneficiarse de sua aplicação.
+1. - Cada Estado parte do presente Acordo informará o conteudo deste Acordo a toda pessoa condenada que possa beneficiar-se de sua aplicação.
 
 2. - Os Estados partes do presente Acordo manterão a pessoa condenada informada da tramitação da sua solicitação de transferência.
 
