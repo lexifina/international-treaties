@@ -268,7 +268,7 @@ Aspectos Vinculados à Segurança
 
 As autoridades da Gendarmaria Nacional da República Argentina e da Polícia Nacional da Bolívia desenvolverão os trabalhos que por lei e seus regulamentos lhes corresponderem em suas respectivas jurisdições, bem como aquelas funções que, sendo próprias de outros serviços, possam assumir na forma prevista pela lei.
 
-As instalações, construções e demais infraestruturas do Contratista, dentro da Área do Projeto, constituirão propriedade privada deste, e as autoridades de segurança ingressarão na mencionada área quando o exercício de suas funções o exigir, de conformidade com os procedimentos e as faculdades estabelecidos nas respectivas legislações. Fora de tais circunstâncias, deverão contar com autorização e coordenar-se com o Contratista.
+As instalações, construções e demais infra-estruturas do Contratista, dentro da Área do Projeto, constituirão propriedade privada deste, e as autoridades de segurança ingressarão na mencionada área quando o exercício de suas funções o exigir, de conformidade com os procedimentos e as faculdades estabelecidos nas respectivas legislações. Fora de tais circunstâncias, deverão contar com autorização e coordenar-se com o Contratista.
 
 Artigo 18
 
