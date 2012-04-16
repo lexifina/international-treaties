@@ -560,7 +560,7 @@ Artículo 9
 
 Contrato de Obra Pública. Comitente y Contratista
 
-El Contrato Internacional de Obra Pública será suscripto porla Republica Argentina, en su carácter de Comitente, representada por el Sr. Ministro de Planificación F ederal, Inversión Pública y Servicios, y por el Adjudicatario de la Licitación, en su carácter de Contratista, representado Por su respectivo Representante Legal.
+El Contrato Internacional de Obra Pública será suscripto por-la Republica Argentina, en su carácter de Comitente, representada por el Sr. Ministro de Planificación F ederal, Inversión Pública y Servicios, y por el Adjudicatario de la Licitación, en su carácter de Contratista, representado Por su respectivo Representante Legal.
 
 LEGISLACIÓN APLICABLE
 
