@@ -14,7 +14,7 @@ RECONHECENDO a necessidade de proteger de maneira especial os setores pobres, qu
 
 CONSIDERANDO a necessidade de contar com um instrumento jurídico de cooperação para prevenir, mitigar, responder imediatamente e recuperar em casos de emergências ambientais;
 
-CONVENCIDOS de que a cooperação e assistência mútua, o intercâmbio de informações e a definição de riscos comuns entre os Estados Parte são de vital importância para a segurança regional e que as ações operativas neste âmbito devem realizarse de forma coordenada e conjunta na ocorrência de emergências ambientais;
+CONVENCIDOS de que a cooperação e assistência mútua, o intercâmbio de informações e a definição de riscos comuns entre os Estados Parte são de vital importância para a segurança regional e que as ações operativas neste âmbito devem realizar-se de forma coordenada e conjunta na ocorrência de emergências ambientais;
 
 NA CERTEZA de que a solidariedade e a boa vizinhança são manifestadas especialmente frente a emergências ambientais e que para isso é preciso estabelecer procedimentos que permitam atuar com maior eficácia, rapidez e previsibilidade;
 
