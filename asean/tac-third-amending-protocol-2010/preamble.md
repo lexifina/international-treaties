@@ -12,7 +12,7 @@ Presented to Parliament by the Secretary of State for Foreign and Commonwealth A
 
 Cm 8294 £6.25 © Crown copyright 2012
 
-You may re-use this information (not including logos) free of charge in any format or medium, under the terms of the Open Government Licence. To view this licence, visit http://www.nationalarchives.gov.uk/doc/open-government-licence/ or write to the Information Policy Team, The National Archives, Kew, London TW9 4DU, or e-mail: psi@nationalarchives.gsi.gov.uk.
+You may re-use this information (not including logos) free of charge in any format or medium, under the terms of the Open Government Licence. To view this licence, visit http://www.nationalarchives.gov.uk/doc/open-government-licence/ or write to the Information Policy Team, The National Archives, Kew, London TW9 4DU, or email: psi@nationalarchives.gsi.gov.uk.
 
 Any enquiries regarding this publication should be sent to us at Treaty Section, Foreign and Commonwealth Office, King Charles Street, London, SW1A 2AH
 
