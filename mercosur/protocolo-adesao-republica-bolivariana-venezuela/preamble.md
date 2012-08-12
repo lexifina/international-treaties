@@ -12,7 +12,7 @@ REAFIRMANDO os principios e objetivos do Tratado de Montevidéu de 1980 e do Tra
 
 VISTO o Acordo Quadro para a Adesão da República Bolivariana da Venezuela ao MERCOSUL, subscrito em 8 de dezembro de 2005;
 
-REAFIRMANDO a importância da adesão da República Bolivariana da Venezuela ao MERCOSUL para a consolidação do processo de integração da América do Sul no contexto da integração latinoamericana;
+REAFIRMANDO a importância da adesão da República Bolivariana da Venezuela ao MERCOSUL para a consolidação do processo de integração da América do Sul no contexto da integração latino-americana;
 
 CONSIDERANDO que o processo de integração deve ser um instrumento para promover o desenvolvimento integral, enfrentar a pobreza e a exclusão social e baseado na complementação, na solidaridade e na cooperação;
 
@@ -652,7 +652,7 @@ Declaração, Certificação e Comprovação
 
 ARTIGO DÉCIMO PRIMEIRO
 
-Para que a importação dos produtos originários dos Estados Partes possa beneficiarse das reduções de gravames e restrições outorgadas entre si, na documentação correspondente às exportações de tais produtos deverá constar eclaração que certifique o cumprimento dos requisitos de é t etêcidos de acordo com o disposto no Capítulo anterior EXA
+Para que a importação dos produtos originários dos Estados Partes possa beneficiar-se das reduções de gravames e restrições outorgadas entre si, na documentação correspondente às exportações de tais produtos deverá constar eclaração que certifique o cumprimento dos requisitos de é t etêcidos de acordo com o disposto no Capítulo anterior EXA
 
 ARTIGO DÉCIMO SEGUNDO
 
@@ -916,7 +916,7 @@ wen i ec a em e aê —— o: ii ci e mem mt me e E A o MERCOSUR ===" EEE = MERC
 
 IV - Negociar e firmar acordos em nome do Mercosul com terceiros países, grupos de países ¢ organizações internacionais. Estas funções podem ser delegadas ao Grupo Mercado (Comum por mandato expresso, nas condições estipuladas no inciso VII do artigo 14;
 
-Vv - Manifestarse sobre as propostas que lhe sejam elevadas pelo Grupo Mercado Comum;
+Vv - Manifestar-se sobre as propostas que lhe sejam elevadas pelo Grupo Mercado Comum;
 
 VI - Criar reuniões de ministros e pronunciarse sobre os acordos que lhe sejam remetidos pelas mesmas;
 
@@ -978,7 +978,7 @@ IV - Fixar programas de trabalho que assegurem avanços para o estabelecimento d
 
 VY - Criar, modificar ou extinguir órgãos tais como subgrupos de trabalho e reuniões especializadas, para O cumprimento de seus objetivos;
 
-VI - Manifestarse sobre as propostas ou recomendações que lhe forem submetidas pelos demais órgãos do Mercosul no Ambito de suas competências;
+VI - Manifestar-se sobre as propostas ou recomendações que lhe forem submetidas pelos demais órgãos do Mercosul no Ambito de suas competências;
 
 VII - Negociar, com a participação de representantes de todos os Estados Partes. por delegação expressa do Conselho do Mercado Comum e dentro dos limites estabelecidos em mandatos específicos concedidos para esse fim, acordos em nome do Mercosul com terceiros paises, grupos de países € organismos internacionais. O Grupo Mercado Comum, quando dispuser de mandato para tal fim, procederá à assinatura dos mencionados acordos. O Grupo Mercado Comum, quando autorizado pelo Conselho do Mercado Comum, poderá delegar os referidos poderes à Comissão de Comércio do Mercosul,
 
@@ -1436,7 +1436,7 @@ Estado reclamado não observar, no prazo previsto no Artigo 6, 0 disposto na dec
 
 Mercosul
 
-O Tribunal Arbitral, antes da emissão de seu Laudo, deverá, se assim solicitar o Estado reclamante, manifestarse, no prazo de até quinze (15) dias após sua constituição, sobre as medidas provisórias que considere apropriadas, nas condições estipuladas pelo Artigo 18 do Protocolo de Brasília + + à oa PME
+O Tribunal Arbitral, antes da emissão de seu Laudo, deverá, se assim solicitar o Estado reclamante, manifestar-se, no prazo de até quinze (15) dias após sua constituição, sobre as medidas provisórias que considere apropriadas, nas condições estipuladas pelo Artigo 18 do Protocolo de Brasília + + à oa PME
 
 DO DO TT qd
 
@@ -1730,7 +1730,7 @@ A lista para a designação do quinto árbitro conformar-se-á com oito (8) inte
 
 4. Os Estados Partes, de comum acordo, poderão definir outros critérios para a designação do quinto árbitro.
 
-5. Pelo menos três (3) meses antes do término do mandato dos árbitros, os Estados Partes deverão manifestarse a respeito de sua renovação ou propor novos candidatos,
+5. Pelo menos três (3) meses antes do término do mandato dos árbitros, os Estados Partes deverão manifestar-se a respeito de sua renovação ou propor novos candidatos,
 
 6. Caso expire o mandato de um árbitro que esteja atuando em uma controvérsia, este deverá permanecer em função até sua conclusão.
 
@@ -1948,7 +1948,7 @@ Artigo 38
 
 Sede
 
-A sede do Tribunal Arbitral Permanente de Revisão será a cidade de Assunção. Não obstante, por razões fundamentadas, o Tribunal poderá reunirse, excepcionalmente, em outras cidades do Mercosul. Os Tribunais Arbitrais Ad Hoc poderão reunirse em qualquer cidade dos Estados Partes do Mercosul.
+A sede do Tribunal Arbitral Permanente de Revisão será a cidade de Assunção. Não obstante, por razões fundamentadas, o Tribunal poderá reunir-se, excepcionalmente, em outras cidades do Mercosul. Os Tribunais Arbitrais Ad Hoc poderão reunir-se em qualquer cidade dos Estados Partes do Mercosul.
 
 CAPÍTULO XI
 
