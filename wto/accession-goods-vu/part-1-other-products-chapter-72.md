@@ -1,0 +1,235 @@
+# Schedule CLXIII — Schedule of Concessions and Commitments on Goods of Republic of Vanuatu: Part I, other products: chapter 72
+
+| HS code | Description | Bound rate at date of accession | Initial negotiating rights | Other duties and charges |
+| --- | --- | --- | --- | --- |
+| 72 | Iron and steel |  |  |  |
+| 7201 | Pig iron and spiegeleisen in pigs, blocks or other primary forms. |  |  |  |
+| 72011000 | - Non-alloy pig iron containing by weight 0.5% or less of phosphorus | 40 |  | 0 |
+| 72012000 | - Non-alloy pig iron containing by weight more than 0.5% of phosphorus | 40 |  | 0 |
+| 72015000 | - Alloy pig iron; spiegeleisen | 40 |  | 0 |
+| 7202 | Ferro-alloys. |  |  |  |
+| 72021 | - Ferro-manganese: |  |  |  |
+| 72021100 | -- Containing by weight more than 2% of carbon | 40 |  | 0 |
+| 72021900 | -- Other | 40 |  | 0 |
+| 72022 | - Ferro-silicon: |  |  |  |
+| 72022100 | -- Containing by weight more than 55% of silicon | 40 |  | 0 |
+| 72022900 | -- Other | 40 |  | 0 |
+| 72023000 | - Ferro-silico-manganese | 40 |  | 0 |
+| 72024 | - Ferro-chromium: |  |  |  |
+| 72024100 | -- Containing by weight more than 4% of carbon | 40 |  | 0 |
+| 72024900 | -- Other | 40 |  | 0 |
+| 72025000 | - Ferro-silico-chromium | 40 |  | 0 |
+| 72026000 | - Ferro-nickel | 40 |  | 0 |
+| 72027000 | - Ferro-molybdenum | 40 |  | 0 |
+| 72028000 | - Ferro-tungsten and ferro-silico-tungsten | 40 |  | 0 |
+| 72029 | - Other: |  |  |  |
+| 72029100 | -- Ferro-titanium and ferro-silico-titanium | 40 |  | 0 |
+| 72029200 | -- Ferro-vanadium | 40 |  | 0 |
+| 72029300 | -- Ferro-niobium | 40 |  | 0 |
+| 72029900 | -- Other | 40 |  | 0 |
+| 7203 | Ferrous products obtained by direct reduction of iron ore and other spongy ferrous products, in lumps, pellets or similar forms; iron having a minimum purity by weight of 99.94%, in lumps, pellets or similar forms. |  |  |  |
+| 72031000 | - Ferrous products obtained by direct reduction of iron ore | 40 |  | 0 |
+| 72039000 | - Other | 40 |  | 0 |
+| 7204 | Ferrous waste and scrap; remelting scrap ingots of iron or steel. |  |  |  |
+| 72041000 | - Waste and scrap of cast iron | 40 |  | 0 |
+| 72042 | - Waste and scrap of alloy steel: |  |  |  |
+| 72042100 | -- Of stainless steel | 40 |  | 0 |
+| 72042900 | -- Other | 40 |  | 0 |
+| 72043000 | - Waste and scrap of tinned iron or steel | 40 |  | 0 |
+| 72044 | - Other waste and scrap: |  |  |  |
+| 72044100 | -- Turnings, shavings, chips, milling waste, sawdust, filings, trimmings and stampings, whether or not in bundles | 40 |  | 0 |
+| 72044900 | -- Other | 40 |  | 0 |
+| 72045000 | - Remelting scrap ingots | 40 |  | 0 |
+| 7205 | Granules and powders, of pig iron, spiegeleisen, iron or steel. |  |  |  |
+| 72051000 | - Granules | 40 |  | 0 |
+| 72052 | - Powders: |  |  |  |
+| 72052100 | -- Of alloy steel | 40 |  | 0 |
+| 72052900 | -- Other | 40 |  | 0 |
+| 7206 | Iron and non-alloy steel in ingots or other primary forms (excluding iron of heading 72.03). |  |  |  |
+| 72061000 | - Ingots | 40 |  | 0 |
+| 72069000 | - Other | 40 |  | 0 |
+| 7207 | Semi-finished products of iron or non-alloy steel. |  |  |  |
+| 72071 | - Containing by weight less than 0.25% of carbon: |  |  |  |
+| 72071100 | -- Of rectangular (including square) cross-section, the width measuring less than twice the thickness | 40 |  | 0 |
+| 72071200 | -- Other, of rectangular (other than square) cross-section | 40 |  | 0 |
+| 72071900 | -- Other | 40 |  | 0 |
+| 72072000 | - Containing by weight 0.25% or more of carbon | 40 |  | 0 |
+| 7208 | Flat-rolled products of iron or non-alloy steel, of a width of 600 mm or more, hot-rolled, not clad, plated or coated. |  |  |  |
+| 72081000 | - In coils, not further worked than hot-rolled, with patterns in relief | 40 | NZ | 0 |
+| 72082 | - Other, in coils, not further worked than hot-rolled, pickled: |  |  |  |
+| 72082500 | -- Of a thickness of 4.75 mm or more | 40 | NZ | 0 |
+| 72082600 | -- Of a thickness of 3 mm or more but less than 4.75 mm | 40 | NZ | 0 |
+| 72082700 | -- Of a thickness of less than 3 mm | 40 | NZ | 0 |
+| 72083 | - Other, in coils, not further worked than hot-rolled: |  |  |  |
+| 72083600 | -- Of a thickness exceeding 10 mm | 40 | NZ | 0 |
+| 72083700 | -- Of a thickness of 4.75 mm or more but not exceeding 10 mm | 40 | NZ | 0 |
+| 72083800 | -- Of a thickness of 3 mm or more but less than 4.75 mm | 40 | NZ | 0 |
+| 72083900 | -- Of a thickness of less than 3 mm | 40 | NZ | 0 |
+| 72084000 | - Not in coils, not further worked than hot-rolled, with patterns in relief | 40 | NZ | 0 |
+| 72085 | - Other, not in coils, not further worked than hot-rolled : |  |  |  |
+| 72085100 | -- Of a thickness exceeding 10 mm | 40 | NZ | 0 |
+| 72085200 | -- Of a thickness of 4.75 mm or more but not exceeding 10 mm | 40 | NZ | 0 |
+| 72085300 | -- Of a thickness of 3 mm or more but less than 4.75 mm | 40 | NZ | 0 |
+| 72085400 | -- Of a thickness of less than 3 mm | 40 | NZ | 0 |
+| 72089000 | - Other | 40 | NZ | 0 |
+| 7209 | Flat-rolled products of iron or non-alloy steel, of a width of 600 mm or more, cold-rolled (cold-reduced), not clad, plated or coated. |  |  |  |
+| 72091 | - In coils, not further worked than cold-rolled (cold-reduced): |  |  |  |
+| 72091500 | -- Of a thickness of 3 mm or more | 40 |  | 0 |
+| 72091600 | -- Of a thickness exceeding 1 mm but less than 3 mm | 40 |  | 0 |
+| 72091700 | -- Of a thickness of 0.5 mm or more but not exceeding 1 mm | 40 |  | 0 |
+| 72091800 | -- Of a thickness of less than 0.5 mm | 40 |  | 0 |
+| 72092 | - Not in coils, not further worked than cold-rolled (cold-reduced): |  |  |  |
+| 72092500 | -- Of a thickness of 3 mm or more | 40 |  | 0 |
+| 72092600 | -- Of a thickness exceeding 1 mm but less than 3 mm | 40 |  | 0 |
+| 72092700 | -- Of a thickness of 0.5 mm or more but not exceeding 1 mm | 40 |  | 0 |
+| 72092800 | -- Of a thickness of less than 0.5 mm | 40 |  | 0 |
+| 72099000 | - Other | 40 |  | 0 |
+| 7210 | Flat-rolled products of iron or non-alloy steel, of a width of 600 mm or more, clad, plated or coated. |  |  |  |
+| 72101 | - Plated or coated with tin: |  |  |  |
+| 72101100 | -- Of a thickness of 0.5 mm or more | 20 | JP,NZ | 0 |
+| 72101200 | -- Of a thickness of less than 0.5 mm | 20 | JP,NZ | 0 |
+| 72102000 | - Plated or coated with lead, including terne-plate | 20 | JP,NZ | 0 |
+| 72103000 | - Electrolytically plated or coated with zinc | 20 | JP,NZ | 0 |
+| 72104 | - Otherwise plated or coated with zinc: |  |  |  |
+| 72104100 | -- Corrugated | 20 | JP,NZ | 0 |
+| 72104900 | -- Other | 20 | JP,NZ | 0 |
+| 72105000 | - Plated or coated with chromium oxides or with chromium and chromium oxides | 20 | NZ | 0 |
+| 72106 | - Plated or coated with aluminium: |  |  |  |
+| 72106100 | -- Plated or coated with aluminium-zinc alloys | 20 | NZ | 0 |
+| 72106900 | -- Other | 20 | NZ | 0 |
+| 72107000 | - Painted, varnished or coated with plastics | 20 | NZ,AU | 0 |
+| 72109000 | - Other | 20 | NZ,AU | 0 |
+| 7211 | Flat-rolled products of iron or non-alloy steel, of a width of less than 600 mm, not clad, plated or coated. |  |  |  |
+| 72111 | - Not further worked than hot-rolled: |  |  |  |
+| 72111300 | -- Rolled on four faces or in a closed box pass, of a width exceeding 150 mm and a thickness of not less than 4 mm, not in coils and without patterns in relief | 40 |  | 0 |
+| 72111400 | -- Other, of a thickness of 4.75 mm or more | 40 |  | 0 |
+| 72111900 | -- Other | 40 |  | 0 |
+| 72112 | - Not further worked than cold-rolled (cold-reduced): |  |  |  |
+| 72112300 | -- Containing by weight less than 0.25% of carbon | 40 |  | 0 |
+| 72112900 | -- Other | 40 |  | 0 |
+| 72119000 | - Other | 40 |  | 0 |
+| 7212 | Flat-rolled products of iron or non-alloy steel, of a width of less than 600 mm, clad, plated or coated. |  |  |  |
+| 72121000 | - Plated or coated with tin | 40 |  | 0 |
+| 72122000 | - Electrolytically plated or coated with zinc | 40 |  | 0 |
+| 72123000 | - Otherwise plated or coated with zinc | 40 |  | 0 |
+| 72124000 | - Painted, varnished or coated with plastics | 40 |  | 0 |
+| 72125000 | - Otherwise plated or coated | 40 |  | 0 |
+| 72126000 | - Clad | 40 |  | 0 |
+| 7213 | Bars and rods, hot-rolled, in irregularly wound coils, of iron or non-alloy steel. |  |  |  |
+| 72131000 | - Containing indentations, ribs, grooves or other deformations produced during the rolling process | 40 |  | 0 |
+| 72132000 | - Other, of free-cutting steel | 40 |  | 0 |
+| 72139 | - Other: |  |  |  |
+| 72139100 | -- Of circular cross-section measuring less than 14 mm in diameter | 40 |  | 0 |
+| 72139900 | -- Other | 40 |  | 0 |
+| 7214 | Other bars and rods of iron or non-alloy steel, not further worked than forged, hot-rolled, hot-drawn or hot-extruded, but including those twisted after rolling. |  |  |  |
+| 72141000 | - Forged | 40 | NZ | 0 |
+| 72142000 | - Containing indentations, ribs, grooves or other deformations produced during the rolling process or twisted after rolling | 40 | NZ | 0 |
+| 72143000 | - Other, of free-cutting steel | 40 | NZ | 0 |
+| 72149 | - Other: |  |  |  |
+| 72149100 | -- Of rectangular (other than square) cross-section | 40 | NZ | 0 |
+| 72149900 | -- Other | 40 | NZ | 0 |
+| 7215 | Other bars and rods of iron or non-alloy steel. |  |  |  |
+| 72151000 | - Of free-cutting steel, not further worked than cold-formed or cold-finished | 40 |  | 0 |
+| 72155000 | - Other, not further worked than cold-formed or cold-finished | 40 |  | 0 |
+| 72159000 | - Other | 40 |  | 0 |
+| 7216 | Angles, shapes and sections of iron or non-alloy steel. |  |  |  |
+| 72161000 | - U, I or H sections, not further worked than hot-rolled, hot-drawn or extruded, of a height of less than 80 mm | 40 |  | 0 |
+| 72162 | - L or T sections, not further worked than hot-rolled, hot-drawn or extruded, of a height of less than 80 mm: |  |  |  |
+| 72162100 | -- L sections | 40 |  | 0 |
+| 72162200 | -- T sections | 40 |  | 0 |
+| 72163 | - U, I or H sections, not further worked than hot-rolled, hot-drawn or extruded of a height of 80 mm or more: |  |  |  |
+| 72163100 | -- U sections | 40 |  | 0 |
+| 72163200 | -- I sections | 40 |  | 0 |
+| 72163300 | -- H sections | 40 |  | 0 |
+| 72164000 | - L or T sections, not further worked than hot-rolled, hot-drawn or extruded, of a height of 80 mm or more | 40 |  | 0 |
+| 72165000 | - Other angles, shapes and sections, not further worked than hot-rolled, hot-drawn or extruded | 40 |  | 0 |
+| 72166 | - Angles, shapes and sections, not further worked than cold-formed or cold-finished: |  |  |  |
+| 72166100 | -- Obtained from flat-rolled products | 40 |  | 0 |
+| 72166900 | -- Other | 40 |  | 0 |
+| 72169 | - Other: |  |  |  |
+| 72169100 | -- Cold-formed or cold-finished from flat-rolled products | 40 |  | 0 |
+| 72169900 | -- Other | 40 |  | 0 |
+| 7217 | Wire of iron or non-alloy steel. |  |  |  |
+| 72171000 | - Not plated or coated, whether or not polished | 40 |  | 0 |
+| 72172000 | - Plated or coated with zinc | 40 |  | 0 |
+| 72173000 | - Plated or coated with other base metals | 40 |  | 0 |
+| 72179000 | - Other | 40 |  | 0 |
+| 7218 | Stainless steel in ingots or other primary forms; semi-finished products of stainless steel. |  |  |  |
+| 72181000 | - Ingots and other primary forms | 40 |  | 0 |
+| 72189 | - Other: |  |  |  |
+| 72189100 | -- Of rectangular (other than square) cross-section | 40 |  | 0 |
+| 72189900 | -- Other | 40 |  | 0 |
+| 7219 | Flat-rolled products of stainless steel, of a width of 600 mm or more. |  |  |  |
+| 72191 | - Not further worked than hot-rolled, in coils: |  |  |  |
+| 72191100 | -- Of a thickness exceeding 10 mm | 40 |  | 0 |
+| 72191200 | -- Of a thickness of 4.75 mm or more but not exceeding 10 mm | 40 |  | 0 |
+| 72191300 | -- Of a thickness of 3 mm or more but less than 4.75 mm | 40 |  | 0 |
+| 72191400 | -- Of a thickness of less than 3 mm | 40 |  | 0 |
+| 72192 | - Not further worked than hot-rolled, not in coils: |  |  |  |
+| 72192100 | -- Of a thickness exceeding 10 mm | 40 |  | 0 |
+| 72192200 | -- Of a thickness of 4.75 mm or more but not exceeding 10 mm | 40 |  | 0 |
+| 72192300 | -- Of a thickness of 3 mm or more but less than 4.75 mm | 40 |  | 0 |
+| 72192400 | -- Of a thickness of less than 3 mm | 40 |  | 0 |
+| 72193 | - Not further worked than cold-rolled (cold-reduced): |  |  |  |
+| 72193100 | -- Of a thickness of 4.75 mm or more | 40 |  | 0 |
+| 72193200 | -- Of a thickness of 3 mm or more but less than 4.75 mm | 40 |  | 0 |
+| 72193300 | -- Of a thickness exceeding 1 mm but less than 3 mm | 40 |  | 0 |
+| 72193400 | -- Of a thickness of 0.5 mm or more but not exceeding 1 mm | 40 |  | 0 |
+| 72193500 | -- Of a thickness of less than 0.5 mm | 40 |  | 0 |
+| 72199000 | - Other | 40 |  | 0 |
+| 7220 | Flat-rolled products of stainless steel, of a width of less than 600 mm. |  |  |  |
+| 72201 | - Not further worked than hot-rolled: |  |  |  |
+| 72201100 | -- Of a thickness of 4.75 mm or more | 40 |  | 0 |
+| 72201200 | -- Of a thickness of less than 4.75 mm | 40 |  | 0 |
+| 72202000 | - Not further worked than cold-rolled (cold-reduced) | 40 |  | 0 |
+| 72209000 | - Other | 40 |  | 0 |
+| 7221 | Bars and rods, hot-rolled, in irregularly wound coils, of stainless steel. |  |  |  |
+| 72210000 | Bars and rods, hot-rolled, in irregularly wound coils, of stainless steel. | 40 |  | 0 |
+| 7222 | Other bars and rods of stainless steel; angles, shapes and sections of stainless steel. |  |  |  |
+| 72221 | - Bars and rods, not further worked than hot-rolled, hot-drawn or extruded: |  |  |  |
+| 72221100 | -- Of circular cross-section | 40 |  | 0 |
+| 72221900 | -- Other | 40 |  | 0 |
+| 72222000 | - Bars and rods, not further worked than cold-formed or cold-finished | 40 |  | 0 |
+| 72223000 | - Other bars and rods | 40 |  | 0 |
+| 72224000 | - Angles, shapes and sections | 40 |  | 0 |
+| 7223 | Wire of stainless steel. |  |  |  |
+| 72230000 | Wire of stainless steel. | 40 |  | 0 |
+| 7224 | Other alloy steel in ingots or other primary forms; semi-finished products of other alloy steel. |  |  |  |
+| 72241000 | - Ingots and other primary forms | 40 |  | 0 |
+| 72249000 | - Other | 40 |  | 0 |
+| 7225 | Flat-rolled products of other alloy steel, of a width of 600 mm or more. |  |  |  |
+| 72251 | - Of silicon-electrical steel: |  |  |  |
+| 72251100 | -- Grain-oriented | 40 |  | 0 |
+| 72251900 | -- Other | 40 |  | 0 |
+| 72253000 | - Other, not further worked than hot-rolled, in coils | 40 |  | 0 |
+| 72254000 | - Other, not further worked than hot-rolled, not in coils | 40 |  | 0 |
+| 72255000 | - Other, not further worked than cold-rolled (cold-reduced) | 40 |  | 0 |
+| 72259 | - Other: |  |  |  |
+| 72259100 | -- Electrolytically plated or coated with zinc | 40 |  | 0 |
+| 72259200 | -- Otherwise plated or coated with zinc | 40 |  | 0 |
+| 72259900 | -- Other | 40 |  | 0 |
+| 7226 | Flat-rolled products of other alloy steel, of a width of less than 600 mm. |  |  |  |
+| 72261 | - Of silicon-electrical steel: |  |  |  |
+| 72261100 | -- Grain-oriented | 40 |  | 0 |
+| 72261900 | -- Other | 40 |  | 0 |
+| 72262000 | - Of high speed steel | 40 |  | 0 |
+| 72269 | - Other: |  |  |  |
+| 72269100 | -- Not further worked than hot-rolled | 40 |  | 0 |
+| 72269200 | -- Not further worked than cold-rolled (cold-reduced) | 40 |  | 0 |
+| 72269900 | -- Other | 40 |  | 0 |
+| 7227 | Bars and rods, hot-rolled, in irregularly wound coils, of other alloy steel. |  |  |  |
+| 72271000 | - Of high speed steel | 40 |  | 0 |
+| 72272000 | - Of silico-manganese steel | 40 |  | 0 |
+| 72279000 | - Other | 40 |  | 0 |
+| 7228 | Other bars and rods of other alloy steel; angles, shapes and sections, of other alloy steel; hollow drill bars and rods, of alloy or non-alloy steel. |  |  |  |
+| 72281000 | - Bars and rods, of high speed steel | 40 |  | 0 |
+| 72282000 | - Bars and rods, of silico-manganese steel | 40 |  | 0 |
+| 72283000 | - Other bars and rods, not further worked than hot-rolled, hot-drawn or extruded | 40 |  | 0 |
+| 72284000 | - Other bars and rods, not further worked than forged | 40 |  | 0 |
+| 72285000 | - Other bars and rods, not further worked than cold-formed or cold-finished | 40 |  | 0 |
+| 72286000 | - Other bars and rods | 40 |  | 0 |
+| 72287000 | - Angles, shapes and sections | 40 |  | 0 |
+| 72288000 | - Hollow drill bars and rods | 40 |  | 0 |
+| 7229 | Wire of other alloy steel. |  |  |  |
+| 72292000 | - Of silico-manganese steel | 40 |  | 0 |
+| 72299000 | - Other | 40 |  | 0 |
