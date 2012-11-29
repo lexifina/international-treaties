@@ -12,7 +12,7 @@ SAARC AGREEMENT ON TRADE IN SERVICES (SATIS)
 
 2. Negotiations for schedule of specific commitments shall take place keeping in view the national policy objectives, the level of development and the size of economies of contracting states both overall and in individual sectors.
 
-3. In light of the priority accorded to services by all contracting States, the Agreement shall progressively cover liberalization of trade in services with broad-based and deeper coverage of majority of services sectors/subsectors with a view to fulfilling the objectives of Article V of GATS.
+3. In light of the priority accorded to services by all contracting States, the Agreement shall progressively cover liberalization of trade in services with broad-based and deeper coverage of majority of services sectors/sub-sectors with a view to fulfilling the objectives of Article V of GATS.
 
 4. A positive list approach shall be followed. Negotiations for specific commitments for progressive liberalization would be based on o'request-and-offer" approach.
 
