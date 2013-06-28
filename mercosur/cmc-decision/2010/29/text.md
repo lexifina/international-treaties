@@ -20,7 +20,7 @@ DECIDE:
 
 Ar. 1º — Estabelecer que o orçamento anual para cobrir os gastos de funcionamento da Secretaria do Tribunal Permanente de Revisão, assim como aqueles que determine o Grupo Mercado Comum, conforme o disposto pelo Art. 9 da Resolução GMC Nº 66/05, será financiado, em partes iguais, por contribuições dos Estados Partes.
 
-Art. 2º — Determinar que a elaboração, o desenho, a apresentação e a execução de cada Orçamento anual estarão a cargo do Secretário do TPR e deverá ajustarse no disposto na Resolução GMC Nº 50/03.
+Art. 2º — Determinar que a elaboração, o desenho, a apresentação e a execução de cada Orçamento anual estarão a cargo do Secretário do TPR e deverá ajustar-se no disposto na Resolução GMC Nº 50/03.
 
 Art. 3º — Esta Decisão necessita ser incorporada apenas ao ordenamento jurídico interno da República Federativa do Brasil. Esta incorporação deverá ser realizada antes de 8/X1/2011.
 
