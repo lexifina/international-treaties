@@ -92,7 +92,7 @@ f. Officially published objective criteria or guidelines
 
 a. Provisions relating to the purchase of stocks, including the way the administered acquisition price is determined
 
-b. Provisions related to volume and accumulation of stocks, including any provisions related to predetermined targets and quantitative limits
+b. Provisions related to volume and accumulation of stocks, including any provisions related to pre-determined targets and quantitative limits
 
 c. Provisions related to the release of stocks, including the determination of the release price and targeting (eligibility to receive procured stocks)
 
