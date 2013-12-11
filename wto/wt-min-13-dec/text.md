@@ -90,7 +90,7 @@ WT/MIN(13)/45 - WT/L/920
 
 PART III - POST-BALI WORK
 
-1.9 We reaffirm our commitment to the WTO as the pre-eminent global forum for trade, including negotiating and implementing trade rules, settling disputes and supporting development through the integration of developing countries into the global trading system. In this regard, we reaffirm our commitment to the Doha Development Agenda, as well as to the regular work of the WTO.
+1.9 We reaffirm our commitment to the WTO as the preeminent global forum for trade, including negotiating and implementing trade rules, settling disputes and supporting development through the integration of developing countries into the global trading system. In this regard, we reaffirm our commitment to the Doha Development Agenda, as well as to the regular work of the WTO.
 
 1.10 We take note of the progress that has been made towards carrying out the Doha Work Programme, including the decisions we have taken on the Bali Package during this Ministerial Conference. These decisions are an important stepping stone towards the completion of the Doha Round. We reaffirm our commitment to the development objectives set out in the Doha Declaration, as well as to all our subsequent decisions and declarations and the Marrakesh Agreement Establishing the WTO.
 
