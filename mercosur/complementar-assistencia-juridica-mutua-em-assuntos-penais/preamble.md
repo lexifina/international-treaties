@@ -198,7 +198,7 @@ Conforme previsto no artigo 11 do Acordo de Assistência Jurídica Mútua em Ass
 
 MERCOSUR MERCOSUR
 
-( ) - Que a solicitação de Assistência foi cumprida (total/ parcialmente), de acordo com as seguintes informações (deverá referirse ao andamento/resultado das diligências executadas e anexar, conforme o caso, documentação, certificados ou provas obtidas):
+( ) - Que a solicitação de Assistência foi cumprida (total/ parcialmente), de acordo com as seguintes informações (deverá referir-se ao andamento/resultado das diligências executadas e anexar, conforme o caso, documentação, certificados ou provas obtidas):
 
 (|) - Que a solicitação de assistência não pôde ser cumprida (total/ parcialmente), de acordo com as seguintes razões:
 
