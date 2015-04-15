@@ -78,7 +78,7 @@ Os mecanismos e disposições que permitam a implementação do presente Protoco
 
 Estes mecanismos de implementação deverão ajustar-se aos objetivos do presente Protocolo e serão divulgados amplamente em todas as Partes.
 
-Contract of the second 01
+01
 
 Can SINIM ARTIGO SÉTIMO
 
@@ -248,8 +248,6 @@ URUGUA ကက စီ
 
 %О
 
-٩
-
 Bacharelado Bacharelado Bacharelado
 
 6° Primário 5° Primario 4° Primário 3º Primário 2° Primário 1° Primário 3° Ciclo 2° Ciclo 1° Ciclo Básico Básico Básico စိ လိ
@@ -270,7 +268,7 @@ E.E.B.
 
 2°EEB E.E.B.
 
-Média Média ٿ
+Média Média စိ ຜູ
 
 9º Ens. Fund.
 
@@ -280,7 +278,7 @@ Fund.
 
 2º Ens. Fund 5° Ens. Fund E.F.- 9 anos 11114/05 y Modif. porLeis Nº 11274/06
 
-1º Médio 3° Medio 2º Médio 9394/96 چچ
+1º Médio 3° Medio 2º Médio 9394/96
 
 8° Ens.
 
@@ -348,7 +346,9 @@ Polimodal Polimodal Polimodal 2°. série 3. série
 
 1. série serie série série série က က
 
-8 2 2 å ۵ ۴ 9 Š 4
+8 2 2 å
+
+9 Š 4
 
 8i
 
@@ -532,7 +532,7 @@ EMIERIO.
 
 10° grado de
 
-3° grado de 2º grado de Secundaria Secundaria 4º grado de 9° grado de Secundaria 7º grado de 6° grado de 5° grado de Secundaria COLOMBIA Primaria Primaria Primaria Primarla Primaria AO OF
+3° grado de 2º grado de Secundaria Secundaria 4º grado de 9° grado de Secundaria 7º grado de 6° grado de 5° grado de Secundaria COLOMBIA Primaria Primaria Primaria Primarla Primaria AO
 
 REL
 
@@ -598,8 +598,6 @@ Ley deRef. Educ.Nº 1565/95 ara
 
 Primaria Primaria2º Primaria Primaria4° Primaria3° Primaria Primaria Enseña Secunda Enseña Secund Enseña စိ ໝື່
 
-٩
-
 Fund. Fund. tota: En Brasil en las leyes 11114/05 y 11274/06 la Enseñanza Fundamental constaba de 8 años lectivos, con matrícula obligatoria a partir de TABLA DE EQUIVALENCIA PARA EL RECONOCIMIENTO DE CERTIFICADOS, TÍTULOS Y ESTUDIOS DE NIVEL PR BOLN 9
 
 9
@@ -634,9 +632,9 @@ E.E.B E.E.B ЩВ
 
 9° E.E.B de Educ. Ley Gral 1264/98
 
-Media wi 2 શ્વ шi ш8
+Media wi 2 шi ш8
 
-શ્વ မွ
+မွ
 
 6° Ens. Fund.
 
@@ -680,7 +678,7 @@ Ley Nacional de EducaciónNº 26206 Secundaria Secundaria Secundaria Primaria Pr
 
 Primaria Primaria Primaria Primaria Primaria
 
-4 ٤ 8 ຜີ 4
+4 8 ຜີ 4
 
 ARGENTINA
 
@@ -708,7 +706,7 @@ _ 7 က 8 က က de Educación 1º año EGB Ley Federal año EGB EGB
 
 1º año 2° año 3º año a Šo ğ
 
-4 ٤
+4
 
 AÑOS 5 13 12
 
