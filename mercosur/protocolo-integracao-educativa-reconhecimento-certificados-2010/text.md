@@ -4,13 +4,13 @@ PROTOCOLO DE INTEGRAÇÃO EDUCATIVA E RECONHECIMENTO DE CERTIFICADOS, TÍTULOS E
 
 PRIMÁRIO/FUNDAMENTAL/BÁSICO E MÉDIO/SECUNDÁRIO ENTRE OS ESTADOS PARTES DO MERCOSUL E ESTADOS ASSOCIADOS
 
-A República Argentina, a República Federativa do Brasil, a República do Paraguai e a República Oriental do o Uruguai, em qualidade de Estados Partes do MERCOSUL e Estados Associados, e o Estado Plurinacional da Bolivia, a República do Chile, a República da Colómbia, a República do Equador e a República Bolivariana da Venezuela, todos doravante denominados as Partes para os efeitos do presente Protocolo.
+A República Argentina, a República Federativa do Brasil, a República do Paraguai e a República Oriental do o Uruguai, em qualidade de Estados Partes do MERCOSUL e Estados Associados, e o Estado Plurinacional da Bolívia, a República do Chile, a República da Colômbia, a República do Equador e a República Bolivariana da Venezuela, todos doravante denominados as Partes para os efeitos do presente Protocolo.
 
-EM VIRTUDE dos principios e objetivos enunciados no Tratado de Assuncáo assinado em 26 de margo de 1991; e dos temos contidos nos Protocolos de Integração Educativa de Reconhecimento de Certificados, Títulos e Estudos de Nível Primário e Médio Não Técnico, assinados em 5 de agosto de 1994 entre os Estados Partes do MERCOSUL, e em 5 de dezembro de 2002, entre esses, a Bolivia e o Chile;
+EM VIRTUDE dos princípios e objetivos enunciados no Tratado de Assunção assinado em 26 de março de 1991; e dos termos contidos nos Protocolos de Integração Educativa de Reconhecimento de Certificados, Títulos e Estudos de Nível Primário e Médio Não Técnico, assinados em 5 de agosto de 1994 entre os Estados Partes do MERCOSUL, e em 5 de dezembro de 2002, entre esses, a Bolívia e o Chile;
 
 CONSCIENTES de que os processos de integração regional devem promover uma educação equitativa e de qualidade, a fim de alcançar um desenvolvimento crescente e harmônico nos países da região;
 
-RECONHECENDO a importância de estabelecer um mecanismo de intercâmbio que favoreça o desenvolvimento educativo, cultural e cientifico-tecnológico dos Estados Partes e Associados do MERCOSUL;
+RECONHECENDO a importância de estabelecer um mecanismo de intercâmbio que favoreça o desenvolvimento educativo, cultural e científico-tecnológico dos Estados Partes e Associados do MERCOSUL;
 
 PREVENDO que os Sistemas Educativos devem dar resposta aos desafios que apresentam as transformações socioculturais e produtivas, no contexto de uma consolidação democrática com menores desigualdades sociais;
 
@@ -18,7 +18,11 @@ SABENDO que é fundamental promover o desenvolvimento educativo da região media
 
 INSPIRADOS na vontade de consolidar os fatores de identidade, da história e do patrimônio cultural dos povos latino-americanos;
 
-CONSIDERANDO que é prioritário alcançar acordos comuns relativos ao reconhecimento de estudos de Nível — Primário/Fundamental/Básico e Médio/Secundário, cursados em qualquer das p + forrar +
+CONSIDERANDO que é prioritário alcançar acordos comuns relativos ao reconhecimento de estudos de
+
+Nível Primário/Fundamental/Básico Médio/Secundário, cursados em qualquer das partes do presente Protoçolo; com celeridade para garantir a inserção dos estudantes e seu desenvolvimento sustentável nas instituições educativas.
+
+2010 0
 
 ACORDAM:
 
@@ -32,21 +36,21 @@ ARTIGO SEGUNDO
 
 COMISSÃO TÉCNICA REGIONAL
 
-As Partes constituirão uma Comissão Técnica Regional (CTR) no âmbito da Reunião de Ministros da Educação do MERCOSUL com o objetivo de estabelecer as equivalências correspondentes dos níveis de educação entre cada uma das partes, harmonizar os mecanismos administrativos que faciltem o desenvolvimento do estabelecido, criar outros que favoreçam a adaptação dos estudantes no país receptor e velar pelo cumprimento do presente Protocolo.
+As Partes constituirão uma Comissão Técnica Regional (CTR) no âmbito da Reunião de Ministros da Educação do MERCOSUL com o objetivo de estabelecer as equivalências correspondentes dos níveis de educação entre cada uma das partes, harmonizar os mecanismos administrativos que facilitem o desenvolvimento do estabelecido, criar outros que favoreçam a adaptação dos estudantes no país receptor e velar pelo cumprimento do presente Protocolo.
 
 A referida Comissão estará integrada por delegados profissionais especializados na matéria, designados pela autoridade educacional competente de cada uma das partes.
 
 Reunir-se-á ordinariamente uma vez por ano e poderá fazê-lo também extraordinariamente por solicitação de uma parte, devendo tramitar a mencionada petição junto ao Estado Parte em exercício da Presidência Pro Tempore do MERCOSUL.
 
-A Comissão Técnica Regional elaborará, por consenso, os mecanismos e disposições que permitam a implementacáo do presente Protocolo juntamente com a Tabela de Equivaléncias, a fim de facilitar e garantir a mobilidade e a integracáo plena dos estudantes entre as Partes.
+A Comissão Técnica Regional elaborará, por consenso, os mecanismos e disposições que permitam a implementação do presente Protocolo juntamente com a Tabela de Equivalências, a fim de facilitar e garantir a mobilidade e a integração plena dos estudantes entre as Partes.
 
 ARTIGO TERCEIRO
 
-RECONHECIMENTO DE CERTIFICADOS, TÍTULOS E ESTUDOS DE NÍVEL PRIMÁRIO/FUNDAMENTAL/BÁSICO E MÉDIO/SECUNDARIO
+RECONHECIMENTO DE CERTIFICADOS, TÍTULOS E ESTUDOS DE NÍVEL PRIMÁRIO/FUNDAMENTAL/BÁSICO E MÉDIO/SECUNDÁRIO
 
-As partes reconheceráo os estudos de Nivel Primário/ Fundamental/ Básico e Médio/Secundário, através de seus Diplomas, Títulos e Certificados, expedidos por instituições educativas de gestáo estatal ou privada, oficialmente reconhecidas conforme as normas educativas das respectivas partes.
+As partes reconhecerão os estudos de Nível Primário/ Fundamental/ Básico e Médio/Secundário, através de seus Diplomas, Títulos e Certificados, expedidos por instituições educativas de gestão estatal ou privada, oficialmente reconhecidas conforme as normas educativas das respectivas partes.
 
-MERCOSUL. MERCOSUR
+10/2/1 Fr. 18 13.17 Wilc. n MERCOSUL -
 
 O reconhecimento será realizado apenas para efeito de prosseguir estudos de nível superior e/ou para a mobilidade dos estudantes, conforme a Tabela de Equivalências que figura como Anexo do presente Protocolo.
 
@@ -62,7 +66,7 @@ ARTIGO QUINTO
 
 ATUALIZAÇÃO DA TABELA DE EQUIVALÊNCIAS
 
-As partes. atualizarão a Tabela de Equivalências por meio da Comissão Técnica Regional sempre que houver modificações nos Sistemas Educativos de cada país. A mesma será encaminhada ao Comitê Coordenador Regional (CCR), criado pela Decisão do Conselho do Mercado Comum Nº 15/01, que o elevará aos Ministros da Educação das partes, estando estes facultados para aprovar todas as modificações e atualizações propostas pela CTR, registrando-as na Ata da reunião. Uma vez assinados, os ajustes e atualizações entrarão em vigor, mediante prévia notificação ao Conselho do Mercado Comum (CMC) e ao depositário do presente Protocolo.
+As partes atualizarão a Tabela de Equivalências por meio da Comissão Técnica Regional sempre que houver modificações nos Sistemas Educativos de cada país. A mesma será encaminhada ao Comitê Coordenador Regional (CCR), criado pela Decisão do Conselho do Mercado Comum Nº 15/01, que o elevará aos Ministros da Educação das partes, estando estes facultados para aprovar todas as modificações e atualizações propostas pela CTR, registrando-as na Ata da reunião. Uma vez assinados, os ajustes e atualizações entrarão em vigor, mediante prévia notificação ao Conselho do Mercado Comum (CMC) e ao depositário do presente Protocolo.
 
 ARTIGO SEXTO
 
@@ -74,7 +78,9 @@ Os mecanismos e disposições que permitam a implementação do presente Protoco
 
 Estes mecanismos de implementação deverão ajustar-se aos objetivos do presente Protocolo e serão divulgados amplamente em todas as Partes.
 
-| 2 MERCOSUR ARTIGO SETIMO :
+Contract of the second 01
+
+Can SINIM ARTIGO SÉTIMO
 
 MODIFICAÇÕES NOS SISTEMAS EDUCATIVOS
 
@@ -90,25 +96,31 @@ ARTIGO NONO
 
 SOLUÇÃO DE CONTROVÉRSIAS
 
-|- As controvérsias que surgirem entre um ou mais Estados Partes do MERCOSUL por motivo de interpretação, aplicação ou descumprimento das disposições contidas
+I- As controvérsias que surgirem entre um ou mais Estados Partes do MERCOSUL por motivo de interpretação, aplicação ou descumprimento das disposições contidas no presente Protocolo serão resolvidas, em uma primeira instância, mediante negociações diretas entre as Autoridades Educacionais ou os Ministros, de acordo com a organização administrativa de cada Estado Parte.
 
-Se depois de transcorridos quarenta e cinco (45) dias do início das negociações referidas no parágrafo precedente não for resolvida a controvérsia, ou for resolvida motivo de interpretação, aplicação ou descumprimento das disposições contidas no presente Protocolo serão resolvidas, em uma primeira instância, mediante negociações diretas entre as Autoridades Educacionais ou os Ministros, de acordo com a organização administrativa de cada Estado Parte.
+Se depois de transcorridos quarenta e cinco (45) dias do início das negociações referidas no parágrafo precedente não for resolvida a controvérsia, ou for resolvida parcialmente, a mesma será submetida ao mecanismo de solução de controvérsias vigente no MERCOSUL.
+
+II.- As controvérsias que surgirem entre um ou mais Estados Partes do MERCOSUL e um ou mais Estados Associados ou entre dois ou mais Estados Associados por motivo de interpretação, aplicação ou descumprimento das disposições contidas no presente Protocolo serão resolvidas, em uma primeira instância, mediante negociações diretas entre as Autoridades Educacionais ou os Ministros, de acordo com a organização administrativa de cada Estado Parte.
 
 Se depois de transcorridos quarenta e cinco (45) dias do início das negociações referidas no parágrafo precedente não for resolvida a controvérsia, ou for resolvida parcialmente, a mesma será submetida ao mecanismo de solução de controvérsias vigente entre as Partes envolvidas no conflito.
 
-+ A] + — MERCOSUL , MERCOSUR ARTIGO DÉCIMO
+67
+
+70
+
+ARTIGO DÉCIMO
 
 ADESÃO AO PROTOCOLO
 
-O presente Protocolo estará aberto á adesáo de outros Estados Associados que manifestarem sua vontade expressa de subscrevé-lo, mediante prévia aceitacáo das Partes.
+O presente Protocolo estará aberto à adesão de outros Estados Associados que manifestarem sua vontade expressa de subscrevê-lo, mediante prévia aceitação das Partes.
 
 ARTIGO DÉCIMO PRIMEIRO
 
-ENTRADA EN VIGÉNCIA DO PROTOCOLO
+ENTRADA EN VIGÊNCIA DO PROTOCOLO
 
-O presente Protocolo entrará em vigor para as duas primeiras partes que o ratificarem trinta (30) dias depois do depósito do segundo instrumento de ratificacáo. Para as restantes partes, trinta (30) dias depois de terem depositado o respectivo instrumento de ratificação.
+O presente Protocolo entrará em vigor para as duas primeiras partes que o ratificarem trinta (30) dias depois do depósito do segundo instrumento de ratificação. Para as restantes partes, trinta (30) dias depois de terem depositado o respectivo instrumento de ratificação.
 
-Nas matérias reguladas pelo presente Protocolo, as relações entre as Partes que o tiverem ratificado e aquelas que ainda náo o tiverem ratificado e destas últimas entre si continuarão regendo-se, no que couber, pelas disposições do Protocolo de Integração Educativa e Reconhecimento de Certificados, Títulos e Estudos de Nível Primário e Médio náo Técnico, assinado entre os Estados Partes do MERCOSUL em 4 de agosto de 1994; ou do Protocolo de Integração Educativa e Reconhecimento de Certificados, Títulos e Estudos de Nivel Primário e Médio náo Técnico entre os Estados Partes do MERCOSUL, a Bolivia e o Chile, assinado em 5 de dezembro de 2002, na medida que tiverem ratificado algum destes últimos.
+Nas matérias reguladas pelo presente Protocolo, as relações entre as Partes que o tiverem ratificado e aquelas que ainda não o tiverem ratificado e destas últimas entre si continuarão regendo-se, no que couber, pelas disposições do Protocolo de Integração Educativa e Reconhecimento de Certificados, Títulos e Estudos de Nível Primário e Médio não Técnico, assinado entre os Estados Partes do MERCOSUL em 4 de agosto de 1994; ou do Protocolo de Integração Educativa e Reconhecimento de Certificados, Títulos e Estudos de Nível Primário e Médio não Técnico entre os Estados Partes do MERCOSUL, a Bolívia e o Chile, assinado em 5 de dezembro de 2002, na medida que tiverem ratificado algum destes últimos.
 
 Depois de todos os Estados signatários do Protocolo de 1994, mencionado no parágrafo precedente, terem ratificado o presente Protocolo, o Protocolo de 1994 ficará revogado para todos os seus efeitos.
 
@@ -120,11 +132,13 @@ DEPOSITÁRIO
 
 A República do Paraguai será a depositária do presente Protocolo e dos respectivos instrumentos de ratificação, devendo notificar às partes a data dos depósitos desses instrumentos e da entrada em vigor do Protocolo, assim como enviar-lhes cópia devidamente autenticada do mesmo.
 
-Outrossim, a República do Paraguai será a depositária das modificações e atualizações que vierem a se realizar no Anexo que faz parte do present 2?
+Outrossim, a República do Paraguai será a depositária das modificações e atualizações que vierem a se realizar no Anexo que faz parte do presente Protecolo.
 
-MERCOSUL , MERCOSUR ARTIGO DÉCIMO TERCEIRO
+(dy
 
-REVISAO
+ARTIGO DÉCIMO TERCEIRO
+
+REVISÃO
 
 O presente Protocolo poderá ser revisado sob proposta de, no mínimo, duas das partes.
 
@@ -132,41 +146,221 @@ ARTIGO DÉCIMO QUARTO
 
 DISPOSIÇÃO TRANSITÓRIA
 
-As partes reconhecem a tarefa desenvolvida pela Comissáo Regional Técnica constituida nos Protocolos de Integração Educativa de Reconhecimento de Certificados, Títulos e Estudos de Nível Primário e Médio Não Técnico, assinados em 5 de agosto de 1994 entre os Estados Partes do MERCOSUL, e em 5 de dezembro de 2002, entre esses, a Bolívia e o Chile, e acordam que a Comissáo Técnica Regional (CTR) será o órgão encarregado de continuar com a tarefas desenvolvidas por essa Comissão.
+As partes reconhecem a tarefa desenvolvida pela Comissão Regional Técnica constituída nos Protocolos de Integração Educativa de Reconhecimento de
 
-Assinado em San Juan, República Argentina, aos 2 dias do més de agosto, do ano 2010, em um original, nos idiomas espanhol e portugués, sendo ambos os textos igualmente auténticos.
+Certificados, Títulos e Estudos de Nível Primário e Médio Não Técnico, assinados em 5 de agosto de 1994 entre os Estados Partes do MERCOSUL, e em 5 de dezembro de 2002, entre esses, a Bolívia e o Chile, e acordam que a Comissão
 
-Pela República Argentina DA
+Técnica Regional (CTR) será o órgão encarregado de continuar com a tarefas desenvolvidas por essa Comissão.
 
-N
+Assinado em San Juan, República Argentina, aos 2 dias do mês de agosto, do ano
 
-Pelo Estado Plurinagional da Bolivia
+2010, em um original, nos idiomas espanhol e português, sendo ambos os textos igualmente autênticos.
 
-Pela Re úblico da Colómbia A
+Pela República Federativa do Brasil Pela República Argentina
+
+Pela República Oriental do Uruguai Pela Republica do Paraguai anu
+
+Pela República do Chile Pelo Estado Plurinacional da Bolivia
+
+Pela República do Equador Pela República da Colômbia
 
 Pela República Bolivariana da
 
 Venezuela
 
-/ SERGIO RIQUELME
+SERGIO RIQUELME
 
-6 Jete de Tratados MERCOSUR ANEXO
+Jefe de Tratados MERCOSUR
 
-TABELA DE EQUIVALÊNCIA PARA EL RECONHECIMENTO DE CERTIFICADOS, TÍTULOS E ESTUDOS DE NÍVEL PRIMÁRIO/BÁSICO/FUNDAMENTAL E MÉDIO/SECUNDÁRIO NÃO TÉCNICO
+NIM
 
-ARGENTINA BRASIL PARAGUAI URUGUAI! BOLÍVIA CHILE VENEZUELA EQUADOR COLÔMBIA PERU Lei Nº - 9394/96 Lei Orgánica de Educação Lei Nacional de Educação Nº Lei Nº Modif. por Gaceta Oficial
+Secundaria4°. série de . série de
 
-ANOS de code 26206 9394/96 Leis Nº el Eo Lei de Educ. te e Ref. Lei Nº Extraordinário Nº 5929 | Lei Nº 127 RO. 484 Edo OS | Ne1264/08 Ne 18437/08 | Eos | 20370 (data 15-08-09) 03/05/83 6 e 6 anos 7 e 5 anos EL E.F.- 9 anos 6 e 5 anos
+Secundaria 2ª. série de 5ª. série de Secundaria 1. série de Secundaria6ª. série de 4°. série de 3. série de 2ª. série de 1ª. série deEducação Secundaria3ª. série de 5ª. série de Educação Educação Educação Educação Educação Educação Educação Educação Educação
 
-6º. série de 5º. série de 3 4º de 3º Educação Média 3º. série , 6º 6ºC. 4º Ensino
+Educação Primária Primária Primária Primária Primária Primária PERU
 
-17 Educ. Educ. 3º Médio 3º Médio Educação Ensino (Bacharelado Polimodal Secundaria Secundária Média Bacharelado | Bacharelado | Secundário Médio Diversificado)
+TABELA DE EQUIVALÊNCIA PARA EL RECONHECIMENTO DE CERTIFICADOS, TÍTULOS E ESTUDOS DE NÍVEL PRIMÁRIO/BÁSICO/FUNDAMENTAL E MÉDIO/SECUNDÁRIO NÃO Educação Básica Educação Básica Educação Básica Educação Básica 5°. série deEducação Básica Educação Básica Educação Básica Educação Média Educação Básica Educação Básica Educação Média COLÔMBIA
 
-5º. série de 4". série de 2º 3º de ; 2º Educação Média 5º. série de 16 2º. série Educ. Educ. 2 Médio | 2º Médio | Educação 5 se. 3 Ensino | Engino | 5º Série de Educação (Bacharelado 11*. série de Educação Polimodal Bacharelado | Bacharelado | Secundário Média Geral Educação Média
+11°. série de 10°. série de Secundaria 9°. série de Secundaria 8°. série de 7°. série de Secundaria6ª. série de 4°. série de Secundaria 2ª. série de ES EXTERIOS 3. série de 1ª. série de Primaria Primaria Primaria Primaria Primaria
 
-Secundária Secundária Média Médio Diversificado) Secundaria . o o a
+AGA
 
-Secundária Secundária Média Médio Diversificado) Secundaria 3º. série de 2º. série de o o 1º de 9". série de 3º. série de 14 | 9 s6M EGB | Ex, Educ. 9º Ens. Fund. | PEEB. | AC | *C Básico Sena | ensino | * Saro de Educação 10 Educação | educação Básica | Educação Secundária Secundária Médio Secundaria Secundaria 2º. série de 1º. série de 8º Ens. 8º de ; 8º. série de 2º. série de 13 | 8” séne EGB | Ex, Educ. Fund. | 8*Ens. Fund. | S*EES. | Oo | 2º c Básico Cno Ensino | 7 Some de Educação 9º Educação Básica | Educação Básica | “Educação Secundária Secundária (14 anos) Básico Secundaria Secundaria 1º. série de 7" Ens. 7º de 7º, série de 1º. série de 12 |7.sé0eEGB | Cego - | 7 séneEduc. | pu | Ens Fund | 7 EEB | TOM | po Básico | Enano | Ensino | 1*Sériede Educagño | nº duo Básica Educação Básica | Educação 3 Secundária Primária (13 anos) Básico Primário Básico Média Geral Secundaria Secundaria , 6º. sério 6º Ens. 6º de 6º. série de 6º. série de 11 | 6 séieEGB | ga | pode Educ. | Fund. | 6*Ens. Fund. | 6ºEEB | 6*Primáro | 6º Primário Cano | Ensino 6º seria Educação — | 7 Educação Básica | Educação Básica | Educação Primária (12 anos) : Básico Secundaria Primária 5º, sério 5º Ens. 5º de 5º, série de 5º. série de 10 [59 séneEGB | Ea |5. Code Edue. | Fund. | 5* Ens. Fund. | S'EES. | 6*Primáro | 5º Primário Em | Ensino 5”. seo Educação 6º Primário Básico | Educação Básica | Educação Primária a (11 anos) Básico Primaria Primária 4". série 4º Ens. 4º de 4. série de 4". série de 9 | me EGB | Eg |* Sáde EQUS | Fund. | 4*Ens. Fund. | 4*EEB. | 4*Primário | 4º Primário Cno | Ensino +. sela Educação — | 5º primário Básico | Educação Básica Educação Primária (10 anos) Básico Primaria Primária 3º. série 3º Ens. 3º de 3º. série de 3º. série de 8 | sé EGB | Eg | poe due. | Fund. | 3* Ens. Fund. | EEB. | 3 Primáro | 3º Primário o |. Ensino Y. séria Educação 4º Primário Básico | Educação Básica | “Educação Primária a (9 anos) Básico Primaria Primária 2º. série 2º Ens. 2º de 2º. série de 2º. série de 7 |? séneEGB | “Eg |?” pere Educ. Fund. |2º Ens. Fund. | 2? E.EB. | 2 Primário | 2 Primário neo Ensino >. séria Educação 3º Primário Básico | Educação Básica | “Educação Primária (8 anos) Básico Primaria Primária . 1". série 1º Ens. 1º de 1", série de 1º. série de 6 |! séeEGB | pj | PodeLEdue. | Fund. | 1* Ens. Fund. | 1ºEEB | 1º Primádo | 14º Primário So | Ensino 1º sede Educação 2º Primário Básico | Educação Básica | Educação Primária (7 anos) Básico Primaria Primária Nota: No Brasil nas leis 11114/05 e 11274/06 o Ensino Fundamental constava de 8 anos letivos, com matrícula obrigatória a subsequente, no período de transição do regime da Lei anterior para a nova Lei, depe partir dos 7 anos de idade, sendo que a classificação na série nde da avaliação da aprendizagem para os fins da reclassificação.
+Fund. Fund. Nota: No Brasil nas leis 11114/05 e 11274/06 o Ensino Fundamental constava de 8 anos letivos, com matrícula obrigatória a partir dos 7 anos de idade, sendo que a classificação na série ZO
+
+Lei Nº 127 R.O. 484 Educação Básica
+
+8° Educação Básica Diversificado)Educação Média
+
+7º Educação Básica 3º Educação Média Educação Média
+
+3º Primário Básico 2º Primário Básico 6° Primário Básico 5° Primário Básico 4° Primário Básico 10° EducaçãoBásica (Bacharelado (Bacharelado Diversificado) Bacharelado Diversificado) EQUADOR 03/05/83 DIREC
+
+SIMIA · A Ø
+
+CIA3T. გ 2
+
+Lei Orgânica de Educação Extraordinário Nº 5929 Série de Educação Série de EducaçãoMédia Geral
+
+5ª. Série de Educação Série de Educação Série de Educação 5°. série Educação 4ª. série Educação série Educação série Educação
+
+2ª. série Educação 1°. série Educação endizagem para os fins da reclassificação.
+
+(data 15-08-09) VENEZUELA
+
+Gaceta Oficial Média Geral Média Geral Média Geral Média Geral 6 e 5 anos
+
+Primária Primária Primária Primária Primária Primária
+
+6 8
+
+CHLE
+
+Ensino Ensino Ensino Ensino Ensino Ensino Ensino Ensino EnsinoBásico Básico Ensino Ensino Ensino Lei N° 20370
+
+Básico Básico Básico Médio Básico Básico3º de Básico Médio Médio Médio1° de 8° de %de% 2° de 90 % 6° de 5° de 4° de
+
+2° de 1° de 4° de
+
+Secundário Secundário Secundário 2º EnsinoSecundário BOLÍVIA Lei de Ref.
+
+1° Ensino 8° Ensino P Ensino 3º Ensino
+
+7° Ensino 6° Ensino
+
+2° Ensino Educ. R
+
+5° Ensino 4° Ensino 3º Ensino le Ensino 1565/95
+
+Primário Primário Primário Primário Primário Primário Primário Primário
+
+Fund. subsequente, no período de transição do regime da Lei anterior para a nova Lei, depende da avaliação da apr TÉCNICO
+
+Bacharelado Bacharelado Bacharelado Lei de Educ.Nº 18437/08 C. Básico Básico
+
+1° C. Básico
+
+5° Primário 6° Primário 4º Primário ANEXO
+
+3° Primário 2º Primário Primario
+
+URUGUA ကက စီ
+
+%О
+
+٩
+
+Bacharelado Bacharelado Bacharelado
+
+6° Primário 5° Primario 4° Primário 3º Primário 2° Primário 1° Primário 3° Ciclo 2° Ciclo 1° Ciclo Básico Básico Básico စိ လိ
+
+PARAGUAI
+
+Nº 1264/98 Educação Educação EducaçãoMédia Lei Geral de Educ.
+
+E.E.B.
+
+E.E.B.
+
+E.E.B.
+
+9° E.E.B 8° E.E.B E.E.B.
+
+E.E.B.
+
+2°EEB E.E.B.
+
+Média Média ٿ
+
+9º Ens. Fund.
+
+Fund.
+
+7º Ens. Fund Fund
+
+2º Ens. Fund 5° Ens. Fund E.F.- 9 anos 11114/05 y Modif. porLeis Nº 11274/06
+
+1º Médio 3° Medio 2º Médio 9394/96 چچ
+
+8° Ens.
+
+6° Ens.
+
+Ens.
+
+4° Ens.
+
+1° Ens.
+
+BRASIL
+
+(14 anos) (13 anos)6° Ens.
+
+(12 anos)5° Ens.
+
+(11 anos) Médio
+
+1º Médio Fund. (10 anos)3º Ens. 3º Médio Lei N°9394/96
+
+(8 anos) 9 anos (7 anos) E.F. - 8
+
+7º Ens.
+
+4º Ens.
+
+2° Ens.
+
+8° Ens.
+
+1º Ens. Fund Fund Fund Fund.
+
+Fund.
+
+Fund.
+
+BLOS
+
+Fund 8 série Educ.Primária
+
+Lei Nacional de Educação N°26206 série Educ série Educ série Educ.Primária
+
+Educ. Educ. Educ. 7°. série Educ série Educ . série Educ.Primária Educ. Secundária1°. série de 2°. série de 5°. série de Secundária 4ª. série de Secundária 3. série de Secundária Secundária 5 anos
+
+Primária Primária Primária Primária Educ
+
+1 ŝ, 4 8 b N
+
+ARGENTINA
+
+Secundária 4ª. série de Secundaria3°. série de Educ. Educ. Secundária2º. série de 6°. série de Secundária 5°. série de Secundária1ª. série de Educ. Educ. Secundária6°. sérieEduc. e 6 anos
+
+Primária5ª. sérieEduc.
+
+Primária 4° sérieEduc Educ. Educ. Primária2º. série 1°. série Primária 3. série Primária Primaria Educ. Educ. Edec
+
+8
+
+EGB série EGB série EGB EGB série EGB 89 série EGB
+
+Lei recode de EducaçãoNº 24195 série EGB EGB
+
+Polimodal Polimodal Polimodal 2°. série 3. série
+
+1. série serie série série série က က
+
+8 2 2 å ۵ ۴ 9 Š 4
+
+8i
+
+ANOS 17 16 5
+
+13 12 7
+
+5 7
+
+O œ
+
+9 1
 
 PROTOCOLO DE INTEGRACIÓN EDUCATIVA Y RECONOCIMIENTO DE CERTIFICADOS, TÍTULOS Y ESTUDIOS DE NIVEL
 
@@ -178,17 +372,19 @@ EN VIRTUD de los principios y objetivos enunciados en el Tratado de Asunción, s
 
 CONSCIENTES de que los procesos de integración regional deben promover una educación equitativa y de calidad, a fin de lograr un desarrollo creciente y armónico en los países de la región;
 
-RECONOCIENDO la importancia de establecer un mecanismo de intercambio que favorezca el desarrollo educativo, cultural y científico — tecnológico de los Estados Partes y Asociados del MERCOSUR;
+RECONOCIENDO la importancia de establecer un mecanismo de intercambio que favorezca el desarrollo educativo, cultural y científico – tecnológico de los Estados Partes y Asociados del MERCOSUR;
 
-PREVIENDO que los Sistemas Educativos deben dar respuesta a los desafíos que presentan las transformaciones socio — culturales y productivas, en el marco de una consolidación democrática con menores desigualdades sociales;
+PREVIENDO que los Sistemas Educativos deben dar respuesta a los desafíos que presentan las transformaciones socio – culturales y productivas, en el marco de una consolidación democrática con menores desigualdades sociales;
 
-SABIENDO que es fundamental promover el desarrollo educativo de la región por medio de un proceso de integración armónico y dinámico que facilite el acceso de los estudiantes a conocimientos relevantes y a la continuidad de estudios hasta la conclusión de los diferentes niveles del Sistema Educativo de los respectivos países,
+SABIENDO que es fundamental promover el desarrollo educativo de la región por medio de un proceso de integración armónico y dinámico que facilite el acceso de los estudiantes a conocimientos relevantes y a la continuidad de estudios hasta la conclusión de los diferentes niveles del Sistema Educativo de los respectivos países;
 
 INSPIRADOS en la voluntad de consolidar los factores de identidad, de la historia y del patrimonio cultural de los pueblos latinoamericanos;
 
-CONSIDERANDO que es prioritario alcanzar acuerdos comunes relativos al reconocimiento — de estudios de Nivel Primario/Fundamental/Básico y Medio/Secundario, cursados en cualquiera de las Partes del presente Protocolo; con celeridad para garantizar la inserción de los estudiantes y SU desarrollo sostenido en las instituciones educativas.
+CONSIDERANDO que es prioritario alcanzar acuerdos comunes relativos al Primario/Fundamental/Básico Nivel de estudios
 
-ACUERDAN:
+Medio/Secundario, cursados en cualquiera de las Partes del presente Protocolo; con celeridad para garantizar la inserción de los estudiantes y su desarrollo sostenido en las instituciones educativas.
+
+SINIM ACUERDAN:
 
 ARTÍCULO PRIMERO
 
@@ -210,11 +406,11 @@ La Comisión Técnica Regional elaborará, por consenso, los mecanismos y dispos
 
 ARTÍCULO TERCERO
 
-RECONOCIMIENTO DE CERTIFICADOS, TÍTULOS Y ESTUDIOS DE NIVEL PRIMARIO/FUNDAMENTAL/BASICO Y MEDIO/SECUNDARIO
+RECONOCIMIENTO DE CERTIFICADOS, TÍTULOS Y ESTUDIOS DE NIVEL PRIMARIO/FUNDAMENTAL/BÁSICO Y MEDIO/SECUNDARIO
 
-Las Partes reconocerán los estudios de Nivel Primario Fundamental/ Básico y Medio/Secundario, a través de sus Diplomas, Títulos y Certificados, expedidos por instituciones educativas de gestión estatal o privada, oficialmente 5 idas conforme a las normas educativas de las respectivas partes. A
+Las Partes reconocerán los estudios de Nivel Primario/ Fundamental/ Básico y Medio/Secundario, a través de sus Diplomas, Títulos y Certificados, expedidos por instituciones educativas de gestión estatal o privada, oficialmente re-conforme a las normas educativas de las respectivas partes.
 
-El reconocimiento se realizará sólo a efectos de proseguir estudios de nivel superior y/o para la movilidad de los estudiantes; de acuerdo con la Tabla de Equivalencias que figura como Anexo del presente Protocolo.
+1811 70 El reconocimiento se realizará sólo a efectos de proseguir estudios de nivel superior y/o para la movilidad de los estudiantes; de acuerdo con la Tabla de Equivalencias que figura como Anexo del presente Protocolo.
 
 ARTÍCULO CUARTO
 
@@ -228,7 +424,7 @@ ARTÍCULO QUINTO
 
 ACTUALIZACIÓN DE LA TABLA DE EQUIVALENCIAS
 
-Las Partes actualizarán la Tabla de Equivalencias a través de la Comisión Técnica Regional, toda vez que haya modificaciones en los Sistemas Educativos de cada país. La misma será remitida al Comité Coordinador Regional (CCR), creado por Decisión del Consejo del Mercado Común N* 15/01, quien lo elevará a los Ministros de Educación de las Partes, estando éstos facultados para aprobar todas las modificaciones y actualizaciones propuestas por la CTR, registrándolas en el Acta de la reunión. Una vez suscriptos, los ajustes y actualizaciones entrarán en vigencia, previa notificación al Consejo del Mercado Común (CMC) y al depositario del presente Protocolo.
+Las Partes actualizarán la Tabla de Equivalencias a través de la Comisión Técnica Regional, toda vez que haya modificaciones en los Sistemas Educativos de cada país. La misma será remitida al Comité Coordinador Regional (CCR), creado por Decisión del Consejo del Mercado Común Nº 15/01, quien lo elevará a los Ministros de Educación de las Partes, estando éstos facultados para aprobar todas las modificaciones y actualizaciones propuestas por la CTR, registrándolas en el Acta de la reunión. Una vez suscriptos, los ajustes y actualizaciones entrarán en vigencia, previa notificación al Consejo del Mercado Común (CMC) y al depositario del presente Protocolo.
 
 ARTÍCULO SEXTO
 
@@ -236,11 +432,13 @@ ACTUALIZACIÓN DEL MECANISMO DE IMPLEMENTACIÓN
 
 DEL PRESENTE PROTOCOLO
 
-Los mecanismos y disposiciones que pemitan la implementación del presente Protocolo serán actualizados por la Comisión Técnica Regional, siempre que ésta lo considere necesario, mediante propuestas elevadas al CCR para la aprobación por parte de los Ministros de Educación de las Partes, mediante acuerdos interinstitucionales, de conformidad con el procedimiento establecido en el artículo precedente.
+Los mecanismos y disposiciones que permitan la implementación del presente Protocolo serán actualizados por la Comisión Técnica Regional, siempre que ésta lo considere necesario, mediante propuestas elevadas al CCR para la aprobación por parte de los Ministros de Educación de las Partes, mediante acuerdos interinstitucionales, de conformidad con el procedimiento establecido en el artículo precedente.
 
-Estos mecanismos de implementación deberán ajustarse a los objetivos d Protocolo y serán difundidos ampliamente en todas las Partes.
+Estos mecanismos de implementación deberán ajustarse a los objetivos del presente Protocolo y serán difundidos ampliamente en todas las Partes.
 
-MERCOSUL : : MERCOSUR ARTÍCULO SÉPTIMO
+Jan's.
+
+ARTÍCULO SÉPTIMO
 
 MODIFICACIONES EN LOS SISTEMAS EDUCATIVOS
 
@@ -256,19 +454,19 @@ ARTÍCULO NOVENO
 
 SOLUCIÓN DE CONTROVERSIAS
 
-|- Las controversias que surjan entre uno O más Estados Partes del MERCOSUR-por motivo de interpretación, aplicación o incumplimiento de las disposiciones contenidas en el presente Protocolo se resolverán, en una primera instancia, mediante negociaciones directas entre las Autoridades Educacionales 0 los Ministros, de acuerdo con la organización administrativa de cada Estado Parte.
+I- Las controversias que surjan entre uno o más Estados Partes del MERCOSUR-por motivo de interpretación, aplicación o incumplimiento de las disposiciones contenidas en el presente Protocolo se resolverán, en una primera instancia, mediante negociaciones directas entre las Autoridades Educacionales o los Ministros, de acuerdo con la organización administrativa de cada Estado Parte.
 
-Si luego de transcurridos cuarenta y cinco (45) días desde el inicio de las negociaciones referidas en el párrafo precedente no se resolviera la controversia O bien se resolviera parcialmente, la misma se. someterá al mecanismo de solución de controversias vigente en el MERCOSUR
+Si luego de transcurridos cuarenta y cinco (45) días desde el inicio de las negociaciones referidas en el párrafo precedente no se resolviera la controversia o bien se resolviera parcialmente, la misma se someterá al mecanismo de solución de controversias vigente en el MERCOSUR
 
-11.- Las controversias que surjan entre uno O más Estados Parte del MERCOSUR y uno o más Estados Asociados o bien entre dos O más Estados Asociados por motivo de interpretación, aplicación o incumplimiento de las disposiciones contenidas en el presente Protocolo, se resolverán en una primera instancia mediante negociaciones directas entre las Autoridades Educacionales 0 los Ministros, de acuerdo con la organización administrativa de cada Estado parte.
+II.- Las controversias que surjan entre uno o más Estados Parte del MERCOSUR y uno o más Estados Asociados o bien entre dos o más Estados Asociados por motivo de interpretación, aplicación o incumplimiento de las disposiciones contenidas en el presente Protocolo, se resolverán en una primera instancia mediante negociaciones directas entre las Autoridades Educacionales o los Ministros, de acuerdo con la organización administrativa de cada Estado parte.
 
 Si luego de transcurridos cuarenta y cinco (45) días desde el inicio de las negociaciones referidas en el párrafo precedente no se resolviera la controversia o bien se resolviera parcialmente, la misma se someterá al mecanismo de solución de controversias vigente entre las Partes involucradas en el conflicto.
 
-" ARTÍCULO DÉCIMO
+ARTÍCULO DÉCIMO
 
 ADHESIÓN AL PROTOCOLO
 
-El presente Protocolo estará abierto a la adhesión de otros Estados fg manifiesten su voluntad expresa de suscribirlo, previa aceptación de e
+El presente Protocolo estará abierto a la adhesión de otros Estados Asociade manifiesten su voluntad expresa de suscribirlo, previa aceptación de las Ea mil
 
 ARTÍCULO DÉCIMO PRIMERO
 
@@ -276,25 +474,25 @@ ENTRADA EN VIGENCIA DEL PROTOCOLO
 
 El presente Protocolo entrará en vigor para las dos primeras Partes que lo ratifiquen treinta (30) días después del depósito del segundo instrumento de ratificación. Para las restantes Partes, treinta (30) días después de que hayan depositado el respectivo instrumento de ratificación.
 
-En las materias reguladas por el presente Protocolo, las relaciones entre las Partes que lo hayan ratificado y aquellos que aún no lo hayan ratificado y de éstos últimos entre sí continuarán rigiéndose, según corresponda, por las disposiciones del Protocolo de Integración Educativa y Reconocimiento de Certificados, Títulos y Estudios de Nivel Primario y Medio no Técnico, firmado entre los Estados Partes del MERCOSUR el 4 de agosto de 1994: o del Protocolo de Integración Educativa y Reconocimiento de Certificados, Títulos y Estudios de Nivel Primario y Medio no Técnico entre los Estados Partes del MERCOSUR, Bolivia y Chile, firmado el 5 de diciembre de 2002, en la medida que hayan ratificado alguno de estos últimos.
+En las materias reguladas por el presente Protocolo, las relaciones entre las Partes que lo hayan ratificado y aquellos que aún no lo hayan ratificado y de éstos últimos entre si continuarán rigiéndose, según corresponda, por las disposiciones del Protocolo de Integración Educativa y Reconocimiento de Certificados, Títulos y Estudios de Nivel Primario y Medio no Técnico, firmado entre los Estados Partes del MERCOSUR el 4 de agosto de 1994; o del Protocolo de Integración Educativa y Reconocimiento de Certificados, Títulos y Estudios de Nivel Primario y Medio no Técnico entre los Estados Partes del MERCOSUR, Bolivia y Chile, firmado el 5 de diciembre de 2002, en la medida que hayan ratificado alguno de éstos últimos.
 
-Una vez que todos los Estados signatarios del Protocolo de 1994, mencionado en el í párrafo precedente, hayan ratificado el presente Protocolo, el Protocolo de 1994 i j quedará derogado a todos sus efectos. 1
+Una vez que todos los Estados signatarios del Protocolo de 1994, mencionado en el párrafo precedente, hayan ratificado el presente Protocolo, el Protocolo de 1994 quedará derogado a todos sus efectos.
 
-Del mismo modo, una vez que todos los Estados signatarios del Protocolo de 2002 y : : el Estado adherente hayan ratificado el presente Protocolo, el Protocolo de 2002 E E quedará derogado a todos sus efectos. i
+Del mismo modo, una vez que todos los Estados signatarios del Protocolo de 2002 y el Estado adherente hayan ratificado el presente Protocolo, el Protocolo de 2002 quedará derogado a todos sus efectos.
 
-; ARTÍCULO DÉCIMO SEGUNDO |
+ARTÍCULO DÉCIMO SEGUNDO
 
 DEPOSITARIO
 
-La República del Paraguay será la depositaria del presente Protocolo y de los respectivos instrumentos de ratificación, debiendo notificar a las Partes la fecha de los depósitos de esos instrumentos y de la entrada en vigor del Protocolo, asi como enviarles copia debidamente autenticada del mismo.
+La República del Paraguay será la depositaria del presente Protocolo y de los respectivos instrumentos de ratificación, debiendo notificar a las Partes la fecha de los depósitos de esos instrumentos y de la entrada en vigor del Protocolo, así como enviarles copia debidamente autenticada del mismo.
 
 Asimismo la República del Paraguay será la depositaria de las modificaciones y actualizaciones que se realicen sobre el Anexo que forma parte del presente Protocolo.
 
-ARTÍCULO DÉCIMO TERCERO —,
+ARTÍCULO DÉCIMO TERCERO
 
 REVISIÓN
 
-El presente Protocolo podrá ser revisado a propuesta de, al Partes.
+El presente Protocolo podrá ser revisado a propuesta de, al menos solos Partes.
 
 ARTÍCULO DÉCIMO CUARTO
 
@@ -302,34 +500,218 @@ DISPOSICIÓN TRANSITORIA
 
 Las Partes reconocen la labor desarrollada por la Comisión Regional Técnica constituida en los Protocolos de Integración Educativa de Reconocimiento de Certificados, Títulos y Estudios de Nivel Primario y Medio No Técnico, firmados el cinco de agosto de mil novecientos noventa y cuatro entre los Estados Partes del MERCOSUR, y el 5 de diciembre de 2002, entre éstos, Bolivia y Chile, y acuerdan que la Comisión Técnica Regional (CTR) será el órgano encargado de continuar con la tareas desarrolladas por dicha Comisión.
 
-Firmado en la ciudad de San Juan, República Argentina, a los dos días del mes de agosto del año 2010, en un original, en los idiomas e añol y portugués, siendo ambos textos igualmente auténticos.
+Firmado en la ciudad de San Juan, República Argentina, a los dos días del mes de agosto del año 2010, en un original, en los idiomas español y portugués, siendo ambos textos igualmente auténticos.
 
-Por el Estad
+Meles
+
+Por la República Federativa del Brasil Por la República Argentina
+
+Por la República Oriental del Uruguay Por la Répública del Paraguay
+
+Ha República de Chile OV
+
+Por el Estadó Plurinacional de
 
 Bolivia
 
-77 hr |
+Por la República de Ecuador
 
-/ / sERGÍO RIQUELME
+Por la República de ColombiaLeferendenn
 
-VA
+Por la República Bolivariana de Venezuela
 
-7 Jefe de Tratados MERCOSUR ANEXO
+SERGIO RIQUELME
 
-TABLA DE EQUIVALENCIA PARA EL RECONOCIMIENTO DE CERTIFICADOS, TÍTULOS Y ESTUDIOS DE NIVEL PRIMARIO/BÁSICO/FUNDAMENTAL Y MEDIO/SECUNDARIO NO TÉCNICO
+Jefe de Tratados MERCOSUR 5n del régimen de la 1º grado deEducación 2º grado deEducación 3º grado deEducación 4º grado deEducación 6º grado deEducación 5º grado deEducación Secundaria1º grado deEducación 3º grado deEducación 2º grado deEducación Secundaria 4º grado deEducación Secundaria Secundaria 5º grado deEducación Secundaria
 
-ARGENTINA BRASIL PARAGUAY URUGUAY | BOLIVIA CHILE VENEZUELA ECUADOR COLOMBIA PERÚ Ley Nº
+Primaria Primaria Primaria Primaria Primaria Primaria PERU
 
-9394/96 Ley Orgánica de Ley Nacional de Educación Ley Nº Modif. por Ley Gral. Educación Gaceta ANOS | Ley Federal Nº 26206 9394/06 | LeyesNº | deEduc. Leyde | Leyde LeyN* — | Oficial Extraordinario Nº | Ley N* 127 R.O. 484 de Educación 11114/05 y Nº A nessas | 20370 5929 (fecha 15-08-09) 03/05/83 11274/06 1264/98
+EMIERIO.
 
-6yGaños | 7y5años | EF-8 | EF. 9años 6 y 5 años 6º año de 3 as 4º de 3º Educación Media 3º año 5º año de Educ. 6º 6º C.
+1º grado deEducación Básica Educación Básica Educación Básica Educación Básica Educación Básica Educación Básica 8º grado deEducación Básica Educación Básica Educación Básica 11º grado deEducación Media Educación Media NA
 
-17 Educ. 3º Medio 3º Medio Educación Enseñanza | Enseñanza (Bachillerato Polimodal Secundaria Secundaria Media Bachillerato | Bachillerato Secundaria Media Diversificado)
+10° grado de
 
-5º año de 2 o 3 3º de 2º Educación Media o 5º grado de 16 pavio al Educ. + são de Ed e. "| 2º Medio 2º Medio Educación Ba chile rato | Ba erat o Enseñanza | Enseñanza 5 ode ocación (Bachillerato E ode, a Educación Secundaria Media Secundaria Media Diversificado) Secundaria 4* año de 1º 2 2º de 1º Educación Media 4º grado de 1º afio 3º año de Educ. 4º 4ºC. 4º Año de Educación 10º grado de 15 Educ. 1º Medio 1% Medio Educación Enseñanza | Enseñanza (Bachillerato Educación Polimodal Secundaria Secundaria Media Bachillerato | Bachillerato Secundaria Media Media General Diversificado) Educación Media Secundaria 3º año de 1º 1º de 9º grado de 3º grado de 14 |e*añoEGBI| Educ |? ho deFdu 9º Ens. Fund. | EEB. | SOM Bá: eo Enseñanza | Enseñanza | % Ano de Educación 10º Educación Básica | Educación Básica | Educación Secundaria Secundaria Media Secundaria Secundaria 2º año de 8º Ens. 8º 8º de 8º grado de 2º grado de 13 |8ºanoEGB3| Educ. | aode Educ. | ug |gºEns Fund. | 8*E.EB. | 2 Cido 20. | Enseñanza | Enseñanza | 2 Año de Educación | ge Educación Básica | Educación Básica | Educación Secundaria | Secundaria | (14 años) Básico Básico | Primaria Básica Media General Secundaria Secundaria 1º año de 7 Ens. 7º 7” de 7º grado de 1º grado de 12 |7anmoeGB3| Edu. |” grado Eque. Fund. | 7* Ens. Fund. | EES. | Y o Bo Enseñanza | Enseñanza | *º Ano de Educación 8º Educación Básica | Educación Básica | Educación Secundaria (13 años) Primaria Básica Secundaria Secundaria 6º grado 6º Ens. 6º 6º de 6º grado de 6º grado de 11 le añoEGB2| Educ. | Sº9rado Educ. | fung” | geEns Fund. | 6º EEB. | 6º Primario | 6º Primario | Enseñanza | Enseñanza | 6º 0rado Educación | 7» Educación Básica | Educación Básica | Educación Primaria Primaria
+3° grado de 2º grado de Secundaria Secundaria 4º grado de 9° grado de Secundaria 7º grado de 6° grado de 5° grado de Secundaria COLOMBIA Primaria Primaria Primaria Primarla Primaria AO OF
 
-Primaria (12 años) Primaria Básica Secundaria Primaria 5º grado 5º Ens. 5º 5º de 5º grado de 5º grado de 10 |5%añoEGB2| Educ. |” ado Es. Fund. | 5? Ens. Fund. | 5*E.EB. | 5º Primario | 5º Primario | Enseñanza | Enseñanza | 5 orde Educación 6º Primario Básico | Educación Básica | Educación Primaria (11 años) Primaria Básica Primaria Primaria 4º grado 4º Ens. 4º 4º de 4º grado de 4º grado de 9 |“ añoEGB2| Educ. | OAdOEdUS | Fund. | 4º Ens Fund | 4º EEB. | 4º Primario | 4º Primario | Enseñanza | Enseñanza | -“ 97aSo Educación 5º Primario Básico | Educación Básica | Educación Primaria (10 años) Primaria Básica Primaria Primaria 3º grado 3º Ens. 3 3º de 3º grado de 3º grado de 8 |2?añoEGB1| Educ. | Y OAOOEdOe | Fund. | 3Ens.Fund.| SE.EB. | 3º Primario | 3* Primario | Enseñanza | Enseñanza | *” grado Educación 4º Primario Básico | Educación Básica | Educación Primaria (9 años) Primaria Básica Primaria Primaria 2º grado 2º Ens. 2 2º de 2º grado de 2º grado de 7 |2añoEGB1| Ed |? grado Edue. Fund. | 2º Ens. Fund. | 2º E.EB. | 2º Primario | 2º Primario | Enseñanza | Enseñanza | 7 grado Educación 3º Primario Básico | Educación Básica | Educación Primaria (8 años) Primaria Básica Primaria Primaria 1º grado 1º Ens. 1º 1º de | 1º grado de 1º grado de 6 |1"añoEGB1| Educ. | 1 grado Educ. | rg | 40 Ens Fund | 1ºE.EB. | 1º Primario | 1º Primario | Enseñanza | Enseñanza | 1º 9rado Educación 2º Primario Básico | Educación Básica | Educación Primaria Primaria
+REL
 
-Primaria (7 años) Primaria Básica Primaria Primaria Vota: En Brasil en las leyes 11114/05 y 11274/06 la Enseñanza Fundamental! constaba de 8 años lectivos, con matrícula obligatoria a partir de los 7 años de edad, siendo que la clasificación en la serie su ey anterior para la nueva Ley, depende de la evaluación de aprendizaje a los fines de la reclasificación.
+' NCOO.
 
-del régimen de la
+NO.
+
+E
+
+10° Educación Básica 33940
+
+9° Educación Básica 8° Educación Básica 7° Educación Básica FSINITE'S
+
+Ley Nº 127 R.O. 484 2º Primario Básico 3º Primario Básico 4° Primario Básico
+
+3º Educación Media Diversificado) 1º Educación Media
+
+6° Primario Básico 5° Primario Básico
+
+2º Educación Media OIN.
+
+\exists
+
+Diversificado) Diversificado)
+
+(Bachillerato (Bachillerato (Bachillerato ECUADOR
+
+03/05/83
+
+MARIO/BÁSICO/FUNDAMENTAL Y MEDIO/SECUNDARIO NO TÉCNICO los 7 años de edad, siendo que la clasificación en la serie sut Educación GacetaOficial Extraordinario Nº 5929 (fecha 15-08-09)
+
+2º Año de Educación Año de Educación 1º grado Educación
+
+3° Año de Educación 2º grado Educación 4° Año de Educación 3º grado Educación
+
+5° Año de Educación
+
+5° grado Educación grado Educación
+
+6° grado Educación Media General
+
+Ley Orgánica de
+
+Media General Media General Media General Media General VENEZUELA Primaria
+
+6 y 5 años
+
+Primaria Primaria Primaria Primaria Primaria
+
+Enseñanza Enseñanza Enseñanza Enseñanza Enseñanza Enseñanza Enseñanza Enseñanza Enseñanza Enseñanza Enseñanza Enseñanza Básica Básica Básica Básica Básica Básica Básica Básica7º de
+
+1° de sS Media Media 3Ge S, de 4° de Media Media ee CHE Ley N°20370
+
+8Ge 1º de 2 de 4° de 300
+
+EnseñanzaPrimaria Enseñanza Enseñanza Enseñanza Enseñanza Enseñanza Enseñanza Inza
+
+Enseñanza laria NZ8
+
+Secundaria Enseñanza Secundaria 3° 87U
+
+Ley deRef. Educ.Nº 1565/95 ara
+
+Primaria Primaria2º Primaria Primaria4° Primaria3° Primaria Primaria Enseña Secunda Enseña Secund Enseña စိ ໝື່
+
+٩
+
+Fund. Fund. tota: En Brasil en las leyes 11114/05 y 11274/06 la Enseñanza Fundamental constaba de 8 años lectivos, con matrícula obligatoria a partir de TABLA DE EQUIVALENCIA PARA EL RECONOCIMIENTO DE CERTIFICADOS, TÍTULOS Y ESTUDIOS DE NIVEL PR BOLN 9
+
+9
+
+1° Primario 2º Primario 3° Primario Bachillerato
+
+6° Primarlo 5° Primario 4º Primario Bachillerato Bachillerato URUGUAY
+
+Ley deEduc. N°18437/08
+
+Básico 2°C.Básico Básico င္ ပဗ မွာပ
+
+နဂ ည်
+
+ANEXO
+
+1° Primario 3° Primario 2º Primario 4º Primario 5° Primario Bachillerato
+
+6° Primario Bachillerato Bachillerato 1° Ciclo % Cico Básico Básico Básico 8 ထိ ຜ
+
+PARAGUAY
+
+EducaciónMedia
+
+Fund. ey anterior para la nueva Ley, depende de la evaluación de aprendizaje a los fines de la reclasificación.
+
+Educación EducaciónMedia 1° E.E.B 5° E.E.B.
+
+E.E.B E.E.B ЩВ
+
+4° E.E.B 7 E.E.B ø
+
+9° E.E.B de Educ. Ley Gral 1264/98
+
+Media wi 2 શ્વ шi ш8
+
+શ્વ မွ
+
+6° Ens. Fund.
+
+5° Ens. Fund. 4º Ens. Fund. 3º Ens. Fund.
+
+8° Ens. Fund 7º Ens. Fund 9° Ens. Fund E.F.- 9 años Leyes N°11114/05 y Modif. por 11274/06
+
+1° Medio 2° Medio 3° Medio 9394/96 Ley Nº
+
+2° Ens. 1º Ens.
+
+BRASII
+
+Fund. Fund. (11 años)4º Ens. Fund. (10 años)3º Ens. Fund. (12 años)5° Ens. Fund. (14 años)7º Ens.
+
+(13 años)
+
+(8 años) (7 años) Fund. (9 años)2º Ens.
+
+1° Medio 2º Medio 3º Medio
+
+6° Ens.
+
+1º Ens.
+
+Ley N°9394/96 Fund.
+
+8° Ens. años
+
+1º grado Educ. año de Educ.
+
+grado Educ. grado Educ. año de Educ.Secundaria 1º año de Educ año de Educ.Secundaria grado Educ. año de Educ.
+
+5° grado Educ.
+
+6° grado Educ grado Educ.
+
+Ley Nacional de EducaciónNº 26206 Secundaria Secundaria Secundaria Primaria Primaria
+
+7 y 5 años
+
+Primaria Primaria Primaria Primaria Primaria
+
+4 ٤ 8 ຜີ 4
+
+ARGENTINA
+
+Educ. Secundaria1º año de Secundaria Educ. Secundaria6º grado Secundaria3º año de Secundaria Educ. Secundaria4º año de 1° grado
+
+6 y 6 arros
+
+2° año de Educ. 3° gradoEduc.
+
+2° grado Primaria Primaria
+
+5° año deEduc.
+
+Educ. Educ. Educ. 4° gradoEduc.
+
+Primaria 5° grado Primaria Primaria Primaria 6° año de Educ. Educ.
+
+_ 7 က 8 က က de Educación 1º año EGB Ley Federal año EGB EGB
+
+5° año EGB EGB
+
+6° año EGB año EGB
+
+8° año EGB 9° año EGB Polimodal Polimodal Polimodal Nº 24195
+
+1º año 2° año 3º año a Šo ğ
+
+4 ٤
+
+AÑOS 5 13 12
+
+9 7 5 7 œ 16
+
+6 17
