@@ -82,7 +82,7 @@ SUR LE RAPATRIEMENT DES MINEURS
 
 Les Etats membres du Conseil de l'Europe, signataires de la présente convention, Considérant que leur étroite union se manifeste, notamment, par un accroissement de la circulation des personnes;
 
-Considérant que si ce fait n’a généralement que d’heu-reuses conséquences, il pose néanmoins certains pro-blémes, notamment quand un mineur se trouve sur le territoire d’un Etat contre la volonté de ceux qui sont appelés a protéger ses intéréts ou quand sa présence sur le territoire d’un Etat est incompatible, soit avec ses propres intéréts, soit avec ceux de cet Etat; Convaincus de la nécessité de coopérer afin de permettre le transférement de ces mineurs par voie d’autorité,
+Considérant que si ce fait n’a généralement que d’heu-reuses conséquences, il pose néanmoins certains problémes, notamment quand un mineur se trouve sur le territoire d’un Etat contre la volonté de ceux qui sont appelés a protéger ses intéréts ou quand sa présence sur le territoire d’un Etat est incompatible, soit avec ses propres intéréts, soit avec ceux de cet Etat; Convaincus de la nécessité de coopérer afin de permettre le transférement de ces mineurs par voie d’autorité,
 
 Sont convenus de ce qui suit:
 
@@ -206,7 +206,7 @@ Article 15.
 
 (1) Si Etat requis accepte de recevoir le mineur, les autorités compétentes de ]’Etat requérant et de |’Etat requis fixcnt, d’un commun accord et dans les meilleurs délais, les modalités du rapatriement.
 
-(2) La requéte aux fins de rapatriement peut étre accompagnée d’une demande tendant a ce que soit prise toute mesure appropriée en raison de la conduite ou de la situation du mineur dans I’Etat requérant. Elle peut mentionner en outre toutes conditions auxquelles le ra-patricment serait subordonné.
+(2) La requéte aux fins de rapatriement peut étre accompagnée d’une demande tendant a ce que soit prise toute mesure appropriée en raison de la conduite ou de la situation du mineur dans I’Etat requérant. Elle peut mentionner en outre toutes conditions auxquelles le rapatricment serait subordonné.
 
 Titre IV
 
@@ -400,4 +400,4 @@ Articolo 1.
 
 Ai fini della presente convenzione J’espressione:
 
-(a) « minore » indica ogni persona che non abbdia ancora raggiunto la maggiore eta in base alla legge ap-plicabile secondo le norme di diritto internazionale pri-vato dello Stato richiedente e che, in base a detta legge, non abbia la capacita di fissare da sola la propria resi-denza;
+(a) « minore » indica ogni persona che non abbdia ancora raggiunto la maggiore eta in base alla legge ap-plicabile secondo le norme di diritto internazionale privato dello Stato richiedente e che, in base a detta legge, non abbia la capacita di fissare da sola la propria resi-denza;
