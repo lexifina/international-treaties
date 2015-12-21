@@ -34,7 +34,7 @@ Preamble
 
 8. We recognize the role the WTO can play in contributing towards achievement of the 2030 Sustainable Development Goals, in so far as they relate to the WTO mandate, and bearing in mind the authority of the WTO Ministerial Conference.
 
-9. We recognize the importance of strengthened coherence in global economic policymaking. We underscore the Marrakesh coherence mandate, and encourage initiatives for cooperation with other international organizations in pursuit of our common objectives, while respecting the competence of each organization.
+9. We recognize the importance of strengthened coherence in global economic policy-making. We underscore the Marrakesh coherence mandate, and encourage initiatives for cooperation with other international organizations in pursuit of our common objectives, while respecting the competence of each organization.
 
 WTO's twentieth anniversary – achievements and challenges
 
