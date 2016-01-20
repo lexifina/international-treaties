@@ -80,7 +80,7 @@ ARTIGO 5
 
 INTERPRETAÇÃO
 
-As Partes poderão apresentar no Foro Especializado Migratório do MERCOSUL as consultas que possam surgir sobre a correta interpretação que deverá ser aplicada nos artigos do presente Acordo. O Foro poderá manifestarse sobre a interpretação que deverá ser dada ao Acordo desde que haja consenso entre as Partes do presente Acordo, fazendo constar esse fato em documento a ser anexado 4 Ata da respectiva reunião do Foro Especializado Migratório.
+As Partes poderão apresentar no Foro Especializado Migratório do MERCOSUL as consultas que possam surgir sobre a correta interpretação que deverá ser aplicada nos artigos do presente Acordo. O Foro poderá manifestar-se sobre a interpretação que deverá ser dada ao Acordo desde que haja consenso entre as Partes do presente Acordo, fazendo constar esse fato em documento a ser anexado 4 Ata da respectiva reunião do Foro Especializado Migratório.
 
 ARTIGOS
 
