@@ -80,7 +80,7 @@ i. bedraagt de incubatietijd voor gele koorts zes dagen;
 
 ii. bieden door de WHO goedgekeurde vaccins tegen gele koorts bescherming tegen infectie vanaf 10 dagen na de toediening van het vaccin;
 
-iii. blijft deze bescherming gedurende het leven van de gevaccineerde persoon in stand; en iv. is een certificaat van vaccinatie tegen gele koorts geldig gedurende het leven van de gevacci-neerde persoon, te rekenen vanaf 10 dagen na de datum van vaccinatie.
+iii. blijft deze bescherming gedurende het leven van de gevaccineerde persoon in stand; en iv. is een certificaat van vaccinatie tegen gele koorts geldig gedurende het leven van de gevaccineerde persoon, te rekenen vanaf 10 dagen na de datum van vaccinatie.
 
 b. Vaccinatie tegen gele koorts kan verlangd worden van elke reiziger die een gebied verlaat waar de Organisatie heeft vastgesteld dat er een risico van het overdragen van gele koorts aanwezig is.
 
@@ -90,7 +90,7 @@ d. Een reiziger die in het bezit is van een geldig certificaat van vaccinatie te
 
 e. In overeenstemming met punt 1 van Bijlage 6 dient een vaccin tegen gele koorts door de Organisatie te worden goedgekeurd.
 
-f. De Staten die Partij zijn, wijzen op hun grondgebied specifieke centra voor vaccinatie tegen gele koorts aan teneinde de kwaliteit en veiligheid van de gebruikte procedures en materialen te waarbor-gen.
+f. De Staten die Partij zijn, wijzen op hun grondgebied specifieke centra voor vaccinatie tegen gele koorts aan teneinde de kwaliteit en veiligheid van de gebruikte procedures en materialen te waarborgen.
 
 g. Elke persoon die werkzaam is op een plaats van binnenkomst in een gebied waar de Organisatie heeft vastgesteld dat er een risico van het overdragen van gele koorts aanwezig is, en elk lid van de bemanning van een vervoermiddel dat van een dergelijke plaats van binnenkomst gebruik maakt, dient in het bezit te zijn van een geldig certificaat van vaccinatie tegen gele koorts.
 
