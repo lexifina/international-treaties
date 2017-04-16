@@ -198,7 +198,7 @@ Artigo 10
 
 1. Poderá ser aceita a intervenção de terceiros operadores sempre que exista fatura - _ comercial emitida pelo interveniente e Certificado de Origem emitido pela autoridade da Parte exportadora e sejam cumpridas as disposições do Artigo 9. Neste caso, a administração aduaneira exigirá que conste, no campo “Observações” do Certificado de Origem, a fatura comercial emitida por esse operador - nome ou razão social, endereço, pais, número e data da fatura. Se no momento da solicitação do Certificado de Origem não se tiver conhecimento da fatura comercial emitida pelo terceiro operador, no campo “Observações” do Certificado de Origem deverá colocar-se a expressão “Operação por conta de um terceiro operador”.
 
-2. Deverá indicarse, ainda, em caráter de declaração juramentada, na fatura que acompanha a solicitação de importação, que essa fatura concorda com o Certificado de Origem apresentado — número correlativo e data de emissão —, devidamente assinada por esse operador. Essa declaração deverá realizarse nos seguintes termos: “Declaro que a presente fatura comercial se corresponde com o Certificado de Origem Nº ... datado de ...”,
+2. Deverá indicar-se, ainda, em caráter de declaração juramentada, na fatura que acompanha a solicitação de importação, que essa fatura concorda com o Certificado de Origem apresentado — número correlativo e data de emissão —, devidamente assinada por esse operador. Essa declaração deverá realizar-se nos seguintes termos: “Declaro que a presente fatura comercial se corresponde com o Certificado de Origem Nº ... datado de ...”,
 
 3. No caso de descumprimento do disposto nos parágrafos precedentes a administação aduaneira denegará o tratamento tarifário preferencial.
 
@@ -3064,7 +3064,7 @@ Cc. Integração das placas de circuito impresso e das partes elétricas e mecâ
 
 D. Admitir-se-á a utilização de subconjuntos montados nas Partes Signatárias por terceiros fabricantes, desde que a produção dos mesmos cumpra O estabelecido nos itens “A” e “B".
 
-E. Para a produção de discos magnéticos com capacidade de armazenamento superior a 1 GBYTES por HDA (Head Disk Assembly) não formatado poderá optarse entre cumprir o disposto nos itens “A” ou “B" e caso se cumpra O disposto no item “A” deverão ser soldados e montados todos os componentes nas placas de circuito impresso que implementem pelo menos duas das seguintes funções:
+E. Para a produção de discos magnéticos com capacidade de armazenamento superior a 1 GBYTES por HDA (Head Disk Assembly) não formatado poderá optar-se entre cumprir o disposto nos itens “A” ou “B" e caso se cumpra O disposto no item “A” deverão ser soldados e montados todos os componentes nas placas de circuito impresso que implementem pelo menos duas das seguintes funções:
 
 | — Comunicação com a unidade controladora de disco;
 
@@ -3092,7 +3092,7 @@ D. Marcação (identificação) do componente (memória).
 
 E. Montagem e soldadura dos componentes semicondutores (memória) no circuito impresso. :
 
-09. Componentes Semicondutores e Dispositivos Optoeletrônicos dos seguintes itens: 8541.10.00 Exceto Zener montados 8541.29.00 Exclusivamente montados 8541,30.00 Exclusivamente montados 8541.40.10 Exchssivamente as células solares não montadas e os fotorresistores montados 8541.40.20 Todas as mercadorias 8541.50.00 Exclusivamente montados 8542.11.00 Montados, exceto microprocessadores, microcontroladores, coprocessadores e circuitos do tipo “chipset” -
+09. Componentes Semicondutores e Dispositivos Optoeletrônicos dos seguintes itens: 8541.10.00 Exceto Zener montados 8541.29.00 Exclusivamente montados 8541,30.00 Exclusivamente montados 8541.40.10 Exchssivamente as células solares não montadas e os fotorresistores montados 8541.40.20 Todas as mercadorias 8541.50.00 Exclusivamente montados 8542.11.00 Montados, exceto micro-processadores, microcontroladores, coprocessadores e circuitos do tipo “chipset” -
 
 8542 19.00 Exclusivamente montados
 
@@ -3220,7 +3220,7 @@ Total de importações CIF de peças de terceiros paises {1- }x100 2 50 %
 
 Preço FOB de exportação do veículo
 
-No caso de veiculos de modelos novos, os indices de conteúdo regional poderão ajustarse à seguinte evolução.
+No caso de veiculos de modelos novos, os indices de conteúdo regional poderão ajustar-se à seguinte evolução.
 
 ANO ICR
 
@@ -3256,7 +3256,7 @@ As certificações que forem emitidas de conformidade com o disposto no artigo a
 
 Instruções
 
-O Certificado de Origem dos produtos do reino mineral extraídos de jazidas localizadas no território das Partes Signatárias, exportados através de dutos, poderá amparar exportações dos produtos nele indicados que possam realizarse de 1º de janeiro a 31 de dezembro de cada ano para um mesmo item tarifário e pelo mesmo exportador.
+O Certificado de Origem dos produtos do reino mineral extraídos de jazidas localizadas no território das Partes Signatárias, exportados através de dutos, poderá amparar exportações dos produtos nele indicados que possam realizar-se de 1º de janeiro a 31 de dezembro de cada ano para um mesmo item tarifário e pelo mesmo exportador.
 
 Está isento dos requisitos que deve conter o Certificado de Origem que ampare este tipo de operações da indicação de quantidade e medida e valor FOB indicados na letra d) do Artigo 14 do Anexo 13 do ACE 35.
 
@@ -3404,15 +3404,15 @@ Meio de transporte previsto. Campo 6.
 
 Indique o meio de transporte previsto.
 
-Em se tratando de certificação de origem de produtos exportados por dutos, deverá indicarse “Por ductos”.
+Em se tratando de certificação de origem de produtos exportados por dutos, deverá indicar-se “Por ductos”.
 
-Em se tratando de certificação de origem de energia elétrica, deverá indicarse “Linhas de transmissão ou de transporte”.
+Em se tratando de certificação de origem de energia elétrica, deverá indicar-se “Linhas de transmissão ou de transporte”.
 
 Fatura comercial. Campo 7.
 
 Indique o número e a data da fatura comercial.
 
-Em se tratando de certificação de origem de produtos exportados por ductos ou de energia elétrica, deverá indicarse "Ver observações”.
+Em se tratando de certificação de origem de produtos exportados por ductos ou de energia elétrica, deverá indicar-se "Ver observações”.
 
 Nº de ordem (A). Campo 8.
 
@@ -3442,13 +3442,13 @@ Peso Liquido ou Quantidade. Campo 11.
 
 Indique o peso liquido ou a quantidade para cada mercadoria individualizada nos Campos 9 e 10.
 
-Em se tratando de certificação de origem de produtos exportados por ductos ou de energia elétrica, deverá indicarse “Ver observações”.
+Em se tratando de certificação de origem de produtos exportados por ductos ou de energia elétrica, deverá indicar-se “Ver observações”.
 
 Valor FOB em dólares (US$), Campo 12.
 
 Indique o valor FOB para cada mercadoria individualizada nos Campos 9 e 10, em dólares dos Estados Unidos da América (US$).
 
-Em se tratando de certificação de origem de produtos exportados por ductos ou de energia elétrica, deverá indicarse “Ver observações”,
+Em se tratando de certificação de origem de produtos exportados por ductos ou de energia elétrica, deverá indicar-se “Ver observações”,
 
 Normas de Origem. Campo 13.
 
@@ -3578,9 +3578,9 @@ Observações. Campo 14.
 
 indique os esclarecimentos que couberem.
 
-Em se tratando de certificação de origem de produtos exportados por ductos, deverá indicarse “Certificação realizada em conformidade com o Apêndice 6 do Anexo 13 do ACE Nº 35".
+Em se tratando de certificação de origem de produtos exportados por ductos, deverá indicar-se “Certificação realizada em conformidade com o Apêndice 6 do Anexo 13 do ACE Nº 35".
 
-Em se tratando de certificação de origem de energia elétrica, deverá indicarse “Certificação realizada em conformidade com o Apêndice 7 do Anexo 13 do
+Em se tratando de certificação de origem de energia elétrica, deverá indicar-se “Certificação realizada em conformidade com o Apêndice 7 do Anexo 13 do
 
 RT ZA:
 
