@@ -2,231 +2,331 @@
 
 MEMORANDO DE ENTENDIMENTO SOBRE O INTERCÂMBIO
 
-'! DE DOCUMENTAÇÃO PARA O ESCLARECIMENTO
+DE DOCUMENTAÇÃO PARA O ESCLARECIMENTO
 
 DE GRAVES VIOLAÇÕES AOS DIREITOS HUMANOS
 
-A República Argentina, a República Federativa do Brasil, a República do Paraguai e a República Oriental do Uruguai, Estados Partes do MERCOSUL, e o Estado Plurinacional da Bolívia, a República do Chile e a República do Equador, em caráter de Estados Associados, doravante "as Partes", com o desejo de outorgar um marco para a cooperação e a troca de documentação para a investigação de graves da região no passado recente.
+A República Argentina, a República Federativa do Brasil, a República do Paraguai e a República Oriental do Uruguai, Estados Partes do MERCOSUL, e o Estado Plurinacional da Bolívia, a República do Chile e a República do Equador, em caráter de Estados Associados, doravante "as Partes", com o desejo de outorgar um marco para a cooperação e a troca de documentação para a investigação de graves violações aos direitos humanos, cometidas pelas ditaduras que governaram países da região no passado recente.
 
-CONSIDERANDO a importância que as Partes atribuem à obtenção de documentos que permitam o esclarecimento de fatos violatórios dos direitos humanos no passado recente, bem como a histórica cooperação em matéria de esclarecimento de casos de desaparecimento forçado de pessoas-e outras graves violações aos direitos humanos. '
+CONSIDERANDO a importância que as Partes atribuem à obtenção de documentos que permitam o esclarecimento de fatos violatórios dos direitos humanos no passado recente, bem como a histórica cooperação em matéria de esclarecimento de casos de desaparecimento forçado de pessoas e outras graves violações aos direitos humanos.
 
 ACORDAM:
 
-ARTIGO 1º...
+ARTIGO 1°
 
-1. Paraosfins do presente Memorando, de Entendimento, entender-se-á por:
+Definições gerais
 
-Autoridade Competente: a autoridade. que cada Estado Parte acredite perante a Comissão. Permanente de Memória, Verdade e Justiça.
+1. Para os fins do presente Memorando de Entendimento, entender-se-á por:
 
-Documentação: toda informação. contida em qualquer, suporte ou. tipo. documental, produzida, recebida e conservada por qualquer organização ou pessoa no exercício de suas competências ou no desempenho de sua atividade.
+Autoridade Competente: a autoridade que cada Estado Parte acredite perante a Comissão Permanente de Memória, Verdade e Justiça.
 
-| Parte. A eguertda: a, Parte do presente Memorando de Entendimento à qual se solicitar a entrega de documentação.
+weder, on carter
 
-Parte Requerente: a Parte. do presente Memorando de Entendimento que enviar um requerimento de informação.
+Documentação: toda informação contida em qualquer suporte ou tipo documental, produzida, recebida e conservada por qualquer organização ou pessoa no exercício de suas competências ou no desempenho de sua atividade.
 
-2. No que concerne à aplicação do presents Memorando de Entendimento, qusiâuer termo nele não definido terá, a menos que o contexto exija interpretação diferente, o significado atribuído pela Isgislação vigente da Parte.
+Parte Requerida: a Parte do presente Memorando de Entendimento à qual se solicitar a entrega de documentação.
 
-EIA = = violações aos direitos humanos, cometidas pelas ditaduras que governaram países .
+Nill Colleg dos altares tarrogress no
 
-MERCOSUL
+Parte Requerente: a Parte do presente Memorando de Entendimento que enviar um requerimento de informação.
 
-3. As Autoridades Competentes poderão delegar a outros organismos do Estado a gestão de ações relativas, à implementação do presente Memorando de
+2. No que concerne à aplicação do presente Memorando de Entendimento, qualquer termo nele não definido terá, a menos que o contexto exija interpretação diferente, o significado atribuído pela legislação vigente da Parte.
 
-, ARTIGO 2º
+ana manda angga at angga Palipula, salanan
 
-| — Objeto
+Autorigada Compete per a patolica de cua una é succio franteComissão Permanente do Mandessa Mercusia a julios
 
-Ani As Partes, por meio das Autoridades Competentes, prestaráo assisténcia e cooperacáo mútuas mediante a troca de documentacáo relevante para a investigacáo e o esclarecimento das graves violagóes a que se refere o presente Memorando de Entendimento. Nesse sentido, as Partes promoveráo e fomentaráo a cooperação entre as instituições de seus países que conservem arquivos relativos — ao objeto do presente Memorando de Entendimento, com o propósito de contribuir no processo de reconstrução histórica da cm a verdade e a justiça.
+Documentaces: toda pala della la la la la la della contractata de suas competencias cu no desembrante que que una superiordade ave corporable houseles as boners have being and sometime. idental, e suo Spinio saku la kalinga alah alah ka bi ka da Page,
 
-2. celtas do presente Memorando de Entendimento todas as informações que as Partes venham a solicitar dentro dos parâmetros estabelecidos pelos convênios bilaterais e multilaterais sobre assistência jurídica internacional em matéria penal.
+3. As Autoridades Competentes poderão delegar a outros organismos do Estado a gestão de ações relativas à implementação do presente Memorando de Entendimento.
 
-| — ARTIGOS*
+ARTIGO 2°
 
-- Formalizagáo das solicitações
+Objeto
 
-1. ' A Autoridade Competente da Parte Requerida será a única responsável por arbitrar os meios para reunir a informação e coordenar a atividade administrativa necessária para tal fim, prévia solicitação por escrito da Autoridade Competente da Parte Requerente.
+As Partes, por meio das Autoridades Competentes, prestarão assistência e cooperação mútuas mediante a troca de documentação relevante para a investigação e o esclarecimento das graves violações a que se refere o presente Memorando de Entendimento. Nesse sentido, as Partes promoverão e fomentarão a cooperação entre as instituições de seus países que conservem arquivos relativos ao objeto do presente Memorando de Entendimento, com o propósito de contribuir no processo de reconstrução histórica da memória, a verdade e a justiça.
 
-y Sea solicitação for encaminhada por facsímile, correio eletrônico ou outra via semelhante, deverá, ser confirmada mediante documento original assinado pela
+Excetuam-se do presente Memorando de Entendimento todas as informações que as Partes venham a solicitar dentro dos parâmetros estabelecidos pelos convênios bilaterais e multilaterais sobre assistência jurídica internacional em matéria penal.
 
-Autoridade. Competente da Parte Requerente no. prazo dos. quinze (19) dias subsequentes à solicitação. | ;
+ARTIGO 3°
 
-3. Se. a Autoridade “Competente da Parte Requerida não puder obter a documentação solicitada, ou tiver impedimento formal para proporcioná-la, informará imediatamente, à Parte. Requerente, explicitando os "motivos de tal impossibilidade.
+As autoricades Cormotan
 
-MERCOSUR | MERCOSUL | ARTIGO 4º | Exceção à tramitação de solicitações 1. A Parte Requerida estará eximida de facilitar documentacáo quanto: a - A documentagáo náo estiver de posse de suas autoridades;
+Formalização das solicitações THINGS
 
-Memorando de Entendimento; E c - A entrega da documentação for contrária a legislação interna da Parte Requerida, em particular por motivos de segurança, ordem pública ou interesse nacional, consoante determinar o Estado requerido.
+A Autoridade Competente da Parte Requerida será a única responsável por arbitrar os meios para reunir a informação e coordenar a atividade administrativa necessária para tal fim, prévia solicitação por escrito da Autoridade Competente da Parte Requerente.
+
+Se a solicitação for encaminhada por facsímile, correio eletrônico ou outra via semelhante, deverá ser confirmada mediante documento original assinado pela Autoridade Competente da Parte Requerente no prazo dos quinze (15) dias subsequentes à solicitação.
+
+QUA CALLANGIE SIMUNGA
+
+3. Se a Autoridade Competente da Parte Requerida não puder obter a documentação solicitada, ou tiver impedimento formal para proporcioná-la, informará imediatamente à Parte Requerente explicitando os motivos de tal impossibilidade. das es flettes ambent a equipal pertil que betamble establecidos bene sidin/énjos vijajaraja a migliajajaja apiro jaju tendia jung, sa upamgaisnaj jam national pana
+
+Prima and in the second
+
+A Autoria ada Competeda de Hamil Repute ida a ara a cinta real sua mbinar os meios paral jeunica inkumenso a ne vinenar e allyclada ad liapasparia para tai fire, prágia sallatiliostic per del cub de Autoridada Claripa arte Repueranta
+
+Devela semeinanta ser community, mediants openients original associated gala 12.16 and a first of the letter trans-
+
+ARTIGO 4°
+
+Exceção à tramitação de solicitações
+
+A Parte Requerida estará eximida de facilitar documentação quanto:
+
+a - A documentação não estiver de posse de suas autoridades;
+
+b - A solicitação não se realizar conforme estabelecido no Artigo 3° do presente Memorando de Entendimento;
+
+c - A entrega da documentação for contrária à legislação interna da Parte Requerida, em particular por motivos de segurança, ordem pública ou interesse nacional, consoante determinar o Estado requerido.
 
 2. Sem prejuízo do estabelecido no inciso acima, as autoridades competentes comprometem-se pelo presente Memorando de Entendimento a realizar todas as ações possíveis tendentes a fornecer informação útil para o esclarecimento de graves violações aos direitos humanos, por meio das vias administrativas, judiciárias e/ou legislativas disponíveis.
 
-— Confidencialidade
+ARTIGO 5°
+
+Confidencialidade
 
 A Autoridade Competente da Parte Requerida poderá solicitar que a documentação gerada e/ou intercambiada em virtude do cumprimento do presente Memorando de Entendimento tenha caráter confidencial pelo prazo fixado de comum acordo entre as Partes para cada caso, observando as legislações internas correspondentes.
 
-ARTIGO 6º
+LASPORTERAP PER EN CARLANT ENGLANCE HAR CLASSIQUING AREA S' NO presente ARTIGO 6°
 
-Acompanhamento
+Trorando de fraçendir entil
 
-1.:A Comissão, Permanente de Memória, Verdade e Justica da Reuniáo de Altas
+Acompanhamento A entresa da decumentação for contra la aliantação interpa o
 
-Autoridades .na Área de Direitos Humanos (RAADH) estará incumbida da E interpretação, do acompanhamento e da avaliação do presente Memorando de || Entendimento...
+1. A Comissão Permanente de Memória, Verdade e Justiça da Reunião de Altas Autoridades na Área de Direitos Humanos (RAADH) estará incumbida da interpretação, do acompanhamento e da avaliação do presente Memorando de
 
-2. Com o fim de estabelecer um canal permanente e fluido de comunicagáo que facilite. a. troca. de documentação a que se refere o presente Memorando de Entendimento, cada Parte conformará uma Comissão Técnica.
+Entendimento do establición o proceso establicados competantes
 
-| o MERCOSUL ARTIGO 7º Custos administrativos
+2. Com o fim de estabelecer um canal permanente e fluido de comunicação que facilite a troca de documentação a que se refere o presente Memorando de Entendimento, cada Parte conformará uma Comissão Técnica.
 
-1. A Parte Requerida arcará com os gastos de diligencia mento da solicitação. A Parte Requerente pagará os gastos extraordinários incorridos pela assistência oferecida. Este Memorando de Entendimento não determinará transferência nenhuma de fundos de uma Parte à outra. Ademais, não ocasionará atividades que vierem a representar gravame às atividades regularmente desempenhadas pelas Autoridades Competentes.. A
+A Autoridade Competents de Perte Reguligida policies que geneda evou agroemplada em vistas acipulnidado es present Entend ments terms service configurate pelo pia figorio de pem as frants para saga saut, cosa verdo de 3-simble es exemps cor espondente department a a tropies sin construction n samulta and samulta a com
 
-2. As Partes Requerida e Requerente poderão estabelecer um procedimento de consulta prévio com relação aos custos operacionais que "poderiam resultar do cumprimento de cada solicitação, com o intuito de acordar antecipadamente a forma pela qual serão custeados os gastos dela decorrentes.
+ARTIGO 7°
 
-ARTIGO 8º
+Custos administrativos
+
+A Parte Requerida arcará com os gastos de diligencia mento da solicitação. A Parte Requerente pagará os gastos extraordinários incorridos pela assistência oferecida. Este Memorando de Entendimento não determinará transferência nenhuma de fundos de uma Parte à outra. Ademais, não ocasionará atividades que vierem a representar gravame às atividades regularmente desempenhadas pelas Autoridades Competentes.
+
+2. As Partes Requerida e Requerente poderão estabelecer um procedimento de consulta prévio com relação aos custos operacionais que poderiam resultar do cumprimento de cada solicitação, com o intuito de acordar antecipadamente a forma pela qual serão custeados os gastos dela decorrentes.
+
+MERCIDSLIA
+
+ARTIGO 8°
 
 Memorandos complementares
 
-Quando for necessário, as Partes poderão aprofundar e ampliar os compromissos assumidos no presente Memorando. de Entendimento mediante memorandos complementares. "Y eua. fog Men Solução de controvérsias atá
+Quando for necessário, as Partes poderão aprofundar e ampliar os compromissos assumidos no presente Memorando de Entendimento mediante memorandos complementares.
 
-As , controvérsias que surjam sobre a interpretação, a aplicação, ou o não cumprimento das disposições contidas no presente Acordo entre os Estados Partes do MERCOSUL se resolverão pelo sistema de solução de controvérsias vigente no
+ARTIGO 9° Para Requerenta cara Solução de controvérsias
 
-As controvérsias que surjam da interpretação, aplicação, ou não cumprimento das disposições contidas no presente Acordo entre um ou mais Estados Partes do
+As controvérsias que surjam sobre a interpretação, a aplicação, ou o não cumprimento das disposições contidas no presente Acordo entre os Estados Partes do MERCOSUL se resolverão pelo sistema de solução de controvérsias vigente no
 
-MERCOSUL e um ou mais Estados Associados ou um ou mais Estados Associados entre si se resolveráo de acordo com o seguinte procedimento:
+MERCOSUL. Requerida e Realla era poderap establisher una pose almento de
 
-1. - As controvérsias de ordem geral que surgirem em razão da aplicação ou | interpretação do presente Memorando de Entendimento serão resolvidas no âmbito da Comissão Permanente de Memória, Verdade e Justiça, consoante o estabelecido no Artigo 6”... a Ala RA Ele Não
+As controvérsias que surjam da interpretação, aplicação, ou não cumprimento das disposições contidas no presente Acordo entre um ou mais Estados Partes do MERCOSUL e um ou mais Estados Associados ou um ou mais Estados Associados entre si se resolverão de acordo com o seguinte procedimento:
 
-MERCOSUR ||| ALU A MERCOSUL y 2. As controvérsias que surgirem entre as Partes em uma determinada | 'solicitação realizada conforme o estabelecido no presente Memorando de | Entendimento serão resolvidas mediante negociações diplomáticas diretas entre as Partes Requerida e Requerente. Poderão ainda solicitar, para tanto, a colaboração | da Comissão Permanente de Memória, Verdade e Justiça.
+As controvérsias de ordem geral que surgirem em razão da aplicação ou interpretação do presente Memorando de Entendimento serão resolvidas no âmbito da Comissão Permanente de Memória, Verdade e Justiça, consoante o estabelecido no Artigo 6°.
 
-ARTIGO 10 7/7... 1... ENTRADA EMVIGOR
+ma Wengrands da antengmento mediamo mentorences kinokinentare:
 
-7 O presente Memorando de Entendimento entrará em vigor na data de sua assinatura.
+Asi controversias que sugam introl o juga cumprimento das gibbosicões com la lin4-junis
 
-ARTIGO 11
+Klugao no sontroversias de MERICOSUL se resoniera pala pipara
 
-ADESÃO
+F 1 1 1 1
+
+STABLE BURGETTE STATES FOR THE STATES
+
+1
+
+Tharbian
+
+2. As controvérsias que surgirem entre as Partes em uma determinada solicitação realizada conforme o estabelecido no presente Memorando de Entendimento serão resolvidas mediante negociações diplomáticas diretas entre as Partes Requerida e Requerente. Poderão ainda solicitar, para tanto, a colaboração da Comissão Permanente de Memória, Verdade e Justiça.
+
+ARTIGO 10
+
+ENTRADA EM VIGOR
+
+O presente Memorando de Entendimento entrará em vigor na data de sua assinatura.
+
+ARTIGO 11 ADESÃO
 
 O presente Memorando estará aberto à adesão dos Estados Associados do MERCOSUL, que deverão depositar o instrumento de adesão perante o depositário.
 
 ARTIGO 12
 
-Depositário
+Depositário gantrovérnias que ranks po Una lakomunda ollando resingua
 
-A ¡República do Paraguai será depositária do presente Memorando e dos | respectivos. instrumentos de adesão, devendo notificar ás partes a data dos | depósitos . desses instrumentos, assim como enviar-Ihes cópia devidamente autenticada dos mesmos. DO cuba ARTIGO 13
+THE STREET OF THE
 
-1, Denúncia.
+A República do Paraguai será depositária do presente Memorando e dos respectivos instrumentos de adesão, devendo notificar às partes a data dos depósitos desses instrumentos, assim como enviar-lhes cópia devidamente autenticada dos mesmos.
+
+ARTIGO 13 Denúncia
 
 As Partes poderão em qualquer momento denunciar o presente Memorando mediante notificação escrita dirigida ao depositário, que notificará às demais Partes. denúncia produzirá efeito noventa (90) dias depois da referida notificação.
 
 Na execução do presente Memorando de Entendimento as Partes observarão o estabelecido em seus respectivos ordenamentos jurídicos internos.
 
-DE >
+A República do Fariguel sens camistária (o presente Memorando e respectives instrumentals are adorso travello motificar as gapa delipstipa desipa instrumental perception programes con athantilaga doa mesmba
 
-¿ FEITO na cidade de Mendoza, República Argentina, aos 20 dias do mês de julho de |
+MARTER PARK well-sule to the service and the emphasistic of the combiner of the beautiful to the combiner of the ballets. 4 8
 
-2017, em um original, nos idiomas espanhol e porque sendo ambos os textos igualmente auténticos.
+FEITO na cidade de Mendoza, República Argentina, aos 20 dias do mês de julho de 2017, em um original, nos idiomas espanhol e português, sendo ambos os textos igualmente autênticos.
 
-| PELÁ REPÚBLICA F ERATIVA PELA | REPÚB ICAA SENTINA uia ARENA DO BRASIL
+PELA REPÚBLICA ARSENTINA
 
-| PELA ES ESTADO PLURINACIONAL — PELA REPÚBLICA DO CHILE
+PELA REPUBLICA FEÓERATIVA DO BRASIL
 
-QUE OBRA EN LADIRECCION DE
+PELA REPUBLICA DO PARAGUAI -
 
-TRATADOS DEL MINISTERIO DE
+PELA REPUBLICA ORIENTAL DO URUGUAI
 
-RELACIONES EXTERIORES
+PELA REPÚBLICA DO CHILE PELA ESTADO PLURINACIONAL
 
-ES COPIA FIEL DEL == su carácter de Estados Asociados, en adelante “las Partes”, con el deseo de brindar “Un marco para la cooperación y el intercambio de documentación para la MERCOSUR
+DA BOLIVIA
 
-MEMORANDO DE ENTENDIMIENTO SOBRE EL INTERCAMBIO DE DOCUMENTACIÓN PARA EL ESCLARECIMIENTO 1 DE GRAVES VIOLACIONES A LOS DERECHOS HUMANOS
+PELA REPUBLICA DO EQUADOR
 
-La República Argentina, la República Federativa de Brasil, la República del Paraguay y la República Oriental del Uruguay, Estados Partes del MERCOSUR y el Estado Plurinacional de Bolivia, la República de Chile y la República del Ecuador, en investigación de graves violaciones a los derechos humanos cometidas por las dictaduras que gobernaron países de la región en el pasado reciente.
+PE-A REPUBLICA ADMINIT
+
+TILLA REPLELICA PEDERATIVA
+
+ES COPIA FIEL DEL ORIGINAL QUE OBRA EN LA DIRECCION DE
+
+TRATADOS DEL MINISTERIO DERELACIONES EXTERIORES to Ed
+
+ADG PLUMINBA BOLIVIA
+
+DIRECTORADA S COEVAS
+
+Directora de Tratados
+
+MEMORANDO DE ENTENDIMIENTO SOBRE EL INTERCAMBIO
+
+DE DOCUMENTACIÓN PARA EL ESCLARECIMIENTO
+
+DE GRAVES VIOLACIONES A LOS DERECHOS HUMANOS
+
+La República Argentina, la República Federativa de Brasil, la República del Paraguay y la República Oriental del Uruguay, Estados Partes del MERCOSUR y el Estado Plurinacional de Bolivia, la República de Chile y la República del Ecuador, en su carácter de Estados Asociados, en adelante "las Partes", con el deseo de brindar un marco para la cooperación y el intercambio de documentación para la investigación de graves violaciones a los derechos humanos cometidas por las dictaduras que gobernaron países de la región en el pasado reciente.
 
 CONSIDERANDO la importancia que las Partes le asignan a la obtención de documentos que permitan el esclarecimiento de hechos violatorios de los derechos humanos en el pasado reciente, así como la histórica cooperación en materia de esclarecimiento de casos de desapariciones forzadas de personas y otras graves violaciones a los derechos humanos;
 
 ACUERDAN:
 
-| é : A CESTAS Definiciones generales 1
+REMORANDO DE ENTE ARTÍCULO 1 DE LA RETERQUIBID
 
-1. Para los ñ nes s del presente Memorando de Entendimiento se entenderá por:
+Definiciones generales
 
-Autoridad Competente: | la autoridad que cada Estado Parte acredite ante la Comisión Permanente de Memoria, Verdad y Justicia.
+1. Para los fines del presente Memorando de Entendimiento se entenderá por: niegulice Argentae
 
-Docimentación: toda información contenidal en cualquier SOpUrie o tipo documental, producida, recibida: y conservada por cualquier - organización : o: persona. en .:el ejercicio.de sus competencias oenel des arrollo de su actividad.
+Autoridad Competente: la autoridad que cada Estado Parte acredite ante la Comisión Permanente de Memoria, Verdad y Justicia.
 
-fue solicitare proporcionar documentación. : |
+Documentación: toda información contenida en cualquier soporte o tipo documental, producida, recibida y conservada por cualquier organización o persona en el ejercicio de sus competencias o en el desarrollo de su actividad.
 
-Parte: F Requirente: Parte del Decano Memorando de Entendimiento: que enviare una solicitud: de: información. |
+Parte Requerida: la Parte del presente Memorando de Entendimiento a la que se solicitare proporcionar documentación.
 
-2... En:lo que respecta a la aplicación del presente Memorando de Entendimiento, cualquier término no definido en el mismo tendrá, a menos que el contexto exija una interpretación diferente, el significado ae le atribuyere la Isgisiación vigente de la Parte.
+and the production of the carea of Aumanos en di pasago vecame la li
 
-MERCOSUL
+Parte Requirente: la Parte del presente Memorando de Entendimiento que enviare una solicitud de información.
 
-3. Las Autoridades Competentes podrán delegar en otros organismos del Estado, la gestión de acciones vinculadas a la implementación del presente Memorando de Entendimiento.
+2. En lo que respecta a la aplicación del presente Memorando de Entendimiento, cualquier término no definido en el mismo tendrá, a menos que el contexto exija una interpretación diferente, el significado que le atribuyere la legislación vigente de la/ Parte.
 
-A —. Objeto Ka
+MARIE THE WITH THE
 
-1. Las Partes, a través de las Autoridades Competentes, se prestarán asistencia y cooperación mutua mediante el intercambio de documentación relevante para la investigación y esclarecimiento de las graves violaciones a las que refiere el presente Memorando de Entendimiento. En este sentido las Partes promoverán y fomentarán la cooperación entre las instituciones de sus países que conserven archivos relativos al objeto del presente Memorando de Entendimiento, con el propósito de contribuir en el Proceso de reconstrucción histórica de la memoria, la verdad y la justicia.
+Para los tigas del paraema file millional la Milland miento sa antendaria
 
-2. Se encuentra exceptuada del presente Memorando de Entendimiento toda aquella información que las Partes pudieren solicitar dentro de los parámetros fijados por los Convenios bilaterales y multilaterales sobre asistencia jurídica internacional en malena: pena j !
+Autoridad Competente la automobilista della Selana Paula al Tauta an Palmanaria sir Melocità. Versan ir usinsii predicate tellade y consulvino por sedicio quanta da o serios en a 3. Las Autoridades Competentes podrán delegar en otros organismos del Estado, la gestión de acciones vinculadas a la implementación del presente Memorando de Entendimiento.
 
-' Formalización de las solicitudes
+ARTÍCULO 2
 
-1. La Autoridad Competente de la Parte Requerida será la única responsable de arbitrar los medios para reunir la información y de coordinar la actividad administrativa necesaria a tales efectos, previa solicitud por escrito de la Autoridad Compaiente de la Parte requirente: ñ
+an pappad ga mina bab
 
-2:71 si la solicitud fuere: transmitida por facsímil, correo electrónico o similar. deberá confirmarse: por documento original firmado por la Autoridad Competente de la Parte Regurente dentro de los, quince (15) días siguientes ! asu formulación.
+Objeto
 
-Í Lens si la Autoridad: Competente de la Pare Requerida no hubiere podido obtener c fo tuviere un: impedimento formal para brindar la documentación solicitada informará, inmediatamente, a la Parte Requirente explicitando las razones de esa imposiêiidas:
+Las Partes, a través de las Autoridades Competentes, se prestarán asistencia y cooperación mutua mediante el intercambio de documentación relevante para la investigación y esclarecimiento de las graves violaciones a las que refiere el presente Memorando de Entendimiento. En este sentido las Partes promoverán y fomentarán la cooperación entre las instituciones de sus países que conserven archivos relativos al objeto del presente Memorando de Entendimiento, con el propósito de contribuir en el proceso de reconstrucción histórica de la memoria, la verdad y la justicia.
 
-MERCOSUR MERCOSU | e 1) mE | | | | | dA Excepción a la tramitación de solicitudes 1. La Parte Requerida estará eximida de facilitar documentación cuando: a.- La documentación no obre en poder de sus autoridades; b.- La solicitud no sé realice conforme a lo estipulado en el Artículo 3 del presente Memorando de Entendimiento; c.- La entrega de la documentación sea contraria a la legislación interna de la Parte Requerida, en particular por razones de seguridad, orden público o interés nacional, según fije el Estado requerido.
+2. Se encuentra exceptuada del presente Memorando de Entendimiento toda aquella información que las Partes pudieren solicitar dentro de los parámetros fijados por los Convenios bilaterales y multilaterales sobre asistencia jurídica internacional enimateria penal a (Compatente) quara a la para a para un oprio urgomichos, del Eugado, la
 
-2. Sin perjuicio de lo estipulado en el inciso anterior, las autoridades competentes se comprometen por el presente Memorando de-Entendimiento a realizar todas las acciones posibles tendientes à proveer información útil para el esclarecimiento de graves violaciones a los derechos humanos, a través de las vías administrativas, judiciales y/o legislativas disponibles.
+ARTÍCULO 3
+
+Formalización de las solicitudes
+
+1. La Autoridad Competente de la Parte Requerida será la única responsable de arbitrar los medios para reunir la información y de coordinar la actividad administrativa necesaria a tales efectos, previa solicitud por escrito de la Autoridad
+
+2.75 Si la solicitud fuere transmitida por facsímil, correo electrónico o similar deberá confirmarse por documento original firmado por la Autoridad Competente de la Parte Requirente dentro de los quince (15) días siguientes a su formulación. profitos relativos si dujaju gai presimbili ida pelande de Enjerguniono, spil si 3 Si la Autoridad Competente de la Parte Requerida no hubiere podido obtener o tuviere un impedimento formal para brindar la documentación solicitada informará, inmediatamente, a la Parte Requirente explicitando las razones de esa imposibilidad.
+
+Se enoughing consequents out propries a georganic de granificación de la aquialla Información qua las Partas distanción la referención de las la camellos de por his Convenius Platora es y loud telephia so les sistemas luccios on mater, a pane
+
+La Autondag Comperente de la fiere i Peus è ide surà la Albus Jeaphneabla de administrativa nacesaria y pająs ale spariją tyją i gacijuo pur akeri a aja ty Autoficau
+
+ARTÍCULO 4
+
+Excepción a la tramitación de solicitudes
+
+1. La Parte Requerida estará eximida de facilitar documentación cuando:
+
+a.- La documentación no obre en poder de sus autoridades;
+
+b.- La solicitud no se realice conforme a lo estipulado en el Artículo 3 del presente Memorando de Entendimiento:
+
+c.- La entrega de la documentación sea contraria a la legislación interna de la Parte Requerida, en particular por razones de seguridad, orden público o interés nacional, según fije el Estado requerido.
+
+2. Sin perjuicio de lo estipulado en el inciso anterior, las autoridades competentes se comprometen por el presente Memorando de Entendimiento a realizar todas las acciones posibles tendientes a proveer información útil para el esclarecimiento de graves violaciones a los derechos humanos, a través de las vías administrativas, judiciales y/o legislativas disponibles.
 
 ARTÍCULO 5
 
 Confidencialidad
 
-La Autoridad Competente de la Parte Requerida podrá solicitar que la documentación que se genere y/o intercambie, en virtud del cumplimiento del presente Memorando de Entendimiento, tenga carácter.confidencial por.el plazo que se fije de común acuerdo entre las Partes para cada caso, observando las legislaciones internas correspondientes.
+La Autoridad Competente de la Parte Requerida podrá solicitar que la documentación que se genere y/o intercambie, en virtud del cumplimiento del presente Memorando de Entendimiento, tenga carácter confidencial por el plazo que se fije de común acuerdo entre las Partes para cada caso, observando las legislaciones internas correspondientes.
+
+Aangamned da Enjandimian, it
 
 ARTÍCULO 6
 
-Seguimiento
+i. La entrega de la cacume na si la Seguimiento, la la jegia agión interna de la mune
 
-1:La Comisión Permanente de Memoria, Verdad y Justicia de la Reunión de Altas
+1 La Comisión Permanente de Memoria, Verdad y Justicia de la Reunión de Altas Autoridades en el Área de Derechos Humanos (RAADDHH) tendrá a cargo la interpretación, el seguimiento y la evaluación del presente Memorando de
 
-Autoridades en el Área de Derechos Humanos (RAADDHH) tendrá a cargo la interpretación, - el "seguimiento y la evaluación del presente Memorando de Entendimiento. -.
+Entendimiento. accionas posibles taubinosos por mando son anales de continuos por entre entre entre por continuos 2. Con el fin de establecer un canal permanente y fluido de comunicación que facilite el intercambio de documentación al que se refiere el presente Memorando de Entendimiento, cada Parte conformará una Comisión Técnica.
 
-2. Con el fin de establecer un canal permanente y fluido de comunicación que facilite el, intercambio: de documentación al que se refiere el presente Memorando de Entendimiento, cada Parte conformará una Comisión Técnica.
+La Aupridag Compagano da la Balle III dende decimentable and se second we intelled a second propents Menjorantio de Entendacidade, inida e tracas peptiántes Majde abman sausida entra la 31/16 h arci legialaciones juurnaalponasponsiagaij 1
+
+AAMINITANI
+
+12.31
 
 ARTÍCULO 7
 
 Costos administrativos
 
-1. La Parte Requerida tomará a su cargo los gastos de diligenciamiento de la «solicitud. La Parte Requirente pagará los gasios extraordinarios incurridos, "por la Este Memorando de Entendimiento! no € ocasionará 4 transferencia alguna de fondos de una Parte a la otra. Asimismo, no generará actividades que pudieran representar gravamen a las actividades regularmente desarrolladas por las Autoridades Competentes.
+1. La Parte Requerida tomará a su cargo los gastos de diligenciamiento de la solicitud. La Parte Requirente pagará los gastos extraordinarios incurridos por la asistencia brindada.
 
-2. Las Partes Requerida y Requirente podrán establecer un procedimiento de consulta previo respecto de los costos operativos que podría insumir el cumplimiento de cada solicitud, con el objeto de acordar Anugpadamente la forma en que se cubrirán los gastos que demandare.
+Este Memorando de Entendimiento no ocasionará transferencia alguna de fondos de una Parte a la otra. Asimismo, no generará actividades que pudieran representar gravamen a las actividades regularmente desarrolladas por las Autoridades Competentes.
 
-$ ARTÍCULO 8
+2. Las Partes Requerida y Requirente podrán establecer un procedimiento de consulta previo respecto de los costos operativos que podría insumir el cumplimiento de cada solicitud, con el objeto de acordar anticipadamente la forma en que se cubrirán los gastos que demandare.
+
+ARTÍCULO 8
 
 Memorandos complementarios
 
-Cuando fuere necesario, las Partes podrán profundizar y ampliar los compromisos asumidos en el presente Memorando de Entendimiento a través de Memorandos 8 Para Mie ARTÍCULO 9: E
+Cuando fuere necesario, las Partes podrán profundizar y ampliar los compromisos asumidos en el presente Memorando de Entendimiento a través de Memorandos complementarios.
 
-Las: controversias que. surjan. sobre la interpretación, la aplicación, o. el incumplimiento: de las disposiciones contenidas en el presente Memorando entre los
+scriptuil La Parte Fraguerine du ARTICULO 9 mante dinaries inquirides mantes Solución de controversias es sternis brindads.
 
-Estados. Partes del. MERCOSUR se resolverán por el sistema de solución de controversias vigente en el MERCOSUR. |
+Las controversias que surjan sobre la interpretación, la aplicación, o el incumplimiento de las disposiciones contenidas en el presente Memorando entre los Estados Partes del MERCOSUR se resolverán por el sistema de solución de controversias vigente en el MERCOSUR.
 
-Las cchifoversias que surjan por la interpretación, aplicación o incumplimiento de las disposiciones contenidas en el presente Memorando entre uno o más Estados
+Las controversias que surjan por la interpretación, aplicación o incumplimiento de las disposiciones contenidas en el presente Memorando entre uno o más Estados Partes del MERCOSUR y uno o más Estados Asociados o uno o más Estados Asociados entre sí se resolverán de acuerdo al siguiente procedimiento:
 
-Partes. del MERCOSUR y uno o más: Estados Asociados O: UNO O más Estados Asociados. entre sí se resolverán de acuerdo al siguiente procedimiento:
+1. Las controversias de orden general que surgieren sobre la aplicación o interpretación del presente Memorando de Entendimiento serán resueltas en el ámbito de la Comisión Permanente de Memoria, Verdad y Justicia, de acuerdo a lo complementaries.
 
-1. Las controversias de orden general que surgieren sobre la aplicación o interpretación del presente. Memorando de Entendimiento serán resueltas en el ámbito de la Comisión Art ma de Memoria, Verdad y Justicia, de acuerdo a lo establecido en al ¡Artículo 6.
+confrontrale vigante at a PERCOALIXII
 
-EEE
-
-MERCOSUL
-
-2. Las controversias que surgieren entre las Partes en una determinada solicitud Tealizada según lo establecido en el presente Memorando de Entendimiento serán resueltas mediante negociaciones diplomáticas directas entre las Partes Requerida y il Requirente. Podrán además solicitar a tal efecto la colaboración de la Comisión Permanente de Memoria. Verdad y Justicia.
+2. Las controversias que surgieren entre las Partes en una determinada solicitud realizada según lo establecido en el presente Memorando de Entendimiento serán resueltas mediante negociaciones diplomáticas directas entre las Partes Requerida y Requirente. Podrán además solicitar a tal efecto la colaboración de la Comisión Permanente de Memoria, Verdad y Justicia.
 
 ARTÍCULO 10
 
-7 Entrada en Vigor
+Entrada en Vigor
 
 El presente Memorando de Entendimiento entrará en vigor en la fecha de su firma.
 
@@ -234,38 +334,74 @@ ARTÍCULO 11
 
 Adhesión
 
-El presente Memorando estará abierto a la adhesión de los Estados Asociados del MERCOSUR, quienes deberán depositar el” porrespondiente instrumento de adhesión ante el depositario...
+El presente Memorando estará abierto a la adhesión de los Estados Asociados del MERCOSUR, quienes deberán depositar el correspondiente instrumento de adhesión ante el depositario.
 
-devemds 2 . ARTÍCULO 12 | Ta a ta. República del Paraguay será depositaria del presente. Memorando. y. de los respectivos. instrumentos de adhesión, debiendo notificar a las partes la fecha de los depósitos de esos instrumentos, así como enviarles copia debidamente autenticada de los mismos. ii |
+2. Les controversias pur suggeraRTÍCULO 12, ma en ma determinada polocura resilizaria pacifin la semblegia e Depositario i e pranco da Emandicianio seran
+
+La República del Paraguay será depositaria del presente Memorando y de los respectivos instrumentos de adhesión, debiendo notificar a las partes la fecha de los depósitos de esos instrumentos, así como enviarles copia debidamente autenticada de los mismos.
 
 ARTÍCULO 13
 
-Denuncia
+estante Memorendo de Colondia Denuncia, à on vigor en la recita da eu june.
 
-Las Partes podrán en cualquier momento: denunciar el presente Memorando mediante notificación escrita dirigida al depositario, el que notificará a las demás
+Las Partes podrán en cualquier momento denunciar el presente Memorando mediante notificación escrita dirigida al depositario, el que notificará a las demás Partes. La denuncia producirá sus efectos noventa (90) días después de la referida
 
-Partes. La denuncia prado sus efectos noventa (90) días manta de la referida not cación.
-
-ARTÍCULO 14
-
-“Implementación del Memorando
+Implementación del Memorando
 
 En la ejecución del presente Memorando de Entendimiento las Partes se sujetarán a lo establecido en sus respectivos ordenamientos jurídicos internos.
 
-HECHO en la ciudad de Mendoza, República Argentina, a los 20 días del mes de
+a Reliables set Paretime sera harranda in constitue membrud rapped voe instruction of all the property and property in the parties of deliber is he pene fruiture for as apply only the burne displaying gis illusimois.
 
-"11 julio.de 2017, en un Al en idiomas español y portugués, siendo ambos textos. igualmente auténticos.
+HECHO en la ciudad de Mendoza, República Argentina, a los 20 días del mes de julio de 2017, en un original, en idiomas español y portugués, siendo ambos textos igualmente auténticos.
 
-“POR LA REPÚBLICA FEDERATIVA DEL
+POR LA REPUBLICA ARGENTINA
 
-— PORTA REPÚBLICA ORIENTAL DEL URUGUAY
+POR LA REPUBLICA FEDERATIVA DEL
 
-! “POR EL ESTADO PLURINAGIONAL | e e DE BOLIVIA po
+BRASIL
 
-ES COPIA FIEL DEL ORIGIN
+POR LA REPUBLICA DEL PARAGUAY
 
-QUE OBRA EN LA Te
+POR LA REPÚBLICA ORIENTAL
 
-TRATADOS DEL MINISTERIO DE
+DEL URUGUAY
 
-¡RELACI 'ONES EXTERIORES
+THEFT
+
+POR EL ESTADO PLURINACIONAL
+
+POR LA REPÚBLICA DE CHILE 121
+
+MINIS
+
+DE BOLIVIA
+
+THE PROPERTY AND ASSESSED.
+
+PARTE LINE STORY OF THE STORY
+
+QUARTIFICIA ALUANICA:
+
+POR LA REPÚBLICA DEL ECUADOR replantik ferena iyaTosasil
+
+THE REPOSITION A CONSTRUCT
+
+DEFUNDAVAY
+
+ES COPIA FIEL DEL ORIGINA
+
+QUE OBRA EN LA DIRECCION DE TRATADOS DEL MINISTERIO DE
+
+RELACIONES EXTERIORES
+
+CIPAL ESTADO SULABBARRA
+
+LOURDES RIVAS CUEVAS
+
+Directora de Tratados
+
+A LA AEPHALIGA DEL LELLA
+
+ALC: UNKNOWN STREET
+
+U II
