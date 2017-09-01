@@ -8,11 +8,7 @@ ENTRE O MERCOSUL
 
 A REPÚBLICA Á
 
-E-DO-EGI
-
-BY
-
-OF RO INDICE
+E-DO-EGI BY INDICE
 
 PREÂMBULO
 
@@ -316,7 +312,7 @@ As Partes e Partes Signatárias terão como objetivo alcançar a liberalização
 
 2. Em seus esforços para gradativamenta aprofundarem e ampliarem suas relações econômicas, as Partes considerarão, to âmbito do Comitê Conjunto, possíveis modalidades para a abertura de negociações sobre acesso a mercados para o comércio de serviços, com base na estrutura do GATS:
 
-NAMES OF STREET SEÇÃO IV
+SEÇÃO IV
 
 DISPOSIÇÕES INSTITUCIONAIS
 
@@ -436,9 +432,7 @@ Esplanada dos Ministérios, Bloco J, 7º andar - Brasília, Brasil Fax: (5561) 2
 
 Ministério de Indústria e Comércio – Direção Geral de Comércio Exterior – Direção de Operações de Comérção Exterior Av. Mariscal López nº 3333 - Assinção, Paraguai Fax: (59521) 616 3084
 
-Ministério de Economia e Finanças - Assessoria de Política Comercial Cotonia 1206 – 2° andar - Montevidéu, Uruguai Fax: (5982) 902 03 54 int 15
-
-Charles and Parish no Egito:
+Ministério de Economia e Finanças - Assessoria de Política Comercial Cotonia 1206 – 2° andar - Montevidéu, Uruguai Fax: (5982) 902 03 54 int 15 no Egito:
 
 (ii)
 
@@ -1337,8 +1331,6 @@ Se o Egito denunciar o Acordo, este expirará ao final do período de aviso pré
 4. Caso qualquer dos Estados Partes do MERCOSUL, este notificará o Depositário pelos canais diplomáticos. O Depositário notificará todas as Partes sobre o depósito. Este Acordo não será mais válido para aquele Estado Parte do MERCOSUL. A denúncia terá efeito 6 (seis) meses após a data em que a notificação da retirada do Estado Parte do MERCOSUL seja recebida pelo Depositário, a menos que um período diferente seja acordado entre as Partes.
 
 Feito na cidade de San Juan, Argentina, no día 2 de agosto de 2010, em dois originais no idioma inglês. As versões em árabe, espanhol e português serão intercambiadas por via diplomática dentro do prazo de noventa (90) dias. Em caso de dúvidas ou divergência de interpretação, o texto em inglês prevalecerá.
-
-THE REAL PROPERTY.
 
 11.
 
