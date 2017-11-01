@@ -50,7 +50,7 @@ Recognising that events outside of sports stadiums can have a direct impact on e
 
 Recognising that consultation with key stakeholders, especially supporters and local communities, can assist the relevant agencies in reducing the risks to safety and security and in creating a welcoming atmosphere inside and outside of stadiums;
 
-Being resolved to take common and cooperative action to reduce the risks to safety and security at football matches and other sports events in order to provide an enjoyable experience for spectators, participants and local communities;
+Being resolved to take common and co-operative action to reduce the risks to safety and security at football matches and other sports events in order to provide an enjoyable experience for spectators, participants and local communities;
 
 Building upon the content of the European Convention on Spectator Violence and Misbehaviour at Sports Events and in particular at Football Matches (ETS No. 120), opened for signature in Strasbourg on 19 August 1985 (hereafter “Convention No. 120”);
 
