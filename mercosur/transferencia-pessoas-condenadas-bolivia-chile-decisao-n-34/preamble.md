@@ -78,7 +78,7 @@ INFORMAÇÃO ÀS PESSOAS CONDENADAS
 
 ARTIGO 4º
 
-1, - Cada Estado Parte informará o conteúdo deste Acordo a toda pessoa condenada que possa beneficiarse de sua aplicação.
+1, - Cada Estado Parte informará o conteúdo deste Acordo a toda pessoa condenada que possa beneficiar-se de sua aplicação.
 
 2. - Os Estados Partes manterão a pessoa condenada informada da tramitação da sua solicitação de transterência.
 
