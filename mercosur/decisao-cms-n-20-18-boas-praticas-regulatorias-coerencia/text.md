@@ -116,7 +116,7 @@ Artigo 7º: Administração do Acordo
 
 1. Os Estados Partes estabelecerão pontos focais, os quais serão responsáveis por ompanhar temas relativos à implementação do presente Acordo.
 
-2. Os pontos focais deverão reunirse anualmente, de forma presencial ou por qualquer outro meio tecnológico acordado, e prepararão relatórios anuais de suas atividades para consideração do Grupo Mercado Comum (GMC), que incluam as ações realizadas desde o relatório anterior, assim como aqueles que se planeja adotar, para a implementação do presente Acordo.
+2. Os pontos focais deverão reunir-se anualmente, de forma presencial ou por qualquer outro meio tecnológico acordado, e prepararão relatórios anuais de suas atividades para consideração do Grupo Mercado Comum (GMC), que incluam as ações realizadas desde o relatório anterior, assim como aqueles que se planeja adotar, para a implementação do presente Acordo.
 
 3. No processo de identificação de prioridades, os pontos focais deverão coordenar-se com os órgãos nacionais que tratem de regulamentações no âmbito do MERCOSUL, a fim de evitar sobreposição de atividades.
 
