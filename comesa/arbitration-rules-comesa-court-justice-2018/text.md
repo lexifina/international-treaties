@@ -142,7 +142,7 @@ Mode of Service
 
 3. A notice, including a notification, communication or proposal, may be transmitted by any means of communication that provides or allows for a record of its transmission.
 
-4. Delivery by electronic communication such as facsimile or email shall only be made to an address so designated or authorised.
+4. Delivery by electronic communication such as facsimile or e-mail shall only be made to an address so designated or authorised.
 
 5. A notice or other communication shall be deemed to have been received on the day it is so delivered.
 
@@ -170,7 +170,7 @@ Notice of Arbitration
 
 (a) a demand that the dispute be referred to arbitration;
 
-(b) the names of the Parties, and if any, the law practitioner or other person assisting the Parties, their phone numbers, postal address, physical address, email addresses and fax numbers, or any other designated means of contacting or locating them;
+(b) the names of the Parties, and if any, the law practitioner or other person assisting the Parties, their phone numbers, postal address, physical address, e-mail addresses and fax numbers, or any other designated means of contacting or locating them;
 
 (c) a reference to the arbitration clause or the separate arbitration agreement that is invoked;
 
@@ -738,7 +738,7 @@ Application for Emergency Measures
 
 4. The request shall contain the following information-
 
-(a) the names of the Parties, the legal practitioner or other person of their choice assisting them, their phone numbers, postal address, physical address, email addresses and fax numbers, or any other designated means of contacting or locating them;
+(a) the names of the Parties, the legal practitioner or other person of their choice assisting them, their phone numbers, postal address, physical address, e-mail addresses and fax numbers, or any other designated means of contacting or locating them;
 
 (b) a copy of the Parties’ arbitration agreement;
 
