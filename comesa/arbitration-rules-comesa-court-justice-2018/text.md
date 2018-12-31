@@ -670,7 +670,7 @@ Security for Costs
 
 2. In determining whether to order security for costs, the Arbitral Tribunal shall have regard to-
 
-(a) the prospects of success of the claims, counterclaims and defences;
+(a) the prospects of success of the claims, counter-claims and defences;
 
 (b) the Claimant’s or counter-Claimant’s ability to comply with an adverse costs award and the availability of assets for enforcement of an adverse costs award;
 
@@ -744,7 +744,7 @@ Application for Emergency Measures
 
 (c) a statement certifying that all other Parties to the arbitration have been notified of the application or an explanation of the steps taken to notify such Parties or that such notification has not occurred;
 
-(d) a description of the Parties’ dispute, including any currently known claims or counterclaims for relief and the amount or value thereof;
+(d) a description of the Parties’ dispute, including any currently known claims or counter-claims for relief and the amount or value thereof;
 
 (e) the applicant’s position, if any, regarding the place of the emergency proceedings, the language(s) of the proceedings and any procedural or substantive laws pertaining to the proceedings;
 
