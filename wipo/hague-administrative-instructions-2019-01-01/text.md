@@ -104,7 +104,7 @@ Section 301: Names and Addresses
 
 (c) In the case of a name in characters other than Latin characters, the indication of that name shall consist of a transliteration into Latin characters which shall follow the phonetics of the language of the international application. In the case of a legal entity whose name is in characters other than Latin characters, the said transliteration may be replaced by a translation into the language of the international application.
 
-(d) An address shall be given in such a way as to satisfy the customary requirements for prompt postal delivery and shall consist, at least, of all the relevant administrative units up to, and including, the house number, if any. In addition, telephone and telefacsimile numbers, an email address as well as a different address for correspondence, may be indicated.
+(d) An address shall be given in such a way as to satisfy the customary requirements for prompt postal delivery and shall consist, at least, of all the relevant administrative units up to, and including, the house number, if any. In addition, telephone and telefacsimile numbers, an e-mail address as well as a different address for correspondence, may be indicated.
 
 Section 302: Address for Correspondence
 
