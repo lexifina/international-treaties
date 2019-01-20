@@ -40,7 +40,7 @@ Fund’s Resources
 
 11. In-kind contributions to the approved projects/programmes/activities may also be considered as resources of the “Fund”. Member states and other donors may contribute to the “Fund” with their technical assistance, goods and services. The value of in-kind contributions must be based on an appraisal of the fair market value of goods and services. The value of all in-kind contributions needs to be actual, verifiable, and be supported by financial documentation.
 
-12. ECO Secretariat may organize, with prior coordination with the Member States through CPR/ECO Afghanistan Committee, pledging conference(s) to raise possible contributions from non-member states, governmental and non-governmental organizations, foundations and institutions.
+12. ECO Secretariat may organize, with prior coordination with the Member States through CPR/ECO Afghanistan Committee, pledging conference(s) to raise possible contributions from non-member states, governmental and nongovernmental organizations, foundations and institutions.
 
 Eligibility and Project Contracts
 
@@ -58,7 +58,7 @@ Note: No international bidding will be required in case ECO Secretariat can, alo
 
 d. In case of earmarked contribution by a Member State/or any other donor, the subject project /programme/activity can be implemented by a contractor or implementing agency of the donor’s choice.
 
-e. In line with its overall mandate, ECO Secretariat may also develop and propose projects/programmes/activities to support implementation of EAPA. In case of CPR approval, Technical Assistant/Capacity Building projects/programmes/activities will be implemented either by ECO Secretariat, alone or jointly with a partner, or by a contractor selected through international bidding as specified under sub-paragraphs of paragraph 14 above.
+e. In line with its overall mandate, ECO Secretariat may also develop and propose projects/programmes/activities to support implementation of EAPA. In case of CPR approval, Technical Assistant/Capacity Building projects/programmes/activities will be implemented either by ECO Secretariat, alone or jointly with a partner, or by a contractor selected through international bidding as specified under subparagraphs of paragraph 14 above.
 
 15. Following the selection of the contractor, a contract shall be concluded between ECO Secretariat and the contractor which specifies details of the project/programme/activity, including the payment obligations from the “Fund”. In case of direct funding of a project by a donor, the contract is concluded between the donor and the contractor / implementing agency and a copy of which shall be submitted to the ECO Secretariat. In direct funding modality, the donor government may assign an agency to carry out the implementation formalities on its behalf including biddings and procurements in consultation with the government of Islamic Republic of Afghanistan.
 
