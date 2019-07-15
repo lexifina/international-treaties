@@ -1,0 +1,5 @@
+# ANEXO. MERCOSUR/GMC/RES N° 36/19. DEFENSA DEL CONSUMIDOR - PRINCIPIOS FUNDAMENTALES
+
+ANEXO. MERCOSUR/GMC/RES N° 36/19. DEFENSA DEL CONSUMIDOR - PRINCIPIOS FUNDAMENTALES · 3 articles · <https://www.impo.com.uy/bases/leyes-internacional/20510-2026/1>
+
+In this record from 2019-07-15: day of adoption.
