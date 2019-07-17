@@ -134,7 +134,7 @@ Artigo 7º
 
 1. A Administração Aduaneira requerida deverá comunicar por escrito os resultados da solicitação à Administração Aduaneira requerente, incluindo, se for o caso, cópia certificada dos documentos relevantes e qualquer outra informação pertinente. Ademais, comunicará o grau de proteção que tem a informação proporcionada em seu país.
 
-2. A comunicação poderá realizarse por qualquer meio, desde que previamente acordado entre as Administrações Aduaneiras requerida e requerente.
+2. A comunicação poderá realizar-se por qualquer meio, desde que previamente acordado entre as Administrações Aduaneiras requerida e requerente.
 
 Assistência Mútua Espontânea
 
