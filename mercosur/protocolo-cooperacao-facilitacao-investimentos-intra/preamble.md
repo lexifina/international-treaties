@@ -316,7 +316,7 @@ Artigo 17 - Administração do Protocolo
 
 1. O presente Protocolo será administrado por uma Comissão integrada pelos representantes dos Estados Partes.
 
-2. A Comissão reunir-se-á nas ocasiões, nos lugares e através dos meios acordados pelos Estados Partes, devendo reunirse ao menos uma vez ao ano. A Comissão será presidida pelo Estado Parte que se encontre exercendo a Presidência Pro Tempore do MERCOSUL, salvo decisão da Comissão em contrário.
+2. A Comissão reunir-se-á nas ocasiões, nos lugares e através dos meios acordados pelos Estados Partes, devendo reunir-se ao menos uma vez ao ano. A Comissão será presidida pelo Estado Parte que se encontre exercendo a Presidência Pro Tempore do MERCOSUL, salvo decisão da Comissão em contrário.
 
 3. A Comissão terá as seguintes funções e responsabilidades:
 
