@@ -66,7 +66,7 @@ In the light of the work and conclusions of the following conferences:
 
 Convinced that dialogue and cooperation among public authorities, sports organisations, competition organisers and sports betting operators at national and international levels on the basis of mutual respect and trust are essential in the search for effective common responses to the challenges posed by the problem of the manipulation of sports competitions;
 
-Recognising that sport, based on fair and equal competition, is unpre-dictable in nature and requires unethical practices and behaviour in sport to be forcefully and effectively countered;
+Recognising that sport, based on fair and equal competition, is unpredictable in nature and requires unethical practices and behaviour in sport to be forcefully and effectively countered;
 
 Emphasising their belief that consistent application of the principles of good governance and ethics in sport is a signiﬁcant factor in helping to eradicate corruption, the manipulation of sports competitions and other kinds of malpractice in sport;
 
