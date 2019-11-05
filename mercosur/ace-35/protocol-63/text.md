@@ -224,7 +224,7 @@ Artigo 10
 
 1. Poderá ser aceita a intervenção de terceiros operadores sempre que exista fatura comercial emitida pelo interveniente e certificado de origem emitido pela parte exportadora, e sejam cumpridas as disposições do Artigo 9º. Nesse caso, a administração aduaneira exigirá que conste, no campo "Observações" do certificado de origem, a fatura comercial emitida por esse operador - nome ou razão social, endereço, país, número e data da fatura. :
 
-2. Se no momento da solicitação do certificado de origem não se tiver conhecimento da fatura comercial emitida pelo terceiro operador, no campo "Observações" do certificado de origem, deverá colocar-se a expressão "Operação por conta de um terceiro operador. Nesse caso, deverá ser indicado, em caráter de declaração juramentada, na fatura que acompanha a solicitação de importação, que essa fatura concorda com o certificado de origem apresentado - número correlativo e data da emissão -, devidamente assinada por esse operador. Essa declaração deverá realizarse nos seguintes termos: "Declaro que a presente fatura comercial concorda com o Certificado de Origem Nº... datado de...”.
+2. Se no momento da solicitação do certificado de origem não se tiver conhecimento da fatura comercial emitida pelo terceiro operador, no campo "Observações" do certificado de origem, deverá colocar-se a expressão "Operação por conta de um terceiro operador. Nesse caso, deverá ser indicado, em caráter de declaração juramentada, na fatura que acompanha a solicitação de importação, que essa fatura concorda com o certificado de origem apresentado - número correlativo e data da emissão -, devidamente assinada por esse operador. Essa declaração deverá realizar-se nos seguintes termos: "Declaro que a presente fatura comercial concorda com o Certificado de Origem Nº... datado de...”.
 
 Declaração e certificação de origem
 
@@ -3456,7 +3456,7 @@ Partes reconheciveis coma exclusiva ou principalmente destinadas às máquinas d
 
 8504
 
-Transformadares elétricos, conversores elétricos estáticos {retificadores, por exemplo), bobinas de reatância e de autoindução.
+Transformadares elétricos, conversores elétricos estáticos {retificadores, por exemplo), bobinas de reatância e de auto-indução.
 
 Índice de Conteúdo Regional de 60%
 
@@ -5368,7 +5368,7 @@ Somatório de importações CIF de peças de terceiros países (mn eesananenanaa
 
 Preço FOB de exportação do veículo
 
-No caso de velculos de modelos novos, os Índices de Conteúdo Regional poderão ajustarse à seguinte evolução:
+No caso de velculos de modelos novos, os Índices de Conteúdo Regional poderão ajustar-se à seguinte evolução:
 
 ANO ICR
 
@@ -5402,7 +5402,7 @@ As certificações que forem emitidas em conformidade com o disposto no Artigo a
 
 Instruções
 
-O certificado de origem dos produtos do reino mineral extraídos de jazidas localizadas no território das Partes Signatárias, exportados através de ductos, poderá amparar exportações dos produtos nele indicados que possam realizarse de 1º de janeiro a 31 de dezembro de cada ano para um mesmo item tarifário e pelo mesmo exportador.
+O certificado de origem dos produtos do reino mineral extraídos de jazidas localizadas no território das Partes Signatárias, exportados através de ductos, poderá amparar exportações dos produtos nele indicados que possam realizar-se de 1º de janeiro a 31 de dezembro de cada ano para um mesmo item tarifário e pelo mesmo exportador.
 
 Está isento dos requisitos que deve conter o certificado de origem que ampare este tipo de operações da indicação de quantidade e medida e valor FOB indicados na alínea d) do Artigo 14 do Anexo 13 do ACE 35,
 
@@ -5554,15 +5554,15 @@ Meio de transporte previsto. Campo 6.
 
 Indique o meio de transporte previsto.
 
-Em se tratando de certificação de origem de produtos exportados por ductos, deverá indicarse “Por ductos”.
+Em se tratando de certificação de origem de produtos exportados por ductos, deverá indicar-se “Por ductos”.
 
-Em se tratando de certificação de origem de energia elétrica, deverá indicarse "Linhas de transmissão ou de transporte”.
+Em se tratando de certificação de origem de energia elétrica, deverá indicar-se "Linhas de transmissão ou de transporte”.
 
 Fatura comercial. Campo 7.
 
 Indique o número e a data da fatura comercial.
 
-Em se tratando de certificação de origem de produtos exportados por ductos ou de energia elétrica, deverá indicarse “Ver observações”.
+Em se tratando de certificação de origem de produtos exportados por ductos ou de energia elétrica, deverá indicar-se “Ver observações”.
 
 10, Nº de ordem (A). Campo 8.
 
@@ -5582,13 +5582,13 @@ A descrição completa de cada mercadoria deverá concordar, em termos gerais, c
 
 Indique o peso líquido ou a quantidade para cada mercadoria individualizada nos campos 9 e 10.
 
-Em se tratando de certificação de origem de produtos exportados por ductos ou de energia elétrica, deverá indicarse “Ver observações”.
+Em se tratando de certificação de origem de produtos exportados por ductos ou de energia elétrica, deverá indicar-se “Ver observações”.
 
 14. Valor FOB em dólares (US$). Campo 12.
 
 Indique o valor FOB para cada mercadoria individualizada nos campos 9 e 10, em dólares dos Estados Unidos da América (US$).
 
-Em se tratando de certificação de origem de produtos exportados por ductos ou de energia elétrica, deverá indicarse "Ver observações”.
+Em se tratando de certificação de origem de produtos exportados por ductos ou de energia elétrica, deverá indicar-se "Ver observações”.
 
 15. Normas de origem. Campo 13.
 
@@ -5706,9 +5706,9 @@ Número 4.
 
 Indique os esclarecimentos que couberem.
 
-Em se tratando de certificação de origem de produtos exportados por ductos, deverá indicarse “Certificação realizada em conformidade com o Apêndice Nº 4 _ do Anexo 13 do ACE 35”,
+Em se tratando de certificação de origem de produtos exportados por ductos, deverá indicar-se “Certificação realizada em conformidade com o Apêndice Nº 4 _ do Anexo 13 do ACE 35”,
 
-Em se tratando de certificação de origem de energia elétrica, deverá indicarse “Certificação realizada em conformidade com o Apêndice Nº 5 do Anexo 13 do ACE 35”.
+Em se tratando de certificação de origem de energia elétrica, deverá indicar-se “Certificação realizada em conformidade com o Apêndice Nº 5 do Anexo 13 do ACE 35”.
 
 17. Declaração do produtor final ou do exportador. Campo 15.
 
