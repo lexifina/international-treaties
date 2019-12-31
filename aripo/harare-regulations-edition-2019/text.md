@@ -14,13 +14,13 @@ Interpretation
 
 “Board of Appeal” means the Board of Appeal established under Section 4bis of the Protocol;
 
-“Budapest Treaty” means the Treaty on the International Recognition of the Deposit of Micro-organisms for the Purposes of Patent Procedure done at Budapest in 1977;
+“Budapest Treaty” means the Treaty on the International Recognition of the Deposit of Microorganisms for the Purposes of Patent Procedure done at Budapest in 1977;
 
 "Contracting State" means any State that adheres to the Protocol;
 
 “depository institution” means an institution which at all relevant times–
 
-(a) carries out the functions of receiving, accepting and storing micro-organisms and the furnishing of samples thereof; and
+(a) carries out the functions of receiving, accepting and storing microorganisms and the furnishing of samples thereof; and
 
 (b) conducts its affairs in so far as they relate to the carrying out of those functions in an objective and impartial manner;
 
@@ -174,7 +174,7 @@ Description
 
 Rule 6bis
 
-Patent Applications Relating to Micro-organisms
+Patent Applications Relating to Microorganisms
 
 6bis. 1. Applications
 
@@ -228,7 +228,7 @@ Patent Applications Relating to Micro-organisms
 
 (2) In the case provided for in subparagraph (1)(a) above, the new deposit shall be made with the depository institution with which the original deposit was made; in the cases provided for in subparagraph (1)(b) above, it may be made with another depository institution recognised for the purposes of Rule 6bis.
 
-(3) Where the institution with which the original deposit was made ceases to be recognised for the purposes of the application of Rule 6bis, either entirely or for the kind of micro-organisms to which the deposited micro-organism belongs, or where that institution discontinues, temporarily or definitively, the performance of its functions as regards deposited micro-organisms, and the notification referred to in paragraph (1) from the depository institution is not received within 6 months from the date of such event, the 3 months period referred to in paragraph (1) shall begin on the date on which this event is announced in the Journal of the ARIPO Office.
+(3) Where the institution with which the original deposit was made ceases to be recognised for the purposes of the application of Rule 6bis, either entirely or for the kind of microorganisms to which the deposited micro-organism belongs, or where that institution discontinues, temporarily or definitively, the performance of its functions as regards deposited microorganisms, and the notification referred to in paragraph (1) from the depository institution is not received within 6 months from the date of such event, the 3 months period referred to in paragraph (1) shall begin on the date on which this event is announced in the Journal of the ARIPO Office.
 
 (4) Any new deposit shall be accompanied by a statement signed by the depositor alleging that the newly deposited micro-organism is the same as that originally deposited.
 
