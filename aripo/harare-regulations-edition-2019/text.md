@@ -186,7 +186,7 @@ Patent Applications Relating to Microorganisms
 
 (ii) the name of the depository institution, the date when the culture was deposited and file number of the deposit are given in the application, and, where a new deposit is made under paragraph 6bis.4 below, the applicant or proprietor makes a new deposit in accordance with that paragraph.
 
-(2) Where the information specified under subparagraph (1)(b)(ii) above is not contained in the application as filed, it shall be submitted to the ARIPO Office,
+(2) Where the information specified under sub-paragraph (1)(b)(ii) above is not contained in the application as filed, it shall be submitted to the ARIPO Office,
 
 (a) before the end of the period of 16 months after the date of filing of the application or, if priority is claimed, after the priority date.
 
@@ -226,7 +226,7 @@ Patent Applications Relating to Microorganisms
 
 (b) for any other reason the depository institution is unable to supply samples, and if the micro-organism has not been transferred to another depository institution recognised for the purposes of Rule 6bis from which it continues to be available, an interruption in availability shall be deemed not to have occurred if a new deposit of the micro-organism originally deposited is made within a period of 3 months from the date on which the depositor was notified of the interruption by the depository institution and if a copy of the receipt of the deposit issued by the institution is forwarded to the ARIPO Office within 4 months from the date of the new deposit stating the number of the application or the ARIPO patent.
 
-(2) In the case provided for in subparagraph (1)(a) above, the new deposit shall be made with the depository institution with which the original deposit was made; in the cases provided for in subparagraph (1)(b) above, it may be made with another depository institution recognised for the purposes of Rule 6bis.
+(2) In the case provided for in sub-paragraph (1)(a) above, the new deposit shall be made with the depository institution with which the original deposit was made; in the cases provided for in subparagraph (1)(b) above, it may be made with another depository institution recognised for the purposes of Rule 6bis.
 
 (3) Where the institution with which the original deposit was made ceases to be recognised for the purposes of the application of Rule 6bis, either entirely or for the kind of microorganisms to which the deposited micro-organism belongs, or where that institution discontinues, temporarily or definitively, the performance of its functions as regards deposited microorganisms, and the notification referred to in paragraph (1) from the depository institution is not received within 6 months from the date of such event, the 3 months period referred to in paragraph (1) shall begin on the date on which this event is announced in the Journal of the ARIPO Office.
 
@@ -472,7 +472,7 @@ Information Concerning Corresponding Foreign Applications, Patents or Other Titl
 
 (iii) a copy of any final decision rejecting the foreign application or refusing the grant requested in the foreign application.
 
-(b) The applicant shall, at the request of the ARIPO Office, furnish it with a copy of any final decision invalidating the patent or other title of protection granted on the basis of the foreign application referred to in subparagraph (a).
+(b) The applicant shall, at the request of the ARIPO Office, furnish it with a copy of any final decision invalidating the patent or other title of protection granted on the basis of the foreign application referred to in sub-paragraph (a).
 
 (3) The applicant shall, at the request of the ARIPO Office, furnish it with the following documents relating to any foreign application other than the one referred to in paragraph (2):
 
