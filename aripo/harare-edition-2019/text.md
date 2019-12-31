@@ -4,7 +4,7 @@ Preamble
 
 The Contracting States of this Protocol,
 
-Having regard to the Agreement on the Creation of the African Regional Intellectual Property Organization (ARIPO) then known as the Industrial Property Organization for English-Speaking Africa, concluded in Lusaka (Zambia) on December 9, 1976, and in particular to its Article III(c), in accordance with which the objectives of the Organization include the establishment of such common services or organs as may be necessary or desirable for the co-ordination, harmonization and development of the intellectual property activities affecting its members,
+Having regard to the Agreement on the Creation of the African Regional Intellectual Property Organization (ARIPO) then known as the Industrial Property Organization for English-Speaking Africa, concluded in Lusaka (Zambia) on December 9, 1976, and in particular to its Article III(c), in accordance with which the objectives of the Organization include the establishment of such common services or organs as may be necessary or desirable for the coordination, harmonization and development of the intellectual property activities affecting its members,
 
 Having regard to Article 19 of the Paris Convention for the Protection of Industrial Property signed in Paris on March 20, 1883, and revised on July 14, 1967, and a Regional Treaty within the meaning of Article 45, Paragraph 1, of the Patent Cooperation Treaty of June, 1970,
 
