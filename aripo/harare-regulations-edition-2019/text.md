@@ -1052,7 +1052,7 @@ Nationality:
 
 Country of residence or principal place of business:
 
-Telephone Number Email Address Fax Number
+Telephone Number E-mail Address Fax Number
 
 III. REPRESENTATIVE
 
@@ -1060,7 +1060,7 @@ The following representative has been appointed by the applicant(s) in the power
 
 Address:
 
-Email Address Telephone Number Fax Number
+E-mail Address Telephone Number Fax Number
 
 * Indicate name and address of the receiving Office (i.e., the industrial property office with which this request Form is filed).
 
@@ -1192,7 +1192,7 @@ hereby appoint (name):
 
 address:
 
-Telephone Number Email Address Fax Number to act as my/our representative in all proceedings relating to:
+Telephone Number E-mail Address Fax Number to act as my/our representative in all proceedings relating to:
 
 [ ] Application for grant of patent and any patent granted pursuant thereto** (...............................................).
 
@@ -3488,7 +3488,7 @@ Nationality:
 
 Country of residence or principal place of business:
 
-Telephone Number Email Address Fax Number
+Telephone Number E-mail Address Fax Number
 
 * Delete whichever term does not apply and, if neither assignment nor transmission applies, indicate exact form of ARIPO Form No. 41 (cont’d)
 
@@ -3584,7 +3584,7 @@ Nationality:
 
 Country of residence or principal place of business:
 
-Telephone Number Email Address Fax Number * If licence contract does not apply, delete term and indicate exact right concerned and change other corresponding terms in Form accordingly.
+Telephone Number E-mail Address Fax Number * If licence contract does not apply, delete term and indicate exact right concerned and change other corresponding terms in Form accordingly.
 
 ARIPO Form No. 42 (cont’d)
 
