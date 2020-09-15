@@ -1566,7 +1566,7 @@ concede, a "genuine ends-means relationship would still not exist".[325] Finally
 
 7.173. China asserts that the measures do not contribute to any public morals objective within the meaning of Article XX(a) because they are applied to products on the basis of the United States' economic objectives and not on the basis of the morally offensive content of the products themselves.[344] In China's view, even if the United States "may also have imposed tariffs on certain products that could theoretically embody alleged morally offensive conduct"[345], this "is simply a function of the overbreadth of the U.S. measures, not evidence of a genuine ends-means relationship".[346]
 
-7.174. The Panel recalls that the extent to which the challenged measures contribute to the realization of the objective pursued is one of the aspects to be considered in evaluating whether they are "necessary" within the meaning of Article XX(a).[347] There is no generally applicable standard requiring the use of a predetermined threshold of contribution.[348] For instance, in EC –
+7.174. The Panel recalls that the extent to which the challenged measures contribute to the realization of the objective pursued is one of the aspects to be considered in evaluating whether they are "necessary" within the meaning of Article XX(a).[347] There is no generally applicable standard requiring the use of a pre-determined threshold of contribution.[348] For instance, in EC –
 
 335 United States' second written submission, para. 55.
 
@@ -1596,7 +1596,7 @@ concede, a "genuine ends-means relationship would still not exist".[325] Finally
 
 348 Appellate Body Reports, EC – Seal Products, para. 5.213.
 
-Seal Products the Appellate Body disagreed with the European Union's argument that a contribution ought to be "material" and specifically cautioned against the use of a standard of "materiality" as a generally applicable predetermined threshold in its contribution analysis.[349]
+Seal Products the Appellate Body disagreed with the European Union's argument that a contribution ought to be "material" and specifically cautioned against the use of a standard of "materiality" as a generally applicable pre-determined threshold in its contribution analysis.[349]
 
 7.175. Prior WTO adjudicators have consistently held that contribution exists "when there is a genuine relationship of ends and means between the objective pursued and the measure at issue".[350] They have thus determined the level of contribution to be made by the challenged measures by assessing the extent to which these measures were "apt to" contribute to the objectives pursued.[351] This assessment can be either in quantitative or in qualitative terms[352] and panels generally enjoy a certain latitude in designing the appropriate methodology to use and deciding how to structure or organize their analysis.[353] Therefore, as previous WTO adjudicators have done, the Panel will focus on determining the existence of a genuine relationship of ends and means between the public morals objective as invoked by the United States and the measures at issue.[354]
 
