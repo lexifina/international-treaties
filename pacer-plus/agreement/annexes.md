@@ -8,19 +8,19 @@ A declaration of origin that is the basis for a claim for preferential tariff tr
 
 1. Producer:
 
-Provide the producer’s name, address (including country), email address and telephone number. If multiple producers have been involved in producing the good(s) covered in the declaration, provide a list of those producers.
+Provide the producer’s name, address (including country), e-mail address and telephone number. If multiple producers have been involved in producing the good(s) covered in the declaration, provide a list of those producers.
 
 2. Exporter:
 
-If known, provide the exporter’s name, address, including country, email address and telephone number.
+If known, provide the exporter’s name, address, including country, e-mail address and telephone number.
 
 3. Authorised Representative:
 
-If the declaration is signed by an authorised representative of the exporter or producer, provide the authorised representative’s name, address, including country, email address and telephone number.
+If the declaration is signed by an authorised representative of the exporter or producer, provide the authorised representative’s name, address, including country, e-mail address and telephone number.
 
 4. Importer:
 
-If known, provide the importer’s name, address, email address and telephone number.
+If known, provide the importer’s name, address, e-mail address and telephone number.
 
 5. Description and Harmonized System Tariff Classification of the Good(s):
 
@@ -1440,7 +1440,7 @@ Article 9: Contact Points
 
 1. Each Party shall provide the other Parties with a Contact Point to facilitate the distribution of requests and notifications made in accordance with this Chapter and which shall, for that Party, have responsibility for coordinating the implementation of this Chapter.
 
-2. Each Party shall provide each other Party with the name of its Contact Point and the contact details of the relevant position in the organisation which performs its functions, including telephone, facsimile, email address, mailing address and any other relevant details.
+2. Each Party shall provide each other Party with the name of its Contact Point and the contact details of the relevant position in the organisation which performs its functions, including telephone, facsimile, e-mail address, mailing address and any other relevant details.
 
 3. Each Party shall ensure that the information provided under paragraphs 1 and 2 is kept up-to-date.
 
