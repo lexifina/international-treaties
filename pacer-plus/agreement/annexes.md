@@ -412,7 +412,7 @@ CTH RVC (40)
 
 Chapter 43 CTH RVC (40)
 
-Section IX: Wood and articles of wood; wood charcoal; cork and articles of cork; manufactures of straw, of esparto or of other plaiting materials; basket-ware and wickerwork
+Section IX: Wood and articles of wood; wood charcoal; cork and articles of cork; manufactures of straw, of esparto or of other plaiting materials; basketware and wickerwork
 
 Chapter 44 to
 
@@ -1320,7 +1320,7 @@ Article 13: Meetings on Sanitary and Phytosanitary Matters
 
 Article 14: Special and Differential Treatment
 
-In the preparation and application of sanitary or phytosanitary measures, each Party shall take into account the special needs and interests of the developing country Parties. If the appropriate level of sanitary or phytosanitary protection allows scope for the phased introduction of new sanitary or phytosanitary measures, longer time-frames for compliance should be accorded on products of interest to developing country Parties so as to maintain their opportunities for export. If possible, producers in the developing country Parties shall be given longer time-frames to comply with sanitary and phytosanitary measures.
+In the preparation and application of sanitary or phytosanitary measures, each Party shall take into account the special needs and interests of the developing country Parties. If the appropriate level of sanitary or phytosanitary protection allows scope for the phased introduction of new sanitary or phytosanitary measures, longer timeframes for compliance should be accorded on products of interest to developing country Parties so as to maintain their opportunities for export. If possible, producers in the developing country Parties shall be given longer timeframes to comply with sanitary and phytosanitary measures.
 
 CHAPTER 6
 
@@ -2122,7 +2122,7 @@ Interior design 1) None 1) None (CPC 87907) 2) None 2) None
 
 C. Telecommunications services
 
-Covers the following subsectors from the Services Sectoral
+Covers the following sub-sectors from the Services Sectoral
 
 Classification List (W/120) and related CPC numbers 7521,7522,7523, 7529**
 
@@ -2530,7 +2530,7 @@ These activities include:
 
 - acting on behalf of the companies, organising the call of the ship or taking over cargoes when required.
 
-5. International Rental of Vessels with Crew: rental and/or leasing services of all types of sea-going vessels with crew (such as tankers, bulk dry cargo vessels, cargo and freight vessels) for the purpose of international trade.
+5. International Rental of Vessels with Crew: rental and/or leasing services of all types of seagoing vessels with crew (such as tankers, bulk dry cargo vessels, cargo and freight vessels) for the purpose of international trade.
 
 6. Maritime Cargo Handling Services: activities exercised by stevedore companies, including terminal operators, but not including the direct activities of dockers, when this workforce is organised independently of the stevedoring of terminal operator companies. The activities covered include the organisation and supervision of: the loading/discharging of cargo to/from a ship; the lashing/unlashing of cargo; and, the reception/delivery and safekeeping of cargoes in the wharf area before shipment or after discharge.
 
@@ -5948,7 +5948,7 @@ B. Banking and Other Financial services
 
 v. Acceptance of deposits and (1) Unbound, except for items (xv) and (1) Unbound, except for other repayable funds from (xvi) listed in the sectors and items (xv) and (xvi) Modes of Supply: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Movement of Natural Persons
 
-Sector or Sub-sector Limitations on Market Access Limitations on National Additional Commitments Treatment the public subsectors column, where none. listed in the sectors and vi. Lending of all types, (2) None subsectors column, including consumer credit, (3) None where none. mortgage, credit, factoring (2) None and financing of commercial (3) None transactions vii. Financial leasing viii. All payment and money transmission services, including credit, charge and debit cards, travellers cheques and bankers drafts ix. Guarantees and commitments
+Sector or Sub-sector Limitations on Market Access Limitations on National Additional Commitments Treatment the public sub-sectors column, where none. listed in the sectors and vi. Lending of all types, (2) None sub-sectors column, including consumer credit, (3) None where none. mortgage, credit, factoring (2) None and financing of commercial (3) None transactions vii. Financial leasing viii. All payment and money transmission services, including credit, charge and debit cards, travellers cheques and bankers drafts ix. Guarantees and commitments
 
 x. Trading for own account or for account of customers, whether on an exchange, in an over-the-counter market or otherwise, the following:
 
@@ -6532,7 +6532,7 @@ SCHEDULE OF TONGA
 
 Mode of delivery: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural person
 
-Limitations on National Sectors and subsectors[1] Limitations on Market Access Additional Commitments Treatment
+Limitations on National Sectors and sub-sectors[1] Limitations on Market Access Additional Commitments Treatment
 
 I. HORIZONTAL COMMITMENTS
 
@@ -6544,7 +6544,7 @@ ALL SECTORS INCLUDED IN (3) All foreign investors require a THIS SCHEDULE Foreig
 
 Mode of delivery: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural person
 
-Limitations on National Sectors and subsectors[1] Limitations on Market Access Additional Commitments Treatment
+Limitations on National Sectors and sub-sectors[1] Limitations on Market Access Additional Commitments Treatment
 
 (3) Unbound for measures: (3) The Tongan Constitution a) a) as part of the act of prohibits the sale of land. devolving a service that is Foreigners can only attain land provided in the exercise of through leasing, with the right to governmental authority at lease land for up to 99 years as the time the Agreement well as sub-lease property. enters into force; or,
 
@@ -6554,7 +6554,7 @@ b) b) regarding the sale or disposal of government-owned entities or assets.
 
 Mode of delivery: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural person
 
-Limitations on National Sectors and subsectors[1] Limitations on Market Access Additional Commitments Treatment
+Limitations on National Sectors and sub-sectors[1] Limitations on Market Access Additional Commitments Treatment
 
 II. SECTOR SPECIFIC COMMITMENTS
 
@@ -6574,7 +6574,7 @@ A. Professional Services
 
 (f) Integrated engineering services (1) None (1) None (CPC 8673) (2) None (2) None (3) None (3) None Mode of delivery: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural person
 
-Limitations on National Sectors and subsectors[1] Limitations on Market Access Additional Commitments Treatment
+Limitations on National Sectors and sub-sectors[1] Limitations on Market Access Additional Commitments Treatment
 
 (g) Urban planning and landscape (1) None (1) None architectural services (CPC (2) None (2) None 8674) (3) None (3) None
 
@@ -6590,7 +6590,7 @@ B. Computer and Related Services
 
 (b) Software implementation (1) None (1) None service(CPC 842) (2) None (2) None (3) None (3) None Mode of delivery: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural person
 
-Limitations on National Sectors and subsectors[1] Limitations on Market Access Additional Commitments Treatment
+Limitations on National Sectors and sub-sectors[1] Limitations on Market Access Additional Commitments Treatment
 
 (c) Data processing services (CPC (1) None (1) None 843) (2) None (2) None (3) None (3) None
 
@@ -6606,7 +6606,7 @@ C. Research and Development Services
 
 (c) Interdisciplinary R&D (1) None (1) None services (CPC 853) (2) None (2) None (3) None (3) None Mode of delivery: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural person
 
-Limitations on National Sectors and subsectors[1] Limitations on Market Access Additional Commitments Treatment
+Limitations on National Sectors and sub-sectors[1] Limitations on Market Access Additional Commitments Treatment
 
 D. Real Estate Services (1) Unbound (1) Unbound (a) Involving own or leased (2) None (2) None property (CPC 821) (3) None (3) None
 
@@ -6616,21 +6616,21 @@ E. Rental/Leasing Services without Operators
 
 a) Relating to ships (CPC 83103) (1) None (1) None (2) None (2) None (3) None (3) None b) Relating to aircraft (CPC (1) None (1) None 83104) (2) None (2) None (3) None (3) None d) Relating to other machinery (1) None (1) None and equipment (CPC 83106- (2) None (2) None 83109) (3) None (3) None e) Other (CPC 832) (1) None (1) None (2) None (2) None Mode of delivery: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural person
 
-Limitations on National Sectors and subsectors[1] Limitations on Market Access Additional Commitments Treatment (3) None (3) None
+Limitations on National Sectors and sub-sectors[1] Limitations on Market Access Additional Commitments Treatment (3) None (3) None
 
 F. Other Business Services
 
 a) Advertising services (CPC 871) (1) None (1) None (2) None (2) None (3) None (3) None b) Market research and public (1) None (1) None opinion polling services (CPC (2) None (2) None 864) (3) None (3) None c) Management consulting (1) None (1) None services (CPC 865) (2) None (2) None (3) None (3) None d) Services related to management (1) None (1) None consulting (CPC 866) (2) None (2) None (3) None (3) None e) Technical testing and analysis (1) None (1) None services (CPC 8676) (2) None (2) None (3) None (3) None g) Services incidental to fishing (1) None (1) None (2) None (2) None Mode of delivery: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural person
 
-Limitations on National Sectors and subsectors[1] Limitations on Market Access Additional Commitments Treatment (3) None (3) None h) Services incidental to (1) None (1) None mining(CPC 883) (2) None (2) None (3) None (3) None i) Services incidental to (1) None (1) None manufacturing (CPC 884) (2) None (2) None (3) None (3) None j) Services incidental to energy (1) None (1) None distribution (CPC 887) (2) None (2) None (3) None (3) None k) Placement and supply services (1) None (1) None of personnel (CPC 872) (2) None (2) None (3) None (3) None l) Related scientific and technical (1) None (1) None consulting services (2) None (2) None (3) None (3) None n) Maintenance and repair of (1) None (1) None equipment (not including (2) None (2) None maritime vessels, aircraft or other (3) None (3) None transport equipment) (CPC
+Limitations on National Sectors and sub-sectors[1] Limitations on Market Access Additional Commitments Treatment (3) None (3) None h) Services incidental to (1) None (1) None mining(CPC 883) (2) None (2) None (3) None (3) None i) Services incidental to (1) None (1) None manufacturing (CPC 884) (2) None (2) None (3) None (3) None j) Services incidental to energy (1) None (1) None distribution (CPC 887) (2) None (2) None (3) None (3) None k) Placement and supply services (1) None (1) None of personnel (CPC 872) (2) None (2) None (3) None (3) None l) Related scientific and technical (1) None (1) None consulting services (2) None (2) None (3) None (3) None n) Maintenance and repair of (1) None (1) None equipment (not including (2) None (2) None maritime vessels, aircraft or other (3) None (3) None transport equipment) (CPC
 
 Mode of delivery: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural person
 
-Limitations on National Sectors and subsectors[1] Limitations on Market Access Additional Commitments Treatment 633+8861-8866)
+Limitations on National Sectors and sub-sectors[1] Limitations on Market Access Additional Commitments Treatment 633+8861-8866)
 
 o) Building-cleaning services (1) None (1) None (CPC 874) (2) None (2) None (3) None (3) None p) Photographic services (CPC (1) None (1) None 875) (2) None (2) None (3) None (3) None q) Packaging services (CPC 876) (1) Unbound (1) Unbound (2) None (2) None (3) None (3) None r) Printing, publishing (CPC (1) Unbound (1) Unbound 88442) (2) None (2) None (3) None (3) None s) Convention services (CPC (1) Unbound (1) Unbound 87909**) (2) None (2) None (3) None (3) None t) Other (CPC 87903-87907) (1) Unbound (1) Unbound (2) None (2) None (3) None (3) None Mode of delivery: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural person
 
-Limitations on National Sectors and subsectors[1] Limitations on Market Access Additional Commitments Treatment
+Limitations on National Sectors and sub-sectors[1] Limitations on Market Access Additional Commitments Treatment
 
 2. COMMUNICATION
 
@@ -6660,7 +6660,7 @@ C. Telecommunication Services (1) None (1) None Tonga subscribes to the principl
 
 (e) Telegraph services (CPC Mode of delivery: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural person
 
-Limitations on National Sectors and subsectors[1] Limitations on Market Access Additional Commitments Treatment 7522)
+Limitations on National Sectors and sub-sectors[1] Limitations on Market Access Additional Commitments Treatment 7522)
 
 (f) Facsimile services (CPC 7521**+ 7529**) (g) Private leased circuit services(CPC 7522**+ 7523**)
 
@@ -6678,7 +6678,7 @@ Value-added telecommunications (1) None (1) None Tonga subscribes to the princip
 
 Mode of delivery: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural person
 
-Limitations on National Sectors and subsectors[1] Limitations on Market Access Additional Commitments Treatment D. Audiovisual Services
+Limitations on National Sectors and sub-sectors[1] Limitations on Market Access Additional Commitments Treatment D. Audiovisual Services
 
 (a) Motion Picture and video tape (1) None (1) (2) (3) None, except unbound distribution services (CPC (2) None for support programmes 9611**) to other industries for (3) None established to preserve or public entertainment, promote the cultural identity television broadcasting, or of Tonga and of countries sale or rental to others[3] with which Tonga has bilateral and plurilateral agreements now or in the future.
 
@@ -6688,7 +6688,7 @@ Limitations on National Sectors and subsectors[1] Limitations on Market Access A
 
 Mode of delivery: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural person
 
-Limitations on National Sectors and subsectors[1] Limitations on Market Access Additional Commitments Treatment
+Limitations on National Sectors and sub-sectors[1] Limitations on Market Access Additional Commitments Treatment
 
 (c) Radio and television (1) None (1) (2) (3) None, except unbound distribution services (CPC (2) None for support programmes 9613**)[4] (3) None established to preserve or Broadcasting services for promote the cultural identity radio and television programs of Tonga and of countries are specifically excluded with which Tonga has bilateral and plurilateral agreements now or in the future.
 
@@ -6698,7 +6698,7 @@ Limitations on National Sectors and subsectors[1] Limitations on Market Access A
 
 Mode of delivery: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural person
 
-Limitations on National Sectors and subsectors[1] Limitations on Market Access Additional Commitments Treatment
+Limitations on National Sectors and sub-sectors[1] Limitations on Market Access Additional Commitments Treatment
 
 3. CONSTRUCTION AND
 
@@ -6716,7 +6716,7 @@ D. Building completion and (1) None (1) None finishing work (2) None (2) None (C
 
 E. Other (1) None (1) None (CPC 511 + 515 + 518) (2) None (2) None (3) None (3) None Mode of delivery: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural person
 
-Limitations on National Sectors and subsectors[1] Limitations on Market Access Additional Commitments Treatment
+Limitations on National Sectors and sub-sectors[1] Limitations on Market Access Additional Commitments Treatment
 
 4. DISTRIBUTION SERVICES
 
@@ -6736,11 +6736,11 @@ Non-food retailing services (CPC (1) None (1) None 632**), except sales of used 
 
 Mode of delivery: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural person
 
-Limitations on National Sectors and subsectors[1] Limitations on Market Access Additional Commitments Treatment motor vehicles. (3) None (3) None (Non-food and non-household provisions for final consumption)
+Limitations on National Sectors and sub-sectors[1] Limitations on Market Access Additional Commitments Treatment motor vehicles. (3) None (3) None (Non-food and non-household provisions for final consumption)
 
 D. Franchising (1) None (1) None (CPC 8929) (2) None (2) None (3) None (3) None Mode of delivery: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural person
 
-Limitations on National Sectors and subsectors[1] Limitations on Market Access Additional Commitments Treatment
+Limitations on National Sectors and sub-sectors[1] Limitations on Market Access Additional Commitments Treatment
 
 5. EDUCATIONAL
 
@@ -6756,7 +6756,7 @@ D. Adult education (1) None (1) None (CPC 924) (2) None (2) None (3) None (3) No
 
 E. Other education services (1) None (1) None (CPC 929) (2) None (2) None (3) None (3) None Mode of delivery: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural person
 
-Limitations on National Sectors and subsectors[1] Limitations on Market Access Additional Commitments Treatment
+Limitations on National Sectors and sub-sectors[1] Limitations on Market Access Additional Commitments Treatment
 
 6. ENVIRONMENTAL
 
@@ -6776,13 +6776,13 @@ D. Other (1) None (1) None Services to reduce exhaust gases (2) None (2) None an
 
 Mode of delivery: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural person
 
-Limitations on National Sectors and subsectors[1] Limitations on Market Access Additional Commitments Treatment landscape protection services (CPC 9406)
+Limitations on National Sectors and sub-sectors[1] Limitations on Market Access Additional Commitments Treatment landscape protection services (CPC 9406)
 
 - Other environmental protection services not classified elsewhere (CPC 9409)
 
 Mode of delivery: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural person
 
-Limitations on National Sectors and subsectors[1] Limitations on Market Access Additional Commitments Treatment
+Limitations on National Sectors and sub-sectors[1] Limitations on Market Access Additional Commitments Treatment
 
 7. FINANCIAL SERVICES
 
@@ -6792,17 +6792,17 @@ A. All insurance and insurance-related services
 
 (a) Life insurance services (1) None (1) None (b) Non-life insurance services (2) None (2) None (c) Reinsurance and retrocession (3) None (3) None (d) Services auxiliary to insurance, such as consultancy, actuarial, risk Mode of delivery: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural person
 
-Limitations on National Sectors and subsectors[1] Limitations on Market Access Additional Commitments Treatment assessment and claim settlement services B. Banking and other financial (1) None (1) None services, (excluding (2) None (2) None insurance) (3) None (3) None (a) Acceptance of deposits and other repayable funds from the public
+Limitations on National Sectors and sub-sectors[1] Limitations on Market Access Additional Commitments Treatment assessment and claim settlement services B. Banking and other financial (1) None (1) None services, (excluding (2) None (2) None insurance) (3) None (3) None (a) Acceptance of deposits and other repayable funds from the public
 
 (b) Lending of all types, including consumer credit, mortgage credit, factoring and financing of commercial transaction (c) Financial leasing (d) All payment and money transmission services, including credit, charge and debit cards, travellers' cheques and bankers drafts (e) Guarantees and commitments (f) Trading for own account or for account of customers, whether on an exchange, in an over-the-counter market or otherwise, the following:
 
 (i) money market instruments (including Mode of delivery: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural person
 
-Limitations on National Sectors and subsectors[1] Limitations on Market Access Additional Commitments Treatment cheques, bills, certificates of deposits) (ii) foreign exchange (iii) derivative products including, but not limited to, futures and options (iv) exchange rate and interest rate instruments, including products such as swaps, forward rate agreements (v) transferable securities (vi) other negotiable instruments and financial assets, including bullion.
+Limitations on National Sectors and sub-sectors[1] Limitations on Market Access Additional Commitments Treatment cheques, bills, certificates of deposits) (ii) foreign exchange (iii) derivative products including, but not limited to, futures and options (iv) exchange rate and interest rate instruments, including products such as swaps, forward rate agreements (v) transferable securities (vi) other negotiable instruments and financial assets, including bullion.
 
 (g) Participation in issues of all kinds of securities including underwriting and placement as agent (whether publicly or privately) and provision of services related to such issues (h) Money broking (i) Asset management, such as cash or portfolio management, all forms of collective Mode of delivery: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural person
 
-Limitations on National Sectors and subsectors[1] Limitations on Market Access Additional Commitments Treatment investment management, pension fund management, custodial, depository and trust services
+Limitations on National Sectors and sub-sectors[1] Limitations on Market Access Additional Commitments Treatment investment management, pension fund management, custodial, depository and trust services
 
 (j) Settlement and clearing services for financial assets including securities, derivative products, and other negotiable instruments
 
@@ -6812,7 +6812,7 @@ Limitations on National Sectors and subsectors[1] Limitations on Market Access A
 
 Mode of delivery: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural person
 
-Limitations on National Sectors and subsectors[1] Limitations on Market Access Additional Commitments Treatment
+Limitations on National Sectors and sub-sectors[1] Limitations on Market Access Additional Commitments Treatment
 
 8. HEALTH RELATED AND
 
@@ -6834,7 +6834,7 @@ B. Travel Agencies and Tour (1) None (1) None
 
 Mode of delivery: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural person
 
-Limitations on National Sectors and subsectors[1] Limitations on Market Access Additional Commitments Treatment Operators Services (2) None (2) None (CPC 7471) (3) None (3) None
+Limitations on National Sectors and sub-sectors[1] Limitations on Market Access Additional Commitments Treatment Operators Services (2) None (2) None (CPC 7471) (3) None (3) None
 
 C. Tourist Guide Services (CPC (1) None (1) None 7472) (2) None (2) None (3) None (3) None
 
@@ -6856,7 +6856,7 @@ D. Sporting and other recreational (1) None (1) None services (CPC 964**) (2) No
 
 11. TRANSPORT SERVICES 1) Local agent or registration in 1) None No measures shall be applied A. Maritime Transport Tonga is required. which deny reasonable and non-Mode of delivery: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural person
 
-Limitations on National Sectors and subsectors[1] Limitations on Market Access Additional Commitments Treatment
+Limitations on National Sectors and sub-sectors[1] Limitations on Market Access Additional Commitments Treatment
 
 Services discriminatory access to the 2) None 2) None following services: International Transport (freight and passengers) (CPC 7211 and 3) (a) Establishment of 3) (a) Unbound 1. Towing and tug assistance 7212), excluding cabotage registered company for the 2. Provisioning, fuelling and transport (as defined below) purpose of operating a fleet under watering the national flag of the State of 3. Garbage collecting and ballast establishment: unbound waste disposal 3) (b) None 4. Emergency repair facilities 3) (b) Other forms of 5. Lightering and water taxi commercial presence for the services supply of international maritime 6. Ship agencies transport services (as defined 7. Custom brokers below - 2): none 8. Stevedoring and terminal services
 
@@ -6864,7 +6864,7 @@ Services discriminatory access to the 2) None 2) None following services: Intern
 
 If road, rail, inland waterways and MARITIME AUXILIARY related auxiliary services are not SERVICES otherwise fully covered in this schedule, a multimodal transport Customs Clearance Services (as (1) None (1) None operator shall have the ability to defined in Annex) (2) None (2) None rent or lease trucks, railway carriages or barges, and related (3) None (3) None equipment for multimodal Mode of delivery: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural person
 
-Limitations on National Sectors and subsectors[1] Limitations on Market Access Additional Commitments Treatment
+Limitations on National Sectors and sub-sectors[1] Limitations on Market Access Additional Commitments Treatment
 
 Container Station and Depot (1) None (1) None activities on reasonable and non-Services (as defined in Annex) (2) None (2) None discriminatory terms and (3) None (3) None conditions for the purpose of carrying out multimodal transport Maritime Freight Forwarding (1) None (1) None operations. "Non discriminatory Services (as defined in Annex) (2) None (2) None terms and conditions" mean, for (3) None (3) None the purpose of this additional commitment, the ability of the Maritime Cargo Handling (1) None (1) None multimodal transport operator to Services (as defined in Annex) (2) None (2) None arrange for the conveyance of its (3) None (3) None merchandise on a timely basis, including priority over other Storage and Warehousing (1) None (1) None multimodal transport operator Services (2) None (2) None merchandise which has entered (3) None (3) None the port at a later date.
 
@@ -6874,7 +6874,7 @@ Tonga.
 
 (2) None (3) None Mode of delivery: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural person
 
-Limitations on National Sectors and subsectors[1] Limitations on Market Access Additional Commitments Treatment
+Limitations on National Sectors and sub-sectors[1] Limitations on Market Access Additional Commitments Treatment
 
 C. Air Transport Services
 
@@ -6892,7 +6892,7 @@ Selling & marketing of air (1) None (1) None
 
 Mode of delivery: (1) Cross-border supply (2) Consumption abroad (3) Commercial presence (4) Presence of natural person
 
-Limitations on National Sectors and subsectors[1] Limitations on Market Access Additional Commitments Treatment transport[5] (2) None (2) None (3) None (3) None
+Limitations on National Sectors and sub-sectors[1] Limitations on Market Access Additional Commitments Treatment transport[5] (2) None (2) None (3) None (3) None
 
 H. Services auxiliary to all modes of transport
 
