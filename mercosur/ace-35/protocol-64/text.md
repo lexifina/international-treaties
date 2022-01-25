@@ -546,7 +546,7 @@ Artigo 3.8; Administração do Capítulo
 
 1. As Partes estabelecerão pontos focais, que serão os responsáveis pelo acompanhamento dos temas relativos à implementação deste Capitulo.
 
-2. Os pontos focais poderão reunirse semestralmente, de forma presencial ou por qualquer outro meio tecnológico acordado, e prepararão relatórios anuais de suas atividades, salvo se as Partes acordarem de forma diferente.
+2. Os pontos focais poderão reunir-se semestralmente, de forma presencial ou por qualquer outro meio tecnológico acordado, e prepararão relatórios anuais de suas atividades, salvo se as Partes acordarem de forma diferente.
 
 3, As Partes deverão, a cada três (3) anos a partir da entrada em vigor deste Acordo, considerar a necessidade de revisão deste Capítulo, à luz dos marcos na área de boas práticas regulatórias no âmbito internacional e das experiências acumuladas pelas Partes.
 
@@ -646,7 +646,7 @@ Artigo 4.6: Equivalência e Habilitação
 
 Artigo 4,7; Procedimentos de Controle, Inspeção e Aprovação
 
-1. A aplicação de procedimentos de controle, inspeção e aprovação não deverá transformarse em restrições encobertas ao comércio entre as Partes e será realizada conforme o Acordo SPS e as normas, diretrizes e recomendações internacionais definidas pelas organizações internacionais de referência do Acordo SPS.
+1. A aplicação de procedimentos de controle, inspeção e aprovação não deverá transformar-se em restrições encobertas ao comércio entre as Partes e será realizada conforme o Acordo SPS e as normas, diretrizes e recomendações internacionais definidas pelas organizações internacionais de referência do Acordo SPS.
 
 2, As Partes acordarão, quando seja possível, a simplificação dos controles e das verificações, assim como a frequência das inspeções sobre a base dos riscos existentes e das normas, diretrizes e recomendações internacionais adotadas pelas organizações internacionais de referência do Acordo
 
@@ -670,7 +670,7 @@ Artigo 4.9: Reconhecimento de Status Sanitário e Fitossanitário
 
 4. As Partes comprometem-se a reconhecer suas respectivas áreas ou zonas livres de enfermidades reconhecidas pela OIE de forma célere e sem demoras indevidas.
 
-5. Caso seja necessária uma visita in sifu da Parte importadora à Parte exportadora para a verificação do cumprimento dos requisitos sanitários ou fitossanitários ou para'o reconhecimento de áreas ou zonas livres de pragas e de enfermidades ou de baixa prevalência, a visita deverá adequar-se às regras previstas no Acordo SPS e, em particular, a seu Anexo C. De forma concreta, a visita deverá limitarse exclusivamente a verificar in sifu aquilo que seja necessário do ponto de vista técnico, sem estender-se mais do que o necessário nem gerar custos desnecessários.
+5. Caso seja necessária uma visita in sifu da Parte importadora à Parte exportadora para a verificação do cumprimento dos requisitos sanitários ou fitossanitários ou para'o reconhecimento de áreas ou zonas livres de pragas e de enfermidades ou de baixa prevalência, a visita deverá adequar-se às regras previstas no Acordo SPS e, em particular, a seu Anexo C. De forma concreta, a visita deverá limitar-se exclusivamente a verificar in sifu aquilo que seja necessário do ponto de vista técnico, sem estender-se mais do que o necessário nem gerar custos desnecessários.
 
 Artigo 4,10: Controle Fronteiriço de Importação
 
@@ -736,7 +736,7 @@ Artigo 4,15: Mecanismo de Consultas
 
 1. As Partes poderão realizar consultas para examinar e sugerir qualquer procedimento para resolver dificuldades derivadas da aplicação do Capítulo. As consultas poderão ser realizadas por correio eletrônico, teleconferência ou outro meio. A Parte que solicitar as consultas deverá preparar uma ata, que será aprovada pelas Partes.
 
-2 Se as Partes não alcançarem uma solução satisfatória depois das consultas, o caso será apresentado ao Comitê SPS, que deverá reunirse em sessão extraordinária.
+2 Se as Partes não alcançarem uma solução satisfatória depois das consultas, o caso será apresentado ao Comitê SPS, que deverá reunir-se em sessão extraordinária.
 
 Anexo I
 
@@ -3230,7 +3230,7 @@ Serviços de telecomunicações:
 
 quando as condições técnicas, operacionais e comerciais sejam equivalentes às dos satélites estrangeiros, os satélites brasileiros devem ser utilizados para a prestação de serviços de telecomunicações via satélite
 
-Serviços de telecomunicações locais, de longa distância e internacionais, para uso público e não público, prestados mediante qualquer tecnologia de rede (cabos, satélite, etc.): serviços telefônicos de voz; serviços de transmissão de dados com comutação de pacotes; serviços de transmissão de dados com comutação de circuitos; serviços de fac-símile; serviços de circuitos privados arrendados; correio eletrônico; correio de voz; acesso online a bancos de dados e informações; Intercâmbio Eletrônico de Dados (EDD; fac-símile avançado, incluindo “store-and-forward” e “store-and-retrieve”; conversão de códigos e protocolos; processamento online de dados e/ou informações (incluindo processamento de transações); outros serviços móveis (serviços celulares analógicos e digitais, serviços móveis globais via satélite, serviços de pager; e serviços de “trunking”)
+Serviços de telecomunicações locais, de longa distância e internacionais, para uso público e não público, prestados mediante qualquer tecnologia de rede (cabos, satélite, etc.): serviços telefônicos de voz; serviços de transmissão de dados com comutação de pacotes; serviços de transmissão de dados com comutação de circuitos; serviços de facsímile; serviços de circuitos privados arrendados; correio eletrônico; correio de voz; acesso online a bancos de dados e informações; Intercâmbio Eletrônico de Dados (EDD; facsímile avançado, incluindo “store-and-forward” e “store-and-retrieve”; conversão de códigos e protocolos; processamento online de dados e/ou informações (incluindo processamento de transações); outros serviços móveis (serviços celulares analógicos e digitais, serviços móveis globais via satélite, serviços de pager; e serviços de “trunking”)
 
 (1) e (2) Não consolidado.
 
@@ -6490,7 +6490,7 @@ O Comitê Conjunto, sem prejuízo do Artigo 21.2 (Funções da Comissão): .
 
 6. Eventuais trocas dos pontos focais serão comunicadas por via diplomática.
 
-7. O Comitê Conjunto reunir-se-á ao menos uma vez durante o primeiro ano de vigência deste Acordo e posteriormente à solicitação de uma das Partes a qualquer momento. As sessões do Comité Conjunto poderão realizarse de maneira presencial se as Partes o acordarem, no território de uma das Partes, ou utilizando qualquer meio tecnológico que estas acordem. As sessões do Comité serão presididas alternadamente por cada Parte.
+7. O Comitê Conjunto reunir-se-á ao menos uma vez durante o primeiro ano de vigência deste Acordo e posteriormente à solicitação de uma das Partes a qualquer momento. As sessões do Comité Conjunto poderão realizar-se de maneira presencial se as Partes o acordarem, no território de uma das Partes, ou utilizando qualquer meio tecnológico que estas acordem. As sessões do Comité serão presididas alternadamente por cada Parte.
 
 Artigo 12.21: Consultas Técnicas
 
@@ -6870,7 +6870,7 @@ Artigo 13.5: Cooperação
 
 Artigo 13.6: Cooperação Técnica
 
-Reconhecendo que as Partes podem beneficiarse ao compartilhar suas diversas experiências em desenvolvimento, promoção, aplicação e cumprimento da lei de concorrência, as Partes considerarão realizar atividades de cooperação técnica mutuamente acordadas, conforme os recursos disponíveis.
+Reconhecendo que as Partes podem beneficiar-se ao compartilhar suas diversas experiências em desenvolvimento, promoção, aplicação e cumprimento da lei de concorrência, as Partes considerarão realizar atividades de cooperação técnica mutuamente acordadas, conforme os recursos disponíveis.
 
 Artigo 13.7: Transparência iL As Partes reconhecem o valor de elaborar suas políticas de execução da concorrência e de promoção da concorrência de maneira transparente.
 
@@ -6906,7 +6906,7 @@ MICRO, PEQUENAS E MÉDIAS EMPRESAS E EMPREENDEDORES |:
 
 Artigo 14.1: Princípios Gerais
 
-1. As Partes reconhecem que as Micro, Pequenas e Médias Empresas (doravante denominados “MPMEs”), que incluem micro, pequenas e médias empresas e empreendedores, contribuem significativamente para o comércio, para o crescimento econômico, para o emprego e para a inovação. As Partes procurarão apoiar o crescimento e o desenvolvimento das MPMEs, aumentando sua capacidade de participar e de beneficiarse das oportunidades criadas por este Acordo,
+1. As Partes reconhecem que as Micro, Pequenas e Médias Empresas (doravante denominados “MPMEs”), que incluem micro, pequenas e médias empresas e empreendedores, contribuem significativamente para o comércio, para o crescimento econômico, para o emprego e para a inovação. As Partes procurarão apoiar o crescimento e o desenvolvimento das MPMEs, aumentando sua capacidade de participar e de beneficiar-se das oportunidades criadas por este Acordo,
 
 2. As Partes reconhecem que as barreiras não tarifárias representam uma carga desproporcional para as MPMEs. Reconhecem também que, além das disposições deste Capítulo, existem outras disposições no Acordo que buscam melhorar a cooperação entre as Partes em questões relacionadas com as MPMEs ou que, de outra forma, podem ser particularmente benéficas para as MPMEs.
 
@@ -6922,7 +6922,7 @@ Artigo 14.2: Intercâmbio de Informação
 
 (1) uma descrição das disposições deste Acordo que a Parte considerar ser relevantes para as MPMEs, e
 
-(ii) qualquer informação adicional que a Parte considerar útil para as MPMEs interessadas em beneficiarse das oportunidades oferecidas por este Acordo.
+(ii) qualquer informação adicional que a Parte considerar útil para as MPMEs interessadas em beneficiar-se das oportunidades oferecidas por este Acordo.
 
 2. Cada Parte incluirá, no sítio virtual referido no parágrafo 1, links dirigidos a: ©
 
@@ -6986,9 +6986,9 @@ revisará a implementação e operação deste Capítulo;
 
 informará resultados e fará recomendações à Comissão Administradora que possam ser incluídos em programas de assistência futura e programas de MPMEs, conforme for cabível;
 
-discutirá questões atuais relacionadas com as MPMEs, e considerará qualquer outro assunto relacionado com as MPMEs que o Comitê puder decidir, incluindo qualquer questão levantada pelas MPMES a respeito de sua capacidade de beneficiarse deste Acordo.
+discutirá questões atuais relacionadas com as MPMEs, e considerará qualquer outro assunto relacionado com as MPMEs que o Comitê puder decidir, incluindo qualquer questão levantada pelas MPMES a respeito de sua capacidade de beneficiar-se deste Acordo.
 
-3. O Comitê poderá reunirse, quando for necessário, presencialmente ou por qualquer outro meio tecnológico disponivel.
+3. O Comitê poderá reunir-se, quando for necessário, presencialmente ou por qualquer outro meio tecnológico disponivel.
 
 4. O Comitê poderá, quando for cabível, buscar colaborar com especialistas e organizações internacionais doadoras apropriadas para realizar seus programas e atividades.
 
@@ -7034,7 +7034,7 @@ Artigo 15.3; Atividades de Cooperação
 
 1. As Partes reconhecem o benefício de compartilhar suas respectivas experiências em matéria de projeto, implementação, fortalecimento e monitoramento de políticas e programas para incentivar a participação das empresas, especialmente as MPMEs, nas cadeias regionais e globais de valor.
 
-2. As Partes levarão a cabo atividades de cooperação de interesse mútuo projetadas para aproveitar melhor as complementaridades de suas economias e ampliar a capacidade e as condições das empresas, especialmente as MPMEs, de ter acesso às e beneficiarse das oportunidades criadas por este Acordo.
+2. As Partes levarão a cabo atividades de cooperação de interesse mútuo projetadas para aproveitar melhor as complementaridades de suas economias e ampliar a capacidade e as condições das empresas, especialmente as MPMEs, de ter acesso às e beneficiar-se das oportunidades criadas por este Acordo.
 
 3, As atividades de cooperação deverão ser levadas a cabo em assuntos e temas acordados pelas Partes por meio da interação com suas respectivas instituições governamentais, empresas, instituições educacionais e de pesquisa, outros organismos não governamentais e seus representantes, conforme for apropriado.
 
@@ -7690,7 +7690,7 @@ Artigo 18.3: Atividades de Cooperação
 
 I, As Partes reconhecem o benefício de compartilhar suas respectivas experiências no projeto, implementação, monitoramento e fortalecimento de políticas e programas para incentivar a participação das mulheres na economia nacional e internacional.
 
-2. As Partes realizarão atividades de cooperação projetadas para melhorar as capacidades e as condições das mulheres, incluindo as trabalhadoras, empresárias e empreendedoras, para acessar e beneficiarse plenamente das oportunidades criadas por este Acordo. Essas atividades abrangerão a participação inclusiva das mulheres.
+2. As Partes realizarão atividades de cooperação projetadas para melhorar as capacidades e as condições das mulheres, incluindo as trabalhadoras, empresárias e empreendedoras, para acessar e beneficiar-se plenamente das oportunidades criadas por este Acordo. Essas atividades abrangerão a participação inclusiva das mulheres.
 
 3. As atividades de cooperação serão baseadas nos assuntos e temas acordados pelas Partes por meio da interação com suas respectivas instituições governamentais, entidades do setor privado, instituições educacionais e de pesquisa, bem como outros organismos não governamentais e seus representantes, conforme for apropriado.
 
@@ -8574,7 +8574,7 @@ Contatos ex parte
 
 48. Nenhum árbitro poderá discutir um assunto relacionado com o procedimento arbitral com uma das Partes na ausência da outra e dos demais árbitros.
 
-49. Na ausência das Partes, um tribunal arbitral não poderá reunirse nem manter discussões relativas às matérias objeto do procedimento arbitral com pessoa ou entidade que forneça informação ou assessoria técnica.
+49. Na ausência das Partes, um tribunal arbitral não poderá reunir-se nem manter discussões relativas às matérias objeto do procedimento arbitral com pessoa ou entidade que forneça informação ou assessoria técnica.
 
 Informação e assessoria técnica
 
