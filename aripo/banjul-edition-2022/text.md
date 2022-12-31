@@ -100,7 +100,7 @@ Formalities Examination; Notification and Conversion
 
 5:3 If the application complies with all the formal requirements, the Office shall within the prescribed period notify each designated State.
 
-5:4 Where the Office refuses an application or a reconsideration in terms of Section 5bis:1 is refused or an appeal in terms of Section 5bis:2 is un-successful, the applicant may within a period of 3 months from the date on which he receives notification of such refusal or result of appeal request that his application be treated, in any designated State, as an application according to the national laws of that State.
+5:4 Where the Office refuses an application or a reconsideration in terms of Section 5bis:1 is refused or an appeal in terms of Section 5bis:2 is unsuccessful, the applicant may within a period of 3 months from the date on which he receives notification of such refusal or result of appeal request that his application be treated, in any designated State, as an application according to the national laws of that State.
 
 Section 5bis Appeals
 
