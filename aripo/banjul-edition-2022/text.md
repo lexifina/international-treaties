@@ -6,7 +6,7 @@ We, the Contracting States of this Protocol:
 
 Having regard to the Agreement on the Creation of the African Regional Intellectual Property Organization (ARIPO), concluded in LUSAKA, Zambia, on December 9, 1976;
 
-In accordance with the objectives of ARIPO generally and in particular Article III (c), which provides for the establishment of such common services or organs as may be necessary or desirable for the co-ordination, harmonisation and development of the intellectual property activities affecting the members of ARIPO; and
+In accordance with the objectives of ARIPO generally and in particular Article III (c), which provides for the establishment of such common services or organs as may be necessary or desirable for the coordination, harmonisation and development of the intellectual property activities affecting the members of ARIPO; and
 
 Considering the advantages of pooling resources in respect of industrial property administration:
 
