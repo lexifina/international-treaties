@@ -528,7 +528,7 @@ Country of residence or principal place of business:
 
 Telephone Number: Facsimile Number(s):
 
-Mobile Phone: Email:
+Mobile Phone: E-mail:
 
 II. REPRESENTATIVE
 
@@ -544,7 +544,7 @@ Address:
 
 Telephone Number: Facsimile Number(s):
 
-Mobile Phone: Email:
+Mobile Phone: E-mail:
 
 III. DESIGNATION OF STATES
 
@@ -1560,7 +1560,7 @@ Country of residence or principal place of business:
 
 Telephone Number: Facsimile Number:
 
-Cell phone Number: Email:
+Cell phone Number: E-mail:
 
 III. REPRESENTATIVE
 
@@ -1570,7 +1570,7 @@ Address:
 
 Telephone Number: Facsimile Number:
 
-Cell phone Number: Email:
+Cell phone Number: E-mail:
 
 IV. REQUEST
 
@@ -2062,7 +2062,7 @@ Nationality:
 
 Telephone Number: Facsimile Number:
 
-Mobile Number: Email:
+Mobile Number: E-mail:
 
 II. REPRESENTATIVE
 
@@ -2072,7 +2072,7 @@ Address:
 
 Nationality:
 
-Telephone Number: Facsimile Number: Mobile Number: Email:
+Telephone Number: Facsimile Number: Mobile Number: E-mail:
 
 Form No. M 18 (contd.)
 
@@ -2142,7 +2142,7 @@ Nationality:
 
 Telephone Number: Facsimile Number:
 
-Mobile Number: Email:
+Mobile Number: E-mail:
 
 III. REQUEST
 
