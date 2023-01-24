@@ -12,7 +12,7 @@ Establishment of a High Level Expert Group (HLEG) to prepare specific proposals 
 
 In line with the overall purpose of the aforesaid proposal a brainstorming session at the level of Deputies of the Foreign Ministers of the Member States was convened on 23-24 May 2022, at the ECO Secretariat, to address reform processes and prospects of cooperation in the ECO Region.
 
-At its 264th meeting held on 10 May 2022, the CPR while noting the above-mentioned overall purpose for which the brainstorming session of Deputies of Foreign Ministers was convened, agreed on the establishment of HLEG with the understanding that the scope of the functions of the HLEG shall be defined further. This was followed by mandating the Secretariat, at 265th CPR Meeting held on 27 June 2022, for preparation of the draft Terms of Reference of HLEG.
+At its 264th meeting held on 10 May 2022, the CPR while noting the abovementioned overall purpose for which the brainstorming session of Deputies of Foreign Ministers was convened, agreed on the establishment of HLEG with the understanding that the scope of the functions of the HLEG shall be defined further. This was followed by mandating the Secretariat, at 265th CPR Meeting held on 27 June 2022, for preparation of the draft Terms of Reference of HLEG.
 
 On 31 July 2022, the 266th CPR Meeting, given the fact that in the light of the proposal of Uzbekistan a twin-track approach has been adopted by the Organization for fulfilling the same objective, agreed on establishment of a High Level Committee (HLC) instead of HLEG by merging the latter with the Session of Deputies of the Foreign Ministers. Accordingly, the Secretariat was tasked to prepare the draft Terms of Reference of the High Level Committee (HLC).
 
