@@ -18,6 +18,6 @@ The Commission decides as follows:
 
 4. The ad-hoc Working Group will exist until the end of 2023, and will meet as required to deliver on the 2023 work programme concerning Chapter 5 (Customs Administration and Trade Facilitation) initiated by New Zealand as CPTPP Chair. The Commission may, as necessary, decide whether the ad-hoc Working Group will remain in existence and its ongoing functions. If the Commission decides to extend the work of the ad-hoc Working Group, the Commission will issue a decision that sets out the terms of that extension.
 
-5. In carrying out its functions, the ad-hoc Working Group may work with other committees, working groups and any other subsidiary bodies established under this Agreement. The ad-hoc Working Group may, as necessary and by consensus by the Parties, seek advice from, and consider the work of, appropriate experts, such as those from relevant business communities, international organisations, and non-governmental organisations.
+5. In carrying out its functions, the ad-hoc Working Group may work with other committees, working groups and any other subsidiary bodies established under this Agreement. The ad-hoc Working Group may, as necessary and by consensus by the Parties, seek advice from, and consider the work of, appropriate experts, such as those from relevant business communities, international organisations, and nongovernmental organisations.
 
 6. This decision is effective as of the date of its adoption by the Commission, and will be made publicly available by the Chair of the Commission.
