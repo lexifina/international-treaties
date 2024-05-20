@@ -14,7 +14,7 @@ Having recognized the Headquarters Agreement between the Government of the Peopl
 
 Being convinced that geographical contiguity, abundant natural and human resources, historical linkages and rich cultural heritage present great potentials for promoting deeper cooperation in identified core areas in the region;
 
-Acknowledging that enhanced inter-linkages and inter-dependence within the economies and societies in the BIMSTEC Member States provide greater opportunity to advance regional cooperation;
+Acknowledging that enhanced inter-linkages and interdependence within the economies and societies in the BIMSTEC Member States provide greater opportunity to advance regional cooperation;
 
 Recognizing the special needs and circumstances of the least developed and landlocked developing countries in the region and underlining the necessity to provide meaningful support to their development process;
 
