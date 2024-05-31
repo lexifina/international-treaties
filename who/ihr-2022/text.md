@@ -108,7 +108,7 @@ Wijzigingen
 
 1. Wijzigingen van deze Regeling kunnen door elke Staat die Partij is of door de Directeur-Generaal worden voorgesteld. Dergelijke voorstellen tot wijziging worden ter bestudering bij de Gezondheidsvergadering ingediend.
 
-2. De tekst van een wijzigingsvoorstel wordt ten minste vier maanden vóór de Gezondheidsvergadering waaraan zij ter bestudering wordt voorgelegd, door de Directeur-Generaal aan de Staten die Partij zijn toege-zonden.
+2. De tekst van een wijzigingsvoorstel wordt ten minste vier maanden vóór de Gezondheidsvergadering waaraan zij ter bestudering wordt voorgelegd, door de Directeur-Generaal aan de Staten die Partij zijn toegezonden.
 
 3. Wijzigingen van deze Regeling die door de Gezondheidsvergadering ingevolge dit artikel worden aangenomen, treden voor alle Staten die Partij zijn in werking onder dezelfde voorwaarden, en met inachtneming van dezelfde rechten en verplichtingen, als vervat in artikel 22 van het Statuut van de Wereldgezondheidsorganisatie en in de artikelen 59 tot en met 64 van deze Regeling, met inachtneming van de in die artikelen bepaalde tijdvakken voor wijziging van deze Regeling.
 
@@ -136,7 +136,7 @@ Artikel 61
 
 Verwerping
 
-Wanneer een Staat de Directeur-Generaal in kennis stelt van zijn verwerping van deze Regeling of van een wijziging ervan binnen het in artikel 59, eerste lid of eerste lid bis, voorziene toepasselijke tijdvak, treedt deze Regeling of de betreffende wijziging ten aanzien van die Staat niet in werking. Internationale sanitaire verdra-gen of regelingen vermeld in artikel 58 waarbij een dergelijke Staat reeds partij is, blijven wat deze Staat betreft van kracht.
+Wanneer een Staat de Directeur-Generaal in kennis stelt van zijn verwerping van deze Regeling of van een wijziging ervan binnen het in artikel 59, eerste lid of eerste lid bis, voorziene toepasselijke tijdvak, treedt deze Regeling of de betreffende wijziging ten aanzien van die Staat niet in werking. Internationale sanitaire verdragen of regelingen vermeld in artikel 58 waarbij een dergelijke Staat reeds partij is, blijven wat deze Staat betreft van kracht.
 
 Artikel 62
 
@@ -156,17 +156,17 @@ b. verzoekt, indien het voorbehoud werd gemaakt na de inwerkingtreding van deze 
 
 c. verzoekt, indien het voorbehoud werd gemaakt tegen een wijziging van deze Regeling, de Staten die Partij zijn hem of haar binnen drie maanden in kennis te stellen van een eventueel bezwaar tegen het voorbehoud.
 
-Staten die Partij zijn die bezwaar maken tegen een voorbehoud tegen een wijziging van deze Regeling die-nen de Directeur-Generaal de redenen hiervoor kenbaar te maken.
+Staten die Partij zijn die bezwaar maken tegen een voorbehoud tegen een wijziging van deze Regeling dienen de Directeur-Generaal de redenen hiervoor kenbaar te maken.
 
 5. Na dit tijdvak stelt de Directeur-Generaal alle Staten die Partij zijn in kennis van de bezwaren die hij of zij heeft ontvangen ten aanzien van de voorbehouden. In het geval van een voorbehoud tegen deze Regeling, wordt, tenzij na het verstrijken van zes maanden te rekenen vanaf de in het vierde lid van dit artikel bedoelde datum van kennisgeving een derde van de in het vierde lid van dit artikel bedoelde Staten bezwaar heeft gemaakt tegen een voorbehoud, deze geacht te zijn aanvaard en treedt deze Regeling in werking voor de Staat die een voorbehoud maakt, met inachtneming van het voorbehoud. In het geval van een voorbehoud tegen een wijziging van deze Regeling, wordt, tenzij na het verstrijken van drie maanden te rekenen vanaf de in het vierde lid van dit artikel bedoelde datum van kennisgeving een derde van de in het vierde lid van dit artikel bedoelde Staten bezwaar heeft gemaakt tegen een voorbehoud, deze geacht te zijn aanvaard en treedt deze Regeling in werking voor de Staat die een voorbehoud maakt, met inachtneming van het voorbehoud.
 
 6. Indien ten minste een derde van de in het vierde lid van dit artikel bedoelde Staten voor het einde van het tijdvak van zes maanden te rekenen vanaf de in het vierde lid van dit artikel bedoelde datum van kennisgeving of, in het geval van een voorbehoud tegen een wijziging van deze Regeling, voor het einde van het tijdvak van drie maanden te rekenen vanaf de in het vierde lid van dit artikel bedoelde datum van kennisgeving, bezwaar maakt tegen het voorbehoud tegen deze Regeling, stelt de Directeur-Generaal de Staat die een voorbehoud maakt daarvan in kennis opdat deze binnen drie maanden vanaf de datum van kennisgeving door de Directeur-Generaal intrekking van het voorbehoud in overweging neemt.
 
-7. De Staat die een voorbehoud maakt, blijft de met het onderwerp van het voorbehoud samenhangende ver-plichtingen die de Staat heeft aanvaard uit hoofde van de in artikel 58 vermelde internationale sanitaire ver-dragen of regelingen nakomen.
+7. De Staat die een voorbehoud maakt, blijft de met het onderwerp van het voorbehoud samenhangende verplichtingen die de Staat heeft aanvaard uit hoofde van de in artikel 58 vermelde internationale sanitaire verdragen of regelingen nakomen.
 
 8. Indien de Staat die een voorbehoud maakt het voorbehoud niet intrekt binnen drie maanden te rekenen vanaf de in het zesde lid van dit artikel bedoelde datum van de kennisgeving door de Directeur-Generaal, vraagt de Directeur-Generaal om het oordeel van de Toetsingscommissie indien de Staat die het voorbehoud maakt zulks verzoekt. De Toetsingscommissie informeert de Directeur-Generaal zo spoedig mogelijk en in overeenstemming met artikel 50 over de praktische gevolgen van het voorbehoud voor de werking van deze Regeling.
 
-9. De Directeur-Generaal legt het voorbehoud, en het oordeel van de Toetsingscommissie indien van toepassing, ter bestudering voor aan de Gezondheidsvergadering. Indien de Gezondheidsvergadering, met meer-derheid van stemmen, bezwaar maakt tegen het voorbehoud op grond van het feit dat het onverenigbaar is met het onderwerp en het doel van deze Regeling of een wijziging daarvan, wordt het voorbehoud niet aanvaard en treedt deze Regeling pas in werking voor de Staat die voorbehoud maakt nadat deze zijn voorbehoud ingevolge artikel 63 heeft ingetrokken. Indien de Gezondheidsvergadering het voorbehoud aanvaardt, treedt deze Regeling of een wijziging daarvan in werking ten aanzien van de Staat die een voorbehoud maakt, met inachtneming van zijn voorbehoud.
+9. De Directeur-Generaal legt het voorbehoud, en het oordeel van de Toetsingscommissie indien van toepassing, ter bestudering voor aan de Gezondheidsvergadering. Indien de Gezondheidsvergadering, met meerderheid van stemmen, bezwaar maakt tegen het voorbehoud op grond van het feit dat het onverenigbaar is met het onderwerp en het doel van deze Regeling of een wijziging daarvan, wordt het voorbehoud niet aanvaard en treedt deze Regeling pas in werking voor de Staat die voorbehoud maakt nadat deze zijn voorbehoud ingevolge artikel 63 heeft ingetrokken. Indien de Gezondheidsvergadering het voorbehoud aanvaardt, treedt deze Regeling of een wijziging daarvan in werking ten aanzien van de Staat die een voorbehoud maakt, met inachtneming van zijn voorbehoud.
 
 Artikel 63
 
