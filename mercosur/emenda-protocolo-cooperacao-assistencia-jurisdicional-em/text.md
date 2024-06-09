@@ -34,7 +34,7 @@ b) recebimento ou obtenção de provas".
 
 "ARTIGO 10. As cartas rogatórias poderão ser transmitidas por via diplomática - ou consular, por intermédio da respectiva Autoridade Central ou pelas partes interessadas, em conformidade com o direito interno.
 
-Caso a transmissão da carta rogatória seja efetuada por intermédio das Autoridades Centrais ou por via diplomática ou consular, não se exigirá о requisito da legalização.
+Caso a transmissão da carta rogatória seja efetuada por intermédio das Autoridades Centrais ou por via diplomática ou consular, não se exigirá o requisito da legalização.
 
 Caso seja transmitida por intermédio da parte interessada, deverá ser legalizada pelos agentes diplomáticos ou consulares do Estado requerido, salvo se entre o Estado requerente e o requerido tiver sido suprimido o requisito da legalização ou substituido por outra formalidade.
 
@@ -56,7 +56,7 @@ ARTIGO II ação e Corrigir os artigos 11 e 22 do texto em português do Protoco
 
 Dicha comunicación deberá efectuarse con la debida antelación por intermedio de las Autoridades Centrales de los Estados Partes".
 
-"ARTÍCULO 22.- Cuando se tratare de una sentencia o de un laudo arbitral entre las mismas partes, fundadas en los mismos hechos y que tuviere el mismo objeto que el de otro proceso jurisdiccional o arbitral en el Estadо requerido, su reconocimiento y ejecutoriedad dependerán de que la decisión no sea incompatible con otro pronunciamiento anterior o simultáneo recaído en tal proceso en el Estado requerido.
+"ARTÍCULO 22.- Cuando se tratare de una sentencia o de un laudo arbitral entre las mismas partes, fundadas en los mismos hechos y que tuviere el mismo objeto que el de otro proceso jurisdiccional o arbitral en el Estado requerido, su reconocimiento y ejecutoriedad dependerán de que la decisión no sea incompatible con otro pronunciamiento anterior o simultáneo recaído en tal proceso en el Estado requerido.
 
 Asimismo, no se reconocerá ni se procederá a la ejecución, cuando se hubiere iniciado un procedimiento entre las mismas partes, fundado en los mismos hechos y sobre el mismo objeto, ante cualquier autoridad jurisdiccional de la Parte requerida con anterioridad a la presentación de la demanda ante la autoridad jurisdiccional que hubiere pronunciado la resolución de la que se solicite el reconocimiento".
 
