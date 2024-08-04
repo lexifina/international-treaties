@@ -318,7 +318,7 @@ a data da publicação do avis ntratação pública e a data final para a
 
 estabelecer um prazo in - porém, em nenhuma hipótese, inferior a dez (10) dias corridos, quando:
 
-a) tratarse de contratação de bens ou de simples e objetiva especificação, cujos padrões de rendimento e qualidade podem ser definidos de maneira objetiva por meio de especificações habituais de mercado, que razoavelmente leve a um esforço menor na preparação das ofertas;
+a) tratar-se de contratação de bens ou de simples e objetiva especificação, cujos padrões de rendimento e qualidade podem ser definidos de maneira objetiva por meio de especificações habituais de mercado, que razoavelmente leve a um esforço menor na preparação das ofertas;
 
 b) por motivos de urgência devidamente justificados pela entidade, não seja possivel cumprir o prazo minimostabeleid no paragrafo 2° deste Artigo.
 
@@ -1508,7 +1508,7 @@ MERCOSUR MERCOSUL
 
 84.71 Máquinas automáticas para processamento de dados e suas unidades; leitores magnéticos ou ópticos, máquinas para registrar dados em suporte sob forma codificada, e máquinas para processamento desses dados, não especificadas nem compreendidas noutras posições. =
 
-85.04 Transformadores elétricos, conversores elétricos estáticos (retificadores, por exemplo), bobinas de reatância e de autoindução. o _
+85.04 Transformadores elétricos, conversores elétricos estáticos (retificadores, por exemplo), bobinas de reatância e de auto-indução. o _
 
 85.07 Acumuladores elétricos e seus separadores, mesmo de forma quadrada ou retangular. j 8535.40 - Para-raios, aces do de tensão e supressores de picos de
 
@@ -1624,7 +1624,7 @@ d. Serviços de telex E | 7523** |
 
 e. Serviços de telégrafo 7522
 
-| f. Serviços de fac-símile | 7521*+7529""| |
+| f. Serviços de facsímile | 7521*+7529""| |
 
 g. Serviços de circuitos privados arrendados 7522**+7523** | h. Correio eletrônico E 7523**
 
