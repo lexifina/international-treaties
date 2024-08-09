@@ -1132,7 +1132,7 @@ Artigo 2
 
 (b) aumentar a tarifa aduaneira sobre os bens para nivel não superior ao da tarifa- base, conforme estabelecido no Capítulo ill (Comércio de Bens).
 
-2. A Parte ou Parte Signatária que aplicar uma medida de salvaguarda bilateral poderá estabelecer uma quota de importação para o produto em questão, dentro da qual o produto continuará a beneficiarse da preferência estabelecida neste Acorde. A quota de importação não será menor que a média de importação do produtb em questão nos trinta e seis (36) meses anteriores ao periodo utilizado para a determinação da existência do dano grave.
+2. A Parte ou Parte Signatária que aplicar uma medida de salvaguarda bilateral poderá estabelecer uma quota de importação para o produto em questão, dentro da qual o produto continuará a beneficiar-se da preferência estabelecida neste Acorde. A quota de importação não será menor que a média de importação do produtb em questão nos trinta e seis (36) meses anteriores ao periodo utilizado para a determinação da existência do dano grave.
 
 3. O período utilizado para a determinação da existência de dano grave não deverá ser maior que trinta e seis (36) meses.
 
@@ -1472,7 +1472,7 @@ Levando em consideração o Artigo 4 do Acordo-Quadro assinado pelas Partes em 1
 
 Artigo 2 - Cooperação Tecnológica
 
-1. As Partes estabelecerão um mecanismo de cooperação tecnológica a fim de desenvolver seus setores industriais e infraestruturas. A cooperação tecnológica poderá abarcar transferência tecnológica e projetos conjuntos para o desenvolvimento de novas tecnologias, assim como outras iniciativas.
+1. As Partes estabelecerão um mecanismo de cooperação tecnológica a fim de desenvolver seus setores industriais e infra-estruturas. A cooperação tecnológica poderá abarcar transferência tecnológica e projetos conjuntos para o desenvolvimento de novas tecnologias, assim como outras iniciativas.
 
 2. Com tal objetivo, o Comitê Conjunto definirá, no prazo de até seis meses após a entrada em vigor deste Acordo, setores prioritários para cooperação tecnológica e solicitará que as autoridades competentes das Partes identifiquem projetos específicos e estabeleçam mecanismos para sua implementação.
 
@@ -1972,7 +1972,7 @@ Notificações
 
 2. Não obstante as disposições do Artigo 21 (Notificações) do Capítulo:
 
-(a) As partes e o Tribunal Arbitral transmitirão qualquer pedido, informação, petição escrita ou outro documento por entrega contra recibo, por carta registrada, correio expresso, transmissão por fac-símile, telex, telegrama ou qualquer outro meio de telecomunicações que forneça uma gravação do que foi enviado. Uma cópia dos documentos também será providenciada em formato eletrônico.
+(a) As partes e o Tribunal Arbitral transmitirão qualquer pedido, informação, petição escrita ou outro documento por entrega contra recibo, por carta registrada, correio expresso, transmissão por facsímile, telex, telegrama ou qualquer outro meio de telecomunicações que forneça uma gravação do que foi enviado. Uma cópia dos documentos também será providenciada em formato eletrônico.
 
 (0) Os documentos apresentados pelas partes serão assinados pelos representantes devidamente autorizados das partes a fim de serem oficialmente submetidos ao Tribunal Arbitral.
 
@@ -2040,7 +2040,7 @@ Funções do Tribunal Arbitral
 
 10.0 Presidente do Tribunal Arbitral presidirá todas as Reuniões.
 
-11. Salvo disposto em contrário nestas regras, O Tribunal Arbitral poderá conduzir suas atividades por quaisquer meios, incluindo o meio telefônico, transmissões via fac-símile, computador ou vídeo-conferência.
+11. Salvo disposto em contrário nestas regras, O Tribunal Arbitral poderá conduzir suas atividades por quaisquer meios, incluindo o meio telefônico, transmissões via facsímile, computador ou vídeo-conferência.
 
 12. Somente os árbitros poderão participar nas deliberações do Tribunal Arbitral,
 
