@@ -1450,7 +1450,7 @@ Nome do Oficial Responsável:
 
 Título do Oficial Responsável:
 
-Telefone, fax, email e endereço postal: Produto(s) afetado(s) pela medida: Subposição(des) tarifaria(s):
+Telefone, fax, e-mail e endereço postal: Produto(s) afetado(s) pela medida: Subposição(des) tarifaria(s):
 
 Descrição do(s) produto(s) (especificar): Existe uma norma internacional? SIM NÃO Caso exista, liste a(s) norma(s), diretrizes) ou recomendação(ões) internacional(is) especifica(s}:
 
