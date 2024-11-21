@@ -22,7 +22,7 @@ ANTECIPANDO que os sistemas educacionais devem responder aos desafios colocados 
 
 SABENDO que é fundamental promover o desenvolvimento educacional da região por meio de um processo de integração harmonioso e dinâmico que facilite o acesso dos estudantes aos conhecimentos relevantes e à continuidade dos estudos até a conclusão dos diferentes níveis do sistema educacional dos respectivos países;
 
-INSPIRADOS pela vontade de consolidar os fatores de identidade, história e patrimônio cultural dos povos latinoamericanos;
+INSPIRADOS pela vontade de consolidar os fatores de identidade, história e patrimônio cultural dos povos latino-americanos;
 
 CONSIDERANDO que é prioritário chegar a acordos comuns quanto ao reconhecimento de estudos realizados em qualquer das Partes deste Acordo com celeridade, a fim de garantir a inserção dos estudantes e o seu desenvolvimento nas instituições de ensino, bem como a mobilidade dos egressos para fins de continuidade dos estudos.
 
@@ -154,7 +154,7 @@ ARTIGO NONO
 
 ADESÃO
 
-O presente Acordo está aberto à adesão dos estados associados do MERCOSUL, devendo realizarse as respectivas adaptações das Tabelas de Equivalências/Instrumentos de Reconhecimento. A RME elevará ao CMC, para tanto, um projeto de ata de adesão.
+O presente Acordo está aberto à adesão dos estados associados do MERCOSUL, devendo realizar-se as respectivas adaptações das Tabelas de Equivalências/Instrumentos de Reconhecimento. A RME elevará ao CMC, para tanto, um projeto de ata de adesão.
 
 EEE ir
 
