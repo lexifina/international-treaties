@@ -24,7 +24,7 @@ Voor een overzicht van de verdragsgegevens, zie verdragsnummers 006731, 011314, 
 
 B. TEKST
 
-De Wereldgezondheidsvergadering heeft tijdens haar zevenenzeventigste zitting (WHA77) op 1 juni 2024 te Genève in overeenstemming met artikel 55, derde lid, van de Internationale Gezondheidsregeling (2005), wijzigingen van artikelen 1, 2, 3, 4, 5, 6, 8, 10, 11, 12, 13, 15, 16, 17, 18, 19, 20, 21, 23, 24, 25, 27, 28, 35, 37, 43, 44, 45, 48, 49, 50, 53, 54 en 60, toevoeging van nieuwe artikelen 44bis en 54bis, en wijzigingen van bijlagen 1, 2, 3, 4, 6, 7 en 8 bij de Internationale Gezondheidsregeling (2005) aangenomen. Op 19 september 2024 heeft de Directeur-Generaal van de Wereldgezondheidsorganisatie alle Partijen van deze wijzigingen in kennis gesteld. De Engelse tekst[1] van de gewijzigde artikelen en bijlagen en van de toegevoegde nieuwe artikelen luidt als volgt, waarbij de toegevoegde tekst is onderstreept en de geschrapte tekst is doorgehaald:
+De Wereldgezondheidsvergadering heeft tijdens haar zevenenzeventigste zitting (WHA77) op 1 juni 2024 te Genève in overeenstemming met artikel 55, derde lid, van de Internationale Gezondheidsregeling (2005), wij-zigingen van artikelen 1, 2, 3, 4, 5, 6, 8, 10, 11, 12, 13, 15, 16, 17, 18, 19, 20, 21, 23, 24, 25, 27, 28, 35, 37, 43, 44, 45, 48, 49, 50, 53, 54 en 60, toevoeging van nieuwe artikelen 44bis en 54bis, en wijzigingen van bijlagen 1, 2, 3, 4, 6, 7 en 8 bij de Internationale Gezondheidsregeling (2005) aangenomen. Op 19 september 2024 heeft de Directeur-Generaal van de Wereldgezondheidsorganisatie alle Partijen van deze wijzigingen in kennis ge-steld. De Engelse tekst[1] van de gewijzigde artikelen en bijlagen en van de toegevoegde nieuwe artikelen luidt als volgt, waarbij de toegevoegde tekst is onderstreept en de geschrapte tekst is doorgehaald:
 
 INTERNATIONAL HEALTH REGULATIONS (2005)
 
@@ -36,9 +36,9 @@ Article 1
 
 Definitions
 
-1. For the purposes of the International Health Regulations (hereinafter “the IHR” or “Regulations”): “affected” means persons, baggage, cargo, containers, conveyances, goods, postal parcels or human remains that are infected or contaminated, or carry sources of infection or contamination, so as to constitute a public health risk;
+1. For the purposes of the International Health Regulations (hereinafter “the IHR” or “Regulations”): “affected” means persons, baggage, cargo, containers, conveyances, goods, postal parcels or human re-mains that are infected or contaminated, or carry sources of infection or contamination, so as to constitute a public health risk;
 
-“affected area” means a geographical location specifically for which health measures have been recommended by WHO under these Regulations;
+“affected area” means a geographical location specifically for which health measures have been recom-mended by WHO under these Regulations;
 
 “aircraft” means an aircraft making an international voyage;
 
@@ -66,7 +66,7 @@ d) in the case of a train or road vehicle, arrival at a point of entry;
 
 a) of a permanent character and accordingly strong enough to be suitable for repeated use;
 
-b) specially designed to facilitate the carriage of goods by one or more modes of transport, without intermediate reloading;
+b) specially designed to facilitate the carriage of goods by one or more modes of transport, without interme-diate reloading;
 
 c) fitted with devices permitting its ready handling, particularly its transfer from one mode of transport to another; and
 
@@ -74,7 +74,7 @@ d) specially designed as to be easy to fill and empty;
 
 “container loading area” means a place or facility set aside for containers used in international traffic; “contamination” means the presence of an infectious or toxic agent or matter on a human or animal body surface, in or on a product prepared for consumption or on other inanimate objects, including conveyances, that may constitute a public health risk;
 
-“conveyance” means an aircraft, ship, train, road vehicle or other means of transport on an international voyage;
+“conveyance” means an aircraft, ship, train, road vehicle or other means of transport on an international voy-age;
 
 “conveyance operator” means a natural or legal person in charge of a conveyance or their agent; “crew” means persons on board a conveyance who are not passengers;
 
@@ -84,9 +84,9 @@ d) specially designed as to be easy to fill and empty;
 
 “Director-General” means the Director-General of the World Health Organization;
 
-“disease” means an illness or medical condition, irrespective of origin or source, that presents or could present significant harm to humans;
+“disease” means an illness or medical condition, irrespective of origin or source, that presents or could pre-sent significant harm to humans;
 
-“disinfection” means the procedure whereby health measures are taken to control or kill infectious agents on a human or animal body surface or in or on baggage, cargo, containers, conveyances, goods and postal parcels by direct exposure to chemical or physical agents;
+“disinfection” means the procedure whereby health measures are taken to control or kill infectious agents on a human or animal body surface or in or on baggage, cargo, containers, conveyances, goods and postal par-cels by direct exposure to chemical or physical agents;
 
 “disinsection” means the procedure whereby health measures are taken to control or kill the insect vectors of human diseases present in baggage, cargo, containers, conveyances, goods and postal parcels; “event” means a manifestation of disease or an occurrence that creates a potential for disease;
 
@@ -96,7 +96,7 @@ d) specially designed as to be easy to fill and empty;
 
 “ground crossing” means a point of land entry in a State Party, including one utilized by road vehicles and trains;
 
-“ground transport vehicle” means a motorized conveyance for overland transport on an international voyage, including trains, coaches, lorries and automobiles;
+“ground transport vehicle” means a motorized conveyance for overland transport on an international voy-age, including trains, coaches, lorries and automobiles;
 
 “health measure” means procedures applied to prevent the spread of disease or contamination; a health measure does not include law enforcement or security measures;
 
@@ -118,11 +118,11 @@ b) in the case of a traveller, a voyage involving entry into the territory of a 
 
 “isolation” means separation of ill or contaminated persons or affected baggage, containers, conveyances, goods or postal parcels from others in such a manner as to prevent the spread of infection or contamination; “medical examination” means the preliminary assessment of a person by an authorized health worker or by a person under the direct supervision of the competent authority, to determine the person’s health status and potential public health risk to others, and may include the scrutiny of health documents, and a physical examination when justified by the circumstances of the individual case;
 
-“National IHR Authority” means the entity designated or established by the State Party at the national level to coordinate the implementation of these Regulations within the jurisdiction of the State Party; “National IHR Focal Point” means the national centre, designated by each State Party, which shall be accessible at all times for communications with WHO IHR Contact Points under these Regulations;
+“National IHR Authority” means the entity designated or established by the State Party at the national level to coordinate the implementation of these Regulations within the jurisdiction of the State Party; “National IHR Focal Point” means the national centre, designated by each State Party, which shall be acces-sible at all times for communications with WHO IHR Contact Points under these Regulations;
 
 “Organization” or “WHO” means the World Health Organization;
 
-“pandemic emergency” means a public health emergency of international concern that is caused by a communicable disease and:
+“pandemic emergency” means a public health emergency of international concern that is caused by a com-municable disease and:
 
 (i) has, or is at high risk of having, wide geographical spread to and within multiple States; and (ii) is exceeding, or is at high risk of exceeding, the capacity of health systems to respond in those States; and
 
@@ -132,7 +132,7 @@ b) in the case of a traveller, a voyage involving entry into the territory of a 
 
 “permanent residence” has the meaning as determined in the national law of the State Party concerned; “personal data” means any information relating to an identified or identifiable natural person;
 
-“point of entry” means a passage for international entry or exit of travellers, baggage, cargo, containers, conveyances, goods and postal parcels as well as agencies and areas providing services to them on entry or exit; “port” means a seaport or a port on an inland body of water where ships on an international voyage arrive or depart;
+“point of entry” means a passage for international entry or exit of travellers, baggage, cargo, containers, con-veyances, goods and postal parcels as well as agencies and areas providing services to them on entry or exit; “port” means a seaport or a port on an inland body of water where ships on an international voyage arrive or depart;
 
 “postal parcel” means an addressed article or package carried internationally by postal or courier services; “public health emergency of international concern” means an extraordinary event which is determined, as provided in these Regulations:
 
@@ -140,7 +140,7 @@ b) in the case of a traveller, a voyage involving entry into the territory of a 
 
 “public health observation” means the monitoring of the health status of a traveller over time for the purpose of determining the risk of disease transmission;
 
-“public health risk” means a likelihood of an event that may affect adversely the health of human popula-tions, with an emphasis on one which may spread internationally or may present a serious and direct danger;
+“public health risk” means a likelihood of an event that may affect adversely the health of human popula-tions, with an emphasis on one which may spread internationally or may present a serious and direct dan-ger;
 
 “quarantine” means the restriction of activities and/or separation from others of suspect persons who are not ill or of suspect baggage, containers, conveyances or goods in such a manner as to prevent the possible spread of infection or contamination;
 
@@ -148,7 +148,7 @@ b) in the case of a traveller, a voyage involving entry into the territory of a 
 
 “relevant health products” means those health products needed to respond to public health emergencies of international concern, including pandemic emergencies, which may include medicines, vaccines, diagnos-tics, medical devices, vector control products, personal protective equipment, decontamination products, assistive products, antidotes, cell- and gene-based therapies, and other health technologies;
 
-“reservoir” means an animal, plant or substance in which an infectious agent normally lives and whose presence may constitute a public health risk;
+“reservoir” means an animal, plant or substance in which an infectious agent normally lives and whose pres-ence may constitute a public health risk;
 
 “road vehicle” means a ground transport vehicle other than a train;
 
@@ -158,11 +158,11 @@ b) in the case of a traveller, a voyage involving entry into the territory of a 
 
 “ship” means a seagoing or inland navigation vessel on an international voyage;
 
-“standing recommendation” means non-binding advice issued by WHO for specific ongoing public health risks pursuant to Article 16 regarding appropriate health measures for routine or periodic application needed to prevent or reduce the international spread of disease and minimize interference with international traffic; “surveillance” means the systematic ongoing collection, collation and analysis of data for public health purposes and the timely dissemination of public health information for assessment and public health response as necessary;
+“standing recommendation” means non-binding advice issued by WHO for specific ongoing public health risks pursuant to Article 16 regarding appropriate health measures for routine or periodic application needed to prevent or reduce the international spread of disease and minimize interference with international traffic; “surveillance” means the systematic ongoing collection, collation and analysis of data for public health pur-poses and the timely dissemination of public health information for assessment and public health response as necessary;
 
-“suspect” means those persons, baggage, cargo, containers, conveyances, goods or postal parcels considered by a State Party as having been exposed, or possibly exposed, to a public health risk and that could be a possible source of spread of disease;
+“suspect” means those persons, baggage, cargo, containers, conveyances, goods or postal parcels consid-ered by a State Party as having been exposed, or possibly exposed, to a public health risk and that could be a possible source of spread of disease;
 
-“temporary recommendation” means non-binding advice issued by WHO pursuant to Article 15 for application on a time-limited, risk-specific basis, in response to a public health emergency of international concern, so as to prevent or reduce the international spread of disease and minimize interference with international traffic;
+“temporary recommendation” means non-binding advice issued by WHO pursuant to Article 15 for applica-tion on a time-limited, risk-specific basis, in response to a public health emergency of international concern, so as to prevent or reduce the international spread of disease and minimize interference with international traffic;
 
 “temporary residence” has the meaning as determined in the national law of the State Party concerned; “traveller” means a natural person undertaking an international voyage;
 
@@ -170,7 +170,7 @@ b) in the case of a traveller, a voyage involving entry into the territory of a 
 
 “verification” means the provision of information by a State Party to WHO confirming the status of an event within the territory or territories of that State Party;
 
-“WHO IHR Contact Point” means the unit within WHO which shall be accessible at all times for communications with the National IHR Focal Point.
+“WHO IHR Contact Point” means the unit within WHO which shall be accessible at all times for communica-tions with the National IHR Focal Point.
 
 2. Unless otherwise specified or determined by the context, reference to these Regulations includes the annexes thereto.
 
@@ -184,7 +184,7 @@ Article 3
 
 Principles
 
-1. The implementation of these Regulations shall be with full respect for the dignity, human rights and fundamental freedoms of persons, and shall promote equity and solidarity.
+1. The implementation of these Regulations shall be with full respect for the dignity, human rights and fun-damental freedoms of persons, and shall promote equity and solidarity.
 
 2. The implementation of these Regulations shall be guided by the Charter of the United Nations and the Constitution of the World Health Organization.
 
@@ -196,7 +196,7 @@ Article 4
 
 Responsible authorities
 
-1 bis. The National IHR Authority shall coordinate the implementation of these Regulations within the jurisdiction of the State Party.
+1 bis. The National IHR Authority shall coordinate the implementation of these Regulations within the juris-diction of the State Party.
 
 2. National IHR Focal Points shall be accessible at all times for communications with the WHO IHR Contact Points provided for in paragraph 3 of this Article. The functions of National IHR Focal Points shall include:
 
@@ -206,7 +206,7 @@ b) disseminating information to, and consolidating input from, relevant sectors 
 
 3. WHO shall designate IHR Contact Points, which shall be accessible at all times for communications with
 
-National IHR Focal Points. WHO IHR Contact Points shall send urgent communications concerning the implementation of these Regulations, in particular under Articles 6 to 12, to the National IHR Focal Point of the States Parties concerned. WHO IHR Contact Points may be designated by WHO at the headquarters or at the regional level of the Organization.
+National IHR Focal Points. WHO IHR Contact Points shall send urgent communications concerning the imple-mentation of these Regulations, in particular under Articles 6 to 12, to the National IHR Focal Point of the States Parties concerned. WHO IHR Contact Points may be designated by WHO at the headquarters or at the regional level of the Organization.
 
 PART II
 
@@ -218,7 +218,7 @@ Surveillance
 
 3. WHO shall assist States Parties, upon request, to develop, strengthen and maintain the core capacities referred to in paragraph 1 of this Article.
 
-4. WHO shall collect information regarding events through its surveillance activities and assess their potential to cause international disease spread and possible interference with international traffic. Information received by WHO under this paragraph shall be handled in accordance with Articles 11 and 45 where appropriate.
+4. WHO shall collect information regarding events through its surveillance activities and assess their poten-tial to cause international disease spread and possible interference with international traffic. Information received by WHO under this paragraph shall be handled in accordance with Articles 11 and 45 where appro-priate.
 
 Article 6
 
@@ -226,7 +226,7 @@ Notification
 
 1. Each State Party shall assess events occurring within its territory by using the decision instrument in Annex 2. Each State Party shall notify WHO, by the most efficient means of communication available, by way of the National IHR Focal Point, and within 24 hours of assessment of public health information, of all events which may constitute a public health emergency of international concern within its territory in accordance with the decision instrument, as well as any health measure implemented in response to those events. If the notification received by WHO involves the competency of the International Atomic Energy Agency (IAEA) or other intergovernmental organization(s), WHO shall, pursuant to paragraph 1 of Article 14, immediately notify the IAEA or, as appropriate, the other competent intergovernmental organization(s).
 
-2. Following a notification, a State Party shall continue to communicate to WHO timely, accurate and sufficiently detailed public health information available to it on the notified event, where possible including case definitions, laboratory results, source and type of the risk, number of cases and deaths, conditions affecting the spread of the disease and the health measures employed; and report, when necessary, the difficulties faced and support needed in responding to the potential public health emergency of international concern.
+2. Following a notification, a State Party shall continue to communicate to WHO timely, accurate and suffi-ciently detailed public health information available to it on the notified event, where possible including case definitions, laboratory results, source and type of the risk, number of cases and deaths, conditions affecting the spread of the disease and the health measures employed; and report, when necessary, the difficulties faced and support needed in responding to the potential public health emergency of international concern.
 
 Article 8
 
@@ -236,7 +236,7 @@ Article 10
 
 Verification
 
-1. WHO shall request, in accordance with Article 9, verification from a State Party of reports from sources other than notifications or consultations of events which may constitute a public health emergency of international concern allegedly occurring in the State’s territory. In such cases, WHO shall inform the State Party concerned regarding the reports it is seeking to verify.
+1. WHO shall request, in accordance with Article 9, verification from a State Party of reports from sources other than notifications or consultations of events which may constitute a public health emergency of inter-national concern allegedly occurring in the State’s territory. In such cases, WHO shall inform the State Party concerned regarding the reports it is seeking to verify.
 
 2. Pursuant to the foregoing paragraph and to Article 9, each State Party, when requested by WHO, shall verify and provide:
 
@@ -250,11 +250,11 @@ Article 11
 
 Provision of information by WHO
 
-1. Subject to paragraph 2 of this Article, WHO shall send to all States Parties and, as appropriate, to relevant intergovernmental organizations, as soon as possible and by the most efficient means available, in confi-dence, such public health information which it has received under Articles 5 to 10 inclusive and which is necessary to enable States Parties to respond to a public health risk. WHO should communicate information to other States Parties that might help them in preventing the occurrence of similar incidents.
+1. Subject to paragraph 2 of this Article, WHO shall send to all States Parties and, as appropriate, to relevant intergovernmental organizations, as soon as possible and by the most efficient means available, in confi-dence, such public health information which it has received under Articles 5 to 10 inclusive and which is nec-essary to enable States Parties to respond to a public health risk. WHO should communicate information to other States Parties that might help them in preventing the occurrence of similar incidents.
 
-2. WHO shall use information received under Articles 6 and 8 and paragraph 2 of Article 9 for verification, assessment and assistance purposes under these Regulations and, unless otherwise agreed with the States Parties referred to in those provisions, shall not make this information generally available to other States Parties, until such time as:
+2. WHO shall use information received under Articles 6 and 8 and paragraph 2 of Article 9 for verification, assessment and assistance purposes under these Regulations and, unless otherwise agreed with the States Parties referred to in those provisions, shall not make this information generally available to other States Par-ties, until such time as:
 
-a) the event is determined to constitute a public health emergency of international concern, including a pandemic emergency, in accordance with Article 12; or
+a) the event is determined to constitute a public health emergency of international concern, including a pan-demic emergency, in accordance with Article 12; or
 
 b) information evidencing the international spread of the infection or contamination has been confirmed by WHO in accordance with established epidemiological principles; or
 
@@ -262,9 +262,9 @@ c) there is evidence that:
 
 (i) control measures against the international spread are unlikely to succeed because of the nature of the contamination, disease agent, vector or reservoir; or
 
-(ii) the State Party lacks sufficient operational capacity to carry out necessary measures to prevent further spread of disease; or
+(ii) the State Party lacks sufficient operational capacity to carry out necessary measures to prevent fur-ther spread of disease; or
 
-d) the nature and scope of the international movement of travellers, baggage, cargo, containers, conveyances, goods or postal parcels that may be affected by the infection or contamination requires the imme-diate application of international control measures.
+d) the nature and scope of the international movement of travellers, baggage, cargo, containers, convey-ances, goods or postal parcels that may be affected by the infection or contamination requires the imme-diate application of international control measures.
 
 3. WHO shall consult with the State Party in whose territory the event is occurring as to its intent to make information available under this Article.
 
@@ -274,9 +274,9 @@ Article 12
 
 Determination of a public health emergency of international concern, including a pandemic emergency
 
-1. The Director-General shall determine, on the basis of the information received, in particular from the State(s) Party(ies) within whose territory(ies) an event is occurring, whether an event constitutes a public health emergency of international concern, including, when appropriate, a pandemic emergency, in accordance with the criteria and the procedure set out in these Regulations.
+1. The Director-General shall determine, on the basis of the information received, in particular from the State(s) Party(ies) within whose territory(ies) an event is occurring, whether an event constitutes a public health emergency of international concern, including, when appropriate, a pandemic emergency, in accord-ance with the criteria and the procedure set out in these Regulations.
 
-4. In determining whether an event constitutes a public health emergency of international concern, including, when appropriate, a pandemic emergency, the Director-General shall consider:
+4. In determining whether an event constitutes a public health emergency of international concern, includ-ing, when appropriate, a pandemic emergency, the Director-General shall consider:
 
 a) information provided by the State(s) Party(ies);
 
@@ -296,15 +296,15 @@ Public health response, including equitable access to relevant health products
 
 7. WHO shall support States Parties, upon their request or following acceptance of an offer from WHO, and coordinate international response activities during public health emergencies of international concern, including pandemic emergencies, after their determination pursuant to Article 12 of these Regulations.
 
-8. WHO shall facilitate, and work to remove barriers to, timely and equitable access by States Parties to relevant health products after the determination of and during a public health emergency of international concern, including a pandemic emergency, based on public health risks and needs. To that effect, the Director-General shall:
+8. WHO shall facilitate, and work to remove barriers to, timely and equitable access by States Parties to rel-evant health products after the determination of and during a public health emergency of international con-cern, including a pandemic emergency, based on public health risks and needs. To that effect, the Director-General shall:
 
-9. Pursuant to paragraph 5 of this Article and paragraph 1 of Article 44 of these Regulations, and upon request of other States Parties or WHO, States Parties shall undertake, subject to applicable law and available resources, to collaborate with, and assist each other and to support WHO-coordinated response activities, including through:
+9. Pursuant to paragraph 5 of this Article and paragraph 1 of Article 44 of these Regulations, and upon request of other States Parties or WHO, States Parties shall undertake, subject to applicable law and avail-able resources, to collaborate with, and assist each other and to support WHO-coordinated response activi-ties, including through:
 
 a) supporting WHO in implementing actions outlined in this Article;
 
-b) engaging with and encouraging relevant stakeholders operating in their respective jurisdictions to facilitate equitable access to relevant health products for responding to a public health emergency of international concern, including a pandemic emergency; and
+b) engaging with and encouraging relevant stakeholders operating in their respective jurisdictions to facili-tate equitable access to relevant health products for responding to a public health emergency of inter-national concern, including a pandemic emergency; and
 
-c) making available, as appropriate, relevant terms of their research and development agreements for relevant health products related to promoting equitable access to such products during a public health emergency of international concern, including a pandemic emergency.
+c) making available, as appropriate, relevant terms of their research and development agreements for rel-evant health products related to promoting equitable access to such products during a public health emergency of international concern, including a pandemic emergency.
 
 PART III
 
@@ -314,19 +314,19 @@ Article 15
 
 Temporary recommendations
 
-1. If it has been determined in accordance with Article 12 that a public health emergency of international concern, including a pandemic emergency, is occurring, the Director-General shall issue temporary recommendations in accordance with the procedure set out in Article 49. Such temporary recommendations may be modified or extended as appropriate, including after it has been determined that a public health emergency of international concern, including a pandemic emergency, has ended, at which time other temporary recommendations may be issued as necessary for the purpose of preventing or promptly detecting its recurrence.
+1. If it has been determined in accordance with Article 12 that a public health emergency of international con-cern, including a pandemic emergency, is occurring, the Director-General shall issue temporary recommen-dations in accordance with the procedure set out in Article 49. Such temporary recommendations may be modified or extended as appropriate, including after it has been determined that a public health emergency of international concern, including a pandemic emergency, has ended, at which time other temporary recom-mendations may be issued as necessary for the purpose of preventing or promptly detecting its recurrence.
 
 2. Temporary recommendations may include health measures to be implemented by the State(s) Party(ies) experiencing the public health emergency of international concern, including a pandemic emergency, or by other States Parties, regarding persons, baggage, cargo, containers, conveyances, goods, including relevant health products, and/or postal parcels to prevent or reduce the international spread of disease and avoid unnecessary interference with international traffic.
 
-3. Temporary recommendations may be terminated in accordance with the procedure set out in Article 49 at any time and shall automatically expire three months after their issuance. They may be modified or extended for additional periods of up to three months. Temporary recommendations may not continue beyond the second World Health Assembly after the determination of the public health emergency of international concern, including a pandemic emergency, to which they relate.
+3. Temporary recommendations may be terminated in accordance with the procedure set out in Article 49 at any time and shall automatically expire three months after their issuance. They may be modified or extended for additional periods of up to three months. Temporary recommendations may not continue beyond the sec-ond World Health Assembly after the determination of the public health emergency of international concern, including a pandemic emergency, to which they relate.
 
 Article 16
 
 Standing recommendations
 
-1. WHO may make standing recommendations of appropriate health measures in accordance with Article 53 for routine or periodic application. Such measures may be applied by States Parties regarding persons, baggage, cargo, containers, conveyances, goods, including relevant health products, and/or postal parcels for specific, ongoing public health risks in order to prevent or reduce the international spread of disease and avoid unnecessary interference with international traffic. WHO may, in accordance with Article 53, modify or terminate such recommendations, as appropriate.
+1. WHO may make standing recommendations of appropriate health measures in accordance with Article 53 for routine or periodic application. Such measures may be applied by States Parties regarding persons, bag-gage, cargo, containers, conveyances, goods, including relevant health products, and/or postal parcels for specific, ongoing public health risks in order to prevent or reduce the international spread of disease and avoid unnecessary interference with international traffic. WHO may, in accordance with Article 53, modify or terminate such recommendations, as appropriate.
 
-2. The Director-General, when communicating to States Parties the issuance, modification or extension of standing recommendations, should provide available information on any WHO-coordinated mechanism(s) concerning access to, and allocation of, relevant health products as well as on any other allocation and distribution mechanisms and networks.
+2. The Director-General, when communicating to States Parties the issuance, modification or extension of standing recommendations, should provide available information on any WHO-coordinated mechanism(s) concerning access to, and allocation of, relevant health products as well as on any other allocation and dis-tribution mechanisms and networks.
 
 Article 17
 
@@ -340,7 +340,7 @@ b) the advice of the Emergency Committee or the Review Committee, as the case ma
 
 c) scientific principles as well as available scientific evidence and information;
 
-d) health measures that, on the basis of a risk assessment appropriate to the circumstances, are not more restrictive of international traffic and trade and are not more intrusive to persons than reasonably available alternatives that would achieve the appropriate level of health protection;
+d) health measures that, on the basis of a risk assessment appropriate to the circumstances, are not more restrictive of international traffic and trade and are not more intrusive to persons than reasonably avail-able alternatives that would achieve the appropriate level of health protection;
 
 (d bis) availability of, and accessibility to relevant health products;
 
@@ -356,7 +356,7 @@ Recommendations with respect to persons, baggage, cargo, containers, conveyances
 
 1. Recommendations issued by WHO to States Parties with respect to persons may include the following advice:
 
-2. Recommendations issued by WHO to States Parties with respect to baggage, cargo, containers, conveyances, goods and postal parcels may include the following advice:
+2. Recommendations issued by WHO to States Parties with respect to baggage, cargo, containers, convey-ances, goods and postal parcels may include the following advice:
 
 3. Recommendations issued by WHO to State Parties shall, as appropriate, take into account the need to:
 
@@ -384,7 +384,7 @@ Airports and ports
 
 1. States Parties shall designate the airports and ports that shall develop the core capacities provided in Part B of Annex 1.
 
-2. States Parties shall ensure that Ship Sanitation Control Exemption Certificates and Ship Sanitation Control Certificates are issued in accordance with the requirements in Article 39 and the model provided in Annex 3.
+2. States Parties shall ensure that Ship Sanitation Control Exemption Certificates and Ship Sanitation Con-trol Certificates are issued in accordance with the requirements in Article 39 and the model provided in Annex 3.
 
 3. Each State Party shall send to WHO a list of ports authorized to offer:
 
@@ -396,9 +396,9 @@ c) extension of the Ship Sanitation Control Exemption Certificate for a period o
 
 Each State Party shall inform WHO of any changes which may occur to the status of the listed ports. WHO shall publish the information received under this paragraph.
 
-4. WHO may, at the request of the State Party concerned, arrange to certify, after an appropriate investigation, that an airport or port in its territory meets the requirements referred to in paragraphs 1 and 3 of this Article. These certifications may be subject to periodic review by WHO, in consultation with the State Party.
+4. WHO may, at the request of the State Party concerned, arrange to certify, after an appropriate investiga-tion, that an airport or port in its territory meets the requirements referred to in paragraphs 1 and 3 of this Article. These certifications may be subject to periodic review by WHO, in consultation with the State Party.
 
-5. WHO, in collaboration with competent intergovernmental organizations and international bodies, shall develop and publish the certification guidelines for airports and ports under this Article. WHO shall also publish a list of certified airports and ports.
+5. WHO, in collaboration with competent intergovernmental organizations and international bodies, shall develop and publish the certification guidelines for airports and ports under this Article. WHO shall also pub-lish a list of certified airports and ports.
 
 Article 21
 
@@ -438,13 +438,13 @@ a) with regard to travellers:
 
 b) inspection of baggage, cargo, containers, conveyances, goods, postal parcels and human remains.
 
-2. On the basis of evidence of a public health risk obtained through the measures provided in paragraph 1 of this Article, or through other means, States Parties may apply additional health measures, in accordance with these Regulations, in particular, with regard to a suspect or affected traveller, on a case-by-case basis, the least intrusive and invasive medical examination that would achieve the public health objective of preventing the international spread of disease.
+2. On the basis of evidence of a public health risk obtained through the measures provided in paragraph 1 of this Article, or through other means, States Parties may apply additional health measures, in accordance with these Regulations, in particular, with regard to a suspect or affected traveller, on a case-by-case basis, the least intrusive and invasive medical examination that would achieve the public health objective of prevent-ing the international spread of disease.
 
-3. No medical examination, vaccination, prophylaxis or health measure under these Regulations shall be carried out on travellers without their prior express informed consent or that of their parents or guardians, except as provided in paragraph 2 of Article 31, and in accordance with the law and international obligations of the State Party.
+3. No medical examination, vaccination, prophylaxis or health measure under these Regulations shall be car-ried out on travellers without their prior express informed consent or that of their parents or guardians, except as provided in paragraph 2 of Article 31, and in accordance with the law and international obligations of the State Party.
 
-4. Travellers to be vaccinated or offered prophylaxis pursuant to these Regulations, or their parents or guardians, shall be informed of any risk associated with vaccination or with non-vaccination and with the use or non-use of prophylaxis, in accordance with the law and international obligations of the State Party. States Parties shall inform medical practitioners of these requirements in accordance with the law of the State Party.
+4. Travellers to be vaccinated or offered prophylaxis pursuant to these Regulations, or their parents or guard-ians, shall be informed of any risk associated with vaccination or with non-vaccination and with the use or non-use of prophylaxis, in accordance with the law and international obligations of the State Party. States Parties shall inform medical practitioners of these requirements in accordance with the law of the State Party.
 
-5. Any medical examination, medical procedure, vaccination or other prophylaxis which involves a risk of disease transmission shall only be performed on, or administered to, a traveller in accordance with established national or international safety guidelines and standards so as to minimize such a risk.
+5. Any medical examination, medical procedure, vaccination or other prophylaxis which involves a risk of disease transmission shall only be performed on, or administered to, a traveller in accordance with estab-lished national or international safety guidelines and standards so as to minimize such a risk.
 
 CHAPTER II
 
@@ -454,13 +454,13 @@ Article 24
 
 Conveyance operators
 
-1. States Parties shall take all practicable measures consistent with these Regulations to ensure that conveyance operators:
+1. States Parties shall take all practicable measures consistent with these Regulations to ensure that convey-ance operators:
 
 a) comply with the health measures recommended by WHO and adopted by the State Party, including for application on board as well as during embarkation and disembarkation;
 
-b) inform travellers of the health measures recommended by WHO and adopted by the State Party , including for application on board as well as during embarkation and disembarkation; and
+b) inform travellers of the health measures recommended by WHO and adopted by the State Party , includ-ing for application on board as well as during embarkation and disembarkation; and
 
-c) permanently keep conveyances for which they are responsible free of sources of infection or contamination, including vectors and reservoirs. The application of measures to control sources of infection or contamination may be required if evidence is found.
+c) permanently keep conveyances for which they are responsible free of sources of infection or contamina-tion, including vectors and reservoirs. The application of measures to control sources of infection or con-tamination may be required if evidence is found.
 
 2. Specific provisions pertaining to conveyances and conveyance operators under this Article are provided in Annex 4. Specific measures applicable to conveyances and conveyance operators with regard to vector-borne diseases are provided in Annex 5.
 
@@ -470,15 +470,15 @@ Ships and aircraft in transit
 
 Subject to Articles 27 and 43 or unless authorized by applicable international agreements, no health measure shall be applied by a State Party to:
 
-a) a ship not coming from an affected area which passes through a maritime canal or waterway in the territory of that State Party on its way to a port in the territory of another State. Any such ship shall be permitted to take on, under the supervision of the competent authority, fuel, water, food and supplies;
+a) a ship not coming from an affected area which passes through a maritime canal or waterway in the terri-tory of that State Party on its way to a port in the territory of another State. Any such ship shall be permit-ted to take on, under the supervision of the competent authority, fuel, water, food and supplies;
 
-b) a ship which passes through waters within its jurisdiction without calling at a port or on the coast; and c) an aircraft in transit at an airport within its jurisdiction, except that the aircraft may be restricted to a particular area of the airport, with no embarking and disembarking or loading and discharging. However, any such aircraft shall be permitted to take on, under the supervision of the competent authority, fuel, water, food and supplies.
+b) a ship which passes through waters within its jurisdiction without calling at a port or on the coast; and c) an aircraft in transit at an airport within its jurisdiction, except that the aircraft may be restricted to a par-ticular area of the airport, with no embarking and disembarking or loading and discharging. However, any such aircraft shall be permitted to take on, under the supervision of the competent authority, fuel, water, food and supplies.
 
 Article 27
 
 Affected conveyances
 
-1. If clinical signs or symptoms and information based on fact or evidence of a public health risk, including sources of infection and contamination, are found on board a conveyance, the competent authority shall consider the conveyance as affected and may:
+1. If clinical signs or symptoms and information based on fact or evidence of a public health risk, including sources of infection and contamination, are found on board a conveyance, the competent authority shall con-sider the conveyance as affected and may:
 
 a) disinfect, decontaminate, disinsect or derat the conveyance, as appropriate, or cause these measures to be carried out under its supervision; and
 
@@ -494,7 +494,7 @@ b) in the case of a ship, the evidence found and the control measures required s
 
 Any such conveyance shall be permitted to take on, under the supervision of the competent authority, fuel, water, food and supplies.
 
-3. A conveyance that has been considered as affected shall cease to be regarded as such when the competent authority is satisfied that:
+3. A conveyance that has been considered as affected shall cease to be regarded as such when the compe-tent authority is satisfied that:
 
 a) the measures provided in paragraph 1 of this Article have been effectively carried out; and
 
@@ -504,23 +504,23 @@ Article 28
 
 Ships and aircraft at points of entry
 
-1. Subject to Article 43 or as provided in applicable international agreements, a ship or an aircraft shall not be prevented for public health reasons from calling at any point of entry. However, if the point of entry is not equipped for applying health measures under these Regulations, the ship or aircraft may be ordered to proceed at its own risk to the nearest suitable point of entry available to it, unless the ship or aircraft has an operational problem which would make this diversion unsafe.
+1. Subject to Article 43 or as provided in applicable international agreements, a ship or an aircraft shall not be prevented for public health reasons from calling at any point of entry. However, if the point of entry is not equipped for applying health measures under these Regulations, the ship or aircraft may be ordered to pro-ceed at its own risk to the nearest suitable point of entry available to it, unless the ship or aircraft has an operational problem which would make this diversion unsafe.
 
 2. Subject to Article 43 or as provided in applicable international agreements, ships or aircraft shall not be refused free pratique by States Parties for public health reasons; in particular, they shall not be prevented from embarking or disembarking, discharging or loading cargo or stores, or taking on fuel, water, food and supplies. States Parties may subject the granting of free pratique to inspection and, if a source of infection or contamination is found on board, the carrying out of necessary disinfection, decontamination, disinsection or deratting, or other measures necessary to prevent the spread of the infection or contamination.
 
-4. Officers in command of ships or pilots in command of aircraft, or their agents, shall make known to the port or airport control, as early as possible before arrival at the port or airport of destination, any cases of illness indicative of a disease of an infectious nature or evidence of a public health risk on board, as soon as such illnesses or public health risks are made known to the officer or pilot. This information must be immediately relayed to the competent authority for the port or airport. In urgent circumstances, such information should be communicated directly by the officers or pilots to the relevant port or airport authority.
+4. Officers in command of ships or pilots in command of aircraft, or their agents, shall make known to the port or airport control, as early as possible before arrival at the port or airport of destination, any cases of ill-ness indicative of a disease of an infectious nature or evidence of a public health risk on board, as soon as such illnesses or public health risks are made known to the officer or pilot. This information must be imme-diately relayed to the competent authority for the port or airport. In urgent circumstances, such information should be communicated directly by the officers or pilots to the relevant port or airport authority.
 
 5. The following shall apply if a suspect or affected aircraft or ship, for reasons beyond the control of the pilot in command of the aircraft or the officer in command of the ship, lands elsewhere than at the airport at which the aircraft was due to land or berths elsewhere than at the port at which the ship was due to berth:
 
 a) the pilot in command of the aircraft or the officer in command of the ship or other person in charge shall make every effort to communicate without delay with the nearest competent authority;
 
-b) as soon as the competent authority has been informed of the landing, it may apply health measures recommended by WHO or other health measures provided in these Regulations;
+b) as soon as the competent authority has been informed of the landing, it may apply health measures rec-ommended by WHO or other health measures provided in these Regulations;
 
 c) unless required for emergency purposes or for communication with the competent authority, no traveller on board the aircraft or ship shall leave its vicinity and no cargo shall be removed from that vicinity, unless authorized by the competent authority; and
 
 d) when all health measures required by the competent authority have been completed, the aircraft or ship may, so far as such health measures are concerned, proceed either to the airport or port at which it was due to land or berth, or, if for technical reasons it cannot do so, to a conveniently situated airport or port.
 
-6. Notwithstanding the provisions contained in this Article, the officer in command of a ship or pilot in command of an aircraft may take such emergency measures as may be necessary for the health and safety of travellers on board. He or she shall inform the competent authority as early as possible concerning any measures taken pursuant to this paragraph.
+6. Notwithstanding the provisions contained in this Article, the officer in command of a ship or pilot in com-mand of an aircraft may take such emergency measures as may be necessary for the health and safety of travellers on board. He or she shall inform the competent authority as early as possible concerning any meas-ures taken pursuant to this paragraph.
 
 PART VI
 
@@ -530,9 +530,9 @@ Article 35
 
 General rule
 
-1. No health documents, other than those provided for under these Regulations or in recommendations issued by WHO, shall be required in international traffic, provided however that this Article shall not apply to travellers seeking temporary or permanent residence, nor shall it apply to document requirements concerning the public health status of goods or cargo in international trade pursuant to applicable international agreements. The competent authority may request travellers to complete contact information forms and questionnaires on the health of travellers, provided that they meet the requirements set out in Article 23.
+1. No health documents, other than those provided for under these Regulations or in recommendations issued by WHO, shall be required in international traffic, provided however that this Article shall not apply to travellers seeking temporary or permanent residence, nor shall it apply to document requirements concern-ing the public health status of goods or cargo in international trade pursuant to applicable international agreements. The competent authority may request travellers to complete contact information forms and questionnaires on the health of travellers, provided that they meet the requirements set out in Article 23.
 
-2. Health documents under these Regulations may be issued in non-digital format or digital format, subject to the obligations of any State Party regarding the format of such documents deriving from other international agreements.
+2. Health documents under these Regulations may be issued in non-digital format or digital format, subject to the obligations of any State Party regarding the format of such documents deriving from other interna-tional agreements.
 
 3. Regardless of the format in which health documents under these Regulations have been issued, said health documents shall conform to the Annexes, referred to in Articles 36 to 39, as applicable, and their authenticity shall be ascertainable.
 
@@ -552,19 +552,19 @@ Additional health measures
 
 a) achieve the same or greater level of health protection than WHO recommendations; or
 
-b) are otherwise prohibited under Article 25, Article 26, paragraphs 1 and 2 of Article 28, Article 30, paragraph 1(c) of Article 31 and Article 33, provided such measures are otherwise consistent with these Regulations.
+b) are otherwise prohibited under Article 25, Article 26, paragraphs 1 and 2 of Article 28, Article 30, para-graph 1(c) of Article 31 and Article 33, provided such measures are otherwise consistent with these Regulations.
 
-Such measures shall not be more restrictive of international traffic and not more invasive or intrusive to persons than reasonably available alternatives that would achieve the appropriate level of health protection.
+Such measures shall not be more restrictive of international traffic and not more invasive or intrusive to per-sons than reasonably available alternatives that would achieve the appropriate level of health protection.
 
-2. In determining whether to implement the health measures referred to in paragraph 1 of this Article or additional health measures under paragraph 2 of Article 23, paragraph 1 of Article 27, paragraph 2 of Article 28 and paragraph 2(c) of Article 31, States Parties shall base their determinations upon:
+2. In determining whether to implement the health measures referred to in paragraph 1 of this Article or addi-tional health measures under paragraph 2 of Article 23, paragraph 1 of Article 27, paragraph 2 of Article 28 and paragraph 2(c) of Article 31, States Parties shall base their determinations upon:
 
 a) scientific principles;
 
-b) available scientific evidence of a risk to human health, or where such evidence is insufficient, the available information, including from WHO and other relevant intergovernmental organizations and international bodies; and
+b) available scientific evidence of a risk to human health, or where such evidence is insufficient, the avail-able information, including from WHO and other relevant intergovernmental organizations and interna-tional bodies; and
 
 c) any available specific guidance or advice from WHO.
 
-3. A State Party implementing additional health measures referred to in paragraph 1 of this Article which significantly interfere with international traffic shall provide to WHO the public health rationale and relevant scientific information for it. WHO shall share this information with other States Parties and shall share information regarding the health measures implemented. For the purpose of this Article, significant interference generally means refusal of entry or departure of international travellers, baggage, cargo, containers, conveyances, goods, and the like, or their delay, for more than 24 hours.
+3. A State Party implementing additional health measures referred to in paragraph 1 of this Article which sig-nificantly interfere with international traffic shall provide to WHO the public health rationale and relevant sci-entific information for it. WHO shall share this information with other States Parties and shall share informa-tion regarding the health measures implemented. For the purpose of this Article, significant interference generally means refusal of entry or departure of international travellers, baggage, cargo, containers, convey-ances, goods, and the like, or their delay, for more than 24 hours.
 
 4. After assessing information provided pursuant to paragraphs 3 and 5 of this Article and other relevant information, WHO may request that the State Party concerned reconsider the application of the measures.
 
@@ -572,7 +572,7 @@ c) any available specific guidance or advice from WHO.
 
 6. A State Party implementing a health measure pursuant to paragraph 1 or 2 of this Article shall within three months review such a measure taking into account the advice of WHO and the criteria in paragraph 2 of this Article.
 
-7. Without prejudice to its rights under Article 56, any State Party impacted by a measure taken pursuant to paragraph 1 or 2 of this Article may request the State Party implementing such a measure to consult with it , either directly, or through the Director-General, who may also facilitate consultations between the States Parties concerned. The purpose of such consultations is to clarify the scientific information and public health rationale underlying the measure and to find a mutually acceptable solution. Unless otherwise agreed with the State Parties involved in the consultation, information shared during the consultation must be kept confidential.
+7. Without prejudice to its rights under Article 56, any State Party impacted by a measure taken pursuant to paragraph 1 or 2 of this Article may request the State Party implementing such a measure to consult with it , either directly, or through the Director-General, who may also facilitate consultations between the States Parties concerned. The purpose of such consultations is to clarify the scientific information and public health rationale underlying the measure and to find a mutually acceptable solution. Unless otherwise agreed with the State Parties involved in the consultation, information shared during the consultation must be kept con-fidential.
 
 8. The provisions of this Article may apply to implementation of measures concerning travellers taking part in mass congregations.
 
@@ -586,7 +586,7 @@ Coordinating Financial Mechanism
 
 a) promote the provision of timely, predictable, and sustainable financing for the implementation of these Regulations in order to develop, strengthen, and maintain core capacities as set out in Annex 1 of these Regulations, including those relevant for pandemic emergencies;
 
-b) seek to maximize the availability of financing for the implementation needs and priorities of States Parties, in particular of developing countries; and
+b) seek to maximize the availability of financing for the implementation needs and priorities of States Par-ties, in particular of developing countries; and
 
 c) work to mobilize new and additional financial resources, and increase the efficient utilization of existing financing instruments, relevant to the effective implementation of these Regulations.
 
@@ -598,15 +598,15 @@ b) promote harmonization, coherence and coordination of existing financing instr
 
 c) identify all sources of financing that are available for implementation support and make this information available to States Parties;
 
-d) provide advice and support, upon request, to States Parties in identifying and applying for financial resources for strengthening core capacities, including those relevant for pandemic emergencies; and e) leverage voluntary monetary contributions for organizations and other entities supporting States Parties to develop, strengthen and maintain their core capacities, including those relevant for pandemic emergencies.
+d) provide advice and support, upon request, to States Parties in identifying and applying for financial resources for strengthening core capacities, including those relevant for pandemic emergencies; and e) leverage voluntary monetary contributions for organizations and other entities supporting States Parties to develop, strengthen and maintain their core capacities, including those relevant for pandemic emer-gencies.
 
-3. The Mechanism shall function, in relation to the implementation of these Regulations, under the authority and guidance of the Health Assembly and be accountable to it.
+3. The Mechanism shall function, in relation to the implementation of these Regulations, under the author-ity and guidance of the Health Assembly and be accountable to it.
 
 Article 45
 
 Treatment of personal data
 
-1. Health information collected or received by a State Party pursuant to these Regulations from another State Party or from WHO which refers to an identified or identifiable person shall be kept confidential and processed anonymously, as required by national law.
+1. Health information collected or received by a State Party pursuant to these Regulations from another State Party or from WHO which refers to an identified or identifiable person shall be kept confidential and pro-cessed anonymously, as required by national law.
 
 a) processed fairly and lawfully, and not further processed in a way incompatible with that purpose;
 
@@ -616,7 +616,7 @@ c) accurate and, where necessary, kept up to date; every reasonable step must be
 
 d) not kept longer than necessary.
 
-3. Upon request, WHO shall as far as practicable provide an individual with his or her personal data referred to in this Article in an intelligible form, without undue delay or expense and, when necessary, allow for correction.
+3. Upon request, WHO shall as far as practicable provide an individual with his or her personal data referred to in this Article in an intelligible form, without undue delay or expense and, when necessary, allow for cor-rection.
 
 PART IX
 
@@ -648,15 +648,15 @@ Procedure
 
 1. The Director-General shall convene meetings of the Emergency Committee by selecting a number of experts from among those referred to in paragraph 2 of Article 48, according to the fields of expertise and experience most relevant to the specific event that is occurring. For the purpose of this Article, “meetings” of the Emergency Committee may include teleconferences, videoconferences or electronic communications.
 
-2. The Director-General shall provide the Emergency Committee with the agenda and any relevant information concerning the event, including information provided by the States Parties, as well as any temporary recommendation that the Director-General proposes for issuance.
+2. The Director-General shall provide the Emergency Committee with the agenda and any relevant informa-tion concerning the event, including information provided by the States Parties, as well as any temporary rec-ommendation that the Director-General proposes for issuance.
 
 3. The Emergency Committee shall elect its Chairperson and prepare following each meeting a brief sum-mary report of its proceedings and deliberations, including any advice on recommendations.
 
 5. The views of the Emergency Committee shall be forwarded to the Director-General for consideration. The Director-General shall make the final determination on these matters.
 
-6. The Director-General shall communicate to all States Parties the determination and the termination of a public health emergency of international concern, including a pandemic emergency, any health measure taken by the State(s) Party(ies) concerned, any temporary recommendations, including the supporting evidence, and the modification, extension and termination of such recommendations, together with the composition and views of the Emergency Committee. The Director-General shall inform conveyance operators through States Parties and the relevant international agencies of such temporary recommendations, including their modification, extension or termination. The Director-General shall subsequently make such information and recommendations available to the general public.
+6. The Director-General shall communicate to all States Parties the determination and the termination of a public health emergency of international concern, including a pandemic emergency, any health measure taken by the State(s) Party(ies) concerned, any temporary recommendations, including the supporting evi-dence, and the modification, extension and termination of such recommendations, together with the compo-sition and views of the Emergency Committee. The Director-General shall inform conveyance operators through States Parties and the relevant international agencies of such temporary recommendations, includ-ing their modification, extension or termination. The Director-General shall subsequently make such informa-tion and recommendations available to the general public.
 
-7. States Parties in whose territories the event has occurred may propose to the Director-General the termination of a public health emergency of international concern, including a pandemic emergency, and/or the temporary recommendations, and may make a presentation to that effect to the Emergency Committee.
+7. States Parties in whose territories the event has occurred may propose to the Director-General the termi-nation of a public health emergency of international concern, including a pandemic emergency, and/or the temporary recommendations, and may make a presentation to that effect to the Emergency Committee.
 
 CHAPTER III
 
@@ -674,9 +674,9 @@ b) provide technical advice to the Director-General with respect to standing rec
 
 c) provide technical advice to the Director-General on any matter referred to it by the Director-General regarding the functioning of these Regulations.
 
-2. The Review Committee shall be considered an expert committee and shall be subject to the WHO Advisory Panel Regulations, unless otherwise provided in this Article.
+2. The Review Committee shall be considered an expert committee and shall be subject to the WHO Advi-sory Panel Regulations, unless otherwise provided in this Article.
 
-4. The Director-General shall establish the number of members to be invited to a meeting of the Review Committee, determine its date and duration, and convene the Committee.
+4. The Director-General shall establish the number of members to be invited to a meeting of the Review Com-mittee, determine its date and duration, and convene the Committee.
 
 5. The Director-General shall appoint members to the Review Committee for the duration of the work of a session only.
 
@@ -686,7 +686,7 @@ Article 53
 
 Procedures for standing recommendations
 
-When the Director-General considers that a standing recommendation is necessary and appropriate for a specific public health risk, the Director-General shall seek the views of the Review Committee. In addition to the relevant paragraphs of Articles 50 to 52, the following provisions shall apply:
+When the Director-General considers that a standing recommendation is necessary and appropriate for a spe-cific public health risk, the Director-General shall seek the views of the Review Committee. In addition to the relevant paragraphs of Articles 50 to 52, the following provisions shall apply:
 
 a) proposals for standing recommendations, their modification or termination may be submitted to the Review Committee by the Director-General or by States Parties through the Director-General;
 
@@ -694,13 +694,13 @@ b) any State Party may submit relevant information for consideration by the Revi
 
 c) the Director-General may request any State Party, intergovernmental organization or nongovernmental organization in official relations with WHO to place at the disposal of the Review Committee information in its possession concerning the subject of the proposed standing recommendation as specified by the Review Committee;
 
-d) the Director-General may, at the request of the Review Committee or on the Director-General’s own initiative, appoint one or more technical experts to advise the Review Committee. They shall not have the right to vote;
+d) the Director-General may, at the request of the Review Committee or on the Director-General’s own initia-tive, appoint one or more technical experts to advise the Review Committee. They shall not have the right to vote;
 
-e) any report containing the views and advice of the Review Committee regarding standing recommendations shall be forwarded to the Director-General for consideration and decision. The Director-General shall communicate the Review Committee’s views and advice to the Health Assembly;
+e) any report containing the views and advice of the Review Committee regarding standing recommenda-tions shall be forwarded to the Director-General for consideration and decision. The Director-General shall communicate the Review Committee’s views and advice to the Health Assembly;
 
-f) the Director-General shall communicate to States Parties any standing recommendation, as well as the modifications or termination of such recommendations, together with the views of the Review Committee; and
+f) the Director-General shall communicate to States Parties any standing recommendation, as well as the modifications or termination of such recommendations, together with the views of the Review Commit-tee; and
 
-g) standing recommendations shall be submitted by the Director-General to the subsequent Health Assembly for its consideration.
+g) standing recommendations shall be submitted by the Director-General to the subsequent Health Assem-bly for its consideration.
 
 PART X
 
