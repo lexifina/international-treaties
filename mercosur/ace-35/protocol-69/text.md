@@ -3904,7 +3904,7 @@ NALADI/SH 96 DESCRIÇÃO
 
 4012.90.90 Outros.
 
-4013 Câmaras-dear de borracha.
+4013 Câmaras-de-ar de borracha.
 
 4013.10.00 Dos tipos utilizados em automóveis de passageiros (incluídos os veículos do tipo familiar (“break” ou “station wagon”) e os de corrida), ônibus ou caminhões. 4013.90.00 Outras.
 
@@ -5234,11 +5234,11 @@ Uma declaração de origem que seja a base para uma solicitação de tratamento 
 
 Exportador
 
-Nome do exportador, endereço (incluído o país), email e número de telefone.
+Nome do exportador, endereço (incluído o país), e-mail e número de telefone.
 
 Produtor
 
-Nome do produtor, endereço (incluído o país), email e número de telefone. Se for diferente do exportador ou se houver vários produtores, deverá ser apresentada lista de produtores. O exportador que desejar que essas informações permaneçam confidenciais poderá declarar: “Disponível a pedido das autoridades competentes”.
+Nome do produtor, endereço (incluído o país), e-mail e número de telefone. Se for diferente do exportador ou se houver vários produtores, deverá ser apresentada lista de produtores. O exportador que desejar que essas informações permaneçam confidenciais poderá declarar: “Disponível a pedido das autoridades competentes”.
 
 Descrição e classificação tarifária do produto segundo a Nomenclatura da Associação Latino-Americana de Integração.
 
