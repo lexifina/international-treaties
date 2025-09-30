@@ -5348,7 +5348,7 @@ A- CONTROLE DA PROVA DE ORIGEM
 
 (d) A prova de origem não poderá apresentar rabiscos, borrões, correções ou emendas.
 
-(e) A identificação relativa à classificação do produto deve ajustarse estritamente aos códigos NALADI/SH, de acordo com o estabelecido no Apêndice Nº 5 (Instrutivo de preenchimento do formulário do certificado de origem) e no Apêndice Nº 7 (Instruções para a emissão de uma declaração de origem).
+(e) A identificação relativa à classificação do produto deve ajustar-se estritamente aos códigos NALADI/SH, de acordo com o estabelecido no Apêndice Nº 5 (Instrutivo de preenchimento do formulário do certificado de origem) e no Apêndice Nº 7 (Instruções para a emissão de uma declaração de origem).
 
 (f) Quando for necessária a substituição da prova de origem, a administração aduaneira da Parte Signatária importadora deverá notificar o importador da razão pela qual a prova de origem não é aceitável e, quando for o caso, reterá a prova de origem rejeitada e proporcionará uma cópia da prova de origem em questão.
 
