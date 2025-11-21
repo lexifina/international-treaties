@@ -50,7 +50,7 @@ f) Comprovante das obrigações correspondentes para a emissão do DTVF nos Esta
 
 2. O DTVF terá validade de cinco (5) anos, podendo ser prorrogada por igual período, findo o qual, a critério do Estado emissor, poderá ser concedido por tempo indeterminado.
 
-3. Não poderá beneficiarse deste Acordo quem esteja cumprindo condenação criminal com pena superior a dois (2) anos de reclusão ou possua antecedentes criminais nos últimos cinco (5) anos, nos Estados Partes ou no exterior.
+3. Não poderá beneficiar-se deste Acordo quem esteja cumprindo condenação criminal com pena superior a dois (2) anos de reclusão ou possua antecedentes criminais nos últimos cinco (5) anos, nos Estados Partes ou no exterior.
 
 4. Em se tratando de menores, o pedido será formalizado por meio da representação legal correspondente, levando em conta o disposto no Artigo Quinto, alínea “d”, do Anexo da Decisão CMC Nº 14/00. :
 
