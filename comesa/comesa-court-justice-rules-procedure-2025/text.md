@@ -602,7 +602,7 @@ Electronic Exchange of Documents
 
 (1) Parties may, under the directions of the Registrar-
 
-(a) file and serve a pleading, document or witness statement electronically through the court e-filing system, email, instant messaging applications or other electronic communication service; and
+(a) file and serve a pleading, document or witness statement electronically through the court e-filing system, e-mail, instant messaging applications or other electronic communication service; and
 
 (b) in accordance with the Court’s directions, use electronic data during hearings.
 
