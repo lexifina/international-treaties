@@ -240,7 +240,7 @@ d) os procedimentos de fiscalização serão os mesmos que os aplicados pela ent
 
 e) os prestadores de serviços profissionais temporários têm os mesmos direitos, deveres e obrigações no exercício de atividades profissionais estabelecidos no regulamento da entidade profissional de fiscalização receptora para os profissionais da sua jurisdição, com relação às questões técnicas, administrativas, éticas, civis, penais, ambientais e históricas, não podendo ser eleitores nem elegíveis na entidade profissional de fiscalização receptora;
 
-f) para a inscrição no Registro de Matriculados Temporários, não poderão exigirse dos prestadores de serviços profissionais temporários avaliações sobre conhecimento local não vinculadas ao exercício profissional.
+f) para a inscrição no Registro de Matriculados Temporários, não poderão exigir-se dos prestadores de serviços profissionais temporários avaliações sobre conhecimento local não vinculadas ao exercício profissional.
 
 ARTIGO 11
 
