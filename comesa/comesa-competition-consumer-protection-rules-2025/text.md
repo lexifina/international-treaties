@@ -694,7 +694,7 @@ Disclosure of Information
 
 (d) terms and conditions applicable to the purchase of the products;
 
-(e) the telephone number, email address, physical address and other information if any, through which the supplier can be contacted by the consumer;
+(e) the telephone number, e-mail address, physical address and other information if any, through which the supplier can be contacted by the consumer;
 
 (f) a fair and accurate description of the products proposed to be supplied to the consumer, including the technical requirements, if any, related to the use of the products;
 
