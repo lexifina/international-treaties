@@ -2650,7 +2650,7 @@ and, at the same time, or promptly after their later receipt by the Internationa
 
 (b) Every supplementary international search report, any declaration referred to in Article 17(2)(a) as applicable by virtue of Rule 45bis.5(c) and any declaration under Rule 45bis.5(e) shall be in a language of publication.
 
-(c) For the purposes of establishing the supplementary international search report, Rules 43.1, 43.2, 43.5, 43.6, 43.6bis, 43.8 and 43.10 shall, subject to paragraphs (d) and (e), apply mutatis mutandis. Rule 43.9 shall apply mutatis mutandis, except that the references therein to Rules 43.3, 43.7 and 44.2 shall be considered non-existent. Article 20(3) and Rule 44.3 shall apply mutatis mutandis.
+(c) For the purposes of establishing the supplementary international search report, Rules 43.1, 43.2, 43.5, 43.6, 43.6bis, 43.8 and 43.10 shall, subject to paragraphs (d) and (e), apply mutatis mutandis. Rule 43.9 shall apply mutatis mutandis, except that the references therein to Rules 43.3, 43.7 and 44.2 shall be considered nonexistent. Article 20(3) and Rule 44.3 shall apply mutatis mutandis.
 
 (d) The supplementary international search report need not contain the citation of any document cited in the international search report, except where the document needs to be cited in conjunction with other documents that were not cited in the international search report.
 
@@ -4358,7 +4358,7 @@ Agents and Common Representatives
 
 (b) Subject to Rule 90.5, a separate power of attorney shall be submitted to either the receiving Office or the International Bureau, provided that, where a power of attorney appoints an agent under Rule 90.1(b), (b-bis), (c) or (d)(ii), it shall be submitted to the International Searching Authority, the Authority specified for supplementary search or the International Preliminary Examining Authority, as the case may be.
 
-(c) If the separate power of attorney is not signed, or if the required separate power of attorney is missing, or if the indication of the name or address of the appointed person does not comply with Rule 4.4, the power of attorney shall be considered non-existent unless the defect is corrected.
+(c) If the separate power of attorney is not signed, or if the required separate power of attorney is missing, or if the indication of the name or address of the appointed person does not comply with Rule 4.4, the power of attorney shall be considered nonexistent unless the defect is corrected.
 
 (d) Subject to paragraph (e), any receiving Office, any International Searching Authority, any Authority competent to carry out supplementary searches, any International Preliminary Examining Authority and the International Bureau may waive the requirement under paragraph (b) that a separate power of attorney be submitted to it, in which case paragraph (c) shall not apply.
 
