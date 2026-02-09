@@ -178,7 +178,7 @@ b) a outros assuntos que os Estados Partes acordarem.
 
 a) quando a solução antecipada foi baseada em um erro;
 
-b) quando forem alteradas as circunstâncias ou os fatos que a embasam, ou c) para dar cumprimento a uma decisão administrativa ou judicial, ou para ajustarse a uma mudança na legislação do Estado Parte que emitiu a solução.
+b) quando forem alteradas as circunstâncias ou os fatos que a embasam, ou c) para dar cumprimento a uma decisão administrativa ou judicial, ou para ajustar-se a uma mudança na legislação do Estado Parte que emitiu a solução.
 
 . Nenhum Estado Parte aplicará retroativamente uma revogação ou modificação em prejuízo do solicitante, a menos que a solução seja baseada em informações incompletas, inexatas ou falsas fornecidas pelo solicitante.
 
