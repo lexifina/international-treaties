@@ -136,7 +136,7 @@ Agreement;
 
 (i) central, regional or local governments and authorities;
 
-(ii) non-governmental bodies in the exercise of powers delegated by central, regional or local governments or authorities; and
+(ii) nongovernmental bodies in the exercise of powers delegated by central, regional or local governments or authorities; and
 
 (iii) MERCOSUR's decision-making bodies.
 
