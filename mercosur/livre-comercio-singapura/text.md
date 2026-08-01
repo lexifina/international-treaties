@@ -1752,7 +1752,7 @@ Logistics of proceedings
 
 Notifications
 
-4. The disputing parties and the arbitration panel shall transmit simultaneously to the relevant parties any request, notice, written submission or other document by email, with a paper copy submitted on the same day by facsimile transmission, registered post, courier, delivery against receipt or any other means of telecommunication that provides a record of the sending thereof. Unless proven otherwise, an email message shall be deemed to be received on the same date of its sending.
+4. The disputing parties and the arbitration panel shall transmit simultaneously to the relevant parties any request, notice, written submission or other document by e-mail, with a paper copy submitted on the same day by facsimile transmission, registered post, courier, delivery against receipt or any other means of telecommunication that provides a record of the sending thereof. Unless proven otherwise, an e-mail message shall be deemed to be received on the same date of its sending.
 
 5. A disputing party shall provide an electronic copy of each of its written submissions and rebuttals to each of the arbitrators and simultaneously to the other disputing party. A paper copy of the document shall also be provided.
 
