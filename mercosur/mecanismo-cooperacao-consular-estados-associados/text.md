@@ -4,7 +4,7 @@ ACORDO SOBRE O MECANISMO DE COOPERAÇÃO CONSULAR ENTRE Os
 
 ESTADOS PARTES DO MERCOSUL E ESTADOS ASSOCIADOS
 
-A República Argentina, a República Federativa do Brasil, a República do Paraguai, a República Oriental do Uruguai, na qualidade de Estados Partes do MERCOSUL, ео Estado Plurinacional da Bolívia, a República do Chile, Estados Associados do MERCOSUL, são Partes do presente Acordo.
+A República Argentina, a República Federativa do Brasil, a República do Paraguai, a República Oriental do Uruguai, na qualidade de Estados Partes do MERCOSUL, eo Estado Plurinacional da Bolívia, a República do Chile, Estados Associados do MERCOSUL, são Partes do presente Acordo.
 
 REAFIRMANDO a prioridade que atribuem à concretização de objetivos que beneficiem diretamente os nacionais dos Estados Partes do MERCOSUL e Estados Associados;
 
@@ -14,7 +14,7 @@ RATIFICANDO a importância que o MERCOSUL atribui ao desenvolvimento e ao aprofu
 
 CMC N° 35/00;
 
-CONSIDERANDO o interesse em aprofundar, ampliar e atualizar a cooperação e о apoio recíproco em matéria consular, com o objetivo de que seus nacionais possam receber a proteção e a assistência de qualquer Representação Consular de outra Parte em território de um terceiro Estado, em caso de não existir ali representação do Estado de sua nacionalidade;
+CONSIDERANDO o interesse em aprofundar, ampliar e atualizar a cooperação e o apoio recíproco em matéria consular, com o objetivo de que seus nacionais possam receber a proteção e a assistência de qualquer Representação Consular de outra Parte em território de um terceiro Estado, em caso de não existir ali representação do Estado de sua nacionalidade;
 
 DESTACANDO as ações definidas inicialmente no Mecanismo de Cooperação Consular aprovado pela Decisão CMC N° 35/00 e a necessidade de ampliar e atualizar o referido mecanismo;
 
@@ -28,7 +28,7 @@ OBJETIVO
 
 이 Estabelecer o Mecanismo de Cooperação Consular do MERCOSUL (doravante, Mecanismo), em benefício dos nacionais das Partes que se encontrem em uma determinada cidade, região ou país onde não exista Representação Diplomática ou Consular residente do Estado de sua nacionalidade.
 
-ARTIGО 2°
+ARTIGO 2°
 
 PRINCÍPIOS
 
@@ -116,7 +116,7 @@ OBRIGAÇÕES DAS PARTES terceiros Estados, As Partes comunicarão a vigência do
 
 ARTIGO 6°
 
-FINANCIAMENTО que preste a cooperação A aplicação do Mecanismo não gerará gastos para a Parte ou a assistência consular.
+FINANCIAMENTO que preste a cooperação A aplicação do Mecanismo não gerará gastos para a Parte ou a assistência consular.
 
 ros que pudessem ser realizados Os custos dos bens e serviços prestados por tercei nalidade do beneficiário pela cooperação consular serão arcados pelo Estado de nacio ou segundo acordem as Partes envolvidas, em conformidade com seus marco s normativos internos.
 
