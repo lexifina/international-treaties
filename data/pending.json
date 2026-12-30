@@ -1,0 +1,1685 @@
+{
+ "note": "Known acts not in this record, each with the reason.",
+ "acts": [
+  {
+   "id": "ace-18-p106",
+   "reason": "ACE 18 — Centésimo Sexto Protocolo Adicional (aladi): signed on 2015-02-26; no day of entry into force found"
+  },
+  {
+   "id": "ace-18-p95",
+   "reason": "ACE 18 — Nonagésimo Quinto Protocolo Adicional (aladi): signed on 2012-10-12; no day of entry into force found"
+  },
+  {
+   "id": "ace-35-p60",
+   "reason": "ACE 35 — Sexagésimo Protocolo Adicional (aladi): signed on 2017-03-06; no day of entry into force found"
+  },
+  {
+   "id": "ace-55-p04",
+   "reason": "ACE 55 — Cuarto Protocolo Adicional (aladi): signed on 2011-09-09; no day of entry into force found"
+  },
+  {
+   "id": "ace-58",
+   "reason": "Acuerdo de Complementación Económica N° 58 (aladi): signed on 2005-11-30; no day of entry into force found"
+  },
+  {
+   "id": "ace-59",
+   "reason": "Acuerdo de Complementación Económica N° 59 (aladi): signed on 2004-10-18; no day of entry into force found"
+  },
+  {
+   "id": "ace-59-p20111222",
+   "reason": "ACE 59 — Protocolo Adicional de 22 de diciembre de 2011 (aladi): signed on 2011-12-22; no day of entry into force found"
+  },
+  {
+   "id": "ace2-protocol-71",
+   "reason": "ACUERDO DE COMPLEMENTACION ECONOMICA N° 2 CELEBRADO ENTRE LA REPUBLICA FEDERATIVA DEL BRASIL Y LA REPUBLICA ORIENTAL DEL URUGUAY. SEPTUAGESIMO PRIMER PROTOCOLO ADICIONAL (aladi): signed on 2013-03-11; no day of entry into force found"
+  },
+  {
+   "id": "ace36-protocol-11",
+   "reason": "DECIMOPRIMER PROTOCOLO ADICIONAL AL ACUERDO DE COMPLEMENTACION ECONOMICA N° 36 ENTRE EL MERCOSUR Y LA REPUBLICA DE BOLIVIA (aladi): signed on 2001-07-19; no day of entry into force found"
+  },
+  {
+   "id": "ace-58-protocol-1",
+   "reason": "ACE 58 — Primer Protocolo Adicional (aladi): signed on 2005-11-30; no day of entry into force found"
+  },
+  {
+   "id": "ace-58-protocol-2",
+   "reason": "ACE 58 — Segundo Protocolo Adicional (aladi): signed on 2005-11-30; no day of entry into force found"
+  },
+  {
+   "id": "ace-58-protocol-3",
+   "reason": "ACE 58 — Tercer Protocolo Adicional (aladi): signed on 2006-08-24; no day of entry into force found"
+  },
+  {
+   "id": "ace-58-protocol-4",
+   "reason": "ACE 58 — Cuarto Protocolo Adicional (aladi): signed on 2007-04-11; no day of entry into force found"
+  },
+  {
+   "id": "ace-58-protocol-5",
+   "reason": "ACE 58 — Quinto Protocolo Adicional (aladi): signed on 2010-12-15; no day of entry into force found"
+  },
+  {
+   "id": "arab-trade-facilitation",
+   "reason": "اتفاقية تيسير وتنمية التبادل التجاري بين الدول العربية (arab-league): no day of entry into force found"
+  },
+  {
+   "id": "revised-chaguaramas-treaty",
+   "reason": "Revised Treaty of Chaguaramas establishing the Caribbean Community including the CARICOM Single Market and Economy (caricom): signed on 2001-07-05; no day of entry into force found"
+  },
+  {
+   "id": "caricom-protocol-iv-trade-policy-1999",
+   "reason": "Protocol IV amending the Treaty establishing the Caribbean Community: Trade Policy (caricom): no day of entry into force found"
+  },
+  {
+   "id": "caricom-protocol-ix-disputes-settlement-2000",
+   "reason": "Protocol IX: Protocol Amending the Treaty Establishing the Caribbean Community — Disputes Settlement (caricom): no day of entry into force found"
+  },
+  {
+   "id": "traite-1993",
+   "reason": "Traité instituant la Conférence interafricaine de la prévoyance sociale — texte original (cipres): signed on 1993-09-21; no day of entry into force found"
+  },
+  {
+   "id": "cis:establishment-agreement-1991",
+   "reason": "Соглашение о создании Содружества Независимых Государств (8 декабря 1991 года) (cis): signed on 1991-12-08; no day of entry into force found"
+  },
+  {
+   "id": "cis:economic-union-treaty-1993",
+   "reason": "Договор о создании Экономического Союза (24 сентября 1993 года) (cis): signed on 1993-09-24; no day of entry into force found"
+  },
+  {
+   "id": "comesa-5f1d438166a42099",
+   "reason": "COMESA Competition Regulations, 2004 (comesa): the text gives no day of adoption"
+  },
+  {
+   "id": "comesa-fff4345ddfa9d2d7",
+   "reason": "Arbitration Rules of the COMESA Court of Justice (2018) (comesa): the text gives no day of adoption"
+  },
+  {
+   "id": "cets-225",
+   "reason": "Council of Europe Framework Convention on Artificial Intelligence and Human Rights, Democracy and the Rule of Law (council-of-europe): signed on 2024-09-05; no day of entry into force found"
+  },
+  {
+   "id": "cets-226",
+   "reason": "Council of Europe Convention for the Protection of the Profession of Lawyer (council-of-europe): signed on 2025-05-13; no day of entry into force found"
+  },
+  {
+   "id": "ets-145",
+   "reason": "Protocol of Amendment to the European Convention for the Protection of Animals kept for Farming Purposes (council-of-europe): signed on 1992-02-06; no day of entry into force found"
+  },
+  {
+   "id": "ets-146",
+   "reason": "Protocol No. 10 to the Convention for the Protection of Human Rights and Fundamental Freedoms (council-of-europe): signed on 1992-03-25; no day of entry into force found"
+  },
+  {
+   "id": "ets-172",
+   "reason": "Convention on the Protection of the Environment through Criminal Law (council-of-europe): signed on 1998-11-04; no day of entry into force found"
+  },
+  {
+   "id": "ets-190",
+   "reason": "Protocol amending the European Convention for the Suppression of Terrorism (council-of-europe): signed on 2003-05-15; no day of entry into force found"
+  },
+  {
+   "id": "ets-137",
+   "reason": "Fifth Protocol to the General Agreement on Privileges and Immunities of the Council of Europe (council-of-europe): signed on 1990-06-18; no day of entry into force found"
+  },
+  {
+   "id": "ets-180",
+   "reason": "Convention on Information and Legal Co-operation concerning “Information Society Services” (council-of-europe): signed on 2001-10-04; no day of entry into force found"
+  },
+  {
+   "id": "ets-057",
+   "reason": "European Convention on Establishment of Companies (council-of-europe): signed on 1966-01-20; no day of entry into force found"
+  },
+  {
+   "id": "ets-061a",
+   "reason": "Protocol to the European Convention on Consular Functions concerning the Protection of Refugees (council-of-europe): signed on 1967-12-11; no day of entry into force found"
+  },
+  {
+   "id": "ets-061b",
+   "reason": "Protocol to the European Convention on Consular Functions relating to Consular Functions in respect of Civil Aircraft (council-of-europe): signed on 1967-12-11; no day of entry into force found"
+  },
+  {
+   "id": "ets-079",
+   "reason": "European Convention on Civil Liability for Damage caused by Motor Vehicles (council-of-europe): signed on 1973-05-14; no day of entry into force found"
+  },
+  {
+   "id": "ets-131",
+   "reason": "Third Additional Protocol to the Protocol to the European Agreement on the Protection of Television Broadcasts (council-of-europe): signed on 1989-04-20; no day of entry into force found"
+  },
+  {
+   "id": "ets-142",
+   "reason": "Protocol amending the European Social Charter (council-of-europe): signed on 1991-10-21; no day of entry into force found"
+  },
+  {
+   "id": "cets-205",
+   "reason": "Council of Europe Convention on Access to Official Documents (council-of-europe): no readable text in the published file"
+  },
+  {
+   "id": "cets-222",
+   "reason": "Protocol amending the Additional Protocol to the Convention on the Transfer of Sentenced Persons (council-of-europe): signed on 2017-11-22; no day of entry into force found"
+  },
+  {
+   "id": "cets-223",
+   "reason": "108+ (council-of-europe): signed on 2018-10-10; no day of entry into force found"
+  },
+  {
+   "id": "cets-224",
+   "reason": "Second Additional Protocol to the Convention on Cybercrime on enhanced co-operation and disclosure of electronic evidence (council-of-europe): signed on 2022-05-12; no day of entry into force found"
+  },
+  {
+   "id": "cets-227",
+   "reason": "Third Additional Protocol to the European Convention on Mutual Assistance in Criminal Matters (council-of-europe): signed on 2025-09-19; no day of entry into force found"
+  },
+  {
+   "id": "cets-228",
+   "reason": "Council of Europe Convention on the Protection of the Environment through Criminal Law (council-of-europe): signed on 2025-12-03; no day of entry into force found"
+  },
+  {
+   "id": "cets-229",
+   "reason": "Convention establishing an International Claims Commission for Ukraine (council-of-europe): signed on 2025-12-16; no day of entry into force found"
+  },
+  {
+   "id": "cets-231",
+   "reason": "Protocol amending the Council of Europe Convention on the Prevention of Terrorism (council-of-europe): signed on 2026-05-26; no day of entry into force found"
+  },
+  {
+   "id": "cets-232",
+   "reason": "Additional Protocol to the Council of Europe Convention on Laundering, Search, Seizure and Confiscation of the Proceeds from Crime and on the Financing of Terrorism (council-of-europe): signed on 2026-10-14; no day of entry into force found"
+  },
+  {
+   "id": "ets-060",
+   "reason": "European Convention on Foreign Money Liabilities (council-of-europe): signed on 1967-12-11; no day of entry into force found"
+  },
+  {
+   "id": "ets-075",
+   "reason": "European Convention on the Place of Payment of Money Liabilities (council-of-europe): signed on 1972-05-16; no day of entry into force found"
+  },
+  {
+   "id": "ets-175",
+   "reason": "European Convention on the Promotion of a Transnational Long-Term Voluntary Service for Young People (council-of-europe): signed on 2000-05-11; no day of entry into force found"
+  },
+  {
+   "id": "ets-139",
+   "reason": "European Code of Social Security (Revised) (council-of-europe): signed on 1990-11-06; no day of entry into force found"
+  },
+  {
+   "id": "canada-new-zealand-side-letter-wines-and-spirits",
+   "reason": "Canada – New Zealand Side Letter: Wines and Spirits (cptpp): no day of entry into force found"
+  },
+  {
+   "id": "com-2026-d005",
+   "reason": "Decision establishing an interim CPTPP Support Office (cptpp): the text gives no day of adoption"
+  },
+  {
+   "id": "decision-ad-hoc-working-group-to-promote-a-fair-transparent-and-predictable-trading-environment",
+   "reason": "Decision - Ad Hoc Working Group to Promote a Fair, Transparent and Predictable Trading Environment (cptpp): the text gives no day of adoption"
+  },
+  {
+   "id": "com-2023-d003",
+   "reason": "Decision – Customs Ad Hoc Working Group CPTPP (cptpp): the text gives no day of adoption"
+  },
+  {
+   "id": "com-2021-d001",
+   "reason": "CPTPP Decision UK Accession Request (cptpp): the text gives no day of adoption"
+  },
+  {
+   "id": "eccb-agreement-1983",
+   "reason": "Agreement Establishing the Eastern Caribbean Central Bank (eccb): signed on 1983-07-05; no day of entry into force found"
+  },
+  {
+   "id": "eccb-agreement-amendments-2015",
+   "reason": "Agreement amendments of 24 February 2015 (eccb): signed on 2015-02-24; no day of entry into force found"
+  },
+  {
+   "id": "eccb-agreement-amendments-2020",
+   "reason": "Agreement amendments on digital currency (published domestically in 2020) (eccb): no day of entry into force found"
+  },
+  {
+   "id": "izmir-1996",
+   "reason": "Treaty of Izmir (1996 revision) (eco): signed on 1996-09-14; no day of entry into force found"
+  },
+  {
+   "id": "legal-status",
+   "reason": "Agreement on the Legal Status of the Economic Cooperation Organization (eco): no day of entry into force found"
+  },
+  {
+   "id": "transit-transport",
+   "reason": "Transit Transport Framework Agreement (eco): signed on 1998-05-09; no day of entry into force found"
+  },
+  {
+   "id": "framework-trade-cooperation",
+   "reason": "Framework Agreement on Trade Cooperation (eco): signed on 2000-03-06; no day of entry into force found"
+  },
+  {
+   "id": "investment-promotion-protection",
+   "reason": "Agreement on Promotion & Protection of Investment (APPI) in the ECO region (eco): no day of entry into force found"
+  },
+  {
+   "id": "smuggling-and-customs-offences-data-bank-2005",
+   "reason": "Agreement on the Establishment and Operation of the Economic Cooperation Organization (ECO) Smuggling and Customs Offences Data Bank (eco): signed on 2005-07-07; no day of entry into force found"
+  },
+  {
+   "id": "economic-cooperation-strategy",
+   "reason": "Economic Cooperation Strategy for the ECO Region (eco): the text gives no day of adoption"
+  },
+  {
+   "id": "functional-methodology",
+   "reason": "Functional Methodology of ECO (eco): the text gives no day of adoption"
+  },
+  {
+   "id": "secretariat-attendance-guidelines",
+   "reason": "Principles/Guidelines Governing the Attendance of ECO Secretariat in Meetings/Events (eco): the text gives no day of adoption"
+  },
+  {
+   "id": "reinsurance-company-articles-2010",
+   "reason": "Articles of Agreement of the ECO Reinsurance Company (eco): signed on 2010-02-10; no day of entry into force found"
+  },
+  {
+   "id": "visa-simplification-for-businessmen-1995",
+   "reason": "Agreement on Simplification of Visa Procedures for the Businessmen of the Member States of Economic Cooperation Organization (eco): signed on 1995-03-15; no day of entry into force found"
+  },
+  {
+   "id": "visa-simplification-additional-protocol",
+   "reason": "Additional Protocol of the Agreement on Simplification of Visa Procedures for Businessmen and Transit Drivers of ECO Member States (eco): no day of entry into force found"
+  },
+  {
+   "id": "science-foundation-charter-additional-protocol-2007",
+   "reason": "Additional Protocol to the Charter of the ECO Science Foundation 1995 (eco): signed on 2007-09-04; no day of entry into force found"
+  },
+  {
+   "id": "amendment-seventh-2010",
+   "reason": "Seventh Amendment to the IMF Articles of Agreement: Reform of the Executive Board (imf): signed on 2010-12-15; no day of entry into force found"
+  },
+  {
+   "id": "ouro-preto-protocol",
+   "reason": "TRATADO DE ASUNCION; PROTOCOLO ADICIONAL SOBRE LA ESTRUCTURA INSTITUCIONAL DEL MERCOSUR Y ANEXO 1994 (PROTOCOLO DE OURO PRETO) (mercosur): signed on 1994-12-17; no day of entry into force found"
+  },
+  {
+   "id": "olivos-protocol-2002",
+   "reason": "Protocolo de Olivos para la Solución de Controversias en el MERCOSUR (mercosur): signed on 2002-02-18; no day of entry into force found"
+  },
+  {
+   "id": "olivos-amendment-protocol-2007",
+   "reason": "Protocolo Modificatorio del Protocolo de Olivos (mercosur): signed on 2007-01-19; no day of entry into force found"
+  },
+  {
+   "id": "bolivia-accession-protocol-2012",
+   "reason": "Protocolo de Adhesión del Estado Plurinacional de Bolivia al MERCOSUR (2012) (mercosur): signed on 2012-12-07; no day of entry into force found"
+  },
+  {
+   "id": "bolivia-accession-protocol-2015",
+   "reason": "Protocolo de Adhesión del Estado Plurinacional de Bolivia al MERCOSUR (2015) (mercosur): signed on 2015-07-17; no day of entry into force found"
+  },
+  {
+   "id": "ushuaia-protocol-1998",
+   "reason": "Protocolo de Ushuaia sobre Compromiso Democrático (mercosur): signed on 1998-07-24; no day of entry into force found"
+  },
+  {
+   "id": "parliament-constitutive-protocol-2005",
+   "reason": "Protocolo Constitutivo del Parlamento del MERCOSUR (mercosur): signed on 2005-12-09; no day of entry into force found"
+  },
+  {
+   "id": "concordia-5602",
+   "reason": "Acordo, por troca de Notas, para Bilateralização do Acordo sobre Residência para Nacionais dos Estados Partes do MERCOSUL, Bolívia e Chile (mercosur): signed on 2006-04-11; no day of entry into force found"
+  },
+  {
+   "id": "concordia-6379",
+   "reason": "Mercosul e Programa de Liberalização Comercial – Programa de Liberación Comercial entre la República Federativa del Brasil y la República Bolivariana de Venezuela (mercosur): signed on 2009-05-25; no day of entry into force found"
+  },
+  {
+   "id": "concordia-9156",
+   "reason": "Acordo de Complementação Econômica nº 27. 2º Protocolo Adicional. (ACE-27. 2PA) - Brasil e Venezuela (mercosur): signed on 1994-07-15; no day of entry into force found"
+  },
+  {
+   "id": "concordia-10244",
+   "reason": "Acordo de Cooperação Interinstitucional entre a Comunidade Europeia e o Mercado Comum do Sul (MERCOSUL) (mercosur): signed on 1992-05-29; no day of entry into force found"
+  },
+  {
+   "id": "concordia-10396",
+   "reason": "Protocolo de Colônia para Proteção e Promoção Recíproca de Investimentos no Mercosul (Dec. CMC 11/93) (mercosur): signed on 1994-01-17; no day of entry into force found"
+  },
+  {
+   "id": "concordia-10464",
+   "reason": "Protocolo sobre Promoção e Proteção de Investimentos Provenientes de Estados Não-Membros do Mercosul - Dec. nº 11/94 (mercosur): signed on 1994-08-05; no day of entry into force found"
+  },
+  {
+   "id": "concordia-10503",
+   "reason": "Protocolo Relativo ao Código Aduaneiro do Mercosul - Dec. nº 25/94 (mercosur): signed on 1994-12-16; no day of entry into force found"
+  },
+  {
+   "id": "concordia-10565",
+   "reason": "Protocolo de Integração Educacional sobre Reconhecimento de Títulos Universitários para o Prosseguimento de Estudos de Pós-Graduação nas Universidades dos Países do Mercosul - Dec. nº 04/95 (mercosur): signed on 1995-08-05; no day of entry into force found"
+  },
+  {
+   "id": "concordia-10629",
+   "reason": "Acordo de Complementação Econômica nº 35 (ACE-35), entre os Governos dos Estados Partes do MERCOSUL e o Governo da República do Chile (mercosur): signed on 1996-09-30; no day of entry into force found"
+  },
+  {
+   "id": "concordia-10647",
+   "reason": "Acordo de Sede entre o Mercado Comum do Sul (MERCOSUL) e a República Oriental do Uruguai para o Funcionamento da Secretaria Administrativa do Mercosul - Dec. nº 04/96 (mercosur): signed on 1996-12-17; no day of entry into force found"
+  },
+  {
+   "id": "concordia-10683",
+   "reason": "Protocolo de Admissão de Títulos e Graus Universitários para Exercício de Atividades Acadêmicas nos Países Membros do Mercosul (Dec. nº 03/97) e seu Anexo feito em Buenos Aires, em 23 de julho de 1998 (mercosur): signed on 1997-06-19; no day of entry into force found"
+  },
+  {
+   "id": "concordia-10687",
+   "reason": "Ata de Retificação do Acordo de Complementação Econômica nº 35 (ACE-35), celebrada entre os Governos dos Estados Partes do Mercosul e o Governo da República do Chile (mercosur): the published scan could not be read well enough"
+  },
+  {
+   "id": "concordia-10719",
+   "reason": "Protocolo de Montevidéu sobre o Comércio de Serviços do Mercosul - Dec. nº 13/97 (mercosur): the published scan could not be read well enough"
+  },
+  {
+   "id": "concordia-10760",
+   "reason": "Acordo sobre Arbitragem Comercial Internacional entre o Mercosul, a República do Bolívia e a República do Chile - Dec. nº 04/98 (mercosur): signed on 1998-07-23; no day of entry into force found"
+  },
+  {
+   "id": "concordia-10791",
+   "reason": "Entendimento Multilateral sobre Veículos Automotores e Condutores dos Países do Mercosul, Bolívia e Chile (mercosur): signed on 1998-12-08; no day of entry into force found"
+  },
+  {
+   "id": "concordia-10792",
+   "reason": "Proclamação do Rio de Janeiro, feita pelos Presidentes dos Países Associados em Comemoração dos 50 anos da Declaração Universal dos Direitos Humanos (mercosur): signed on 1998-12-09; no day of entry into force found"
+  },
+  {
+   "id": "concordia-10793",
+   "reason": "Anexo ao Protocolo de Defesa da Concorrência do Mercosul, assinado em 7/12/96 - Dec. nº 02/97 (mercosur): signed on 1998-12-10; no day of entry into force found"
+  },
+  {
+   "id": "concordia-10795",
+   "reason": "Declaração Sociolaboral do Mercosul (mercosur): signed on 1998-12-10; no day of entry into force found"
+  },
+  {
+   "id": "concordia-10816",
+   "reason": "Declaração sobre Princípios de Investimento MERCOSUL - CER (Austrália e Nova Zelândia) (mercosur): signed on 1999-06-14; no day of entry into force found"
+  },
+  {
+   "id": "concordia-10819",
+   "reason": "Comunicado Conjunto dos Presidentes dos Estados Partes do Mercosul, Bolívia e Chile (mercosur): signed on 1999-06-15; no day of entry into force found"
+  },
+  {
+   "id": "concordia-10820",
+   "reason": "Declaração de Apoio à Democracia Paraguaia e a seu Processo de Formalização e Fortalecimento Institucional (mercosur): signed on 1999-06-15; no day of entry into force found"
+  },
+  {
+   "id": "concordia-10856",
+   "reason": "Acordo de Assunção sobre Restituição de Veículos Automotores Terrestres e/ou Embarcações que Transpõem Ilegalmente as Fronteiras entre os Estados Partes do MERCOSUL - Decisão n° 16/99 (mercosur): signed on 1999-12-07; no day of entry into force found"
+  },
+  {
+   "id": "concordia-10857",
+   "reason": "Acordo de Assunção sobre Restituição de Veículos Automotores Terrestres e/ou Embarcações que Transpõem Ilegalmente as Fronteiras entre os Estados Partes do Mercosul, a República da Bolívia e a Repúbli (mercosur): signed on 1999-12-07; no day of entry into force found"
+  },
+  {
+   "id": "concordia-10872",
+   "reason": "Oitavo Protocolo Adicional ao Acordo de Complementação Econômica nº 36 (8PA-ACE36), celebrado entre os Governos dos Estados Partes do MERCOSUL e a República da Bolívia (mercosur): the published scan could not be read well enough"
+  },
+  {
+   "id": "concordia-10902",
+   "reason": "Acordo sobre Isenção de Vistos entre os Estados Partes do MERCOSUL - Decisão nº 48/00 (mercosur): signed on 2000-12-15; no day of entry into force found"
+  },
+  {
+   "id": "concordia-10913",
+   "reason": "Vigésimo Quinto Protocolo Adicional ao Acordo de Complementação Econômica nº 35 (25PA-ACE35), celebrado entre os Estados Partes do Mercosul e o Governo da República do Chile (mercosur): signed on 2000-12-29; no day of entry into force found"
+  },
+  {
+   "id": "concordia-10938",
+   "reason": "Décimo Protocolo Adicional ao Acordo de Complementação Econômica nº 36 (10PA-ACE36), celebrado entre os Governos dos Estados Partes do MERCOSUL e o Governo da República da Bolívia (mercosur): signed on 2001-06-19; no day of entry into force found"
+  },
+  {
+   "id": "concordia-10961",
+   "reason": "Trigésimo Quinto Protocolo Adicional ao Acordo de Complementação Econômica nº 18 (35PA-ACE18), entre Brasil, Argentina, Paraguai e Uruguai, referente a requisitos de origem (MERCOSUL- Resolução GMC nº (mercosur): signed on 2001-08-29; no day of entry into force found"
+  },
+  {
+   "id": "concordia-10969",
+   "reason": "Trigésimo Oitavo Protocolo Adicional ao Acordo de Complementação Econômica nº 18 (38PA-ACE18), celebrado entre Brasil, Argentina, Paraguai e Uruguai, referente à prorrogação do prazo para obrigatoried (mercosur): signed on 2001-10-12; no day of entry into force found"
+  },
+  {
+   "id": "concordia-10978",
+   "reason": "Trigésimo Nono Protocolo Adicional ao Acordo de Complementação Econômica n° 18 (39PA-ACE18), referente à Diretriz da Comissão de Comércio do MERCOSUL n° 4 de 2000, celebrado entre Brasil, Argentina, P (mercosur): signed on 2001-12-11; no day of entry into force found"
+  },
+  {
+   "id": "concordia-10990",
+   "reason": "Decisão CMC nº 12/01 - Acordo sobre Assistência Jurídica Mútua em Assuntos Penais entre o Mercosul, a República da Bolívia e a República do Chile (mercosur): signed on 2002-02-18; no day of entry into force found"
+  },
+  {
+   "id": "concordia-10998",
+   "reason": "Vigésimo Oitavo Protocolo Adicional ao Acordo de Complementação Econômica n° 35 (28PA-ACE35), celebrado entre os Estados Partes do MERCOSUL e a República do Chile (mercosur): signed on 2002-06-28; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11002",
+   "reason": "Acordo sobre Jurisdição em Matéria de Contrato de Transporte Internacional de Carga entre os Estados Partes do MERCOSUL - Decisão nº 11/02 (mercosur): signed on 2002-07-05; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11020",
+   "reason": "Trigésimo Primeiro Protocolo Adicional ao Acordo de Complementação Econômica n° 35 (31PA-ACE35), celebrado entre os Governos dos Estados Partes do MERCOSUL e o Governo da República do Chile (mercosur): the published scan could not be read well enough"
+  },
+  {
+   "id": "concordia-11021",
+   "reason": "Trigésimo Segundo Protocolo Adicional ao Acordo de Complementação Econômica n° 35 (32PA-ACE35), celebrado entre os Governos dos Estados Partes do MERCOSUL e o Governo da República do Chile (mercosur): the published scan could not be read well enough"
+  },
+  {
+   "id": "concordia-11022",
+   "reason": "Trigésimo Terceiro Protocolo Adicional ao Acordo de Complementação Econômica nº 35 (33PA-ACE35), celebrado entre os Governos dos Estados Partes do MERCOSUL e o Governo da República do Chile (mercosur): the published scan could not be read well enough"
+  },
+  {
+   "id": "concordia-11031",
+   "reason": "Acordo Complementar ao Acordo de Assistência Jurídica Mútua em Assuntos Penais entre os Estados Partes do MERCOSUL, Bolívia e Chile - Decisão nº 27/02 (mercosur): signed on 2002-12-05; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11033",
+   "reason": "Acordo sobre Regularização Migratória Interna de Cidadãos do MERCOSUL - Dec. nº 28/02 (mercosur): signed on 2002-12-05; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11034",
+   "reason": "Acordo sobre Regularização Migratória Interna de Cidadãos do MERCOSUL, Bolívia e Chile - Decisão nº 28/02 (mercosur): signed on 2002-12-05; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11035",
+   "reason": "Protocolo de Integração Educacional para a Formação de Recursos Humanos em Nível de Pós-Graduação entre os Estados Partes do MERCOSUL e da República da Bolívia - Decisão nº 26/02 (mercosur): signed on 2002-12-05; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11036",
+   "reason": "Protocolo de Integração Educacional para o Prosseguimento de Estudos de Pós-Graduação nas Universidades dos Estados Partes do MERCOSUL e da República da Bolívia (mercosur): signed on 2002-12-05; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11038",
+   "reason": "Acordo de Complementação Econômica n° 56, entre Bolívia, Colômbia, Venezuela, Equador e Peru, Países-membros da Comunidade Andina, e Brasil, Argentina, Paraguai e Uruguai, Estados Partes do Mercado Co (mercosur): signed on 2002-12-06; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11039",
+   "reason": "Acordos Emanados da XVIII Reunião dos Ministros de Justiça do MERCOSUL, da República da Bolívia e da República do Chile - Decisão CMC nº 27/02 (mercosur): signed on 2002-12-06; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11049",
+   "reason": "Trigésimo Sexto Protocolo Adicional ao Acordo de Complementação Econômica n° 35 (36PA-ACE35), celebrado entre os Governos dos Estados Partes do MERCOSUL e o Governo da República do Chile (mercosur): signed on 2003-02-20; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11055",
+   "reason": "Ata de Retificação do Acordo de Complementação Econômica n° 54 (ACE54), entre os Estados Partes do MERCOSUL e os Estados Unidos Mexicanos (mercosur): signed on 2003-03-20; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11063",
+   "reason": "Acordo-Quadro entre o MERCOSUL e a República da Índia - Dec. nº 09/03 (mercosur): signed on 2003-06-17; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11072",
+   "reason": "Ata de Retificação, de 13 de outubro de 2003, do Acordo de Complementação Econômica n° 55, entre Brasil, Argentina, Paraguai e Uruguai, como Estados Partes do MERCOSUL, e México, de 27 de setembro de  (mercosur): signed on 2003-10-13; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11083",
+   "reason": "Acordo para a Criação do \"Visto MERCOSUL\" - Decisão CMC nº 16/03 (mercosur): signed on 2003-12-16; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11084",
+   "reason": "Protocolo de Contratações Públicas do MERCOSUL - Decisão CMC nº 40/03 (mercosur): signed on 2003-12-16; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11094",
+   "reason": "Convênio de Financiamento entre a Comunidade Européia e o MERCOSUL - Dimensão Sociolaboral do MERCOSUL (mercosur): signed on 2007-04-27; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11099",
+   "reason": "Ata de Retificação do Trigésimo Protocolo Adicional ao Acordo de Complementação Econômica n° 35 (30PA-ACE35), celebrado entre os Governos dos Estados Partes do MERCOSUL e o Governo da República do Chi (mercosur): signed on 2004-06-10; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11106",
+   "reason": "Acordo-Quadro entre o MERCOSUL e a República Árabe do Egito - Decisão nº 16/04 (mercosur): signed on 2004-07-07; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11107",
+   "reason": "Procedimento para Atender Casos Excepcionais de Urgência - Art. 24 do Protocolo de Olivos para Solução de Controvérsias no MERCOSUL - Decisão CMC Nº 23/04 (mercosur): signed on 2004-07-07; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11110",
+   "reason": "Memorando de Entendimento para o Intercâmbio de Informações sobre a Fabricação e o Tráfico Ilícito de Armas de Fogo, Munições, Explosivos e outros Materiais Relacionados entre os Estados Partes do MER (mercosur): signed on 2004-07-08; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11111",
+   "reason": "Décimo Nono Protocolo Adicional ao Acordo de Complementação Econômica n° 36 (19PA-ACE36), celebrado entre os Governos dos Estados Partes do MERCOSUL e o Governo da República da Bolívia (mercosur): signed on 2004-07-23; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11114",
+   "reason": "Ata de Retificação do Trigésimo Nono Protocolo Adicional ao Acordo de Complementação Econômica n° 35 (39PA-ACE35), celebrado entre os Governos dos Estados Partes do MERCOSUL e o Governo da República d (mercosur): signed on 2004-08-23; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11119",
+   "reason": "Vigésimo Primeiro Protocolo Adicional ao Acordo de Complementação Econômica n° 36 (21PA-ACE36), celebrado entre os Governos dos Estados Partes do MERCOSUL e o Governo da República da Bolívia (mercosur): signed on 2004-09-30; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11129",
+   "reason": "Acordo-Quadro sobre Comércio entre o MERCOSUL e o Reino do Marrocos (mercosur): signed on 2004-12-26; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11132",
+   "reason": "Protocolo de Contratações Públicas do MERCOSUL - Decisão nº 27/04 (mercosur): signed on 2004-12-09; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11140",
+   "reason": "Acordo de Comércio Preferencial entre o MERCOSUL e a União Aduaneira da África Austral (SACU) (mercosur): signed on 2004-12-16; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11141",
+   "reason": "Acordo sobre Tráfico Ilícito de Migrantes, entre os Estados Partes do Mercosul, Bolívia e Chile - Decisão nº 37/04 (mercosur): signed on 2004-12-16; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11145",
+   "reason": "Acordo Marco sobre Cooperação em Matéria de Segurança Regional entre os Estados Partes do MERCOSUL, Bolívia e Chile - Decisão CMC n° 35/04 (mercosur): signed on 2004-12-16; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11146",
+   "reason": "Acordo Quadro sobre Cooperação em Matéria de Segurança Regional entre os Estados Partes do MERCOSUL - Decisão nº 35/04 (mercosur): signed on 2004-12-16; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11147",
+   "reason": "Fundo de Financiamento do Setor Educacional do MERCOSUL (FEM) - Decisão CMC n° 33/04 (mercosur): signed on 2004-12-16; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11160",
+   "reason": "Acordo-Quadro de Cooperação Econômica entre os Estados Partes do MERCOSUL e os Estados Membros do Conselho de Cooperação dos Estados Árabes do Golfo (CCG) (mercosur): signed on 2005-05-10; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11167",
+   "reason": "Integração e Funcionamento do Fundo para a Convergência Estrutural e Fortalecimento da Estrutura Institucional do Mercosul (FOCEM) - Decisão CMC n° 18/05 (mercosur): signed on 2005-06-19; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11168",
+   "reason": "Emenda ao Acordo sobre Transferência de Pessoas Condenadas no âmbito do MERCOSUL - Decisão CMC nº 12/05 (mercosur): signed on 2005-06-20; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11170",
+   "reason": "Acordo de Admissão de Títulos, Certificados e Diplomas para o Exercício da Docência no Ensino do Espanhol e do Português como Línguas Estrangeiras nos Estados Partes do MERCOSUL - Decisão CMC nº 09/05 (mercosur): signed on 2005-06-20; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11171",
+   "reason": "Acordo de Sede entre a República do Paraguai e o Mercado Comum do Sul (MERCOSUL) para o Funcionamento do Tribunal Permanente de Revisão - Decisão CMC nº 01/05 (mercosur): signed on 2005-06-20; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11184",
+   "reason": "Acordo de Complementação Econômica N°35. 41° Protocolo Adicional, celebrado entre o Mercosul e o Governo da República do Chile. (ACE-35. 41PA) (mercosur): the published scan could not be read well enough"
+  },
+  {
+   "id": "concordia-11194",
+   "reason": "Acordo de Complementação Econômica N°39. 32° Protocolo Adicional, celebrado entre a Comunidade Andina e o Mercosul. (ACE-39. 32PA) (mercosur): signed on 2005-11-22; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11202",
+   "reason": "Acordo de Sede entre a República Oriental do Uruguai e o Mercado Comum do Sul (MERCOSUL) para o Funcionamento no Território da República da Comissão Parlamentar Conjunta do MERCOSUL e sua Secretaria A (mercosur): signed on 2005-12-08; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11203",
+   "reason": "Decisão nº 37/05, do Conselho do Mercado Comum (CMC) do MERCOSUL, que aprova a regulamentação transitória da Decisão CMC nº 54/04 sobre \"Eliminação da Dupla Cobrança e Distribuição da Renda Aduaneira\" (mercosur): signed on 2005-12-08; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11204",
+   "reason": "Regulamento do Fundo para a Convergência Estrutural e Fortalecimento Institucional do MERCOSUL (FOCEM) - Decisão CMC nº 24/05 (mercosur): signed on 2006-12-08; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11210",
+   "reason": "Solicitação de Adesão da República Bolivariana da Venezuela ao MERCOSUL - Decisão CMC nº 29/05 (mercosur): signed on 2005-12-09; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11211",
+   "reason": "Acordo-Quadro sobre Complementação Energética Regional entre os Estados Partes do MERCOSUL e Estados Associados (Acordo de Alcance Parcial de Promoção do Comércio n° 19 - AAP.PC N°19) - AAP19 (mercosur): signed on 2005-12-09; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11217",
+   "reason": "Acordo de Complementação Econômica N°36. 23° Protocolo Adicional, celebrado entre o Mercosul e o Governo da República da Bolívia. (ACE-36. 23PA) (mercosur): signed on 2005-12-28; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11238",
+   "reason": "Acordo sobre Procedimento para a Verificação da Documentação de Saída e Ingresso de Menores entre os Estados Partes do MERCOSUL e Estados Associados (mercosur): signed on 2006-06-08; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11242",
+   "reason": "Protocolo de Adesão da República Bolivariana da Venezuela ao MERCOSUL (mercosur): signed on 2006-07-04; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11247",
+   "reason": "Acordo sobre Gratuidade de Vistos para Estudantes e Docentes dos Estados Partes do MERCOSUL - Decisão CMC nº 21/06 (mercosur): signed on 2006-07-20; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11249",
+   "reason": "Protocolo de Contratações Públicas do MERCOSUL - Decisão CMC nº 23/06 (mercosur): signed on 2006-07-20; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11250",
+   "reason": "Sexta Rodada de Negociação de Compromissos Específicos em Matéria de Serviços - Decisão CMC n° 01/06 (mercosur): the published scan could not be read well enough"
+  },
+  {
+   "id": "concordia-11256",
+   "reason": "Acordo de Complementação Econômica N°59. 4° Protocolo Adicional. ACE-59. 4PA) - MERCOSUL e a Comunidade Andina (mercosur): signed on 2006-08-18; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11269",
+   "reason": "Ata de Retificação do Acordo de Complementação Econômica N° 58, celebrado entre os Estados Partes do MERCOSUL e a República do Peru (mercosur): signed on 2006-11-30; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11271",
+   "reason": "Orçamento Provisório da Secretaria do Tribunal Permanente de Revisão - Resolução GMC n° 72/06 (mercosur): signed on 2006-12-13; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11282",
+   "reason": "Ata de Compromisso de Adesão da Venezuela ao Protocolo Modificativo do Protocolo de Olivos para a Solução de Controvérsias no MERCOSUL (mercosur): signed on 2007-01-19; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11284",
+   "reason": "Acordo de Complementação Econômica N°36. 25° Protocolo Adicional, celebrado entre o Mercosul e o Governo da República da Bolívia. (ACE-36. 25PA) (mercosur): signed on 2007-02-14; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11294",
+   "reason": "Acordo Complementar entre os Estados Partes do MERCOSUL e o Convênio Andrés Bello (CAB) sobre Reconhecimento de Estudos, Títulos e Certificados de Educação Primária/Básica e Média/Secundária Não Técni (mercosur): signed on 2007-06-28; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11295",
+   "reason": "Projeto Piloto \"Programa de Ação Mercosul Livre de Febre Aftosa\" (COF-PAMA) (mercosur): signed on 2007-06-28; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11296",
+   "reason": "Acordo de Sede entre a República do Paraguai e o Mercado Comum do Sul (MERCOSUL) para o Funcionamento do Instituto Social do MERCOSUL - Decisão CMC nº 28/07 (mercosur): signed on 2007-06-29; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11298",
+   "reason": "Ata de Retificação do 46 Protocolo Adicional ao Acordo de Complementação Econômica N° 35 (46PA-ACE35), celebrado entre os Governos dos Estados Partes do MERCOSUL e o Governo da República do Chile (mercosur): signed on 2007-07-06; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11317",
+   "reason": "Ata de Retificação do Segundo Protocolo Adicional ao Acordo de Complementação Econômica nº 58 (2PA-ACE58), entre os Estados Partes do MERCOSUL e o Peru (mercosur): signed on 2007-10-23; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11318",
+   "reason": "Ato constitutivo do Mecanismo de Coordenação entre Academias Diplomáticas do MERCOSUL - I Reunião de Academias Diplomáticas do MERCOSUL (mercosur): signed on 2007-10-24; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11319",
+   "reason": "Ata de Retificação do Acordo de Alcance Parcial de Complementação Econômica nº 62 (ACE 62) entre o MERCOSUL e Cuba (mercosur): signed on 2007-10-30; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11351",
+   "reason": "Orçamento da Secretaria do Tribunal Permanente de Revisão para o Período Julho a Dezembro de 2008 - Resolução GMC nº 27/08 (mercosur): signed on 2008-06-29; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11352",
+   "reason": "Acordo entre os Estados Partes do MERCOSUL e Estados Associados sobre Cooperação Regional para a Proteção dos Direitos das Crianças e Adolescentes em Situação de Vulnerabilidade - Decisão CMC nº 25/08 (mercosur): signed on 2008-06-30; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11353",
+   "reason": "Acordo para a Implementação de Bases de Dados Compartilhadas de Crianças e Adolescentes em Situação de Vulnerabilidade do MERCOSUL e Estados Associados - Decisão CMC nº 26/08 (mercosur): signed on 2008-06-30; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11356",
+   "reason": "Decisão CMC n° 24/08 - Fundo de Financiamento do Setor Educacional do MERCOSUL (FEM) (mercosur): signed on 2008-06-30; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11385",
+   "reason": "Orçamento da Secretaria do Tribunal Permanente de Revisão para o Exercício 2009 - Resolução GMC nº 69/08 (mercosur): signed on 2008-12-12; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11386",
+   "reason": "Decisão CMC nº 41/08 - Criação do Fundo MERCOSUL de Garantias para Micro, Pequenas e Médias Empresas (mercosur): signed on 2008-12-15; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11387",
+   "reason": "Decisão CMC nº 42/08 - Estatuto do Fundo MERCOSUL de Garantias para Micro, Pequenas e Médias Empresas (mercosur): signed on 2008-12-15; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11388",
+   "reason": "Decisão CMC nº 37/08 - Estrutura do Instituto Social do MERCOSUL (mercosur): signed on 2008-12-15; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11389",
+   "reason": "Decisão CMC nº 45/08 - Fundo da Agricultura Familiar (FAF) do MERCOSUL (mercosur): signed on 2008-12-15; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11402",
+   "reason": "Acordo de Complementação Econômica Nº 35. 54º Protocolo Adicional (54PA-ACE35), celebrado entre os Governos dos Estados Partes do MERCOSUL e o Governo da República do Chile (mercosur): signed on 2009-07-07; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11404",
+   "reason": "Decisão CMC nº 06/09 - Regulamento do Fundo de Agricultura Familiar (FAF) do MERCOSUL (mercosur): signed on 2009-07-23; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11405",
+   "reason": "Decisão CMC nº 11/09 - Fundo para a Convergência Estrutural do Mercosul - Projetos de Integração Produtiva (mercosur): signed on 2009-07-24; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11406",
+   "reason": "Decisão CMC nº 02/09 - Fundo para a Convergência Estrutural do MERCOSUL, Projeto de Implantação da Biblioteca Unila (BIUNILA) e do Instituto MERCOSUL de Estudos Avançados (IMEA), da Universidade Feder (mercosur): signed on 2009-07-24; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11407",
+   "reason": "Acordo de Sede entre a República Oriental do Uruguai e o Mercado Comum do Sul (MERCOSUL) para o Funcionamento da Secretaria Permanente do Foro Consultivo Econômico-Social (FCES) (mercosur): signed on 2009-07-24; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11409",
+   "reason": "Acordo de Complementação Econômica Nº 35. 55º Protocolo Adicional (ACE-35. 55PA), celebrado entre os Governos dos Estados Partes do MERCOSUL e o Governo da República do Chile - Resolução nº 2/08 da Re (mercosur): signed on 2009-10-07; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11410",
+   "reason": "Orçamento da Secretaria do Tribunal Permanente de Revisão para o Exercício 2010 - Resolução GMC nº 35/09 (mercosur): signed on 2009-12-05; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11411",
+   "reason": "Decisão CMC nº 20/09 - Regimes Especiais de Importação (mercosur): signed on 2009-12-07; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11413",
+   "reason": "Acordo de Sede entre a República Argentina e o Mercado Comum do Sul (MERCOSUL) para o Funcionamento do Instituto de Políticas Públicas de Direitos Humanos (mercosur): signed on 2009-12-08; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11441",
+   "reason": "Código Aduaneiro do MERCOSUL (CAM) (mercosur): signed on 2010-08-02; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11442",
+   "reason": "Protocolo de Integração Educativa e Reconhecimento de Certificados, Títulos e Estudos de Nível Primário/Fundamental/Básico e Médio/Secundário entre os Estados Partes do MERCOSUL e Estados Associados ( (mercosur): signed on 2010-08-02; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11449",
+   "reason": "Acordo de Complementação Econômica Nº 36. 26º Protocolo Adicional, celebrado entre o Mercosul e a República da Bolívia. (ACE-36. 26PA) (mercosur): signed on 2010-10-04; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11461",
+   "reason": "GMC 56/10 - Orçamento da Secretaria do Tribunal Permanente de Revisão para o Exercício de 2010 (mercosur): signed on 2010-12-15; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11464",
+   "reason": "Acordo sobre Mandado MERCOSUL de Captura e Procedimentos de Entrega entre os Estados Partes do MERCOSUL e Estados Associados - Decisão 48/10 (mercosur): signed on 2010-12-16; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11465",
+   "reason": "Acordo-Quadro de Comércio e Cooperação Econômica entre o MERCOSUL e a Organização para a Libertação da Palestina, em Nome da Autoridade Nacional Palestina (mercosur): signed on 2010-12-16; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11466",
+   "reason": "Acordo-Quadro para o Estabelecimento de uma Área de Livre Comércio entre o MERCOSUL e a República Árabe da Síria (mercosur): signed on 2010-12-16; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11471",
+   "reason": "Decisão CMC nº 38/10 - Fundo MERCOSUL Cultural (mercosur): signed on 2010-12-16; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11472",
+   "reason": "Decisão CMC nº 63/10 - Alto Representante-Geral do Mercosul (mercosur): signed on 2010-12-16; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11479",
+   "reason": "Acordo de Complementação Econômica Nº 35. 56º Protocolo Adicional, celebrado entre o Mercosul e a República do Chile. (ACE-35. 56PA) (mercosur): signed on 2010-12-30; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11489",
+   "reason": "Decisão CMC nº 6/11 - Fundo de Financiamento do Setor Educacional do Mercosul (FEM) (mercosur): signed on 2011-06-28; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11493",
+   "reason": "Acordo de Complementação Econômica Nº 36. 27º Protocolo Adicional, celebrado entre o Mercosul e a República da Bolívia. (ACE-36. 27PA) (mercosur): signed on 2011-08-16; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11496",
+   "reason": "Acordo de Complementação Econômica Nº 55. 3° Protocolo Adicional, celebrado entre o MERCOSUL e os Estados Unidos Mexicanos. (3PA-ACE55) (mercosur): signed on 2011-09-09; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11510",
+   "reason": "Protocolo de Montevidéu sobre Compromisso com a Democracia no MERCOSUL (Ushuaia II) (mercosur): signed on 2011-12-20; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11540",
+   "reason": "Acordo entre os Estados Partes do MERCOSUL e Estados Associados sobre Jurisdição Internacionalmente Competente, Lei Aplicável e Cooperação Jurídica Internacional em Matéria de Matrimônio, Relações Pes (mercosur): signed on 2012-12-06; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11541",
+   "reason": "Decisão CMC nº 46/12 - Regulamento do Fundo MERCOSUL de Garantias para Micro, Pequenas e Médias Empresas (mercosur): signed on 2012-12-06; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11554",
+   "reason": "Acordo-Quadro de Associação entre o MERCOSUL e a República Cooperativista da Guiana (mercosur): signed on 2013-07-11; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11555",
+   "reason": "Acordo-Quadro de Associação entre o MERCOSUL e a República do Suriname (mercosur): signed on 2013-07-11; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11576",
+   "reason": "Acordo de Complementação Econômica Nº 35. 57º Protocolo Adicional, celebrado entre os Governos dos Estados Partes do MERCOSUL e o Governo da República do Chile (ACE-35. 57PA) (mercosur): signed on 2014-11-24; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11578",
+   "reason": "Acordo-Quadro de Comércio e Cooperação Econômica entre o MERCOSUL e a República da Tunísia (mercosur): signed on 2014-12-16; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11580",
+   "reason": "Memorando de Entendimento de Comércio e Cooperação Econômica entre o MERCOSUL e a República do Líbano (mercosur): signed on 2014-12-16; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11585",
+   "reason": "Quinto Protocolo Adicional ao Apêndice II \"Sobre o Comércio no Setor Automotivo entre o Brasil e o México\" do Acordo de Complementação Econômica nº 55 celebrado entre o MERCOSUL e os Estados Unidos Me (mercosur): signed on 2015-03-16; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11670",
+   "reason": "Decisão CMC nº 22/15 - Continuidade do Funcionamento do Fundo para a Convergência Estrutural do MERCOSUL (mercosur): signed on 2015-07-16; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11690",
+   "reason": "Acordo Quadro de Associação entre o MERCOSUL e a República do Suriname - XLVIII Reunião Ordinária do Conselho do Mercado Comum e Cúpula de Presidentes do MERCOSUL e Estados Associados (mercosur): signed on 2015-07-17; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11794",
+   "reason": "Acordo de Complementação Econômica Nº 35. 58º Protocolo Adicional, celebrado entre os Governos dos Estados Partes do MERCOSUL e o Governo da República do Chile (ACE-35. 58PA) (mercosur): signed on 2016-03-16; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11832",
+   "reason": "Sexto Protocolo Adicional ao Apêndice II \"Sobre o Comércio no Setor Automotivo entre o Brasil e o México\" do Acordo de Complementação Econômica Nº 55, celebrado entre o Mercosul e os Estados Unidos Me (mercosur): signed on 2016-06-28; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11879",
+   "reason": "Acordo de Complementação Econômica Nº 35. 59º Protocolo Adicional, celebrado entre os Governos dos Estados Partes do Mercosul e o Governo da República do Chile A(CE-35. 59PA) (mercosur): signed on 2016-11-07; no day of entry into force found"
+  },
+  {
+   "id": "concordia-12040",
+   "reason": "Acordo entre os Estados partes do MERCOSUL e os Estados Associados para o Intercâmbio de Informação sobre a Fabricação e o Tráfico Ilícitos de Armas de Fogo, Munições Explosivos e Outros Materiais Rel (mercosur): signed on 2017-07-20; no day of entry into force found"
+  },
+  {
+   "id": "concordia-12047",
+   "reason": "Memorando de Entendimento sobre o Intercâmbio de Documentação para o Esclarecimento de Graves Violações aos Direitos Humanos (mercosur): the published scan could not be read well enough"
+  },
+  {
+   "id": "concordia-12053",
+   "reason": "Decisão CMC nº 39/14 - Fundo MERCOSUL de Garantias para Micro, Pequenas e Médias Empresas (Fundo de Garantias) (mercosur): signed on 2014-12-17; no day of entry into force found"
+  },
+  {
+   "id": "concordia-12074",
+   "reason": "Acordo do MERCOSUL sobre Direito Aplicável em Matéria de Contratos Internacionais de Consumo (mercosur): signed on 2017-12-21; no day of entry into force found"
+  },
+  {
+   "id": "concordia-12108",
+   "reason": "6°Protocolo Adicional ao Acordo de Complementação Econômica Subscrito entre os Governos da República Argentina, da República Federativa do Brasil, da República do Paraguai e da República Oriental do U (mercosur): signed on 2018-03-27; no day of entry into force found"
+  },
+  {
+   "id": "concordia-12109",
+   "reason": "Acordo Quadro Inter-regional de cooperação entre a União Européia e o Mercosul (mercosur): signed on 1995-12-15; no day of entry into force found"
+  },
+  {
+   "id": "concordia-12251",
+   "reason": "Acordo sobre Revalidação de Títulos ou Diplomas de Ensino Superior em Nível de Graduação no MERCOSUL (mercosur): signed on 2018-12-17; no day of entry into force found"
+  },
+  {
+   "id": "concordia-12253",
+   "reason": "Decisão CMS Nº 20/18. Acordo de Boas Práticas Regulatórias e Coerência Regulatória do MERCOSUL (mercosur): signed on 2018-12-17; no day of entry into force found"
+  },
+  {
+   "id": "concordia-12282",
+   "reason": "Decisão CMC nº 06/17 - Revogação da Decisão CMC nº 63/10 (mercosur): signed on 2017-07-14; no day of entry into force found"
+  },
+  {
+   "id": "concordia-12316",
+   "reason": "Decisão CMC n° 07/19 - Orçamento MERCOSUL (mercosur): signed on 2019-07-16; no day of entry into force found"
+  },
+  {
+   "id": "concordia-12334",
+   "reason": "Decisão CMC n° 03/18 - Regime Aduaneiro de Bagagem no Mercosul (mercosur): signed on 2018-10-09; no day of entry into force found"
+  },
+  {
+   "id": "concordia-12366",
+   "reason": "Decisão CMC nº 24/19 - Regime Aduaneiro de Bagagem no MERCOSUL (mercosur): signed on 2019-12-05; no day of entry into force found"
+  },
+  {
+   "id": "concordia-12393",
+   "reason": "Protocolo Adicional ao Protocolo Constitutivo do Parlamento do MERCOSUL (mercosur): signed on 2019-04-16; no day of entry into force found"
+  },
+  {
+   "id": "concordia-12394",
+   "reason": "Declaração Conjunta relativa ao Funcionamento do Parlamento do MERCOSUL (mercosur): signed on 2019-04-16; no day of entry into force found"
+  },
+  {
+   "id": "concordia-12443",
+   "reason": "1° Protocolo Adicional ao Acordo de Complementação Econômica Nº 72 assinado entre os Estados Partes do MERCOSUL e o Governo da República de Colômbia (ACE.72-1PA) (mercosur): the published scan could not be read well enough"
+  },
+  {
+   "id": "concordia-12592",
+   "reason": "Acordo sobre o Reconhecimento Mútuo de Medidas de Proteção às Mulheres em Situações de Violência de Gênero entre Estados Partes do MERCOSUL e Estados Associados (mercosur): signed on 2022-07-20; no day of entry into force found"
+  },
+  {
+   "id": "concordia-12606",
+   "reason": "Acordo do MERCOSUL para a Prevenção e Luta contra a Corrupção no Comércio e nos Investimentos Internacionais (mercosur): signed on 2022-07-06; no day of entry into force found"
+  },
+  {
+   "id": "concordia-12608",
+   "reason": "Acordo Quadro do MERCOSUL para Reconhecimento de Estudos, Títulos e Diplomas de Ensino Superior Técnico-Profissional, Tecnológico, Artístico e de Formação de Professores e em Educação (mercosur): signed on 2022-07-06; no day of entry into force found"
+  },
+  {
+   "id": "concordia-12629",
+   "reason": "2ª Emenda ao Protocolo de Montevidéu sobre o Comércio de Serviços do MERCOSUL (mercosur): signed on 2022-07-06; no day of entry into force found"
+  },
+  {
+   "id": "concordia-12846",
+   "reason": "Acordo MERCOSUL de Coprodução Cinematográfica e Audiovisual (mercosur): signed on 2024-07-07; no day of entry into force found"
+  },
+  {
+   "id": "concordia-12861",
+   "reason": "3ª Emenda ao Protocolo de Montevidéu sobre o Comércio de Serviços do MERCOSUL - Listas de Compromissos Específicos (mercosur): the published scan could not be read well enough"
+  },
+  {
+   "id": "concordia-12885",
+   "reason": "Acordo de Complementação Econômica N°18. 190° Protocolo Adicional. Apêndice 65 (ACE-18.190PA. APE-65) (mercosur): signed on 2023-03-13; no day of entry into force found"
+  },
+  {
+   "id": "concordia-12888",
+   "reason": "Acordo de Complementação Econômica N°18. 190° Protocolo Adicional. Apêndice 66 (ACE-18.190PA. APE-66) (mercosur): signed on 2023-03-13; no day of entry into force found"
+  },
+  {
+   "id": "concordia-13047",
+   "reason": "Acordo de Complementação Econômica nº 35. 69º Protocolo Adicional. Celebrado entre os Governos dos Estados Partes do Mercosul e o Governo da República do Chile (ACE-35.69PA) (mercosur): signed on 2025-06-03; no day of entry into force found"
+  },
+  {
+   "id": "concordia-13150",
+   "reason": "Acordo MERCOSUL de Cooperação para Fortalecer o Combate ao Tráfico de Pessoas (mercosur): signed on 2025-12-19; no day of entry into force found"
+  },
+  {
+   "id": "concordia-13268",
+   "reason": "Acordo de Mercosul sobre o Reconhecimento Mútuo de Meios de Identificação e Autenticação Eletrônica (mercosur): signed on 2026-06-23; no day of entry into force found"
+  },
+  {
+   "id": "concordia-13376",
+   "reason": "1º Protocolo Adicional ao Acordo de Comércio Preferencial entre o Mercosul e a República da Índia (mercosur): signed on 2026-09-14; no day of entry into force found"
+  },
+  {
+   "id": "concordia-13383",
+   "reason": "Acordo de Complementação Econômica Nº 59. 8º Protocolo Adicional (ACE-59. 8PA) - MERCOSUL, Colômbia, Equador, Venezuela e Comunidade Andina (mercosur): signed on 2009-12-30; no day of entry into force found"
+  },
+  {
+   "id": "concordia-12382",
+   "reason": "Decisão CMC n° 17/09 - Níveis de Tarifa Externa Comum Superiores aos Níveis Consolidados na OMC (mercosur): signed on 2009-12-07; no day of entry into force found"
+  },
+  {
+   "id": "concordia-11782",
+   "reason": "Decisão CMC Nº 21/09, aprovada durante a Sétima Rodada de Negociação de Compromissos Específicos em Matéria de Serviços (mercosur): signed on 2009-12-07; no day of entry into force found"
+  },
+  {
+   "id": "concordia-10796",
+   "reason": "Protocolo de Harmonização de Normas em Matéria de Desenhos Industriais - Dec. nº 16/98 (mercosur): signed on 1998-12-10; no day of entry into force found"
+  },
+  {
+   "id": "concordia-10716",
+   "reason": "Acordo Complementar ao Protocolo de Medidas Cautelares - Dec. nº 09/97 (mercosur): the published scan could not be read well enough"
+  },
+  {
+   "id": "concordia-10684",
+   "reason": "Acordo Complementar ao Protocolo de Cooperação e Assistência Jurisdicional em Matéria Civil, Comercial, Trabalhista e Administrativa - Decisão CMC nº 05/1997 (mercosur): signed on 1997-06-19; no day of entry into force found"
+  },
+  {
+   "id": "concordia-10643",
+   "reason": "Protocolo de Santa Maria sobre Jurisdição Internacional em Matéria de Relações de Consumo - Dec. nº 10/96 (mercosur): signed on 1996-12-16; no day of entry into force found"
+  },
+  {
+   "id": "nordic-tax-1996",
+   "reason": "SOPIMUS Pohjoismaiden välillä tulo- ja varallisuusveroja koskevan kaksinkertaisen verotuksen välttämiseksi (nordic-cooperation): no readable text in the published file"
+  },
+  {
+   "id": "nordic-tax-1996-protocol",
+   "reason": "Pöytäkirja Pohjoismaiden kaksinkertaisen verotuksen välttämistä koskevaan sopimukseen (nordic-cooperation): no readable text in the published file"
+  },
+  {
+   "id": "bangui-1977",
+   "reason": "Accord de Bangui du 2 mars 1977 et annexes (oapi): signed on 1977-03-02; no day of entry into force found"
+  },
+  {
+   "id": "reglement-taxes-cg-undated",
+   "reason": "Règlement relatif aux taxes (oapi): the text gives no day of adoption"
+  },
+  {
+   "id": "bangui-1999-cg-annexes",
+   "reason": "Accord du 24 février 1999 portant révision de l’Accord de Bangui et annexes I–X (oapi): signed on 1999-02-24; no day of entry into force found"
+  },
+  {
+   "id": "cartagena-de-indias-protocol-1985",
+   "reason": "Protocolo de Cartagena de Indias (oas): signed on 1985-12-05; no day of entry into force found"
+  },
+  {
+   "id": "inter-american-convention-against-corruption-1996",
+   "reason": "Inter-American Convention Against Corruption (oas): signed on 1996-03-29; no day of entry into force found"
+  },
+  {
+   "id": "inter-american-mutual-assistance-optional-protocol-1993",
+   "reason": "Optional Protocol Related to the Inter-American Convention on Mutual Assistance in Criminal Matters (oas): signed on 1993-06-11; no day of entry into force found"
+  },
+  {
+   "id": "a-44-inter-american-women-rights-1948",
+   "reason": "Convención Interamericana sobre Concesión de los Derechos Políticos a la Mujer (oas): signed on 1948-05-02; no day of entry into force found"
+  },
+  {
+   "id": "a-45-inter-american-women-rights-1948",
+   "reason": "Convención Interamericana sobre Concesión de los Derechos Civiles a la Mujer (oas): signed on 1948-05-02; no day of entry into force found"
+  },
+  {
+   "id": "oecs-social-security-convention-1991",
+   "reason": "Convention on Social Security in the Organisation of Eastern Caribbean States (oecs): signed on 1991-06-21; no day of entry into force found"
+  },
+  {
+   "id": "oecs-social-security-administrative-agreement-1991",
+   "reason": "Administrative Agreement for the Application of the Convention on Social Security in the Organisation of Eastern Caribbean States (oecs): signed on 1991-06-21; no day of entry into force found"
+  },
+  {
+   "id": "tps-framework",
+   "reason": "Framework Agreement on the Trade Preferential System among the Member States of the OIC (oic): no day of entry into force found"
+  },
+  {
+   "id": "pretas",
+   "reason": "Protocol on the Preferential Tariff Scheme for TPS-OIC (oic): no day of entry into force found"
+  },
+  {
+   "id": "tps-rules-of-origin",
+   "reason": "TPS-OIC Rules of Origin (oic): no day of entry into force found"
+  },
+  {
+   "id": "implementing-arrangement-2025-2030",
+   "reason": "Development and Economic Cooperation Implementing Arrangement 2025–2030 (pacer-plus): the text gives no day of adoption"
+  },
+  {
+   "id": "implementing-arrangement-2020-2025",
+   "reason": "Development and Economic Cooperation Implementing Arrangement 2020–2025 (pacer-plus): the text gives no day of adoption"
+  },
+  {
+   "id": "implementing-arrangement-amendment-2021",
+   "reason": "Amendments to Attachment A of the Implementing Arrangement (pacer-plus): the text gives no day of adoption"
+  },
+  {
+   "id": "labour-mobility-arrangement",
+   "reason": "Arrangement on Labour Mobility (pacer-plus): the text gives no day of adoption"
+  },
+  {
+   "id": "canberra-agreement-as-amended",
+   "reason": "Agreement establishing the South Pacific Commission (as amended) (pacific-community): signed on 1947-02-06; no day of entry into force found"
+  },
+  {
+   "id": "sessions-1954",
+   "reason": "Agreement relating to the Frequency of Sessions of the South Pacific Commission (pacific-community): signed on 1954-04-05; no day of entry into force found"
+  },
+  {
+   "id": "amendment-1964",
+   "reason": "Agreement amending the Agreement Establishing the South Pacific Commission (pacific-community): signed on 1964-10-06; no day of entry into force found"
+  },
+  {
+   "id": "amendment-1978",
+   "reason": "Agreement amending the Agreement Establishing the South Pacific Commission (pacific-community): no day of entry into force found"
+  },
+  {
+   "id": "pacer",
+   "reason": "Pacific Agreement on Closer Economic Relations (pacific-islands-forum): signed on 2001-08-18; no day of entry into force found"
+  },
+  {
+   "id": "picta",
+   "reason": "Pacific Island Countries Trade Agreement (pacific-islands-forum): no day of entry into force found"
+  },
+  {
+   "id": "forum-secretariat-2000",
+   "reason": "Agreement Establishing the Pacific Islands Forum Secretariat (2000) (pacific-islands-forum): no day of entry into force found"
+  },
+  {
+   "id": "pacific-forum-line",
+   "reason": "Pacific Forum Line Memorandum of Understanding (pacific-islands-forum): the text gives no day of adoption"
+  },
+  {
+   "id": "noumea-convention",
+   "reason": "Convention for the Protection of the Natural Resources and Environment of the South Pacific Region (pacific-islands-forum): signed on 1986-11-24; no day of entry into force found"
+  },
+  {
+   "id": "sparteca",
+   "reason": "South Pacific Regional Trade and Economic Cooperation Agreement (pacific-islands-forum): no day of entry into force found"
+  },
+  {
+   "id": "waigani",
+   "reason": "Waigani Convention on Hazardous and Radioactive Wastes (pacific-islands-forum): signed on 1995-09-16; no day of entry into force found"
+  },
+  {
+   "id": "piasa",
+   "reason": "Pacific Islands Air Services Agreement (pacific-islands-forum): no day of entry into force found"
+  },
+  {
+   "id": "picasst",
+   "reason": "Pacific Islands Civil Aviation Safety and Security Treaty (pacific-islands-forum): no day of entry into force found"
+  },
+  {
+   "id": "rarotonga-protocol-1",
+   "reason": "Protocol 1 to the South Pacific Nuclear Free Zone Treaty (pacific-islands-forum): no day of entry into force found"
+  },
+  {
+   "id": "rarotonga-protocol-2",
+   "reason": "Protocol 2 to the South Pacific Nuclear Free Zone Treaty (pacific-islands-forum): no day of entry into force found"
+  },
+  {
+   "id": "rarotonga-protocol-3",
+   "reason": "Protocol 3 to the South Pacific Nuclear Free Zone Treaty (pacific-islands-forum): no day of entry into force found"
+  },
+  {
+   "id": "forum-secretariat-2005",
+   "reason": "Agreement Establishing the Pacific Islands Forum Secretariat (2005) (pacific-islands-forum): signed on 2005-10-27; no day of entry into force found"
+  },
+  {
+   "id": "noumea-emergency-protocol",
+   "reason": "Protocol Concerning Cooperation in Combating Pollution Emergencies in the South Pacific Region (pacific-islands-forum): no day of entry into force found"
+  },
+  {
+   "id": "noumea-dumping-protocol",
+   "reason": "Protocol for the Prevention of Pollution of the South Pacific Region by Dumping (pacific-islands-forum): no day of entry into force found"
+  },
+  {
+   "id": "kiritimati-amendments-2002",
+   "reason": "Agreed Record of Amendments to the Treaty on Fisheries (Kiritimati) (pacific-tuna-treaty): signed on 2002-03-24; no day of entry into force found"
+  },
+  {
+   "id": "nadi-amendments-2016",
+   "reason": "Agreed Record of Amendments to the Treaty on Fisheries and Annex Amendments (Nadi) (pacific-tuna-treaty): signed on 2016-12-03; no day of entry into force found"
+  },
+  {
+   "id": "nadi-provisional-application-mou-2016",
+   "reason": "Memorandum of Understanding on Provisional Application of Amendments to the Treaty on Fisheries (Nadi) (pacific-tuna-treaty): the text gives no day of adoption"
+  },
+  {
+   "id": "annex-amendments-1993",
+   "reason": "Amendments of the Treaty on Fisheries (Annex I package printed in Australian Schedule 4) (pacific-tuna-treaty): no day of entry into force found"
+  },
+  {
+   "id": "annex-amendments-kiritimati-2002",
+   "reason": "Amendments to the Annexes to the Treaty on Fisheries (Kiritimati) (pacific-tuna-treaty): signed on 2002-03-24; no day of entry into force found"
+  },
+  {
+   "id": "koror-amendment-package-1999",
+   "reason": "Treaty and Annex Amendments agreed at the 11th Annual Treaty Consultations (Koror) (pacific-tuna-treaty): signed on 1999-03-30; no day of entry into force found"
+  },
+  {
+   "id": "safta",
+   "reason": "Agreement on South Asian Free Trade Area (saarc): signed on 2004-01-06; no day of entry into force found"
+  },
+  {
+   "id": "criminal-mutual-assistance",
+   "reason": "SAARC Convention on Mutual Assistance in Criminal Matters (saarc): signed on 2008-08-03; no day of entry into force found"
+  },
+  {
+   "id": "sapta",
+   "reason": "Agreement on SAARC Preferential Trading Arrangement (saarc): signed on 1993-04-11; no day of entry into force found"
+  },
+  {
+   "id": "secretariat-establishment-mou-1986",
+   "reason": "Memorandum of Understanding on the Establishment of the Secretariat (saarc): signed on 1986-11-17; no day of entry into force found"
+  },
+  {
+   "id": "sarco-establishment-agreement-2005",
+   "reason": "Agreement for Establishment of SAARC Arbitration Council (saarc): signed on 2005-11-13; no day of entry into force found"
+  },
+  {
+   "id": "food-security-reserve-agreement-1987",
+   "reason": "Agreement On Establishing The Saarc Food Security Reserve (saarc): signed on 1987-11-04; no day of entry into force found"
+  },
+  {
+   "id": "seed-bank-agreement-2011",
+   "reason": "Agreement On Establishing The Saarc Seed Bank (saarc): signed on 2011-11-11; no day of entry into force found"
+  },
+  {
+   "id": "regional-standards-agreement-2011",
+   "reason": "SAARC Agreement on Implementation of Regional Standards (saarc): signed on 2011-11-11; no day of entry into force found"
+  },
+  {
+   "id": "secretariat-headquarters-agreement-1988",
+   "reason": "Headquarters Agreement between His Majesty’s Government of Nepal and the Secretariat of the South Asian Association for Regional Cooperation (saarc): signed on 1988-07-27; no day of entry into force found"
+  },
+  {
+   "id": "afghanistan-safta-accession-protocol-2008",
+   "reason": "Protocol Of Accession Of Islamic Republic Of Afghanistan To Safta (saarc): signed on 2008-08-03; no day of entry into force found"
+  },
+  {
+   "id": "conformity-assessment-agreement-2011",
+   "reason": "Saarc Agreement On Multilateral Arrangement On Recognition Of Conformity Assessment (saarc): signed on 2011-11-11; no day of entry into force found"
+  },
+  {
+   "id": "customs-mutual-assistance-agreement-2005",
+   "reason": "Saarc Agreement On Mutual Administrative Assistance In Customs Matters (saarc): signed on 2005-11-13; no day of entry into force found"
+  },
+  {
+   "id": "trade-in-services-agreement-2010",
+   "reason": "Saarc Agreement On Trade In Services (saarc): signed on 2010-04-29; no day of entry into force found"
+  },
+  {
+   "id": "provisional-rules-of-procedure",
+   "reason": "Provisional Rules of Procedure (saarc): the text gives no day of adoption"
+  },
+  {
+   "id": "narcotic-drugs-convention-1990",
+   "reason": "SAARC Convention on Narcotic Drugs and Psychotropic Substances (saarc): signed on 1990-11-23; no day of entry into force found"
+  },
+  {
+   "id": "trafficking-convention-2002",
+   "reason": "SAARC Convention on Preventing and Combating Trafficking in Women and Children for Prostitution (saarc): signed on 2002-01-05; no day of entry into force found"
+  },
+  {
+   "id": "child-welfare-convention-2002",
+   "reason": "SAARC Convention on Regional Arrangements for the Promotion of Child Welfare in South Asia (saarc): signed on 2002-01-05; no day of entry into force found"
+  },
+  {
+   "id": "terrorism-convention-1987",
+   "reason": "Saarc Regional Convention On Suppression Of Terrorism (saarc): signed on 1987-11-04; no day of entry into force found"
+  },
+  {
+   "id": "social-charter-2004",
+   "reason": "Saarc Social Charter (saarc): signed on 2004-01-04; no day of entry into force found"
+  },
+  {
+   "id": "unidroit-cultural-objects-1995",
+   "reason": "Unidroit Convention on stolen or illegally exported cultural objects (unidroit): signed on 1995-06-24; no day of entry into force found"
+  },
+  {
+   "id": "union-state:community-treaty-1996",
+   "reason": "Договор об образовании сообщества России и Беларуси (утратил силу в соответствии со статьей 70 часть 1 Договора о создании Союзного государства) (union-state): signed on 1996-04-02; no day of entry into force found"
+  },
+  {
+   "id": "union-state:union-treaty-1997",
+   "reason": "Договор о Союзе Беларуси и России (утратил силу в соответствии со статьей 70 часть 1 Договора о создании Союзного государства) (union-state): signed on 1997-04-02; no day of entry into force found"
+  },
+  {
+   "id": "union-state:union-charter-1997",
+   "reason": "Устав к Договору о Союзе Беларуси и России от 2 апреля 1997 года (утратил силу в соответствии со статьей 70 часть 1 Договора о создании Союзного государства) (union-state): signed on 1997-05-23; no day of entry into force found"
+  },
+  {
+   "id": "abidjan-2021-postal-convention-final-protocol",
+   "reason": "Protocole final de la Convention postale universelle (upu): signed on 2021-08-26; no day of entry into force found"
+  },
+  {
+   "id": "abidjan-2021-payment-services-final-protocol",
+   "reason": "Protocole final de l’Arrangement concernant les services postaux de paiement (upu): signed on 2021-08-26; no day of entry into force found"
+  },
+  {
+   "id": "dubai-2025-constitution-protocol-12",
+   "reason": "Douzième Protocole additionnel à la Constitution de l’Union postale universelle (upu): takes effect on 2027-01-01"
+  },
+  {
+   "id": "dubai-2025-general-regulations-protocol-5",
+   "reason": "Cinquième Protocole additionnel au Règlement général de l’Union postale universelle (upu): takes effect on 2027-01-01"
+  },
+  {
+   "id": "dubai-2025-postal-convention-protocol-2",
+   "reason": "Deuxième Protocole additionnel à la Convention postale universelle (upu): takes effect on 2027-01-01"
+  },
+  {
+   "id": "bucharest-2004-postal-convention-final-protocol",
+   "reason": "Final Protocol to the Universal Postal Convention (upu): signed on 2004-10-05; no day of entry into force found"
+  },
+  {
+   "id": "beijing-1999-rules-of-procedure",
+   "reason": "RULES OF PROCEDURE OF CONGRESSES (upu): the text gives no day of adoption"
+  },
+  {
+   "id": "beijing-1999-postal-convention-final-protocol",
+   "reason": "FINAL PROTOCOL TO THE UNIVERSAL POSTAL CONVENTION (upu): signed on 1999-09-15; no day of entry into force found"
+  },
+  {
+   "id": "geneva-2008-rules-of-procedure",
+   "reason": "RULES OF PROCEDURE OF CONGRESSES (upu): the text gives no day of adoption"
+  },
+  {
+   "id": "geneva-2008-postal-convention-final-protocol",
+   "reason": "FINAL PROTOCOL TO THE UNIVERSAL POSTAL CONVENTION (upu): signed on 2008-08-12; no day of entry into force found"
+  },
+  {
+   "id": "hague-act-1960-11-28",
+   "reason": "Hague Act of the Hague Agreement Concerning the International Deposit of Industrial Designs (1960) (wipo): signed on 1960-11-28; no day of entry into force found"
+  },
+  {
+   "id": "hague-annexed-protocol-1960",
+   "reason": "Protocol annexed to the Hague Act (1960) (wipo): no day of entry into force found"
+  },
+  {
+   "id": "hague-stockholm-act-1979-09-28",
+   "reason": "Stockholm Complementary Act of the Hague Agreement (1967), as amended in 1979 (wipo): signed on 1967-07-14; no day of entry into force found"
+  },
+  {
+   "id": "hague-geneva-act-1999-07-02",
+   "reason": "Geneva Act of the Hague Agreement Concerning the International Registration of Industrial Designs (1999) (wipo): signed on 1999-07-02; no day of entry into force found"
+  },
+  {
+   "id": "hague-london-act-1934-06-02",
+   "reason": "London Act of the Hague Agreement (1934) (wipo): signed on 1934-06-02; no day of entry into force found"
+  },
+  {
+   "id": "gratk-geneva-2024",
+   "reason": "WIPO Treaty on Intellectual Property, Genetic Resources and Associated Traditional Knowledge (wipo): signed on 2024-05-24; no day of entry into force found"
+  },
+  {
+   "id": "riyadh-design-law-2024",
+   "reason": "Riyadh Design Law Treaty (wipo): signed on 2024-11-22; no day of entry into force found"
+  },
+  {
+   "id": "locarno-industrial-designs-amended-1979",
+   "reason": "Locarno Agreement Establishing an International Classification for Industrial Designs, as amended in 1979 (wipo): no day of entry into force found"
+  },
+  {
+   "id": "strasbourg-patent-classification-amended-1979",
+   "reason": "Strasbourg Agreement Concerning the International Patent Classification, as amended in 1979 (wipo): no day of entry into force found"
+  },
+  {
+   "id": "nice-geneva-amended-1979",
+   "reason": "Nice Agreement Concerning the International Classification of Goods and Services, Geneva Act as amended in 1979 (wipo): no day of entry into force found"
+  },
+  {
+   "id": "madrid-protocol-amended-2007",
+   "reason": "Protocol Relating to the Madrid Agreement Concerning the International Registration of Marks (amended 2006 and 2007) (wipo): no day of entry into force found"
+  },
+  {
+   "id": "ibrd-articles-amendment-2023",
+   "reason": "Amendment of IBRD Articles of Agreement: Article III (2023) (world-bank): signed on 2023-07-10; no day of entry into force found"
+  },
+  {
+   "id": "gatt-1947",
+   "reason": "General Agreement on Tariffs and Trade 1947 (wto): no day of entry into force found"
+  },
+  {
+   "id": "civil-aircraft",
+   "reason": "Agreement on Trade in Civil Aircraft (wto): no day of entry into force found"
+  },
+  {
+   "id": "uruguay-54-ufins",
+   "reason": "Understanding on Commitments in Financial Services (wto): the text gives no day of adoption"
+  },
+  {
+   "id": "uruguay-31-dlldc",
+   "reason": "Measures in Favour of Least-Developed Countries (wto): the text gives no day of adoption"
+  },
+  {
+   "id": "uruguay-32-dchor",
+   "reason": "Contribution of the World Trade Organization to Achieving Greater Coherence in Global Economic Policymaking (wto): the text gives no day of adoption"
+  },
+  {
+   "id": "uruguay-34-dimf",
+   "reason": "Relationship of the World Trade Organization with the International Monetary Fund (wto): the text gives no day of adoption"
+  },
+  {
+   "id": "uruguay-35-dag",
+   "reason": "Measures Concerning the Possible Negative Effects of the Reform Programme on Least-Developed and Net Food-Importing Developing Countries (wto): the text gives no day of adoption"
+  },
+  {
+   "id": "uruguay-36-dtex",
+   "reason": "Notification of First Integration under Article 2.6 of the Agreement on Textiles and Clothing (wto): the text gives no day of adoption"
+  },
+  {
+   "id": "uruguay-37-dtbt1",
+   "reason": "Proposed Understanding on WTO-ISO Standards Information System (wto): the text gives no day of adoption"
+  },
+  {
+   "id": "uruguay-38-dtbt2",
+   "reason": "Review of the ISO/IEC Information Centre Publication (wto): the text gives no day of adoption"
+  },
+  {
+   "id": "uruguay-39-dadp1",
+   "reason": "Decision on Anti-Circumvention (wto): the text gives no day of adoption"
+  },
+  {
+   "id": "uruguay-40-dadp2",
+   "reason": "Decision on Review of Article 17.6 of the Agreement on Implementation of Article VI of the General Agreement on Tariffs and Trade 1994 (wto): no readable text in the published file"
+  },
+  {
+   "id": "uruguay-41-dadp3",
+   "reason": "Declaration on Dispute Settlement Pursuant to the Agreement on on Implementation of Article VI of the General Agreement on Tariffs and Trade 1994 and the Agreement on Subsidies and Countervailing Meas (wto): the text gives no day of adoption"
+  },
+  {
+   "id": "uruguay-42-dval1",
+   "reason": "Cases Where Customs Administrations Have Reasons to Doubt the Truth or Accuracy of the Declared Value (wto): the text gives no day of adoption"
+  },
+  {
+   "id": "uruguay-43-dval2",
+   "reason": "Texts Relating to Minimum Values and Imports by Sole Agents, Sole Distributors and Sole Concessionaires (wto): the text gives no day of adoption"
+  },
+  {
+   "id": "uruguay-44-dsvin",
+   "reason": "Institutional Arrangements for the General Agreement on Trade in Services (wto): the text gives no day of adoption"
+  },
+  {
+   "id": "uruguay-45-dsvds",
+   "reason": "Certain Dispute Settlement Procedures for the General Agreement on Trade in Services (wto): the text gives no day of adoption"
+  },
+  {
+   "id": "uruguay-46-dsenv",
+   "reason": "Trade in Services and the Environment (wto): the text gives no day of adoption"
+  },
+  {
+   "id": "uruguay-47-dsnat",
+   "reason": "Negotiations on Movement of Natural Persons (wto): the text gives no day of adoption"
+  },
+  {
+   "id": "uruguay-48-dsfin",
+   "reason": "Financial Services (wto): the text gives no day of adoption"
+  },
+  {
+   "id": "uruguay-49-dsmar",
+   "reason": "Negotiations on Maritime Transport Services (wto): the text gives no day of adoption"
+  },
+  {
+   "id": "uruguay-50-dstel",
+   "reason": "Negotiations on Basic Telecommunications (wto): the text gives no day of adoption"
+  },
+  {
+   "id": "uruguay-51-dsprf",
+   "reason": "Professional Services (wto): the text gives no day of adoption"
+  },
+  {
+   "id": "uruguay-52-dproc",
+   "reason": "Accession to the Agreement on Government Procurement (wto): the text gives no day of adoption"
+  },
+  {
+   "id": "uruguay-55-dwto",
+   "reason": "Acceptance of and Accession to the Agreement Establishing the World Trade Organization (wto): the text gives no day of adoption"
+  },
+  {
+   "id": "uruguay-57-dofwto",
+   "reason": "Organizational and Financial Consequences Flowing from Implementation of the Agreement Establishing the World Trade Organization (wto): the text gives no day of adoption"
+  },
+  {
+   "id": "uruguay-58-dpcwto",
+   "reason": "Establishment of the Preparatory Committee for the World Trade Organization (wto): the text gives no day of adoption"
+  },
+  {
+   "id": "g-scm-39",
+   "reason": "Procedures for Extensions under Article 27.4 for Certain Developing Country Members (wto): the text gives no day of adoption"
+  },
+  {
+   "id": "gpa-2012-edition",
+   "reason": "Agreement on Government Procurement, as amended by the Protocol done at Geneva on 30 March 2012 (wto): no day of entry into force found"
+  },
+  {
+   "id": "wto-accession-goods-af",
+   "reason": "Schedule CLXX — Schedule of Concessions and Commitments on Goods of the Islamic Republic of Afghanistan (wto): a tariff schedule, published as a table of hundreds of pages or as a database"
+  },
+  {
+   "id": "wto-accession-goods-lr",
+   "reason": "Schedule CLXXIV — Schedule of Concessions and Commitments on Goods of the Republic of Liberia (wto): a tariff schedule, published as a table of hundreds of pages or as a database"
+  },
+  {
+   "id": "wto-accession-goods-ye",
+   "reason": "Schedule CLXIX — Schedule of Concessions and Commitments on Goods of the Republic of Yemen (wto): a tariff schedule, published as a table of hundreds of pages or as a database"
+  },
+  {
+   "id": "wto-accession-goods-lv",
+   "reason": "Schedule CXLIII — Schedule of Concessions and Commitments on Goods of the Republic of Latvia (wto): a tariff schedule, published as a table of hundreds of pages or as a database"
+  },
+  {
+   "id": "wto-accession-goods-km",
+   "reason": "Schedule CLXXVII — Schedule of Concessions and Commitments on Goods of the Union of the Comoros (wto): a tariff schedule, published as a table of hundreds of pages or as a database"
+  },
+  {
+   "id": "wto-accession-goods-tl",
+   "reason": "Schedule CLXXVIII — Schedule of Concessions and Commitments on Goods of the Democratic Republic of Timor-Leste (wto): a tariff schedule, published as a table of hundreds of pages or as a database"
+  },
+  {
+   "id": "uruguay-round-final-act-1994",
+   "reason": "Final Act Embodying the Results of the Uruguay Round of Multilateral Trade Negotiations (wto): signed on 1994-04-15; no day of entry into force found"
+  },
+  {
+   "id": "marrakesh-agreement-annex-1a-general-note",
+   "reason": "General interpretative note to Annex 1A (wto): signed on 1994-04-15; no day of entry into force found"
+  },
+  {
+   "id": "wto-accession-goods-tj",
+   "reason": "Schedule CLXVIII — Schedule of Concessions and Commitments on Goods of Republic of Tajikistan (wto): a tariff schedule, published as a table of hundreds of pages or as a database"
+  },
+  {
+   "id": "wto-accession-goods-ru",
+   "reason": "Schedule CLXV — Schedule of Concessions and Commitments on Goods of Russian Federation (wto): a tariff schedule, published as a table of hundreds of pages or as a database"
+  },
+  {
+   "id": "wto-accession-goods-cv",
+   "reason": "Schedule CLXI — Schedule of Concessions and Commitments on Goods of Cape Verde (wto): a tariff schedule, published as a table of hundreds of pages or as a database"
+  },
+  {
+   "id": "wto-accession-goods-la",
+   "reason": "Schedule CLXVII — Schedule of Concessions and Commitments on Goods of Lao People’s Democratic Republic (wto): a tariff schedule, published as a table of hundreds of pages or as a database"
+  },
+  {
+   "id": "wto-accession-goods-vn",
+   "reason": "Schedule CLX — Schedule of Concessions and Commitments on Goods of Socialist Republic of Viet Nam (wto): a tariff schedule, published as a table of hundreds of pages or as a database"
+  },
+  {
+   "id": "wto-accession-goods-vu",
+   "reason": "Schedule CLXIII — Schedule of Concessions and Commitments on Goods of Republic of Vanuatu (wto): a tariff schedule, published as a table of hundreds of pages or as a database"
+  },
+  {
+   "id": "wto-accession-goods-kz",
+   "reason": "Schedule CLXXII — Schedule of Concessions and Commitments on Goods of Republic of Kazakhstan (wto): a tariff schedule, published as a table of hundreds of pages or as a database"
+  },
+  {
+   "id": "wto-accession-goods-me",
+   "reason": "Schedule CLXVI — Schedule of Concessions and Commitments on Goods of Montenegro (wto): a tariff schedule, published as a table of hundreds of pages or as a database"
+  },
+  {
+   "id": "wto-accession-goods-sc",
+   "reason": "Schedule CLXXI — Schedule of Concessions and Commitments on Goods of Seychelles (wto): a tariff schedule, published as a table of hundreds of pages or as a database"
+  },
+  {
+   "id": "wto-accession-goods-ws",
+   "reason": "Schedule CLXIV — Schedule of Concessions and Commitments on Goods of Independent State of Samoa (wto): a tariff schedule, published as a table of hundreds of pages or as a database"
+  },
+  {
+   "id": "wto-accession-goods-mk",
+   "reason": "Schedule CLIV — Schedule of Concessions and Commitments on Goods of Former Yugoslav Republic of Macedonia (wto): a tariff schedule, published as a table of hundreds of pages or as a database"
+  },
+  {
+   "id": "wto-accession-goods-am",
+   "reason": "Schedule CLV — Schedule of Concessions and Commitments on Goods of Republic of Armenia (wto): a tariff schedule, published as a table of hundreds of pages or as a database"
+  },
+  {
+   "id": "wto-accession-goods-bg",
+   "reason": "Schedule CXXXIX — Schedule of Concessions and Commitments on Goods of Republic of Bulgaria (wto): a tariff schedule, published as a table of hundreds of pages or as a database"
+  },
+  {
+   "id": "wto-accession-goods-cn",
+   "reason": "Schedule CLII — Schedule of Concessions and Commitments on Goods of People's Republic of China (wto): a tariff schedule, published as a table of hundreds of pages or as a database"
+  },
+  {
+   "id": "wto-accession-goods-hr",
+   "reason": "Schedule CXLVII — Schedule of Concessions and Commitments on Goods of Republic of Croatia (wto): a tariff schedule, published as a table of hundreds of pages or as a database"
+  },
+  {
+   "id": "wto-accession-goods-jo",
+   "reason": "Schedule CXLVIII — Schedule of Concessions and Commitments on Goods of Hashemite Kingdom of Jordan (wto): a tariff schedule, published as a table of hundreds of pages or as a database"
+  },
+  {
+   "id": "wto-accession-goods-kg",
+   "reason": "Schedule CXLII — Schedule of Concessions and Commitments on Goods of Kyrgyz Republic (wto): a tariff schedule, published as a table of hundreds of pages or as a database"
+  },
+  {
+   "id": "wto-accession-goods-lt",
+   "reason": "Schedule CL — Schedule of Concessions and Commitments on Goods of Republic of Lithuania (wto): a tariff schedule, published as a table of hundreds of pages or as a database"
+  },
+  {
+   "id": "wto-accession-goods-md",
+   "reason": "Schedule CLI — Schedule of Concessions and Commitments on Goods of Republic of Moldova (wto): a tariff schedule, published as a table of hundreds of pages or as a database"
+  },
+  {
+   "id": "wto-accession-goods-mn",
+   "reason": "Schedule CXXXIV — Schedule of Concessions and Commitments on Goods of Mongolia (wto): a tariff schedule, published as a table of hundreds of pages or as a database"
+  },
+  {
+   "id": "wto-accession-goods-np",
+   "reason": "Schedule CLVII — Schedule of Concessions and Commitments on Goods of Kingdom of Nepal (wto): a tariff schedule, published as a table of hundreds of pages or as a database"
+  },
+  {
+   "id": "wto-accession-goods-om",
+   "reason": "Schedule CXLIX — Schedule of Concessions and Commitments on Goods of Sultanate of Oman (wto): a tariff schedule, published as a table of hundreds of pages or as a database"
+  },
+  {
+   "id": "wto-accession-goods-sa",
+   "reason": "Schedule CLVIII — Schedule of Concessions and Commitments on Goods of Kingdom of Saudi Arabia (wto): a tariff schedule, published as a table of hundreds of pages or as a database"
+  },
+  {
+   "id": "wto-accession-goods-to",
+   "reason": "Schedule CLIX — Schedule of Concessions and Commitments on Goods of Kingdom of Tonga (wto): a tariff schedule, published as a table of hundreds of pages or as a database"
+  },
+  {
+   "id": "wto-accession-goods-tw",
+   "reason": "Schedule CLIII — Schedule of Concessions and Commitments on Goods of The Separate Customs Territory of Taiwan, Penghu, Kinmen and Matsu (wto): a tariff schedule, published as a table of hundreds of pages or as a database"
+  },
+  {
+   "id": "wto-accession-goods-ee",
+   "reason": "Schedule CXLIV — Schedule of Concessions and Commitments on Goods of Republic of Estonia (wto): a tariff schedule, published as a table of hundreds of pages or as a database"
+  },
+  {
+   "id": "wto-accession-goods-ua",
+   "reason": "Schedule CLXII — Schedule of Concessions and Commitments on Goods of Ukraine (wto): a tariff schedule, published as a table of hundreds of pages or as a database"
+  },
+  {
+   "id": "wto-gats-sc-136-rev-1",
+   "reason": "Schedule of Specific Commitments — Separate Customs Territory of Taiwan, Penghu, Kinmen and Matsu (Revision 1) (wto): no day of entry into force found"
+  },
+  {
+   "id": "aladi-ace35-br-cl-administrative-decision-02-2024",
+   "reason": "Decisão 2/2024 — Iniciativa Facilitadora de Comércio no Setor de Produtos Cosméticos (aladi): the published file could not be read well enough"
+  },
+  {
+   "id": "arab-league-gafta-executive-programme-1317",
+   "reason": "إعلان منطقة التجارة الحرة العربية الكبرى والبرنامج التنفيذي — قرار 1317 (arab-league): the published file could not be read well enough"
+  },
+  {
+   "id": "council-of-europe-ets-076",
+   "reason": "European Convention on the Calculation of Time-Limits (council-of-europe): the published file could not be read well enough"
+  },
+  {
+   "id": "mercosur-declaracao-conjunta-paises-membros-conselho-uniao-europeia",
+   "reason": "Declaração Conjunta entre os Países Membros do Mercosul, o Conselho da União Européia e a Comissão Européia (mercosur): the published file could not be read well enough"
+  },
+  {
+   "id": "mercosur-ace-36-protocol-3",
+   "reason": "Terceiro Protocolo Adicional ao Acordo de Complementação Econômica nº 36 (3PA-ACE36), entre os Estados Partes do Mercosul e a República da Bolívia (mercosur): the published file could not be read well enough"
+  },
+  {
+   "id": "mercosur-protocolo-integracao-educativa-reconhecimento-certificados",
+   "reason": "Protocolo sobre Integração Educativa e Reconhecimento de Certificados, Títulos e Estudos de Nível Primário e Médio Não Técnico - Dec. nº 04/94 (mercosur): the published file could not be read well enough"
+  },
+  {
+   "id": "mercosur-memorando-entendimento-estabelecimento-mecanismo-dialogo",
+   "reason": "Memorando de Entendimento para o Estabelecimento de Mecanismo de Diálogo Político e Cooperação entre os Estados Partes e Estados Associados do Mercado Comum do Sul (MERCOSUL) e a Federação da Rússia (mercosur): the published file could not be read well enough"
+  },
+  {
+   "id": "mercosur-ace-59-agreement",
+   "reason": "Ata de Retificação do Acordo de Complementação Econômica N° 59, celebrado entre os Estados Partes do MERCOSUL e os Países Membros da Comunidade Andina (mercosur): the published file could not be read well enough"
+  },
+  {
+   "id": "mercosur-quadro-estabelecimento-uma-area-livre-comercio-turquia",
+   "reason": "Acordo-Quadro para o Estabelecimento de uma Área de Livre Comércio entre o MERCOSUL e a República da Turquia - Decisão nº 29/08 (mercosur): the published file could not be read well enough"
+  },
+  {
+   "id": "mercosur-disposicoes-transitorias-atualizar-modificar-implementar",
+   "reason": "Disposições Transitórias para atualizar/modificar e implementar a Tabela de Equivalências anexa ao Protocolo de Integração Educativa e Reconhecimento de Certificados, Títulos e Estudos de Nível Fundam (mercosur): the published file could not be read well enough"
+  },
+  {
+   "id": "mercosur-tratado-livre-comercio-republica-arabe-egito",
+   "reason": "Tratado de Livre Comércio entre o MERCOSUL e a República Árabe do Egito (mercosur): the published file could not be read well enough"
+  },
+  {
+   "id": "mercosur-memorando-estabelecimento-mecanismo-dialogo-politico-2010",
+   "reason": "Memorando para o Estabelecimento do Mecanismo de Diálogo Político e Cooperação entre os Estados Partes do Mercado Comum do Sul (MERCOSUL) e Estados Associados e a República da Turquia (mercosur): the published file could not be read well enough"
+  },
+  {
+   "id": "mercosur-ace-36-protocol-31",
+   "reason": "Acordo de Complementação Econômica Nº 36. 31º Protocolo Adicional (ACE-36. 31PA) entre MERCOSUL e Bolívia (mercosur): the published file could not be read well enough"
+  },
+  {
+   "id": "mercosur-protocolo-cooperacao-assistencia-jurisdicional-em-materia",
+   "reason": "Protocolo de Cooperação e Assistência Jurisdicional em Matéria Civil, Comercial, Trabalhista e Administrativa [Protocolo de Las Leñas] - Decisão CMC nº 05/1992 (mercosur): the published file could not be read well enough"
+  }
+ ]
+}

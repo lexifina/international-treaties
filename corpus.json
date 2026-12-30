@@ -1,0 +1,16 @@
+{
+ "corpus": "international/treaties/acts",
+ "path": "international/treaties/acts",
+ "name": "International treaties",
+ "code": "INT-TREATIES",
+ "language": "en",
+ "acts": 630,
+ "publisher": "Treaty series and gazettes of states, and the organisations themselves",
+ "coverage": "630 texts, 1940 to 2026: treaties, protocols and decisions of international organisations and treaty groups that have no repository of their own",
+ "history": "in-force",
+ "history_from": "1940-04-20",
+ "record_to": "2026-11-27",
+ "checked_on": "2026-12-17",
+ "record_note": "A folder per organisation or treaty group. Each text is given as signed or adopted. Dates of entry into force are those the publisher gives.",
+ "in_force_trailer": "In-force"
+}
