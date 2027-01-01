@@ -4,7 +4,7 @@ Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git h
 
 | Folder | What it holds | Acts |
 | --- | --- | ---: |
-| `mercosur/` | Southern Common Market (Mercosur): treaties, protocols and decisions | 341 |
+| `mercosur/` | Southern Common Market (Mercosur): treaties, protocols and decisions | 342 |
 | `wto/` | World Trade Organization (WTO) | 161 |
 | `council-of-europe/` | Council of Europe | 143 |
 | `upu/` | Universal Postal Union | 40 |
@@ -44,7 +44,7 @@ Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git h
 
 Each act is one commit, credited to the act and dated by the day it took effect. 14 of the acts have ended: a second commit marks the day after the last day in force and leaves a short note in the folder. To read an act on a day: `python tools/on.py 2025-12-04 comesa/comesa-competition-regulations-2004`.
 
-Language: English (498), Portuguese (269), Spanish (101), French (37), Russian (10), German (3), Dutch (3), Arabic (2).
+Language: English (498), Portuguese (271), Spanish (100), French (37), Russian (10), German (3), Dutch (3), Arabic (2).
 
 ## Limits of this record
 
@@ -53,5 +53,5 @@ Language: English (498), Portuguese (269), Spanish (101), French (37), Russian (
 - A treaty whose day of entry into force the source does not give is left out, not dated by its signature, unless the text says it takes effect on signature.
 - Holdings differ much from one organisation to another. A short folder does not mean the organisation has few treaties.
 - Many texts come from a state's own treaty series, so the language is that state's: Portuguese for most Mercosur texts, English, French or Dutch for most Council of Europe conventions.
-- 132 known acts are left out, each with the reason, in `data/pending.json`.
-- 299 acts were read, whole or in part, from scans by text recognition and can hold reading errors. Each commit's `Text-source:` says so.
+- 131 known acts are left out, each with the reason, in `data/pending.json`.
+- 300 acts were read, whole or in part, from scans by text recognition and can hold reading errors. Each commit's `Text-source:` says so.

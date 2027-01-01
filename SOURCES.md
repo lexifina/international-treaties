@@ -2,7 +2,7 @@
 
 | Source | Site | Texts |
 | --- | --- | ---: |
-| Ministry of Foreign Affairs of Brazil (Concordia) | concordia.itamaraty.gov.br | 305 |
+| Ministry of Foreign Affairs of Brazil (Concordia) | concordia.itamaraty.gov.br | 306 |
 | Treaty Series of the Kingdom of the Netherlands | zoek.officielebekendmakingen.nl | 155 |
 | World Trade Organization | wto.org, goods-schedules.wto.org | 155 |
 | Official Gazette of Uruguay (IMPO) | impo.com.uy | 43 |
@@ -53,9 +53,9 @@
 | text of the official publication | 120 |
 | the published web page | 93 |
 | the publisher's own database or workbook | 34 |
-| text recognition (Tesseract 5.4) of the published scan | 27 |
+| text recognition (Surya) of the published scan | 24 |
+| text recognition (Tesseract 5.4) of the published scan | 13 |
 | text of the official publication | 10 |
-| text recognition (Surya) of the published scan | 9 |
 | the published Word file | 1 |
 
 Each commit's `Source:` is the publisher's address for the act.
