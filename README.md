@@ -53,4 +53,4 @@ Language: English (448), Portuguese (254), Spanish (96), French (36), Russian (1
 - Holdings differ much from one organisation to another. A short folder does not mean the organisation has few treaties.
 - Many texts come from a state's own treaty series, so the language is that state's: Portuguese for most Mercosur texts, English, French or Dutch for most Council of Europe conventions.
 - 199 known acts are left out, each with the reason, in `data/pending.json`.
-- 266 acts were read, whole or in part, from scans by text recognition and can hold reading errors. Each commit's `Text-source:` says so.
+- 267 acts were read, whole or in part, from scans by text recognition and can hold reading errors. Each commit's `Text-source:` says so.
