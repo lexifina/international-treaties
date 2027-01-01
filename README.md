@@ -7,9 +7,9 @@ Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git h
 | `mercosur/` | Southern Common Market (Mercosur): treaties, protocols and decisions | 323 |
 | `council-of-europe/` | Council of Europe | 141 |
 | `wto/` | World Trade Organization (WTO) | 122 |
+| `upu/` | Universal Postal Union | 40 |
 | `wipo/` | World Intellectual Property Organization (WIPO) | 39 |
-| `upu/` | Universal Postal Union | 37 |
-| `saarc/` | South Asian Association for Regional Cooperation (SAARC) | 33 |
+| `saarc/` | South Asian Association for Regional Cooperation (SAARC) | 34 |
 | `cptpp/` | Comprehensive and Progressive Agreement for Trans-Pacific Partnership (CPTPP) | 17 |
 | `eco/` | Economic Cooperation Organization | 14 |
 | `imf/` | International Monetary Fund (IMF) | 12 |
@@ -23,15 +23,16 @@ Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git h
 | `comesa/` | Common Market for Eastern and Southern Africa (COMESA) | 5 |
 | `oas/` | Organization of American States (OAS) | 5 |
 | `aripo/` | African Regional Intellectual Property Organization (ARIPO) | 4 |
+| `cis/` | Commonwealth of Independent States | 4 |
 | `pacer-plus/` | PACER Plus | 4 |
 | `pacific-tuna-treaty/` | Treaty on fisheries between Pacific island states and the United States | 4 |
 | `union-state/` | Union State of Russia and Belarus | 4 |
-| `cis/` | Commonwealth of Independent States | 3 |
+| `eccb/` | Eastern Caribbean Central Bank | 3 |
 | `iaea/` | International Atomic Energy Agency (IAEA) | 3 |
+| `oic/` | Organisation of Islamic Cooperation | 3 |
 | `unesco/` | UNESCO | 3 |
 | `csto/` | Collective Security Treaty Organization | 2 |
-| `eccb/` | Eastern Caribbean Central Bank | 2 |
-| `oic/` | Organisation of Islamic Cooperation | 2 |
+| `arab-league/` | League of Arab States | 1 |
 | `asean/` | Association of Southeast Asian Nations (ASEAN) | 1 |
 | `bimstec/` | Bay of Bengal Initiative for Multi-Sectoral Technical and Economic Cooperation (BIMSTEC) | 1 |
 | `cipres/` | Inter-African Conference on Social Insurance (CIPRES) | 1 |
@@ -42,7 +43,7 @@ Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git h
 
 Each act is one commit, credited to the act and dated by the day it took effect. 14 of the acts have ended: a second commit marks the day after the last day in force and leaves a short note in the folder. To read an act on a day: `python tools/on.py 2025-12-04 comesa/comesa-competition-regulations-2004`.
 
-Language: English (445), Portuguese (254), Spanish (96), French (33), Russian (9), German (3), Dutch (3).
+Language: English (448), Portuguese (254), Spanish (96), French (36), Russian (10), German (3), Dutch (3), Arabic (1).
 
 ## Limits of this record
 
@@ -51,5 +52,5 @@ Language: English (445), Portuguese (254), Spanish (96), French (33), Russian (9
 - A treaty whose day of entry into force the source does not give is left out, not dated by its signature, unless the text says it takes effect on signature.
 - Holdings differ much from one organisation to another. A short folder does not mean the organisation has few treaties.
 - Many texts come from a state's own treaty series, so the language is that state's: Portuguese for most Mercosur texts, English, French or Dutch for most Council of Europe conventions.
-- 207 known acts are left out, each with the reason, in `data/pending.json`.
-- 265 acts were read, whole or in part, from scans by text recognition and can hold reading errors. Each commit's `Text-source:` says so.
+- 199 known acts are left out, each with the reason, in `data/pending.json`.
+- 266 acts were read, whole or in part, from scans by text recognition and can hold reading errors. Each commit's `Text-source:` says so.

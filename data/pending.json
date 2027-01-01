@@ -22,10 +22,6 @@
    "reason": "ACE 58 — Quinto Protocolo Adicional (aladi): signed on 2010-12-15; no day found on which it took effect, in official or other sources"
   },
   {
-   "id": "arab-trade-facilitation",
-   "reason": "اتفاقية تيسير وتنمية التبادل التجاري بين الدول العربية (arab-league): no day found on which it took effect, in official or other sources"
-  },
-  {
    "id": "revised-chaguaramas-treaty",
    "reason": "Revised Treaty of Chaguaramas establishing the Caribbean Community including the CARICOM Single Market and Economy (caricom): signed on 2001-07-05; no day found on which it took effect, in official or other sources"
   },
@@ -36,10 +32,6 @@
   {
    "id": "caricom-protocol-ix-disputes-settlement-2000",
    "reason": "Protocol IX: Protocol Amending the Treaty Establishing the Caribbean Community — Disputes Settlement (caricom): no day found on which it took effect, in official or other sources"
-  },
-  {
-   "id": "cis:establishment-agreement-1991",
-   "reason": "Соглашение о создании Содружества Независимых Государств (8 декабря 1991 года) (cis): signed on 1991-12-08; no day found on which it took effect, in official or other sources"
   },
   {
    "id": "comesa-fff4345ddfa9d2d7",
@@ -148,10 +140,6 @@
   {
    "id": "ets-139",
    "reason": "European Code of Social Security (Revised) (council-of-europe): not in force, according to the Netherlands treaty database"
-  },
-  {
-   "id": "eccb-agreement-1983",
-   "reason": "Agreement Establishing the Eastern Caribbean Central Bank (eccb): signed on 1983-07-05; no day found on which it took effect, in official or other sources"
   },
   {
    "id": "izmir-1996",
@@ -530,10 +518,6 @@
    "reason": "Administrative Agreement for the Application of the Convention on Social Security in the Organisation of Eastern Caribbean States (oecs): signed on 1991-06-21; no day found on which it took effect, in official or other sources"
   },
   {
-   "id": "tps-framework",
-   "reason": "Framework Agreement on the Trade Preferential System among the Member States of the OIC (oic): no day found on which it took effect, in official or other sources"
-  },
-  {
    "id": "implementing-arrangement-amendment-2021",
    "reason": "Amendments to Attachment A of the Implementing Arrangement (pacer-plus): no day found on which it took effect, in official or other sources"
   },
@@ -574,10 +558,6 @@
    "reason": "SAARC Convention on Mutual Assistance in Criminal Matters (saarc): not in force, according to the Ministry of Foreign Affairs of Nepal"
   },
   {
-   "id": "sapta",
-   "reason": "Agreement on SAARC Preferential Trading Arrangement (saarc): signed on 1993-04-11; no day found on which it took effect, in official or other sources"
-  },
-  {
    "id": "regional-standards-agreement-2011",
    "reason": "SAARC Agreement on Implementation of Regional Standards (saarc): signed on 2011-11-11; no day found on which it took effect, in official or other sources"
   },
@@ -600,18 +580,6 @@
   {
    "id": "narcotic-drugs-convention-1990",
    "reason": "SAARC Convention on Narcotic Drugs and Psychotropic Substances (saarc): signed on 1990-11-23; no day found on which it took effect, in official or other sources"
-  },
-  {
-   "id": "dubai-2025-constitution-protocol-12",
-   "reason": "Douzième Protocole additionnel à la Constitution de l’Union postale universelle (upu): takes effect on 2027-01-01"
-  },
-  {
-   "id": "dubai-2025-general-regulations-protocol-5",
-   "reason": "Cinquième Protocole additionnel au Règlement général de l’Union postale universelle (upu): takes effect on 2027-01-01"
-  },
-  {
-   "id": "dubai-2025-postal-convention-protocol-2",
-   "reason": "Deuxième Protocole additionnel à la Convention postale universelle (upu): takes effect on 2027-01-01"
   },
   {
    "id": "hague-annexed-protocol-1960",
