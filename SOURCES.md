@@ -2,9 +2,9 @@
 
 | Source | Site | Texts |
 | --- | --- | ---: |
-| Ministry of Foreign Affairs of Brazil (Concordia) | concordia.itamaraty.gov.br | 306 |
+| Ministry of Foreign Affairs of Brazil (Concordia) | concordia.itamaraty.gov.br | 307 |
+| World Trade Organization | wto.org, goods-schedules.wto.org | 156 |
 | Treaty Series of the Kingdom of the Netherlands | zoek.officielebekendmakingen.nl | 155 |
-| World Trade Organization | wto.org, goods-schedules.wto.org | 155 |
 | Official Gazette of Uruguay (IMPO) | impo.com.uy | 43 |
 | World Intellectual Property Organization | wipo.int | 40 |
 | SAARC Secretariat | saarc-sec.org | 35 |
@@ -34,6 +34,7 @@
 | Official Gazette of Italy | gazzettaufficiale.it | 2 |
 | lagen.nu, a law library | lagen.nu | 2 |
 | Collective Security Treaty Organization | odkb-csto.org | 2 |
+| Finlex, Ministry of Justice of Finland | finlex.fi | 2 |
 | Costa Rican legal information system (SINALEVI) | sinalevi.go.cr | 2 |
 | Canada Treaty Information | treaty-accord.gc.ca | 2 |
 | Ministry of Trade of Trinidad and Tobago | tradeind.gov.tt | 1 |
@@ -48,13 +49,13 @@
 
 | How the text was read | Acts |
 | --- | ---: |
-| text layer of the published PDF | 366 |
-| text layer of the published PDF, with text recognition for its scanned pages | 263 |
-| text of the official publication | 120 |
+| text layer of the published PDF | 365 |
+| text layer of the published PDF, with text recognition for its scanned pages | 258 |
+| text of the official publication | 130 |
 | the published web page | 93 |
 | the publisher's own database or workbook | 34 |
-| text recognition (Surya) of the published scan | 24 |
-| text recognition (Tesseract 5.4) of the published scan | 13 |
+| text recognition (Surya) of the published scan | 25 |
+| text recognition (Tesseract 5.4) of the published scan | 12 |
 | text of the official publication | 10 |
 | the published Word file | 1 |
 

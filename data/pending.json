@@ -434,14 +434,6 @@
    "reason": "Protocolo de Santa Maria sobre Jurisdição Internacional em Matéria de Relações de Consumo - Dec. nº 10/96 (mercosur): not in force, according to the Government of Brazil"
   },
   {
-   "id": "nordic-tax-1996",
-   "reason": "SOPIMUS Pohjoismaiden välillä tulo- ja varallisuusveroja koskevan kaksinkertaisen verotuksen välttämiseksi (nordic-cooperation): no readable text in the published file"
-  },
-  {
-   "id": "nordic-tax-1996-protocol",
-   "reason": "Pöytäkirja Pohjoismaiden kaksinkertaisen verotuksen välttämistä koskevaan sopimukseen (nordic-cooperation): no readable text in the published file"
-  },
-  {
    "id": "reglement-taxes-cg-undated",
    "reason": "Règlement relatif aux taxes (oapi): no day found on which it took effect, in official or other sources"
   },
@@ -514,16 +506,8 @@
    "reason": "Amendment of IBRD Articles of Agreement: Article III (2023) (world-bank): signed on 2023-07-10; no day found on which it took effect, in official or other sources"
   },
   {
-   "id": "uruguay-40-dadp2",
-   "reason": "Decision on Review of Article 17.6 of the Agreement on Implementation of Article VI of the General Agreement on Tariffs and Trade 1994 (wto): no readable text in the published file"
-  },
-  {
    "id": "wto-gats-sc-136-rev-1",
    "reason": "Schedule of Specific Commitments — Separate Customs Territory of Taiwan, Penghu, Kinmen and Matsu (Revision 1) (wto): no day found on which it took effect, in official or other sources"
-  },
-  {
-   "id": "mercosur-memorando-estabelecimento-mecanismo-dialogo-politico-2010",
-   "reason": "Memorando para o Estabelecimento do Mecanismo de Diálogo Político e Cooperação entre os Estados Partes do Mercado Comum do Sul (MERCOSUL) e Estados Associados e a República da Turquia (mercosur): the published file could not be read well enough"
   }
  ]
 }
